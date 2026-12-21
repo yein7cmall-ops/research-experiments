@@ -1,0 +1,282 @@
+{
+  "repair": {
+    "full_replay": {
+      "calls": 144,
+      "tokens": 10530
+    },
+    "item_update": {},
+    "selective": {
+      "calls": 36,
+      "tokens": 2850
+    }
+  },
+  "cache_control": {
+    "cold_full": {
+      "calls": 144,
+      "tokens": 10530,
+      "cache_hits": 0,
+      "render_requests": 144,
+      "changed_versions_or_removed": 204
+    },
+    "warm_full": {
+      "calls": 36,
+      "tokens": 2850,
+      "cache_hits": 108,
+      "render_requests": 144,
+      "changed_versions_or_removed": 204
+    },
+    "selective": {
+      "calls": 36,
+      "tokens": 2850,
+      "cache_hits": 0,
+      "render_requests": 36,
+      "changed_versions_or_removed": 96
+    }
+  },
+  "indexed": {
+    "cold_full": {
+      "calls": 144,
+      "tokens": 10530,
+      "cache_hits": 0,
+      "render_requests": 144,
+      "changed_versions_or_removed": 204
+    },
+    "warm_full": {
+      "calls": 36,
+      "tokens": 2850,
+      "cache_hits": 108,
+      "render_requests": 144,
+      "changed_versions_or_removed": 204
+    },
+    "scan_reuse": {
+      "calls": 36,
+      "tokens": 2850,
+      "cache_hits": 0,
+      "render_requests": 36,
+      "changed_versions_or_removed": 96
+    },
+    "selective": {
+      "calls": 36,
+      "tokens": 2850,
+      "cache_hits": 0,
+      "render_requests": 36,
+      "changed_versions_or_removed": 96
+    }
+  },
+  "scaling_runs": 120,
+  "backend_answers": 216,
+  "restart_and_cube": {
+    "cube": 8,
+    "restart_cube": 4,
+    "restart_cube_indexed": 4,
+    "restart_local": 24
+  },
+  "qa": {
+    "n": 500,
+    "proxy_yes": 241,
+    "normalized_exact": 0,
+    "official": null
+  },
+  "independent": {
+    "n": 800,
+    "exact": 590,
+    "indexed_paths": 727,
+    "withdrawals": 1082
+  },
+  "concurrent": {
+    "rejected": 24,
+    "fresh_retries": 12
+  },
+  "conflicts": {
+    "checkpoint.conflict.rejected": 24,
+    "injection.rejected": 36,
+    "retry.verified": 12
+  },
+  "natural_language": {
+    "source_hits": 723,
+    "corpus_edits": 43395,
+    "stream_steps": 4700,
+    "omission_replays": 360
+  },
+  "hybrid": {
+    "hybrid_edits": 43395,
+    "reader": {
+      "n": 24,
+      "questions": 8,
+      "initial": {
+        "calls": 8,
+        "prompt": 14380,
+        "completion": 314,
+        "tokens": 14694
+      },
+      "cold": {
+        "calls": 24,
+        "prompt": 42744,
+        "completion": 945,
+        "tokens": 43689
+      },
+      "warm": {
+        "calls": 16,
+        "prompt": 28364,
+        "completion": 631,
+        "tokens": 28995
+      },
+      "indexed": {
+        "calls": 16,
+        "prompt": 28364,
+        "completion": 631,
+        "tokens": 28995
+      },
+      "direct": {
+        "n": 8,
+        "input_changed": 8,
+        "indexed_exact": 8,
+        "warm_exact": 8,
+        "previous_exact": 1,
+        "changed": 7,
+        "numbers_changed": 2
+      },
+      "indirect": {
+        "n": 8,
+        "input_changed": 8,
+        "indexed_exact": 8,
+        "warm_exact": 8,
+        "previous_exact": 2,
+        "changed": 6,
+        "numbers_changed": 2
+      },
+      "stable": {
+        "n": 8,
+        "input_changed": 0,
+        "indexed_exact": 8,
+        "warm_exact": 8,
+        "previous_exact": 8,
+        "changed": 0,
+        "numbers_changed": 0
+      },
+      "all": {
+        "n": 24,
+        "input_changed": 16,
+        "indexed_exact": 24,
+        "warm_exact": 24,
+        "previous_exact": 11,
+        "changed": 13,
+        "numbers_changed": 4
+      }
+    },
+    "stream": {
+      "questions": 470,
+      "steps": 4700,
+      "invalidated": 3013,
+      "retained": 1687,
+      "restores": 940
+    },
+    "projections": {
+      "withdraw": {
+        "edits": 22419,
+        "bm25": {
+          "read": 2350,
+          "changed": 3245,
+          "missed": 895,
+          "unnecessary": 0
+        },
+        "bge": {
+          "read": 2350,
+          "changed": 2350,
+          "missed": 0,
+          "unnecessary": 0
+        },
+        "fusion": {
+          "read": 2350,
+          "changed": 2724,
+          "missed": 374,
+          "unnecessary": 0
+        }
+      },
+      "redact_last_exchange": {
+        "edits": 20976,
+        "bm25": {
+          "read": 2301,
+          "changed": 1364,
+          "missed": 263,
+          "unnecessary": 1200
+        },
+        "bge": {
+          "read": 2313,
+          "changed": 1025,
+          "missed": 0,
+          "unnecessary": 1288
+        },
+        "fusion": {
+          "read": 2317,
+          "changed": 1109,
+          "missed": 98,
+          "unnecessary": 1306
+        }
+      }
+    }
+  },
+  "text_updates": {
+    "edits": 538,
+    "encoder_tokens": {
+      "full": 31088269,
+      "session": 762736,
+      "passage": 127676
+    },
+    "paired_answers": 212,
+    "official": null
+  },
+  "components": {
+    "windows": {
+      "planned": [
+        "correct-06",
+        "forget-06",
+        "correct-07",
+        "forget-07"
+      ],
+      "completed": [
+        "correct-06",
+        "forget-06",
+        "correct-07",
+        "forget-07"
+      ],
+      "missing": [],
+      "trials": 4,
+      "create_failures": 15,
+      "resume_failures": 2
+    },
+    "backend_readbacks": 1056,
+    "paired_observations": 840,
+    "unique_prompts": 690,
+    "interrupted": 216,
+    "final_exact": 216
+  },
+  "extensions": {
+    "publication_regressions": 43,
+    "repeated_interruptions": 216,
+    "local_restarts": 24,
+    "local_windows": 24,
+    "budgets": [
+      "1",
+      "3",
+      "5",
+      "10"
+    ],
+    "stalebench": {
+      "probes": 465660,
+      "changed": 2689,
+      "indirect": 349,
+      "mismatches": 0,
+      "incremental_scores": 14076838,
+      "full_logical_scores": 462866040,
+      "oracle_groups": 30069,
+      "questions_with_indirect_change": 18,
+      "indirect_given_changed": 0.12978802528821123
+    },
+    "factconsolidation": {
+      "earliest": 121,
+      "selective": 590,
+      "full": 590
+    }
+  }
+}

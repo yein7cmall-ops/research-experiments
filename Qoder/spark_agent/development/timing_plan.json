@@ -1,0 +1,36 @@
+{
+  "seeds": [
+    32001,
+    32064
+  ],
+  "ages": [
+    0,
+    4096,
+    32768
+  ],
+  "duration": 2048,
+  "arms": [
+    "none",
+    "cue",
+    "other",
+    "contrast",
+    "cueWithYokedReturn"
+  ],
+  "purpose": "Repeat the integrated single-case age pattern on new seeds. Identical pre-event state. Apply one learned cue, opposite cue, extra contrasting example or nothing. No language teacher. Age means exposure to a repeated short vocabulary, not human age. Stop at the common horizon, never when the branches diverge.",
+  "isolation": "In cueWithYokedReturn, allow the English task choice and its learning to vary; transplant the neutral upper-loop energy, reward queue and cognitive controller after every step. This deliberately blocks ALL transmission through local error, rewards and expenses, not just reward. No upper-level difference is permitted. Assertions check the same top choices even when micro actions differ.",
+  "gate": "For each age compare top-level action divergence, simultaneous English topic difference, total focus visits, English test loss and reward differences. More than 32/64 seeds must change top-level choices to claim common transmission in that group. For sustained preference require positive paired mean and majority higher target share during final 512 decisions, not just different sequences.",
+  "pins": {
+    "timing.cjs": "737f0cf1c90de5dce55444ffd0f2b2b18e543aee9d2a026eef4855f240f0ceb8",
+    "resident.js": "87ec6d8cfe742748b42b51d4b225aeee9bf9dbff284f39abced9081d11cab88d",
+    "student.js": "42e4df4d89c2197a503b9cbfc308732832abd1cce4f4635ac07001e6f1affa63",
+    "school.js": "62c6ab00e4e98bf1654d4294576984a5bd11b79e4334a84f02eeec6cfc8c5092",
+    "english.js": "232fcec46992114361a49655a4e63a1fdfb1d9714f32edf9031bf6743fea90f1",
+    "inquiry_world.js": "a0c4fd253923ef78890313662da7b29f7c415d47dd6f223a2200fa356258f667",
+    "scientist.js": "3030aeb49f1a5ed244a2ee7f972afccf610785161083024f6f683fb7f76ad828",
+    "check_inquiry.js": "132239300e95c2918820751f8ebefe3ad2a720dbf0947b4dc1b17077188a13ca",
+    "plastic.js": "510694495cf2d2a177e812cc454f4df41063ec7a0fee7f36bf96eab2e52ec476",
+    "transfer.js": "ed1532050702ddffed7a064450bd40c596ba3e7cb9e1fcbe85dafb305f8b390d",
+    "../neuro/circuit.js": "efe10f442771173594a117e6ec53ce84328a48a84e0f528c65d87bf38c76c79d",
+    "archive.cjs": "c0fb6a5fffe4f1e8e43044e7cc69bb5ee6f2b464ee7179cf97a4d650aac35c39"
+  }
+}

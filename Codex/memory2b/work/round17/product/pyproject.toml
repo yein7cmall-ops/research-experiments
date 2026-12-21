@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "memory2b"
+version = "1.0.0"
+description = "Local SQLite memory, evidence checks, and a MiniCPM5-2B adapter"
+requires-python = ">=3.10"
+readme = "README.md"
+
+[project.scripts]
+memory2b = "memory2b.__main__:main"
+
+[tool.setuptools]
+packages = ["memory2b"]
+include-package-data = false
+
+[tool.setuptools.package-data]
+memory2b = ["*.json", "*.npz", "web/*.html", "web/*.js", "web/*.css"]

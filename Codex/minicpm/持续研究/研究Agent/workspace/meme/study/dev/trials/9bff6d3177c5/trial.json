@@ -1,0 +1,106 @@
+{
+  "cfg": {
+    "annotate": true,
+    "bridge": 1.5,
+    "budget": 3000,
+    "dedup": true,
+    "dense": 0.55,
+    "k": 10,
+    "mode": "temporal",
+    "order": "chronological",
+    "prompt": "check",
+    "rule": 1.4,
+    "time": 0.18
+  },
+  "key": "9bff6d3177c5",
+  "n": 238,
+  "number": 8,
+  "prediction": "df7707bbefc8d790c52725258bea495624b96eb6dec996d97516dcd9728bfca6",
+  "reused": 13,
+  "score": {
+    "cost": {
+      "capped": 2,
+      "empty": 0,
+      "input": 196763,
+      "output": 3672,
+      "requests": 238
+    },
+    "count": {
+      "Abs": {
+        "after": 7,
+        "knew_but_failed": 15,
+        "n": 25,
+        "pass_both": 3,
+        "prior": 18,
+        "rejected": 7,
+        "trivial": 4,
+        "truncated": 0
+      },
+      "Agg": {
+        "after": 0,
+        "knew_but_failed": 20,
+        "n": 20,
+        "pass_both": 0,
+        "prior": 20,
+        "rejected": 12,
+        "trivial": 0,
+        "truncated": 2
+      },
+      "Cas": {
+        "after": 12,
+        "knew_but_failed": 20,
+        "n": 34,
+        "pass_both": 8,
+        "prior": 28,
+        "rejected": 6,
+        "trivial": 4,
+        "truncated": 0
+      },
+      "Del": {
+        "after": 15,
+        "knew_but_failed": 3,
+        "n": 20,
+        "pass_both": 8,
+        "prior": 11,
+        "rejected": 15,
+        "trivial": 7,
+        "truncated": 0
+      },
+      "ER": {
+        "after": 15,
+        "knew_but_failed": 5,
+        "n": 20,
+        "pass_both": 15,
+        "prior": 20,
+        "rejected": 4,
+        "trivial": 0,
+        "truncated": 0
+      },
+      "Tr": {
+        "after": 11,
+        "knew_but_failed": 9,
+        "n": 20,
+        "pass_both": 11,
+        "prior": 20,
+        "rejected": 0,
+        "trivial": 0,
+        "truncated": 0
+      }
+    },
+    "macro": 0.3425490196078431,
+    "n_after": 139,
+    "n_episodes": 20,
+    "n_total": 238,
+    "rates": {
+      "Abs": 0.12,
+      "Agg": 0.0,
+      "Cas": 0.23529411764705882,
+      "Del": 0.4,
+      "ER": 0.75,
+      "Tr": 0.55
+    }
+  },
+  "split": "dev",
+  "when": "2026-12-13T18:39:08+09:00",
+  "why": "级联更新仍有 27 题未过，增加条件与后续变化的关联证据"
+}

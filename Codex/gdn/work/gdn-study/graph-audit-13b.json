@@ -1,0 +1,17 @@
+{
+  "max_nll_error": 0.0,
+  "compared_values": 360,
+  "budget_equal": true,
+  "passed": true,
+  "model": "13b",
+  "episode": 40,
+  "fast_seconds": 217.43622080000205,
+  "implementation_sha256": "fc5af8c27f6038bc0e4831e0e6472ae228564790319ad9414b761efb514253b7",
+  "input_shard_sha256": {
+    "tofu-transfer-v2-13b-graph-163109.jsonl": "4ca0b925943e9203075f1abe74667b1fe5d7e5a0db1bdb89b43d22e43f7991a3",
+    "tofu-transfer-v2-13b-resume-14.jsonl": "d9d3cdaeaa22219893611bba062d46aef83e9c628cdc2eee1797eb83fb683958",
+    "tofu-transfer-v2-13b-resume-17.jsonl": "b48af81a8db8168dadab6825077cdf2db1f4e50977e946e2ac07c434fbac6d90",
+    "tofu-transfer-v2-13b.jsonl": "11d4095849d08e4bd0cae929d69f833238acc9a42c96ed45d91b77a81d9467cc"
+  },
+  "peak_gpu_bytes": 8790531584
+}

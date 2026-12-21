@@ -1,0 +1,32 @@
+{
+  "best": false,
+  "cfg": {
+    "c": 5.0,
+    "floor": 0.0,
+    "method": "relative",
+    "model": "neighbor",
+    "pool": "train",
+    "word": false
+  },
+  "key": "4238b0969f377975",
+  "metrics": {
+    "exact": 15,
+    "extra_cells": 2,
+    "good_write": 7,
+    "min_coverage": 1,
+    "missed": 5,
+    "n": 24,
+    "need": 16,
+    "omitted_cells": 20,
+    "unexpected": 0,
+    "unresolved": 1,
+    "utility": -1.25,
+    "write": 11,
+    "wrong_scope": 4,
+    "wrong_write": 4
+  },
+  "number": 4,
+  "predictions": "d67846fd70cfa46d7b80d61c0c5267dc623dec4fdd455e5ab09b41e24f16e7ae",
+  "reason": "用最接近的开发句式作强对照",
+  "seconds": 0.016
+}

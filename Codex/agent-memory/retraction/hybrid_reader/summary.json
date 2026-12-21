@@ -1,0 +1,64 @@
+{
+  "n": 24,
+  "questions": 8,
+  "initial": {
+    "calls": 8,
+    "prompt": 14380,
+    "completion": 314,
+    "tokens": 14694
+  },
+  "cold": {
+    "calls": 24,
+    "prompt": 42744,
+    "completion": 945,
+    "tokens": 43689
+  },
+  "warm": {
+    "calls": 16,
+    "prompt": 28364,
+    "completion": 631,
+    "tokens": 28995
+  },
+  "indexed": {
+    "calls": 16,
+    "prompt": 28364,
+    "completion": 631,
+    "tokens": 28995
+  },
+  "direct": {
+    "n": 8,
+    "input_changed": 8,
+    "indexed_exact": 8,
+    "warm_exact": 8,
+    "previous_exact": 1,
+    "changed": 7,
+    "numbers_changed": 2
+  },
+  "indirect": {
+    "n": 8,
+    "input_changed": 8,
+    "indexed_exact": 8,
+    "warm_exact": 8,
+    "previous_exact": 2,
+    "changed": 6,
+    "numbers_changed": 2
+  },
+  "stable": {
+    "n": 8,
+    "input_changed": 0,
+    "indexed_exact": 8,
+    "warm_exact": 8,
+    "previous_exact": 8,
+    "changed": 0,
+    "numbers_changed": 0
+  },
+  "all": {
+    "n": 24,
+    "input_changed": 16,
+    "indexed_exact": 24,
+    "warm_exact": 24,
+    "previous_exact": 11,
+    "changed": 13,
+    "numbers_changed": 4
+  }
+}

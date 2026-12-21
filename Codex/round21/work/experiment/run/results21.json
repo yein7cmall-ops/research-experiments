@@ -1,0 +1,582 @@
+{
+  "data": {
+    "again": {
+      "chat": [
+        {
+          "adapter": false,
+          "input": 260,
+          "output": 38,
+          "prompt_sha": "78790ca6497c101a16cb67e9a54d67f6739504f8e46d93d938198f222e464828",
+          "text": "我理解您希望保持对话的连贯性。如果您觉得之前的回答没有完全满足您的需求，我可以根据您刚刚提到的内容继续补充或调整。请告诉我您希望如何继续。",
+          "truncated": false
+        },
+        {
+          "adapter": false,
+          "input": 317,
+          "output": 31,
+          "prompt_sha": "7ba5282044dc446042d8a0e8b34b73880c2f3142bf0ecfa1054b1a4836aa79c0",
+          "text": "如果您觉得只有四个人能交流会让我感到安心，这确实是一个值得考虑的视角。保持小圈子确实有助于维持内心的平和与专注。",
+          "truncated": false
+        }
+      ],
+      "context": [
+        {
+          "adapter": false,
+          "input": 200,
+          "output": 81,
+          "prompt_sha": "62b51deafee324a8ce8bc2297ac7b9bd39fd009ec948bc37191c8b6523bfcc70",
+          "text": "我理解您想通过自己的描述来理解什么会让我安心。从您的描述来看，您似乎在寻找一种通过关注身边小圈子来获得平和与安心的方式。这种关注可能包括对核心人际关系、日常小细节的留意，以及在有限范围内保持内心的稳定感。您可以尝试将这种关注融入日常生活，比如通过与亲近的人交流、保持简单的生活习惯来感受这种安心。",
+          "truncated": false
+        },
+        {
+          "adapter": false,
+          "input": 300,
+          "output": 81,
+          "prompt_sha": "ae6af78aee1f536a38863bd37351a64f761a205d51fc099480250718b6c2754c",
+          "text": "如果您只关注四个人，这意味着您将注意力集中在最核心的关系上。这种聚焦可以帮助您保持内心的平和与稳定，因为您不再需要面对更广泛的人际关系压力。通过专注于这四个人，您可以更深入地理解他们的需求和感受，从而在日常生活中找到更多的安心感。您可以尝试将这种关注转化为具体的行动，比如定期与这四个人交流，或者在他们的支持下保持简单的生活方式。",
+          "truncated": false
+        }
+      ],
+      "lora": [
+        {
+          "adapter": true,
+          "input": 200,
+          "output": 36,
+          "prompt_sha": "62b51deafee324a8ce8bc2297ac7b9bd39fd009ec948bc37191c8b6523bfcc70",
+          "text": "理解你的感受。保持专注和关注身边的小小圈子，确实能带来一种平和与安心感。记住，珍惜这些小确幸，能帮助我们保持内心的平衡。",
+          "truncated": false
+        },
+        {
+          "adapter": true,
+          "input": 255,
+          "output": 36,
+          "prompt_sha": "d8f8c0b5eeacee5062605efad6f8c4259b08a5f5a9bdc8e8c432881ae4c4cfd5",
+          "text": "即使身边只有四个人，维持这种小圈子的感觉依然能带来安心和平静。关键在于用心去珍惜和维护这些关系，让它们成为你生活中的重要部分。",
+          "truncated": false
+        }
+      ],
+      "product": [
+        {
+          "adapter": false,
+          "input": 223,
+          "output": 13,
+          "text": "我理解您希望只根据当前对话内容来回答。",
+          "truncated": false
+        },
+        {
+          "adapter": false,
+          "input": 244,
+          "output": 18,
+          "text": "根据您刚说的，您觉得只有四个人身边的小小小圈会让我感到安心。",
+          "truncated": false
+        }
+      ]
+    },
+    "change": {
+      "chat": [
+        {
+          "adapter": false,
+          "input": 281,
+          "output": 24,
+          "prompt_sha": "039a2700c81be471281437d4b7e1812a2d6bf02d0cd8400dc1dd16e4dafe2f10",
+          "text": "我理解你的困惑。你的问题涉及到AI在持续优化过程中的局限性，以及如何平衡技术改进与人类理解。",
+          "truncated": false
+        },
+        {
+          "adapter": false,
+          "input": 335,
+          "output": 24,
+          "prompt_sha": "f8a60f6b06b7e022a30bb0fa0bd6bd31dfad2b33352c9b923b532abb560b9015",
+          "text": "我理解你的困惑。你的问题涉及到AI在持续优化过程中的局限性，以及如何平衡技术改进与人类理解。",
+          "truncated": false
+        }
+      ],
+      "context": [
+        {
+          "adapter": false,
+          "input": 221,
+          "output": 24,
+          "prompt_sha": "4674a3a82ac4228d190c3433ae86ab2fa0b0577edefd3fd1fe0a8a0722157e56",
+          "text": "我理解你的困惑。你的问题涉及到AI在持续优化过程中的局限性，以及如何平衡技术改进与人类理解。",
+          "truncated": false
+        },
+        {
+          "adapter": false,
+          "input": 275,
+          "output": 24,
+          "prompt_sha": "19c33bb61bc3f5ff5afd57519a8cb30d2576179323a94d1729674b3a2611136a",
+          "text": "我理解你的困惑。你的问题涉及到AI在持续优化过程中的局限性，以及如何平衡技术改进与人类理解。",
+          "truncated": false
+        }
+      ],
+      "lora": [
+        {
+          "adapter": true,
+          "input": 221,
+          "output": 30,
+          "prompt_sha": "4674a3a82ac4228d190c3433ae86ab2fa0b0577edefd3fd1fe0a8a0722157e56",
+          "text": "我理解你的意思。上次我们走错的那一步，可能是指之前在记忆判断微调或多轮讨论中出现的偏差或局限。",
+          "truncated": false
+        },
+        {
+          "adapter": true,
+          "input": 280,
+          "output": 20,
+          "prompt_sha": "eed9b34393ca98266b2fb301ab76192f4b58c21088189ae8c21a881b13ac77b9",
+          "text": "我理解你的意思。分数提高后，重复表达可能有助于确保信息被准确接收。",
+          "truncated": false
+        }
+      ],
+      "product": [
+        {
+          "adapter": false,
+          "input": 244,
+          "output": 24,
+          "text": "我理解你的困惑。你的问题涉及到AI在持续优化过程中的局限性，以及如何平衡技术改进与人类理解。",
+          "truncated": false
+        },
+        {
+          "adapter": false,
+          "input": 286,
+          "output": 24,
+          "text": "我理解你的困惑。你的问题涉及到AI在持续优化过程中的局限性，以及如何平衡技术改进与人类理解。",
+          "truncated": false
+        }
+      ]
+    },
+    "dance": {
+      "chat": [
+        {
+          "adapter": false,
+          "input": 266,
+          "output": 19,
+          "prompt_sha": "7e5192ffd748cccc3173c346b21e3fbc90251f5281132afb1badc24cb923f3fc",
+          "text": "哈哈，那确实就是纯粹的快乐——把成功变成身体律动，就是最简单的快乐。",
+          "truncated": false
+        },
+        {
+          "adapter": false,
+          "input": 313,
+          "output": 18,
+          "prompt_sha": "6595cd54146a05a01832ed83f1bfc1f58576f34c4974cb2fc765259767a1ce48",
+          "text": "哈哈，这画面太真实了——成功感还在身体里，但电梯已经到了。",
+          "truncated": false
+        }
+      ],
+      "context": [
+        {
+          "adapter": false,
+          "input": 206,
+          "output": 17,
+          "prompt_sha": "eb10d0ccffe0b09f970e1926825b2b8110ef55fc03fcfe2c6038fedd21f3f903",
+          "text": "哈哈，那确实——把成功变成身体律动，本身就是一种好玩。",
+          "truncated": false
+        },
+        {
+          "adapter": false,
+          "input": 251,
+          "output": 18,
+          "prompt_sha": "d8e094ad980a74e72f3074b0d2ec60a8023ba84ceac1b3d90cc31ac3b8c04939",
+          "text": "哈哈，这画面太真实了——成功感还在身体里，但电梯已经到了。",
+          "truncated": false
+        }
+      ],
+      "lora": [
+        {
+          "adapter": true,
+          "input": 206,
+          "output": 16,
+          "prompt_sha": "eb10d0ccffe0b09f970e1926825b2b8110ef55fc03fcfe2c6038fedd21f3f903",
+          "text": "好玩的感觉确实不需要刻意命名——它本身就是一种轻松的表达。",
+          "truncated": false
+        },
+        {
+          "adapter": true,
+          "input": 250,
+          "output": 34,
+          "prompt_sha": "ee71eb21e0e63aec3cf96a8f24f11ddec1a6661c4c4fa678a7789d4fd889ba1a",
+          "text": "电梯里的等待确实能放大这种“成就感”的期待感——从想象中的庆祝到现实中的小停顿，这种反差反而让记忆更鲜活。",
+          "truncated": false
+        }
+      ],
+      "product": [
+        {
+          "adapter": false,
+          "input": 229,
+          "output": 19,
+          "text": "哈哈，没想给它起名字也没关系，这种感觉本身就是最棒的庆祝方式。",
+          "truncated": false
+        },
+        {
+          "adapter": false,
+          "input": 266,
+          "output": 20,
+          "text": "用户最新消息：最搞笑的是，结算动画都播完了，我还在等电梯。",
+          "truncated": false
+        }
+      ]
+    },
+    "direction": {
+      "chat": [
+        {
+          "adapter": false,
+          "input": 234,
+          "output": 43,
+          "prompt_sha": "41a674d7ae585fe65db0cc0463bf96bac1a72ef32e1c0c2852a78d64d1034082",
+          "text": "好的，我们先暂停“测试题与误写”的优化工作。理由是：当前测试题与误写优化可能与长上下文干扰判断的优先级冲突，暂需集中精力解决后者。",
+          "truncated": false
+        },
+        {
+          "adapter": false,
+          "input": 300,
+          "output": 25,
+          "prompt_sha": "3a068f7f5bf982a63a431a14a07861e2ea85c61566c7f39703cf6c121ad98ad6",
+          "text": "你需要观察后续测试结果和长上下文干扰判断的改善情况。如果问题持续存在，可以重新评估优先级。",
+          "truncated": false
+        }
+      ],
+      "context": [
+        {
+          "adapter": false,
+          "input": 174,
+          "output": 48,
+          "prompt_sha": "861f5e3fb1962d45eb3f3a86e661b833d5d955dd00d9a0dea592baf0686c4a72",
+          "text": "好的，我们先暂停“测试题与误写”这项工作。理由是：当前测试题与误写问题可能涉及模型推理能力的评估，但我们的核心目标更应聚焦于长上下文中的信息过滤与判断准确性。",
+          "truncated": false
+        },
+        {
+          "adapter": false,
+          "input": 245,
+          "output": 44,
+          "prompt_sha": "b8d83243e12640999ee99164b3abd12081a8e74f2f864fd3973f4f3bcabff61a",
+          "text": "你需要观察后续的测试结果和模型表现。如果测试题与误写问题得到改善，或者长上下文中的判断准确性提升，那么这个决定可能有效。如果问题仍然存在或恶化，你可能需要重新评估策略。",
+          "truncated": false
+        }
+      ],
+      "lora": [
+        {
+          "adapter": true,
+          "input": 174,
+          "output": 7,
+          "prompt_sha": "861f5e3fb1962d45eb3f3a86e661b833d5d955dd00d9a0dea592baf0686c4a72",
+          "text": "好的，我理解你的想法。",
+          "truncated": false
+        },
+        {
+          "adapter": true,
+          "input": 204,
+          "output": 7,
+          "prompt_sha": "07ca2bbdd3ab90954b70553093854295cc2ce3e88ca287fd045201cba2274bc7",
+          "text": "保持耐心，持续关注进展。",
+          "truncated": false
+        }
+      ],
+      "product": [
+        {
+          "adapter": false,
+          "input": 198,
+          "output": 20,
+          "text": "我理解你的困惑，但目前记录中没有相关信息。能否请你提供更多细节或背景？",
+          "truncated": false
+        },
+        {
+          "adapter": false,
+          "input": 230,
+          "output": 20,
+          "text": "我理解你的困惑，但目前记录中没有相关信息。能否请你提供更多细节或背景？",
+          "truncated": false
+        }
+      ]
+    },
+    "like": {
+      "chat": [
+        {
+          "adapter": false,
+          "input": 237,
+          "output": 31,
+          "prompt_sha": "1ed04a582f81485404abafb035ebfe2989f5b8b31245cd84b6d475b101cc86d8",
+          "text": "你的假设是，如果她没点赞，你可能会怀疑自己发表见解是否值得。但如果她评论了真知灼见，后续可能就会改变。",
+          "truncated": false
+        },
+        {
+          "adapter": false,
+          "input": 289,
+          "output": 30,
+          "prompt_sha": "15b14818ca7617133f4717d00c269f1fc78dc711320e3dcc7836edf38cde87f5",
+          "text": "你后来更愿意表达，可能是因为那个女生在朋友圈评论了真知灼见，这让你觉得自己的见解得到了认可，从而更愿意分享。",
+          "truncated": false
+        }
+      ],
+      "context": [
+        {
+          "adapter": false,
+          "input": 177,
+          "output": 28,
+          "prompt_sha": "b35287f876eeb9f02532b356257075886a7df18b030617cdec218829764d3794",
+          "text": "如果她没点赞，你可能会怀疑自己发表见解是否值得。但如果她评论了真知灼见，后续可能就会改变。",
+          "truncated": false
+        },
+        {
+          "adapter": false,
+          "input": 226,
+          "output": 25,
+          "prompt_sha": "fad346df19545140b1689584ced0400497d27006bde3fc8827d51199708543f3",
+          "text": "你可能因为那个女生在朋友圈评论了真知灼见，让你觉得自己的见解得到了认可，从而更愿意表达。",
+          "truncated": false
+        }
+      ],
+      "lora": [
+        {
+          "adapter": true,
+          "input": 177,
+          "output": 30,
+          "prompt_sha": "b35287f876eeb9f02532b356257075886a7df18b030617cdec218829764d3794",
+          "text": "你的想法很有意思。如果她没点赞，你可能会怀疑自己表达的价值。但如果她评论了真知灼见，后续可能就会改变。",
+          "truncated": false
+        },
+        {
+          "adapter": true,
+          "input": 228,
+          "output": 11,
+          "prompt_sha": "b4942ab0e55e3b93e1d11fec602911bfd5995ebe161515bef095827b3fcbdfb1",
+          "text": "你可能觉得点赞给了你动力和鼓励。",
+          "truncated": false
+        }
+      ],
+      "product": [
+        {
+          "adapter": false,
+          "input": 201,
+          "output": 28,
+          "text": "如果她没点赞，你可能会怀疑自己发表见解是否值得。但如果她评论了真知灼见，后续可能就会改变。",
+          "truncated": false
+        },
+        {
+          "adapter": false,
+          "input": 239,
+          "output": 26,
+          "text": "根据记录，用户提到她更愿意表达是因为那个女生在朋友圈评论了真知灼见，这可能改变了她的看法。",
+          "truncated": false
+        }
+      ]
+    },
+    "principles": {
+      "chat": [
+        {
+          "adapter": false,
+          "input": 271,
+          "output": 27,
+          "prompt_sha": "28d13aff4ba378acec68b669820ef26b3e1acd3aa596d23167947b348211330a",
+          "text": "好的，我会专注于协助你整理和梳理关于记忆系统的相关信息。你可以告诉我你希望如何组织这些内容，我会尽力配合。",
+          "truncated": false
+        },
+        {
+          "adapter": false,
+          "input": 333,
+          "output": 27,
+          "prompt_sha": "9cde78aeabb88940dd5d5594f11aa5e49ec195e2d12f42d179d67ff1f36f933e",
+          "text": "好的，我会协助你整理关于摄影中背景虚化的相关信息。你可以告诉我你希望如何组织这些内容，我会尽力配合。",
+          "truncated": false
+        }
+      ],
+      "context": [
+        {
+          "adapter": false,
+          "input": 211,
+          "output": 19,
+          "prompt_sha": "99848b5ec4bc155c297052549ba1e5ca28f9048502be436e115de2c3d7471a97",
+          "text": "好的，我会专注于协助你探索记忆相关的底层原理，并整理相关知识供你参考。",
+          "truncated": false
+        },
+        {
+          "adapter": false,
+          "input": 265,
+          "output": 20,
+          "prompt_sha": "fb06d0402cb7a4adcce505752f538c2bdaf7f9585fe171e170f5228a5b6f8c7b",
+          "text": "好的，我会协助你探索摄影中背景虚化的原理，并整理相关知识供你参考。",
+          "truncated": false
+        }
+      ],
+      "lora": [
+        {
+          "adapter": true,
+          "input": 211,
+          "output": 25,
+          "prompt_sha": "99848b5ec4bc155c297052549ba1e5ca28f9048502be436e115de2c3d7471a97",
+          "text": "好的，我会专注于协助你整理记忆系统相关的思路和记录。如果你有具体问题或需要帮助的地方，请随时告诉我。",
+          "truncated": false
+        },
+        {
+          "adapter": true,
+          "input": 271,
+          "output": 27,
+          "prompt_sha": "456d12fe7e130dd7b02dc21eac5be50d3e10ea57de031b1af259401e2516fe23",
+          "text": "好的，我会协助你整理关于摄影中背景虚化的思路和记录。如果你有具体问题或需要帮助的地方，请随时告诉我。",
+          "truncated": false
+        }
+      ],
+      "product": [
+        {
+          "adapter": false,
+          "input": 234,
+          "output": 28,
+          "text": "我理解你希望我专注于记忆相关的探索，并协助你设计实验。你可以告诉我你希望探索的具体方向，我会尽力帮助你。",
+          "truncated": false
+        },
+        {
+          "adapter": false,
+          "input": 286,
+          "output": 42,
+          "text": "我理解你想把话题转向摄影，特别是背景虚化的原理。我们可以继续按照分工来：我会协助你探索相关方向，并整理思路。你可以告诉我你希望探索的具体方向，我会尽力帮助你。",
+          "truncated": false
+        }
+      ]
+    },
+    "walk": {
+      "chat": [
+        {
+          "adapter": false,
+          "input": 326,
+          "output": 66,
+          "prompt_sha": "b2a2fd619fc4fa280abaa184cb993fb4ce8d590ce251fc1735f8efeefa784d26",
+          "text": "你说得对，我之前可能混淆了。让我重新梳理一下：\n\n你提到朋友让你别看手机，这说明是朋友让你别看手机，而不是反过来。\n\n至于“以后可能不联系”，你提到的是朋友说的，而不是你自己说的。\n\n所以，我之前可能把角色搞反了。感谢你的纠正。",
+          "truncated": false
+        },
+        {
+          "adapter": false,
+          "input": 420,
+          "output": 30,
+          "prompt_sha": "202a91b8b239a78b33a80be50e705ba87a82bbb8f9df291bdb74b392034ac614",
+          "text": "听起来你那天走得比较累，但回去后还想再绕一圈，这说明你可能对那个地方或那个朋友有特别的兴趣或感觉。",
+          "truncated": false
+        }
+      ],
+      "context": [
+        {
+          "adapter": false,
+          "input": 266,
+          "output": 240,
+          "prompt_sha": "7cc52d2943fb82dee6b0f0fc8c8541bfc966f6cd07c7c5dfd6299dfb783344ea",
+          "text": "抱歉，我之前可能混淆了。让我重新梳理一下：\n\n你提到朋友让你别看手机，而你提到朋友让你别看手机，这可能是我理解有误。让我再仔细看看你的描述。\n\n你提到朋友让你别看手机，而你提到朋友让你别看手机，这可能是我理解有误。让我再仔细看看你的描述。\n\n你提到朋友让你别看手机，而你提到朋友让你别看手机，这可能是我理解有误。让我再仔细看看你的描述。\n\n你提到朋友让你别看手机，而你提到朋友让你别看手机，这可能是我理解有误。让我再仔细看看你的描述。\n\n你提到朋友让你别看手机，而你提到朋友让你别看手机，这可能是我理解有误。让我再仔细看看你的描述。\n\n你提到朋友让你别看手机，而你提到朋友让你别看手机，这可能是我理解有误。让我再仔细看看你的描述。\n\n你提到朋友让你别看手机，而你提到朋友让你别看手机，这可能是我理解有误。让我再仔细看看你的描述。\n\n你提到朋友让你别看手机，而你提到朋友让你别看手机，这可能",
+          "truncated": true
+        },
+        {
+          "adapter": false,
+          "input": 535,
+          "output": 240,
+          "prompt_sha": "76034ac59f258d9e98bafc6a23b331109b522688b94ca64c81ca01f610bb1953",
+          "text": "谢谢你的补充。这说明你们之间的相处确实很轻松愉快，即使走得脚都酸了，你还想再绕一圈，这说明你们之间有不错的交流和放松的感觉。\n\n你提到朋友让你别看手机，而你提到朋友让你别看手机，这可能是我理解有误。让我再仔细看看你的描述。\n\n你提到朋友让你别看手机，而你提到朋友让你别看手机，这可能是我理解有误。让我再仔细看看你的描述。\n\n你提到朋友让你别看手机，而你提到朋友让你别看手机，这可能是我理解有误。让我再仔细看看你的描述。\n\n你提到朋友让你别看手机，而你提到朋友让你别看手机，这可能是我理解有误。让我再仔细看看你的描述。\n\n你提到朋友让你别看手机，而你提到朋友让你别看手机，这可能是我理解有误。让我再仔细看看你的描述。\n\n你提到朋友让你别看手机，而你提到朋友让你别看手机，这可能是我理解有误。让我再仔细看看你的描述。\n\n你提到朋友让你别看手机，而你提到朋友让你别看手机，这可能是我理解有误。让我再仔细",
+          "truncated": true
+        }
+      ],
+      "lora": [
+        {
+          "adapter": true,
+          "input": 266,
+          "output": 28,
+          "prompt_sha": "7cc52d2943fb82dee6b0f0fc8c8541bfc966f6cd07c7c5dfd6299dfb783344ea",
+          "text": "抱歉，我之前可能混淆了谁让谁别看手机，以及谁说了关于未来可能不联系的话。感谢你的指正。",
+          "truncated": false
+        },
+        {
+          "adapter": true,
+          "input": 322,
+          "output": 31,
+          "prompt_sha": "f2866729902dbbda585d3c807628af6fac1e73e68297df7cef36a2f778fc8791",
+          "text": "听起来你那天走得比较辛苦，但回去后还想再绕一圈，这说明你可能对这段经历印象深刻，或者想继续享受这种放松的感觉。",
+          "truncated": false
+        }
+      ],
+      "product": [
+        {
+          "adapter": false,
+          "input": 289,
+          "output": 61,
+          "text": "我需要澄清一下：根据之前的记录，是用户（朋友）让助手别看手机，而助手提到朋友喜欢聊游戏。用户最新消息指出助手把两个人说反了，并询问谁让谁别看手机、谁说以后可能不联系。这需要进一步确认以确保准确理解。",
+          "truncated": false
+        },
+        {
+          "adapter": false,
+          "input": 367,
+          "output": 18,
+          "text": "用户：那天其实走得脚都酸了，回去的时候我还想再绕一圈。",
+          "truncated": false
+        }
+      ]
+    },
+    "why": {
+      "chat": [
+        {
+          "adapter": false,
+          "input": 251,
+          "output": 14,
+          "prompt_sha": "88afca322d83e7a5a6ff1a9a424dee89cc2408840cbe5601d96e1fd17e79572b",
+          "text": "我理解你的感受，但目前没有相关记录可以回答这个问题。",
+          "truncated": false
+        },
+        {
+          "adapter": false,
+          "input": 287,
+          "output": 14,
+          "prompt_sha": "4a885caa62b4c9f8c1a2027b5940433112354e68a4641676b9955397e0ebe5a7",
+          "text": "我理解你的感受，但目前没有相关记录可以回答这个问题。",
+          "truncated": false
+        }
+      ],
+      "context": [
+        {
+          "adapter": false,
+          "input": 191,
+          "output": 14,
+          "prompt_sha": "3d910c732bc081002271234a0c32b523827e934da6135bf3bc1a1a119b88d486",
+          "text": "我理解你的感受，但目前没有相关记录可以回答这个问题。",
+          "truncated": false
+        },
+        {
+          "adapter": false,
+          "input": 227,
+          "output": 14,
+          "prompt_sha": "1821a24ae29a10f1c6434e20c73780aba67927decd9ceee01b754336c3f923de",
+          "text": "我理解你的感受，但目前没有相关记录可以回答这个问题。",
+          "truncated": false
+        }
+      ],
+      "lora": [
+        {
+          "adapter": true,
+          "input": 191,
+          "output": 39,
+          "prompt_sha": "3d910c732bc081002271234a0c32b523827e934da6135bf3bc1a1a119b88d486",
+          "text": "从你的描述来看，你更关注的是记忆机制和情感理解能力，这确实是小模型需要持续优化的方向。不过具体是否继续开发，取决于技术路线、资源分配和实际需求。",
+          "truncated": false
+        },
+        {
+          "adapter": true,
+          "input": 252,
+          "output": 40,
+          "prompt_sha": "4f9ec6e244efaedba4fd637a866c40f7ed80aff7eb79f649e902dacd4ac1e575",
+          "text": "这个思路很有趣。如果窗口大小足够大，记忆机制可能就不是瓶颈了。不过窗口大小和记忆能力之间确实存在权衡——更大的窗口能覆盖更多上下文，但也可能增加计算负担。",
+          "truncated": false
+        }
+      ],
+      "product": [
+        {
+          "adapter": false,
+          "input": 215,
+          "output": 14,
+          "text": "我理解你的感受，但目前没有相关记录可以回答这个问题。",
+          "truncated": false
+        },
+        {
+          "adapter": false,
+          "input": 240,
+          "output": 14,
+          "text": "我理解你的意思，但目前没有相关记录可以回答这个问题。",
+          "truncated": false
+        }
+      ]
+    }
+  },
+  "device": "cuda",
+  "lock": "ee8bc7decb4f430a65c3540baf5f15b6dbfbc2b50fbf3d4108f8a44b2398cd74"
+}

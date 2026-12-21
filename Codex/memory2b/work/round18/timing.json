@@ -1,0 +1,20 @@
+{
+  "propose": {
+    "elapsed_ms": 5385.94,
+    "processing_median_ms": 63.213,
+    "rank_features_median_ms": 3.352,
+    "rank_features_p95_ms": 5.539
+  },
+  "select": {
+    "elapsed_ms": 2874.81,
+    "processing_median_ms": 69.273,
+    "rank_features_median_ms": 3.32,
+    "rank_features_p95_ms": 5.568
+  },
+  "test": {
+    "elapsed_ms": 25135.21,
+    "processing_median_ms": 68.919,
+    "rank_features_median_ms": 3.606,
+    "rank_features_p95_ms": 6.109
+  }
+}

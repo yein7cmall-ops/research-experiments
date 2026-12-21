@@ -1,0 +1,71 @@
+{
+  "files": {
+    "changed_wording": {
+      "changed": 7838,
+      "hash": "fc80ef0a7febb1e094faab2f22ec036fa4e41b44069d8566b122da29b6320f8e",
+      "reordered": 0,
+      "seconds": 16.938,
+      "source": "c0b25cf4351c1e4e5520884371fbf8dd1c47ec1a93080be473e64ad3bcabb458",
+      "unparsed_docs": 7838,
+      "unparsed_questions": 0
+    },
+    "delayed": {
+      "changed": 1535,
+      "hash": "7429fd8e9d79a1cfbb3af1acd23cad1e925d7e59eec26bc99a5603136fc4aab1",
+      "reordered": 15793,
+      "seconds": 16.125,
+      "source": "c0b25cf4351c1e4e5520884371fbf8dd1c47ec1a93080be473e64ad3bcabb458",
+      "unparsed_docs": 0,
+      "unparsed_questions": 0
+    },
+    "opaque_ids": {
+      "changed": 15809,
+      "hash": "9a5e6e7e659802634efcb50bb8fbfdb9797c3554242c38de6574b17fdeb0540d",
+      "reordered": 0,
+      "seconds": 16.187,
+      "source": "c0b25cf4351c1e4e5520884371fbf8dd1c47ec1a93080be473e64ad3bcabb458",
+      "unparsed_docs": 0,
+      "unparsed_questions": 0
+    },
+    "polite_query": {
+      "changed": 0,
+      "hash": "bd6eb47a4deb3fdb2a42ffde2735dd31747de4e3efaa36332bfeea5799a59563",
+      "reordered": 0,
+      "seconds": 20.156,
+      "source": "c0b25cf4351c1e4e5520884371fbf8dd1c47ec1a93080be473e64ad3bcabb458",
+      "unparsed_docs": 0,
+      "unparsed_questions": 2904
+    },
+    "quoted": {
+      "changed": 15809,
+      "hash": "2b52929378d578d0b479e410619cff364c6ada3466bb006919dd5b551432b4c4",
+      "reordered": 0,
+      "seconds": 15.797,
+      "source": "c0b25cf4351c1e4e5520884371fbf8dd1c47ec1a93080be473e64ad3bcabb458",
+      "unparsed_docs": 1355,
+      "unparsed_questions": 0
+    },
+    "within_year": {
+      "changed": 15809,
+      "hash": "b5cf1a0c36140d59c48f6ff7f80155000e46481ddac0339dad07413e80219299",
+      "reordered": 15795,
+      "seconds": 16.187,
+      "source": "c0b25cf4351c1e4e5520884371fbf8dd1c47ec1a93080be473e64ad3bcabb458",
+      "unparsed_docs": 0,
+      "unparsed_questions": 0
+    },
+    "year_noise": {
+      "changed": 1524,
+      "hash": "95f78b33abb613a18cca348ccc110d06b1eb95cccd689c26f8eb2cb9f5b74fb9",
+      "reordered": 15674,
+      "seconds": 15.969,
+      "source": "c0b25cf4351c1e4e5520884371fbf8dd1c47ec1a93080be473e64ad3bcabb458",
+      "unparsed_docs": 0,
+      "unparsed_questions": 0
+    }
+  },
+  "lock": "866853235a6977081bcb483d816eedd87c8917806ffc8466b8ce0d6ab7e6d55b",
+  "protocol": "3944b9e6567833231f06e124b1cbb5cf4e65969aba16f3172157caef40c89c7b",
+  "source": "c0b25cf4351c1e4e5520884371fbf8dd1c47ec1a93080be473e64ad3bcabb458",
+  "time": "2026-12-13T18:02:25+09:00"
+}

@@ -1,0 +1,70 @@
+{
+  "questions": 470,
+  "withdraw": {
+    "n": 22419,
+    "visits": 897225,
+    "full": 6521052,
+    "bge": {
+      "read": 2350,
+      "membership": 2350,
+      "changed": 2350,
+      "prompt_changed": 2350,
+      "missed": 0,
+      "questions_with_misses": 0
+    },
+    "fusion": {
+      "read": 2350,
+      "membership": 2724,
+      "changed": 2724,
+      "prompt_changed": 2724,
+      "missed": 374,
+      "questions_with_misses": 88
+    },
+    "full_ms": [
+      7758.7608,
+      7815.2663,
+      7766.4339
+    ],
+    "full_median_ms": 7766.4339,
+    "bounded_ms": [
+      3087.993,
+      3118.8525,
+      3072.621
+    ],
+    "bounded_median_ms": 3087.993
+  },
+  "redact_last_exchange": {
+    "n": 20976,
+    "visits": 904574,
+    "full": 6210819,
+    "bge": {
+      "read": 2313,
+      "membership": 226,
+      "changed": 1025,
+      "prompt_changed": 1025,
+      "missed": 0,
+      "questions_with_misses": 0
+    },
+    "fusion": {
+      "read": 2317,
+      "membership": 376,
+      "changed": 1109,
+      "prompt_changed": 1109,
+      "missed": 98,
+      "questions_with_misses": 42
+    },
+    "full_ms": [
+      7536.7973,
+      7591.5977,
+      7550.7472
+    ],
+    "full_median_ms": 7550.7472,
+    "bounded_ms": [
+      3179.0458,
+      3170.9321,
+      3148.6915
+    ],
+    "bounded_median_ms": 3170.9321
+  },
+  "cache_sha256": "2ee2c2a23bc21ae91135065e42a8ef5b2c96f6dd565dd826e550da15e47b5bc9"
+}

@@ -1,0 +1,118 @@
+{
+  "checkpoints": {
+    "max_bytes": 8589934592,
+    "retain": [
+      "last",
+      "prev",
+      "best"
+    ],
+    "weights_only": true
+  },
+  "dataset": {
+    "config": "20231101.zh",
+    "licenses": [
+      "cc-by-sa-3.0",
+      "gfdl"
+    ],
+    "max_raw_bytes": 1073741824,
+    "max_repeats": 1,
+    "max_total_bytes": 5368709120,
+    "min_train_tokens": 120000000,
+    "repo": "wikimedia/wikipedia",
+    "revision": "b04c8d1ceb2f5cd4588862100d08de323dccfbaa",
+    "split_fractions": {
+      "dev": 0.01,
+      "holdout": 0.01,
+      "train": 0.98
+    },
+    "synthetic_token_fraction": 0.2
+  },
+  "evaluation": {
+    "dev_batches": 8,
+    "generation": {
+      "do_sample": true,
+      "max_new_tokens": 96,
+      "max_prompt_tokens": 256,
+      "num_return_sequences": 3,
+      "temperature": 0.8,
+      "top_p": 0.95
+    },
+    "holdout_batches": 8,
+    "human_review_fields": [
+      "author_identification",
+      "reader_preference_distribution",
+      "expression_quality"
+    ],
+    "mechanism_examples": 64
+  },
+  "experience": {
+    "examples_per_family": 256,
+    "families": 64,
+    "holdout_families": 8,
+    "max_steps": 8
+  },
+  "model": {
+    "activation_function": "gelu",
+    "architecture": "gpt2-baseline",
+    "attn_implementation": "sdpa",
+    "attn_pdrop": 0.0,
+    "bos_token_id": 1,
+    "embd_pdrop": 0.0,
+    "eos_token_id": 2,
+    "initializer_range": 0.02,
+    "layer_norm_epsilon": 1e-05,
+    "n_embd": 768,
+    "n_head": 12,
+    "n_inner": 3072,
+    "n_layer": 10,
+    "n_positions": 4096,
+    "pad_token_id": 0,
+    "resid_pdrop": 0.0,
+    "tie_word_embeddings": true,
+    "vocab_size": 32000
+  },
+  "paths": {
+    "data": "D:/rsi/data",
+    "root": "D:/rsi",
+    "runs": "D:/rsi/runs",
+    "tokenizer": "D:/rsi/tokenizer"
+  },
+  "project": "rsi-baseline-0.1b",
+  "schema_version": 1,
+  "seed": 20261112,
+  "state": {
+    "automatic_retraining": false,
+    "mode": "baseline",
+    "teacher_in_student_eval": false,
+    "writable_memory": false
+  },
+  "tokenizer": {
+    "min_frequency": 2,
+    "special_tokens": [
+      "<pad>",
+      "<bos>",
+      "<eos>",
+      "<unk>"
+    ],
+    "vocab_size": 32000
+  },
+  "training": {
+    "beta1": 0.9,
+    "beta2": 0.95,
+    "budget_seconds": 3600,
+    "checkpoint_interval_seconds": 300,
+    "dev_interval_seconds": 900,
+    "gradient_accumulation_steps": 4,
+    "gradient_clip": 1.0,
+    "learning_rate": 0.0003,
+    "log_interval_steps": 10,
+    "loss_chunks": 8,
+    "micro_batch_size": 4,
+    "min_learning_rate": 3e-05,
+    "preflight_seconds": 75,
+    "schedule_horizon_target_tokens": 120000000,
+    "sequence_length": 2048,
+    "warmup_target_tokens": 3000000,
+    "weight_decay": 0.1
+  }
+}

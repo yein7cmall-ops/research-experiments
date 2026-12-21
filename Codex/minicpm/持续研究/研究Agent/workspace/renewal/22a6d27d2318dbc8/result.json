@@ -1,0 +1,77 @@
+{
+  "change": {
+    "exact": {
+      "ci": [
+        8.0,
+        32.0
+      ],
+      "delta": 20.0
+    },
+    "good_write": {
+      "ci": [
+        -6.0,
+        6.0
+      ],
+      "delta": 0.0
+    },
+    "missed": {
+      "ci": [
+        32.0,
+        61.0
+      ],
+      "delta": 46.0
+    },
+    "utility": {
+      "ci": [
+        186.75,
+        284.0062499999999
+      ],
+      "delta": 233.75
+    },
+    "wrong_write": {
+      "ci": [
+        -99.0,
+        -68.0
+      ],
+      "delta": -83.0
+    }
+  },
+  "clusters": 116,
+  "decision": "research_candidate",
+  "eligible": true,
+  "metrics": {
+    "config": {
+      "exact": 36,
+      "extra_cells": 190,
+      "good_write": 13,
+      "min_coverage": 1,
+      "missed": 60,
+      "n": 232,
+      "need": 132,
+      "omitted_cells": 273,
+      "unexpected": 47,
+      "unresolved": 64,
+      "utility": -324.0,
+      "write": 119,
+      "wrong_scope": 59,
+      "wrong_write": 106
+    },
+    "first": {
+      "exact": 16,
+      "extra_cells": 515,
+      "good_write": 13,
+      "min_coverage": 1,
+      "missed": 14,
+      "n": 232,
+      "need": 132,
+      "omitted_cells": 157,
+      "unexpected": 84,
+      "unresolved": 27,
+      "utility": -557.75,
+      "write": 202,
+      "wrong_scope": 105,
+      "wrong_write": 189
+    }
+  },
+  "why": []
+}

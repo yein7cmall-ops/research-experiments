@@ -1,0 +1,83 @@
+{
+ "ok": true,
+ "restored": true,
+ "seconds": {
+  "guardSimulation": 6.062,
+  "originalScan": 11.891,
+  "temporaryLoad": 81.406,
+  "session": 56.266,
+  "reloadOriginal": 81.421,
+  "restoreAndCheck": 24.469
+ },
+ "build": "043a7f5884d1b6decdf9c12fb577e9fb3ff11be99fb6423b10ea85fd6156170b",
+ "parent": "f3d4df7c8cacb42aa6260ab69d7c5cf3be3f1e1b81bb5df9052d0bc54bf0ade5",
+ "runner": "6384c7b7310c2b32814032aa4d132a8bd6b74277f51107de7cc52c9813dd792f",
+ "scope": "F01 CRAM only / no 20 min or day run / 120s max",
+ "beforeSweeps": 1201,
+ "originalChecks": 2151,
+ "id": [
+  "0x603899",
+  "0x603899",
+  "0x603899"
+ ],
+ "status": "0x81ffca0",
+ "backup": "107fe27e436814b94934a95e6a05c256ec7cb2138a01bfbfa6ca499eb1aea22e",
+ "storage": {
+  "free": 239323574272,
+  "cumulative": 744221320,
+  "reserve": 16777216
+ },
+ "blocks": 384,
+ "pages": 1273,
+ "updates": 0,
+ "steps": 1570816,
+ "pilot": true,
+ "detailedSeconds": {
+  "change": 1.75,
+  "frozen": 1.764999999984866,
+  "noise": 1.75,
+  "stay": 1.7660000000032596
+ },
+ "startNs": 1797787966589747600,
+ "endNs": 1797788008235245000,
+ "elapsed": 41.639999999984866,
+ "rate": 37723.72718541237,
+ "counts": {
+  "steps": 1570816,
+  "moves": 1038320,
+  "correct": 1038320,
+  "updates": 0,
+  "active": 0,
+  "activeCorrect": 0,
+  "left": 511360,
+  "supplies": 363998,
+  "limited": 253376,
+  "extra": 0,
+  "cycles": 1753714688,
+  "overflow": 0
+ },
+ "lastStep": 1575262,
+ "timedBytes": 62849,
+ "timedCheckpoints": 96963,
+ "wireBytes": 370729,
+ "checkpointBytes": 175491,
+ "netSession": 56.26600000000326,
+ "records": 1277,
+ "verified": 2151,
+ "afterSweeps": 1208,
+ "wall": 261.78100000001723,
+ "files": {
+  "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560.w16": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560",
+  "1435603e51914f75b2d122f64dcdb26d631faf9573327f1ffc88d34687f45cdb.w16": "1435603e51914f75b2d122f64dcdb26d631faf9573327f1ffc88d34687f45cdb",
+  "2122db465aff24f4bc409b2a5f89253b0136e6522398bb8b5ecd54f5a21edaeb.w16": "2122db465aff24f4bc409b2a5f89253b0136e6522398bb8b5ecd54f5a21edaeb",
+  "5b4089e3a33bc3378fe7d3eaf15ce072a2c69627ec85c241b7f25d1a1cb5c485.w16": "5b4089e3a33bc3378fe7d3eaf15ce072a2c69627ec85c241b7f25d1a1cb5c485",
+  "9b2118eb17e360711b36017400f33917231558336a6be3f7675f7ad24f0c3c01.w16": "9b2118eb17e360711b36017400f33917231558336a6be3f7675f7ad24f0c3c01",
+  "before.json": "1029aa03c957eddc254e30451c241a9a1bcf6ea649d3b9d62c2c2abd289b9b63",
+  "checkpoints.zst": "2e63394521205bb162fcb6bd4ccdd0820f48be491a2ce437c8518b930d0a154c",
+  "dedecd6d8ea0fd805d7baf5d1a902ea7619edde1ef560433a094da513b785f3e.w16": "dedecd6d8ea0fd805d7baf5d1a902ea7619edde1ef560433a094da513b785f3e",
+  "ee2a8af195e610529095c9f313a559ad44a6afc063edd7c62ad8db6b706f62ad.w16": "ee2a8af195e610529095c9f313a559ad44a6afc063edd7c62ad8db6b706f62ad",
+  "load.json": "8c90ef8b7b4ca326562cb4689b24cda28ada44f4d1f23761340c4ea1dfeff76f",
+  "recovered.json": "8336cf3eb1f4fb52c79da8439a3e6da6f2aa7d9d9f1f5195b2803a2b6610eb52",
+  "wire.zst": "25f4b17f124f0c92e3d27077eb515a8fcf6b1fccd12d31cc3cc72e7eb540b230"
+ }
+}

@@ -1,0 +1,7758 @@
+{
+  "rows": [
+    {
+      "id": "89941a93",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 5,
+        "hybrid": 2,
+        "lexical": 3
+      },
+      "size": 500
+    },
+    {
+      "id": "89941a93",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 7,
+        "hybrid": 2,
+        "lexical": 3
+      },
+      "size": 1000
+    },
+    {
+      "id": "6cb6f249",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 6,
+        "hybrid": 3,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "6cb6f249",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 8,
+        "bm25": 16,
+        "hybrid": 11,
+        "lexical": 4
+      },
+      "size": 1000
+    },
+    {
+      "id": "ba61f0b9",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "ba61f0b9",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "c7dc5443",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 3,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "c7dc5443",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 5,
+        "bm25": 2,
+        "hybrid": 4,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "b6019101",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "b6019101",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 3,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "0bc8ad92",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 14,
+        "bm25": 19,
+        "hybrid": 15,
+        "lexical": 16
+      },
+      "size": 500
+    },
+    {
+      "id": "0bc8ad92",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 31,
+        "bm25": 43,
+        "hybrid": 38,
+        "lexical": 36
+      },
+      "size": 1000
+    },
+    {
+      "id": "dad224aa",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 6,
+        "bm25": 5,
+        "hybrid": 6,
+        "lexical": 4
+      },
+      "size": 500
+    },
+    {
+      "id": "dad224aa",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 8,
+        "bm25": 8,
+        "hybrid": 11,
+        "lexical": 5
+      },
+      "size": 1000
+    },
+    {
+      "id": "8cf51dda",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "8cf51dda",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "01493427",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "01493427",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "06f04340",
+      "kind": "single-session-preference",
+      "scores": {
+        "adaptive": 35,
+        "bm25": 120,
+        "hybrid": 23,
+        "lexical": 135
+      },
+      "size": 500
+    },
+    {
+      "id": "06f04340",
+      "kind": "single-session-preference",
+      "scores": {
+        "adaptive": 72,
+        "bm25": 222,
+        "hybrid": 49,
+        "lexical": 265
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_2ba83207",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 7,
+        "bm25": 8,
+        "hybrid": 5,
+        "lexical": 9
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_2ba83207",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 9,
+        "bm25": 9,
+        "hybrid": 8,
+        "lexical": 16
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_8e165409",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 3,
+        "hybrid": 3,
+        "lexical": 3
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_8e165409",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 4,
+        "bm25": 4,
+        "hybrid": 4,
+        "lexical": 4
+      },
+      "size": 1000
+    },
+    {
+      "id": "80ec1f4f",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 7,
+        "bm25": 10,
+        "hybrid": 7,
+        "lexical": 7
+      },
+      "size": 500
+    },
+    {
+      "id": "80ec1f4f",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 10,
+        "bm25": 18,
+        "hybrid": 12,
+        "lexical": 11
+      },
+      "size": 1000
+    },
+    {
+      "id": "e831120c",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 4,
+        "hybrid": 3,
+        "lexical": 3
+      },
+      "size": 500
+    },
+    {
+      "id": "e831120c",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 4,
+        "hybrid": 3,
+        "lexical": 3
+      },
+      "size": 1000
+    },
+    {
+      "id": "1d4da289",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "1d4da289",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "07741c45",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "07741c45",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_d12ceb0e",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 21,
+        "bm25": 50,
+        "hybrid": 19,
+        "lexical": 26
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_d12ceb0e",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 37,
+        "bm25": 94,
+        "hybrid": 35,
+        "lexical": 50
+      },
+      "size": 1000
+    },
+    {
+      "id": "e61a7584",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 3
+      },
+      "size": 500
+    },
+    {
+      "id": "e61a7584",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "25e5aa4f",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 2,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "25e5aa4f",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 4,
+        "hybrid": 1,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "b86304ba",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 10,
+        "hybrid": 1,
+        "lexical": 7
+      },
+      "size": 500
+    },
+    {
+      "id": "b86304ba",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 21,
+        "hybrid": 1,
+        "lexical": 9
+      },
+      "size": 1000
+    },
+    {
+      "id": "d6062bb9",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 4,
+        "bm25": 4,
+        "hybrid": 3,
+        "lexical": 3
+      },
+      "size": 500
+    },
+    {
+      "id": "d6062bb9",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 5,
+        "bm25": 7,
+        "hybrid": 4,
+        "lexical": 5
+      },
+      "size": 1000
+    },
+    {
+      "id": "37d43f65",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "37d43f65",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "29f2956b",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 1,
+        "hybrid": 2,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "29f2956b",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 2,
+        "hybrid": 4,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "60159905",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 5,
+        "hybrid": 4,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "60159905",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 4,
+        "bm25": 11,
+        "hybrid": 5,
+        "lexical": 4
+      },
+      "size": 1000
+    },
+    {
+      "id": "ed4ddc30",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "ed4ddc30",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "8ebdbe50",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "8ebdbe50",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "830ce83f",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 17,
+        "hybrid": 3,
+        "lexical": 19
+      },
+      "size": 500
+    },
+    {
+      "id": "830ce83f",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 23,
+        "hybrid": 3,
+        "lexical": 21
+      },
+      "size": 1000
+    },
+    {
+      "id": "dd2973ad",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 15,
+        "bm25": 26,
+        "hybrid": 11,
+        "lexical": 12
+      },
+      "size": 500
+    },
+    {
+      "id": "dd2973ad",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 33,
+        "bm25": 54,
+        "hybrid": 26,
+        "lexical": 30
+      },
+      "size": 1000
+    },
+    {
+      "id": "603deb26",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "603deb26",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "8e9d538c",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "8e9d538c",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "118b2229",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 5,
+        "hybrid": 3,
+        "lexical": 4
+      },
+      "size": 500
+    },
+    {
+      "id": "118b2229",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 4,
+        "bm25": 6,
+        "hybrid": 4,
+        "lexical": 4
+      },
+      "size": 1000
+    },
+    {
+      "id": "71017276",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "71017276",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_4cd9eba1",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_4cd9eba1",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "5e1b23de",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 11,
+        "bm25": 14,
+        "hybrid": 13,
+        "lexical": 7
+      },
+      "size": 500
+    },
+    {
+      "id": "5e1b23de",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 16,
+        "bm25": 22,
+        "hybrid": 16,
+        "lexical": 11
+      },
+      "size": 1000
+    },
+    {
+      "id": "6613b389",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 82,
+        "bm25": 237,
+        "hybrid": 34,
+        "lexical": 237
+      },
+      "size": 500
+    },
+    {
+      "id": "6613b389",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 151,
+        "bm25": 464,
+        "hybrid": 58,
+        "lexical": 464
+      },
+      "size": 1000
+    },
+    {
+      "id": "853b0a1d",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "853b0a1d",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "e3038f8c",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 6,
+        "bm25": 9,
+        "hybrid": 6,
+        "lexical": 7
+      },
+      "size": 500
+    },
+    {
+      "id": "e3038f8c",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 7,
+        "bm25": 12,
+        "hybrid": 7,
+        "lexical": 8
+      },
+      "size": 1000
+    },
+    {
+      "id": "0a995998",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 5,
+        "bm25": 3,
+        "hybrid": 5,
+        "lexical": 3
+      },
+      "size": 500
+    },
+    {
+      "id": "0a995998",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 7,
+        "bm25": 3,
+        "hybrid": 6,
+        "lexical": 3
+      },
+      "size": 1000
+    },
+    {
+      "id": "67e0d0f2",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 4,
+        "bm25": 5,
+        "hybrid": 4,
+        "lexical": 3
+      },
+      "size": 500
+    },
+    {
+      "id": "67e0d0f2",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 5,
+        "bm25": 8,
+        "hybrid": 5,
+        "lexical": 4
+      },
+      "size": 1000
+    },
+    {
+      "id": "0f05491a",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "0f05491a",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_31ff4165",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 22,
+        "bm25": 161,
+        "hybrid": 11,
+        "lexical": 88
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_31ff4165",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 40,
+        "bm25": 334,
+        "hybrid": 19,
+        "lexical": 170
+      },
+      "size": 1000
+    },
+    {
+      "id": "577d4d32",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 10,
+        "hybrid": 1,
+        "lexical": 3
+      },
+      "size": 500
+    },
+    {
+      "id": "577d4d32",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 18,
+        "hybrid": 1,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "36b9f61e",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 5,
+        "bm25": 8,
+        "hybrid": 5,
+        "lexical": 6
+      },
+      "size": 500
+    },
+    {
+      "id": "36b9f61e",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 6,
+        "bm25": 13,
+        "hybrid": 6,
+        "lexical": 9
+      },
+      "size": 1000
+    },
+    {
+      "id": "099778bb",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "099778bb",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "af082822",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 2,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "af082822",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "0db4c65d",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "0db4c65d",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 7,
+        "bm25": 5,
+        "hybrid": 5,
+        "lexical": 6
+      },
+      "size": 1000
+    },
+    {
+      "id": "2311e44b",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "2311e44b",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "f4f1d8a4",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "f4f1d8a4",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_1e4a8aec",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 4,
+        "bm25": 24,
+        "hybrid": 4,
+        "lexical": 13
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_1e4a8aec",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 5,
+        "bm25": 35,
+        "hybrid": 4,
+        "lexical": 13
+      },
+      "size": 1000
+    },
+    {
+      "id": "129d1232",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 7,
+        "bm25": 14,
+        "hybrid": 9,
+        "lexical": 5
+      },
+      "size": 500
+    },
+    {
+      "id": "129d1232",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 12,
+        "bm25": 30,
+        "hybrid": 16,
+        "lexical": 9
+      },
+      "size": 1000
+    },
+    {
+      "id": "0bb5a684",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 11,
+        "hybrid": 2,
+        "lexical": 7
+      },
+      "size": 500
+    },
+    {
+      "id": "0bb5a684",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 16,
+        "hybrid": 2,
+        "lexical": 7
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_15e38248",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 161,
+        "bm25": 390,
+        "hybrid": 72,
+        "lexical": 390
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_15e38248",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 321,
+        "bm25": 774,
+        "hybrid": 144,
+        "lexical": 774
+      },
+      "size": 1000
+    },
+    {
+      "id": "41698283",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 4,
+        "hybrid": 3,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "41698283",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 6,
+        "hybrid": 3,
+        "lexical": 3
+      },
+      "size": 1000
+    },
+    {
+      "id": "5a4f22c0",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 3,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "5a4f22c0",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 4,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "66f24dbb",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 1,
+        "hybrid": 2,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "66f24dbb",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 2,
+        "hybrid": 3,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_2f584639",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 5,
+        "bm25": 2,
+        "hybrid": 4,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_2f584639",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 9,
+        "bm25": 3,
+        "hybrid": 8,
+        "lexical": 4
+      },
+      "size": 1000
+    },
+    {
+      "id": "2a1811e2",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 3,
+        "hybrid": 3,
+        "lexical": 3
+      },
+      "size": 500
+    },
+    {
+      "id": "2a1811e2",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 3,
+        "hybrid": 3,
+        "lexical": 3
+      },
+      "size": 1000
+    },
+    {
+      "id": "561fabcd",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "561fabcd",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "c8f1aeed",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "c8f1aeed",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_8279ba03",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 143,
+        "bm25": 318,
+        "hybrid": 101,
+        "lexical": 318
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_8279ba03",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 279,
+        "bm25": 635,
+        "hybrid": 203,
+        "lexical": 635
+      },
+      "size": 1000
+    },
+    {
+      "id": "7e00a6cb",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "7e00a6cb",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "b6025781",
+      "kind": "single-session-preference",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 1,
+        "hybrid": 4,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "b6025781",
+      "kind": "single-session-preference",
+      "scores": {
+        "adaptive": 5,
+        "bm25": 1,
+        "hybrid": 7,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "ceb54acb",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 55,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "ceb54acb",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 125,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_f49edff3",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 5,
+        "bm25": 6,
+        "hybrid": 5,
+        "lexical": 6
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_f49edff3",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 6,
+        "bm25": 11,
+        "hybrid": 6,
+        "lexical": 5
+      },
+      "size": 1000
+    },
+    {
+      "id": "7e974930",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "7e974930",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_e414231f",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 5,
+        "bm25": 14,
+        "hybrid": 3,
+        "lexical": 7
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_e414231f",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 7,
+        "bm25": 27,
+        "hybrid": 3,
+        "lexical": 18
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_e061b84g",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 100,
+        "bm25": 338,
+        "hybrid": 64,
+        "lexical": 337
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_e061b84g",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 204,
+        "bm25": 684,
+        "hybrid": 140,
+        "lexical": 688
+      },
+      "size": 1000
+    },
+    {
+      "id": "f685340e",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "f685340e",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 3,
+        "hybrid": 4,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_a1b77f9c",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 10,
+        "bm25": 11,
+        "hybrid": 9,
+        "lexical": 9
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_a1b77f9c",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 12,
+        "bm25": 15,
+        "hybrid": 11,
+        "lexical": 13
+      },
+      "size": 1000
+    },
+    {
+      "id": "2788b940",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 17,
+        "bm25": 18,
+        "hybrid": 17,
+        "lexical": 17
+      },
+      "size": 500
+    },
+    {
+      "id": "2788b940",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 24,
+        "bm25": 25,
+        "hybrid": 24,
+        "lexical": 24
+      },
+      "size": 1000
+    },
+    {
+      "id": "a3332713",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "a3332713",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "d24813b1",
+      "kind": "single-session-preference",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 4,
+        "hybrid": 2,
+        "lexical": 5
+      },
+      "size": 500
+    },
+    {
+      "id": "d24813b1",
+      "kind": "single-session-preference",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 10,
+        "hybrid": 3,
+        "lexical": 9
+      },
+      "size": 1000
+    },
+    {
+      "id": "89527b6b",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "89527b6b",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "d01c6aa8",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 6,
+        "hybrid": 3,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "d01c6aa8",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 4,
+        "bm25": 6,
+        "hybrid": 3,
+        "lexical": 3
+      },
+      "size": 1000
+    },
+    {
+      "id": "d6233ab6",
+      "kind": "single-session-preference",
+      "scores": {
+        "adaptive": 36,
+        "bm25": 79,
+        "hybrid": 75,
+        "lexical": 8
+      },
+      "size": 500
+    },
+    {
+      "id": "d6233ab6",
+      "kind": "single-session-preference",
+      "scores": {
+        "adaptive": 72,
+        "bm25": 154,
+        "hybrid": 149,
+        "lexical": 26
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_fa19884c",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_fa19884c",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "1b9b7252",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "1b9b7252",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "f0e564bc",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 3,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "f0e564bc",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 5,
+        "bm25": 5,
+        "hybrid": 4,
+        "lexical": 4
+      },
+      "size": 1000
+    },
+    {
+      "id": "08e075c7",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "08e075c7",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "46a3abf7",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 6,
+        "hybrid": 4,
+        "lexical": 3
+      },
+      "size": 500
+    },
+    {
+      "id": "46a3abf7",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 5,
+        "hybrid": 4,
+        "lexical": 3
+      },
+      "size": 1000
+    },
+    {
+      "id": "42ec0761",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "42ec0761",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "a82c026e",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 1,
+        "hybrid": 9,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "a82c026e",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 4,
+        "bm25": 1,
+        "hybrid": 15,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "1da05512",
+      "kind": "single-session-preference",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "1da05512",
+      "kind": "single-session-preference",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "75832dbd",
+      "kind": "single-session-preference",
+      "scores": {
+        "adaptive": 31,
+        "bm25": 70,
+        "hybrid": 24,
+        "lexical": 23
+      },
+      "size": 500
+    },
+    {
+      "id": "75832dbd",
+      "kind": "single-session-preference",
+      "scores": {
+        "adaptive": 51,
+        "bm25": 119,
+        "hybrid": 36,
+        "lexical": 40
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_b5700ca0",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 9,
+        "hybrid": 4,
+        "lexical": 7
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_b5700ca0",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 6,
+        "bm25": 21,
+        "hybrid": 7,
+        "lexical": 17
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_59149c77",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 6,
+        "bm25": 17,
+        "hybrid": 6,
+        "lexical": 7
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_59149c77",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 9,
+        "bm25": 30,
+        "hybrid": 9,
+        "lexical": 10
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_6ed717ea",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 3,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_6ed717ea",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 3,
+        "hybrid": 3,
+        "lexical": 3
+      },
+      "size": 1000
+    },
+    {
+      "id": "4b24c848",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "4b24c848",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "caf03d32",
+      "kind": "single-session-preference",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "caf03d32",
+      "kind": "single-session-preference",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "5c40ec5b",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "5c40ec5b",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_2655b836",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 7,
+        "bm25": 6,
+        "hybrid": 9,
+        "lexical": 5
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_2655b836",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 7,
+        "bm25": 7,
+        "hybrid": 9,
+        "lexical": 5
+      },
+      "size": 1000
+    },
+    {
+      "id": "9bbe84a2",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "9bbe84a2",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "dfde3500",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 3,
+        "hybrid": 3,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "dfde3500",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 3,
+        "hybrid": 3,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_731e37d7",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 8,
+        "bm25": 12,
+        "hybrid": 5,
+        "lexical": 9
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_731e37d7",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 12,
+        "bm25": 29,
+        "hybrid": 6,
+        "lexical": 14
+      },
+      "size": 1000
+    },
+    {
+      "id": "94f70d80",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "94f70d80",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "15745da0",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "15745da0",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 4,
+        "hybrid": 1,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "720133ac",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "720133ac",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "70b3e69b",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "70b3e69b",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "35a27287",
+      "kind": "single-session-preference",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 5,
+        "hybrid": 3,
+        "lexical": 3
+      },
+      "size": 500
+    },
+    {
+      "id": "35a27287",
+      "kind": "single-session-preference",
+      "scores": {
+        "adaptive": 4,
+        "bm25": 8,
+        "hybrid": 3,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "ef9cf60a",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 4,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "ef9cf60a",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 6,
+        "hybrid": 2,
+        "lexical": 5
+      },
+      "size": 1000
+    },
+    {
+      "id": "e48988bc",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "e48988bc",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "d851d5ba",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 6,
+        "bm25": 7,
+        "hybrid": 6,
+        "lexical": 6
+      },
+      "size": 500
+    },
+    {
+      "id": "d851d5ba",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 6,
+        "bm25": 7,
+        "hybrid": 7,
+        "lexical": 6
+      },
+      "size": 1000
+    },
+    {
+      "id": "51c32626",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "51c32626",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "eeda8a6d",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 4,
+        "hybrid": 3,
+        "lexical": 4
+      },
+      "size": 500
+    },
+    {
+      "id": "eeda8a6d",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 4,
+        "bm25": 7,
+        "hybrid": 4,
+        "lexical": 6
+      },
+      "size": 1000
+    },
+    {
+      "id": "184da446",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 4,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "184da446",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 4,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "affe2881",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 3,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "affe2881",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 3,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "2bf43736",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "2bf43736",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "5809eb10",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "5809eb10",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_85da3956",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_85da3956",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "1de5cff2",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "1de5cff2",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "8c18457d",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 6,
+        "bm25": 4,
+        "hybrid": 6,
+        "lexical": 3
+      },
+      "size": 500
+    },
+    {
+      "id": "8c18457d",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 9,
+        "bm25": 9,
+        "hybrid": 12,
+        "lexical": 5
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_2f56ae70",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 86,
+        "bm25": 298,
+        "hybrid": 39,
+        "lexical": 215
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_2f56ae70",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 142,
+        "bm25": 584,
+        "hybrid": 60,
+        "lexical": 415
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_0b2f1d21",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 3
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_0b2f1d21",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 4,
+        "hybrid": 2,
+        "lexical": 4
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_4929293b",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 189,
+        "bm25": 283,
+        "hybrid": 165,
+        "lexical": 274
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_4929293b",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 393,
+        "bm25": 559,
+        "hybrid": 341,
+        "lexical": 552
+      },
+      "size": 1000
+    },
+    {
+      "id": "89941a94",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "89941a94",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "eaca4986",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 5,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "eaca4986",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 7,
+        "hybrid": 3,
+        "lexical": 3
+      },
+      "size": 1000
+    },
+    {
+      "id": "852ce960",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 4,
+        "bm25": 3,
+        "hybrid": 4,
+        "lexical": 4
+      },
+      "size": 500
+    },
+    {
+      "id": "852ce960",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 4,
+        "bm25": 3,
+        "hybrid": 4,
+        "lexical": 4
+      },
+      "size": 1000
+    },
+    {
+      "id": "eac54adc",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 6,
+        "hybrid": 2,
+        "lexical": 3
+      },
+      "size": 500
+    },
+    {
+      "id": "eac54adc",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 10,
+        "hybrid": 2,
+        "lexical": 5
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_88806d6e",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 4,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_88806d6e",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 4,
+        "bm25": 6,
+        "hybrid": 4,
+        "lexical": 4
+      },
+      "size": 1000
+    },
+    {
+      "id": "7405e8b1",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "7405e8b1",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "37f165cf",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "37f165cf",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "8b9d4367",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "8b9d4367",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "0e4e4c46",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "0e4e4c46",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_93f6379c",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 42,
+        "bm25": 204,
+        "hybrid": 18,
+        "lexical": 85
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_93f6379c",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 80,
+        "bm25": 380,
+        "hybrid": 35,
+        "lexical": 152
+      },
+      "size": 1000
+    },
+    {
+      "id": "8077ef71",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 6,
+        "hybrid": 1,
+        "lexical": 6
+      },
+      "size": 500
+    },
+    {
+      "id": "8077ef71",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 10,
+        "hybrid": 1,
+        "lexical": 8
+      },
+      "size": 1000
+    },
+    {
+      "id": "d52b4f67",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 1,
+        "hybrid": 7,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "d52b4f67",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 6,
+        "bm25": 3,
+        "hybrid": 12,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "86b68151",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 2,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "86b68151",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "eac54add",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 117,
+        "bm25": 103,
+        "hybrid": 106,
+        "lexical": 153
+      },
+      "size": 500
+    },
+    {
+      "id": "eac54add",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 252,
+        "bm25": 209,
+        "hybrid": 233,
+        "lexical": 319
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_76048e76",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 4,
+        "hybrid": 5,
+        "lexical": 4
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_76048e76",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 5,
+        "hybrid": 5,
+        "lexical": 5
+      },
+      "size": 1000
+    },
+    {
+      "id": "8e91e7d9",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 72,
+        "bm25": 192,
+        "hybrid": 26,
+        "lexical": 192
+      },
+      "size": 500
+    },
+    {
+      "id": "8e91e7d9",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 139,
+        "bm25": 385,
+        "hybrid": 49,
+        "lexical": 385
+      },
+      "size": 1000
+    },
+    {
+      "id": "26bdc477",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 3,
+        "hybrid": 4,
+        "lexical": 3
+      },
+      "size": 500
+    },
+    {
+      "id": "26bdc477",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 3,
+        "hybrid": 4,
+        "lexical": 3
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_e414231e",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_e414231e",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 4,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "e9327a54",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "e9327a54",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_4edbafa2",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 3,
+        "hybrid": 3,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_4edbafa2",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 3,
+        "hybrid": 3,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "caf9ead2",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "caf9ead2",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "b46e15ee",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 22,
+        "bm25": 31,
+        "hybrid": 51,
+        "lexical": 16
+      },
+      "size": 500
+    },
+    {
+      "id": "b46e15ee",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 43,
+        "bm25": 63,
+        "hybrid": 94,
+        "lexical": 26
+      },
+      "size": 1000
+    },
+    {
+      "id": "1c549ce4",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "1c549ce4",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 3,
+        "hybrid": 2,
+        "lexical": 3
+      },
+      "size": 1000
+    },
+    {
+      "id": "58470ed2",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 32,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "58470ed2",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 50,
+        "lexical": 3
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_1916e0ea",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_1916e0ea",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_d84a3211",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 10,
+        "bm25": 25,
+        "hybrid": 7,
+        "lexical": 12
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_d84a3211",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 12,
+        "bm25": 37,
+        "hybrid": 9,
+        "lexical": 16
+      },
+      "size": 1000
+    },
+    {
+      "id": "81507db6",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 18,
+        "bm25": 72,
+        "hybrid": 40,
+        "lexical": 58
+      },
+      "size": 500
+    },
+    {
+      "id": "81507db6",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 31,
+        "bm25": 134,
+        "hybrid": 80,
+        "lexical": 102
+      },
+      "size": 1000
+    },
+    {
+      "id": "b0479f84",
+      "kind": "single-session-preference",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 2,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "b0479f84",
+      "kind": "single-session-preference",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 6,
+        "hybrid": 2,
+        "lexical": 3
+      },
+      "size": 1000
+    },
+    {
+      "id": "7a87bd0c",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "7a87bd0c",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 2,
+        "hybrid": 3,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "3c1045c8",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 20,
+        "bm25": 82,
+        "hybrid": 16,
+        "lexical": 29
+      },
+      "size": 500
+    },
+    {
+      "id": "3c1045c8",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 40,
+        "bm25": 156,
+        "hybrid": 28,
+        "lexical": 53
+      },
+      "size": 1000
+    },
+    {
+      "id": "993da5e2",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 5,
+        "bm25": 4,
+        "hybrid": 4,
+        "lexical": 4
+      },
+      "size": 500
+    },
+    {
+      "id": "993da5e2",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 8,
+        "bm25": 8,
+        "hybrid": 8,
+        "lexical": 6
+      },
+      "size": 1000
+    },
+    {
+      "id": "8979f9ec",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 4,
+        "hybrid": 3,
+        "lexical": 3
+      },
+      "size": 500
+    },
+    {
+      "id": "8979f9ec",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 8,
+        "hybrid": 3,
+        "lexical": 3
+      },
+      "size": 1000
+    },
+    {
+      "id": "4100d0a0",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "4100d0a0",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "69fee5aa",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 3,
+        "hybrid": 3,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "69fee5aa",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 3,
+        "hybrid": 3,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "fca762bc",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "fca762bc",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "5a7937c8",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 6,
+        "hybrid": 3,
+        "lexical": 4
+      },
+      "size": 500
+    },
+    {
+      "id": "5a7937c8",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 4,
+        "bm25": 10,
+        "hybrid": 4,
+        "lexical": 7
+      },
+      "size": 1000
+    },
+    {
+      "id": "32260d93",
+      "kind": "single-session-preference",
+      "scores": {
+        "adaptive": 44,
+        "bm25": 73,
+        "hybrid": 37,
+        "lexical": 58
+      },
+      "size": 500
+    },
+    {
+      "id": "32260d93",
+      "kind": "single-session-preference",
+      "scores": {
+        "adaptive": 79,
+        "bm25": 155,
+        "hybrid": 69,
+        "lexical": 118
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_f2262a51",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 8,
+        "bm25": 18,
+        "hybrid": 7,
+        "lexical": 46
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_f2262a51",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 10,
+        "bm25": 29,
+        "hybrid": 8,
+        "lexical": 78
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_c27434e8",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_c27434e8",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "06db6396",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "06db6396",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "bbf86515",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "bbf86515",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "d596882b",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "d596882b",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "19b5f2b3",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 3,
+        "hybrid": 1,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "19b5f2b3",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 7,
+        "hybrid": 2,
+        "lexical": 3
+      },
+      "size": 1000
+    },
+    {
+      "id": "311778f1",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "311778f1",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_a2d1d1f6",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_a2d1d1f6",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "51a45a95",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "51a45a95",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_7abb270c",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 30,
+        "bm25": 53,
+        "hybrid": 27,
+        "lexical": 31
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_7abb270c",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 54,
+        "bm25": 105,
+        "hybrid": 44,
+        "lexical": 50
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_d9af6064",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 3,
+        "hybrid": 3,
+        "lexical": 3
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_d9af6064",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 3,
+        "hybrid": 3,
+        "lexical": 3
+      },
+      "size": 1000
+    },
+    {
+      "id": "2ebe6c90",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "2ebe6c90",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 3,
+        "hybrid": 3,
+        "lexical": 3
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_7bc6cf22",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_7bc6cf22",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "e25c3b8d",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 3,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "e25c3b8d",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 3,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "6b7dfb22",
+      "kind": "single-session-preference",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 1,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "6b7dfb22",
+      "kind": "single-session-preference",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 5,
+        "hybrid": 1,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_4929293a",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_4929293a",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_59c863d7",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 10,
+        "bm25": 58,
+        "hybrid": 6,
+        "lexical": 24
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_59c863d7",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 25,
+        "bm25": 124,
+        "hybrid": 9,
+        "lexical": 59
+      },
+      "size": 1000
+    },
+    {
+      "id": "45dc21b6",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 4,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "45dc21b6",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 4,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "8fb83627",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "8fb83627",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "8464fc84",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "8464fc84",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "60036106",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 3,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "60036106",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 3,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "d23cf73b",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 13,
+        "bm25": 17,
+        "hybrid": 12,
+        "lexical": 12
+      },
+      "size": 500
+    },
+    {
+      "id": "d23cf73b",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 24,
+        "bm25": 31,
+        "hybrid": 22,
+        "lexical": 18
+      },
+      "size": 1000
+    },
+    {
+      "id": "1c0ddc50",
+      "kind": "single-session-preference",
+      "scores": {
+        "adaptive": 10,
+        "bm25": 9,
+        "hybrid": 9,
+        "lexical": 9
+      },
+      "size": 500
+    },
+    {
+      "id": "1c0ddc50",
+      "kind": "single-session-preference",
+      "scores": {
+        "adaptive": 12,
+        "bm25": 11,
+        "hybrid": 10,
+        "lexical": 12
+      },
+      "size": 1000
+    },
+    {
+      "id": "3ba21379",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 17,
+        "hybrid": 2,
+        "lexical": 4
+      },
+      "size": 500
+    },
+    {
+      "id": "3ba21379",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 34,
+        "hybrid": 5,
+        "lexical": 9
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_b5700ca9",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_b5700ca9",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "1568498a",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 2,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "1568498a",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 2,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "2318644b",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 10,
+        "bm25": 27,
+        "hybrid": 9,
+        "lexical": 10
+      },
+      "size": 500
+    },
+    {
+      "id": "2318644b",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 16,
+        "bm25": 48,
+        "hybrid": 13,
+        "lexical": 17
+      },
+      "size": 1000
+    },
+    {
+      "id": "60bf93ed",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 2,
+        "hybrid": 3,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "60bf93ed",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 4,
+        "bm25": 3,
+        "hybrid": 4,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "c8c3f81d",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "c8c3f81d",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_2f91af09",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 6,
+        "hybrid": 3,
+        "lexical": 3
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_2f91af09",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 4,
+        "bm25": 8,
+        "hybrid": 4,
+        "lexical": 5
+      },
+      "size": 1000
+    },
+    {
+      "id": "6aeb4375",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "6aeb4375",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "195a1a1b",
+      "kind": "single-session-preference",
+      "scores": {
+        "adaptive": 4,
+        "bm25": 9,
+        "hybrid": 2,
+        "lexical": 24
+      },
+      "size": 500
+    },
+    {
+      "id": "195a1a1b",
+      "kind": "single-session-preference",
+      "scores": {
+        "adaptive": 9,
+        "bm25": 20,
+        "hybrid": 5,
+        "lexical": 51
+      },
+      "size": 1000
+    },
+    {
+      "id": "4388e9dd",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "4388e9dd",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "982b5123",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "982b5123",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 4,
+        "hybrid": 4,
+        "lexical": 4
+      },
+      "size": 1000
+    },
+    {
+      "id": "fca70973",
+      "kind": "single-session-preference",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 17,
+        "hybrid": 2,
+        "lexical": 6
+      },
+      "size": 500
+    },
+    {
+      "id": "fca70973",
+      "kind": "single-session-preference",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 31,
+        "hybrid": 2,
+        "lexical": 9
+      },
+      "size": 1000
+    },
+    {
+      "id": "0e5e2d1a",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "0e5e2d1a",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "95228167",
+      "kind": "single-session-preference",
+      "scores": {
+        "adaptive": 4,
+        "bm25": 4,
+        "hybrid": 4,
+        "lexical": 4
+      },
+      "size": 500
+    },
+    {
+      "id": "95228167",
+      "kind": "single-session-preference",
+      "scores": {
+        "adaptive": 8,
+        "bm25": 15,
+        "hybrid": 8,
+        "lexical": 13
+      },
+      "size": 1000
+    },
+    {
+      "id": "cc6d1ec1",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 3,
+        "hybrid": 2,
+        "lexical": 3
+      },
+      "size": 500
+    },
+    {
+      "id": "cc6d1ec1",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 5,
+        "bm25": 8,
+        "hybrid": 5,
+        "lexical": 6
+      },
+      "size": 1000
+    },
+    {
+      "id": "ac031881",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "ac031881",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_4fc4f797",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 3,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_4fc4f797",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 4,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "8a137a7f",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "8a137a7f",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "6e984301",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 4,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "6e984301",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 5,
+        "hybrid": 3,
+        "lexical": 3
+      },
+      "size": 1000
+    },
+    {
+      "id": "e4e14d04",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "e4e14d04",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_7ddcf75f",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_7ddcf75f",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "09d032c9",
+      "kind": "single-session-preference",
+      "scores": {
+        "adaptive": 19,
+        "bm25": 50,
+        "hybrid": 32,
+        "lexical": 60
+      },
+      "size": 500
+    },
+    {
+      "id": "09d032c9",
+      "kind": "single-session-preference",
+      "scores": {
+        "adaptive": 32,
+        "bm25": 95,
+        "hybrid": 65,
+        "lexical": 108
+      },
+      "size": 1000
+    },
+    {
+      "id": "71017277",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 2,
+        "hybrid": 6,
+        "lexical": 6
+      },
+      "size": 500
+    },
+    {
+      "id": "71017277",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 5,
+        "bm25": 2,
+        "hybrid": 7,
+        "lexical": 7
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_4ef30696",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 3,
+        "lexical": 3
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_4ef30696",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 3,
+        "lexical": 3
+      },
+      "size": 1000
+    },
+    {
+      "id": "1faac195",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 3,
+        "hybrid": 1,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "1faac195",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 3,
+        "hybrid": 1,
+        "lexical": 3
+      },
+      "size": 1000
+    },
+    {
+      "id": "afdc33df",
+      "kind": "single-session-preference",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 3,
+        "hybrid": 2,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "afdc33df",
+      "kind": "single-session-preference",
+      "scores": {
+        "adaptive": 4,
+        "bm25": 8,
+        "hybrid": 3,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_9a159967",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 4,
+        "hybrid": 3,
+        "lexical": 3
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_9a159967",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 4,
+        "bm25": 8,
+        "hybrid": 4,
+        "lexical": 4
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_ec93e27f",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 5,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_ec93e27f",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 5,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_2f8be40d",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 4,
+        "bm25": 19,
+        "hybrid": 3,
+        "lexical": 59
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_2f8be40d",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 4,
+        "bm25": 28,
+        "hybrid": 5,
+        "lexical": 109
+      },
+      "size": 1000
+    },
+    {
+      "id": "e6041065",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "e6041065",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_78cf46a3",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 4,
+        "hybrid": 3,
+        "lexical": 3
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_78cf46a3",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 5,
+        "bm25": 5,
+        "hybrid": 5,
+        "lexical": 4
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_18c2b244",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 5,
+        "hybrid": 3,
+        "lexical": 4
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_18c2b244",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 5,
+        "hybrid": 3,
+        "lexical": 4
+      },
+      "size": 1000
+    },
+    {
+      "id": "88432d0a",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 55,
+        "bm25": 312,
+        "hybrid": 32,
+        "lexical": 303
+      },
+      "size": 500
+    },
+    {
+      "id": "88432d0a",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 110,
+        "bm25": 632,
+        "hybrid": 60,
+        "lexical": 627
+      },
+      "size": 1000
+    },
+    {
+      "id": "e47becba",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 6,
+        "hybrid": 2,
+        "lexical": 3
+      },
+      "size": 500
+    },
+    {
+      "id": "e47becba",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 10,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_e05b82a6",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 5,
+        "bm25": 23,
+        "hybrid": 5,
+        "lexical": 18
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_e05b82a6",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 7,
+        "bm25": 40,
+        "hybrid": 6,
+        "lexical": 27
+      },
+      "size": 1000
+    },
+    {
+      "id": "55241a1f",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "55241a1f",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 3,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "c5e8278d",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 1,
+        "hybrid": 2,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "c5e8278d",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 1,
+        "hybrid": 3,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "1a8a66a6",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 101,
+        "bm25": 120,
+        "hybrid": 68,
+        "lexical": 120
+      },
+      "size": 500
+    },
+    {
+      "id": "1a8a66a6",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 216,
+        "bm25": 240,
+        "hybrid": 144,
+        "lexical": 240
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_fa19884d",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 8,
+        "bm25": 13,
+        "hybrid": 10,
+        "lexical": 8
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_fa19884d",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 12,
+        "bm25": 23,
+        "hybrid": 19,
+        "lexical": 13
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_483dd43c",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_483dd43c",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "1cea1afa",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 3,
+        "hybrid": 3,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "1cea1afa",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 5,
+        "bm25": 4,
+        "hybrid": 5,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "4baee567",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "4baee567",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "2ce6a0f2",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 8,
+        "bm25": 81,
+        "hybrid": 7,
+        "lexical": 48
+      },
+      "size": 500
+    },
+    {
+      "id": "2ce6a0f2",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 19,
+        "bm25": 147,
+        "hybrid": 15,
+        "lexical": 87
+      },
+      "size": 1000
+    },
+    {
+      "id": "28bcfaac",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "28bcfaac",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "71315a70",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "71315a70",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "4dfccbf8",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 459,
+        "bm25": 333,
+        "hybrid": 451,
+        "lexical": 333
+      },
+      "size": 500
+    },
+    {
+      "id": "4dfccbf8",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 917,
+        "bm25": 662,
+        "hybrid": 905,
+        "lexical": 662
+      },
+      "size": 1000
+    },
+    {
+      "id": "54026fce",
+      "kind": "single-session-preference",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "54026fce",
+      "kind": "single-session-preference",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "edced276",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 4,
+        "bm25": 4,
+        "hybrid": 5,
+        "lexical": 4
+      },
+      "size": 500
+    },
+    {
+      "id": "edced276",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 7,
+        "bm25": 7,
+        "hybrid": 9,
+        "lexical": 6
+      },
+      "size": 1000
+    },
+    {
+      "id": "38146c39",
+      "kind": "single-session-preference",
+      "scores": {
+        "adaptive": 5,
+        "bm25": 8,
+        "hybrid": 10,
+        "lexical": 18
+      },
+      "size": 500
+    },
+    {
+      "id": "38146c39",
+      "kind": "single-session-preference",
+      "scores": {
+        "adaptive": 10,
+        "bm25": 19,
+        "hybrid": 22,
+        "lexical": 50
+      },
+      "size": 1000
+    },
+    {
+      "id": "10d9b85a",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 9,
+        "bm25": 14,
+        "hybrid": 16,
+        "lexical": 3
+      },
+      "size": 500
+    },
+    {
+      "id": "10d9b85a",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 12,
+        "bm25": 25,
+        "hybrid": 30,
+        "lexical": 5
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_194be4b3",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 29,
+        "bm25": 218,
+        "hybrid": 22,
+        "lexical": 219
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_194be4b3",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 58,
+        "bm25": 452,
+        "hybrid": 40,
+        "lexical": 452
+      },
+      "size": 1000
+    },
+    {
+      "id": "92a0aa75",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 33,
+        "bm25": 154,
+        "hybrid": 33,
+        "lexical": 81
+      },
+      "size": 500
+    },
+    {
+      "id": "92a0aa75",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 60,
+        "bm25": 301,
+        "hybrid": 63,
+        "lexical": 158
+      },
+      "size": 1000
+    },
+    {
+      "id": "87f22b4a",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 5,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "87f22b4a",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 8,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "b320f3f8",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "b320f3f8",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 2,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "91b15a6e",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 3,
+        "hybrid": 2,
+        "lexical": 3
+      },
+      "size": 500
+    },
+    {
+      "id": "91b15a6e",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 3,
+        "hybrid": 2,
+        "lexical": 3
+      },
+      "size": 1000
+    },
+    {
+      "id": "8752c811",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "8752c811",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "a2f3aa27",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 3,
+        "hybrid": 3,
+        "lexical": 3
+      },
+      "size": 500
+    },
+    {
+      "id": "a2f3aa27",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 3,
+        "hybrid": 3,
+        "lexical": 4
+      },
+      "size": 1000
+    },
+    {
+      "id": "a4996e51",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "a4996e51",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "d7c942c3",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "d7c942c3",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "a08a253f",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 13,
+        "bm25": 19,
+        "hybrid": 11,
+        "lexical": 10
+      },
+      "size": 500
+    },
+    {
+      "id": "a08a253f",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 18,
+        "bm25": 25,
+        "hybrid": 15,
+        "lexical": 13
+      },
+      "size": 1000
+    },
+    {
+      "id": "a06e4cfe",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "a06e4cfe",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "031748ae",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 5,
+        "bm25": 3,
+        "hybrid": 5,
+        "lexical": 5
+      },
+      "size": 500
+    },
+    {
+      "id": "031748ae",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 5,
+        "bm25": 4,
+        "hybrid": 6,
+        "lexical": 5
+      },
+      "size": 1000
+    },
+    {
+      "id": "9a707b82",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 35,
+        "bm25": 94,
+        "hybrid": 21,
+        "lexical": 113
+      },
+      "size": 500
+    },
+    {
+      "id": "9a707b82",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 48,
+        "bm25": 165,
+        "hybrid": 31,
+        "lexical": 216
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_5438fa52",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 15,
+        "bm25": 31,
+        "hybrid": 9,
+        "lexical": 22
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_5438fa52",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 21,
+        "bm25": 56,
+        "hybrid": 12,
+        "lexical": 34
+      },
+      "size": 1000
+    },
+    {
+      "id": "5025383b",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 4,
+        "bm25": 35,
+        "hybrid": 6,
+        "lexical": 4
+      },
+      "size": 500
+    },
+    {
+      "id": "5025383b",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 12,
+        "bm25": 72,
+        "hybrid": 16,
+        "lexical": 8
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_d31cdae3",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 4,
+        "bm25": 4,
+        "hybrid": 17,
+        "lexical": 3
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_d31cdae3",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 7,
+        "bm25": 5,
+        "hybrid": 23,
+        "lexical": 5
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_7de946e7",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 3,
+        "hybrid": 3,
+        "lexical": 3
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_7de946e7",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 3,
+        "hybrid": 4,
+        "lexical": 3
+      },
+      "size": 1000
+    },
+    {
+      "id": "6d550036",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 121,
+        "bm25": 253,
+        "hybrid": 113,
+        "lexical": 253
+      },
+      "size": 500
+    },
+    {
+      "id": "6d550036",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 255,
+        "bm25": 509,
+        "hybrid": 229,
+        "lexical": 509
+      },
+      "size": 1000
+    },
+    {
+      "id": "a3838d2b",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 13,
+        "bm25": 14,
+        "hybrid": 28,
+        "lexical": 16
+      },
+      "size": 500
+    },
+    {
+      "id": "a3838d2b",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 28,
+        "bm25": 34,
+        "hybrid": 60,
+        "lexical": 40
+      },
+      "size": 1000
+    },
+    {
+      "id": "27016adc",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "27016adc",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "1a1907b4",
+      "kind": "single-session-preference",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 3,
+        "hybrid": 2,
+        "lexical": 5
+      },
+      "size": 500
+    },
+    {
+      "id": "1a1907b4",
+      "kind": "single-session-preference",
+      "scores": {
+        "adaptive": 4,
+        "bm25": 8,
+        "hybrid": 4,
+        "lexical": 8
+      },
+      "size": 1000
+    },
+    {
+      "id": "aae3761f",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 24,
+        "bm25": 75,
+        "hybrid": 12,
+        "lexical": 26
+      },
+      "size": 500
+    },
+    {
+      "id": "aae3761f",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 51,
+        "bm25": 162,
+        "hybrid": 31,
+        "lexical": 55
+      },
+      "size": 1000
+    },
+    {
+      "id": "86f00804",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 1,
+        "hybrid": 4,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "86f00804",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 2,
+        "hybrid": 5,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "c4a1ceb8",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 4,
+        "bm25": 4,
+        "hybrid": 5,
+        "lexical": 4
+      },
+      "size": 500
+    },
+    {
+      "id": "c4a1ceb8",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 6,
+        "bm25": 6,
+        "hybrid": 7,
+        "lexical": 6
+      },
+      "size": 1000
+    },
+    {
+      "id": "945e3d21",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 6,
+        "bm25": 10,
+        "hybrid": 9,
+        "lexical": 6
+      },
+      "size": 500
+    },
+    {
+      "id": "945e3d21",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 8,
+        "bm25": 17,
+        "hybrid": 18,
+        "lexical": 9
+      },
+      "size": 1000
+    },
+    {
+      "id": "bc149d6b",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 20,
+        "bm25": 75,
+        "hybrid": 18,
+        "lexical": 119
+      },
+      "size": 500
+    },
+    {
+      "id": "bc149d6b",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 39,
+        "bm25": 142,
+        "hybrid": 38,
+        "lexical": 204
+      },
+      "size": 1000
+    },
+    {
+      "id": "6ade9755",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 5,
+        "bm25": 6,
+        "hybrid": 3,
+        "lexical": 5
+      },
+      "size": 500
+    },
+    {
+      "id": "6ade9755",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 7,
+        "bm25": 9,
+        "hybrid": 5,
+        "lexical": 9
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_213fd887",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 7,
+        "bm25": 5,
+        "hybrid": 6,
+        "lexical": 6
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_213fd887",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 15,
+        "bm25": 8,
+        "hybrid": 13,
+        "lexical": 12
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_d6585ce9",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 13,
+        "bm25": 88,
+        "hybrid": 9,
+        "lexical": 138
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_d6585ce9",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 24,
+        "bm25": 152,
+        "hybrid": 17,
+        "lexical": 232
+      },
+      "size": 1000
+    },
+    {
+      "id": "4bc144e2",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "4bc144e2",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "488d3006",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "488d3006",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_8c8961ae",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_8c8961ae",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "72e3ee87",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "72e3ee87",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "75f70248",
+      "kind": "single-session-preference",
+      "scores": {
+        "adaptive": 8,
+        "bm25": 4,
+        "hybrid": 9,
+        "lexical": 3
+      },
+      "size": 500
+    },
+    {
+      "id": "75f70248",
+      "kind": "single-session-preference",
+      "scores": {
+        "adaptive": 14,
+        "bm25": 7,
+        "hybrid": 16,
+        "lexical": 7
+      },
+      "size": 1000
+    },
+    {
+      "id": "6f9b354f",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 1,
+        "hybrid": 4,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "6f9b354f",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 4,
+        "bm25": 2,
+        "hybrid": 7,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "b3c15d39",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "b3c15d39",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "73d42213",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 9,
+        "hybrid": 2,
+        "lexical": 6
+      },
+      "size": 500
+    },
+    {
+      "id": "73d42213",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 23,
+        "hybrid": 2,
+        "lexical": 9
+      },
+      "size": 1000
+    },
+    {
+      "id": "71a3fd6b",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "71a3fd6b",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "0edc2aef",
+      "kind": "single-session-preference",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 19,
+        "hybrid": 2,
+        "lexical": 6
+      },
+      "size": 500
+    },
+    {
+      "id": "0edc2aef",
+      "kind": "single-session-preference",
+      "scores": {
+        "adaptive": 4,
+        "bm25": 34,
+        "hybrid": 4,
+        "lexical": 13
+      },
+      "size": 1000
+    },
+    {
+      "id": "0bc8ad93",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 18,
+        "bm25": 21,
+        "hybrid": 41,
+        "lexical": 9
+      },
+      "size": 500
+    },
+    {
+      "id": "0bc8ad93",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 34,
+        "bm25": 41,
+        "hybrid": 87,
+        "lexical": 18
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_1d4ab0c9",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 3,
+        "hybrid": 2,
+        "lexical": 3
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_1d4ab0c9",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 3,
+        "hybrid": 2,
+        "lexical": 3
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_45189cb4",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 15,
+        "bm25": 76,
+        "hybrid": 15,
+        "lexical": 33
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_45189cb4",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 26,
+        "bm25": 155,
+        "hybrid": 30,
+        "lexical": 68
+      },
+      "size": 1000
+    },
+    {
+      "id": "a9f6b44c",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 5,
+        "bm25": 10,
+        "hybrid": 5,
+        "lexical": 5
+      },
+      "size": 500
+    },
+    {
+      "id": "a9f6b44c",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 8,
+        "bm25": 19,
+        "hybrid": 7,
+        "lexical": 9
+      },
+      "size": 1000
+    },
+    {
+      "id": "4adc0475",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "4adc0475",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 3,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "f9e8c073",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "f9e8c073",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "c4ea545c",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 6,
+        "bm25": 19,
+        "hybrid": 6,
+        "lexical": 6
+      },
+      "size": 500
+    },
+    {
+      "id": "c4ea545c",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 12,
+        "bm25": 42,
+        "hybrid": 11,
+        "lexical": 12
+      },
+      "size": 1000
+    },
+    {
+      "id": "3249768e",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "3249768e",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "5d3d2817",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 14,
+        "bm25": 20,
+        "hybrid": 28,
+        "lexical": 5
+      },
+      "size": 500
+    },
+    {
+      "id": "5d3d2817",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 28,
+        "bm25": 44,
+        "hybrid": 55,
+        "lexical": 11
+      },
+      "size": 1000
+    },
+    {
+      "id": "60472f9c",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 21,
+        "bm25": 41,
+        "hybrid": 30,
+        "lexical": 14
+      },
+      "size": 500
+    },
+    {
+      "id": "60472f9c",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 48,
+        "bm25": 80,
+        "hybrid": 57,
+        "lexical": 27
+      },
+      "size": 1000
+    },
+    {
+      "id": "0ea62687",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "0ea62687",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 3,
+        "hybrid": 3,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "c2ac3c61",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 4,
+        "bm25": 5,
+        "hybrid": 5,
+        "lexical": 3
+      },
+      "size": 500
+    },
+    {
+      "id": "c2ac3c61",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 4,
+        "bm25": 5,
+        "hybrid": 5,
+        "lexical": 3
+      },
+      "size": 1000
+    },
+    {
+      "id": "1903aded",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 2,
+        "hybrid": 1,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "1903aded",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 3,
+        "hybrid": 1,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "778164c6",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "778164c6",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "b01defab",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 2,
+        "hybrid": 3,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "b01defab",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 2,
+        "hybrid": 3,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "85fa3a3f",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "85fa3a3f",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "001be529",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 2,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "001be529",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 2,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "8cf4d046",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 5,
+        "bm25": 7,
+        "hybrid": 5,
+        "lexical": 7
+      },
+      "size": 500
+    },
+    {
+      "id": "8cf4d046",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 6,
+        "bm25": 10,
+        "hybrid": 5,
+        "lexical": 7
+      },
+      "size": 1000
+    },
+    {
+      "id": "18bc8abd",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 3,
+        "hybrid": 3,
+        "lexical": 3
+      },
+      "size": 500
+    },
+    {
+      "id": "18bc8abd",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 6,
+        "bm25": 6,
+        "hybrid": 6,
+        "lexical": 5
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_68e94287",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 19,
+        "hybrid": 4,
+        "lexical": 5
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_68e94287",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 7,
+        "bm25": 30,
+        "hybrid": 8,
+        "lexical": 12
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_2c50253f",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 8,
+        "bm25": 16,
+        "hybrid": 5,
+        "lexical": 11
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_2c50253f",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 20,
+        "bm25": 37,
+        "hybrid": 14,
+        "lexical": 34
+      },
+      "size": 1000
+    },
+    {
+      "id": "1f2b8d4f",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "1f2b8d4f",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "3f1e9474",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "3f1e9474",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "cc539528",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "cc539528",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "c18a7dc8",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 20,
+        "bm25": 83,
+        "hybrid": 10,
+        "lexical": 44
+      },
+      "size": 500
+    },
+    {
+      "id": "c18a7dc8",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 30,
+        "bm25": 166,
+        "hybrid": 21,
+        "lexical": 96
+      },
+      "size": 1000
+    },
+    {
+      "id": "eace081b",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 3,
+        "hybrid": 3,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "eace081b",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 3,
+        "hybrid": 3,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "3d86fd0a",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "3d86fd0a",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "10e09553",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "10e09553",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "1e043500",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 3,
+        "hybrid": 2,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "1e043500",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 4,
+        "hybrid": 2,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "0862e8bf",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "0862e8bf",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "41275add",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 3,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "41275add",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 4,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_af6db32f",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 4,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_af6db32f",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 3,
+        "hybrid": 6,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "a346bb18",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 5,
+        "hybrid": 5,
+        "lexical": 3
+      },
+      "size": 500
+    },
+    {
+      "id": "a346bb18",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 5,
+        "hybrid": 4,
+        "lexical": 3
+      },
+      "size": 1000
+    },
+    {
+      "id": "0100672e",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 3,
+        "hybrid": 3,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "0100672e",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 3,
+        "hybrid": 3,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "7401057b",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "7401057b",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "00ca467f",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 4,
+        "bm25": 3,
+        "hybrid": 4,
+        "lexical": 3
+      },
+      "size": 500
+    },
+    {
+      "id": "00ca467f",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 5,
+        "bm25": 5,
+        "hybrid": 5,
+        "lexical": 4
+      },
+      "size": 1000
+    },
+    {
+      "id": "9ee3ecd6",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "9ee3ecd6",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "e8a79c70",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "e8a79c70",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "ad7109d1",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "ad7109d1",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 4,
+        "hybrid": 1,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "09ba9854",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "09ba9854",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "06878be2",
+      "kind": "single-session-preference",
+      "scores": {
+        "adaptive": 11,
+        "bm25": 16,
+        "hybrid": 5,
+        "lexical": 44
+      },
+      "size": 500
+    },
+    {
+      "id": "06878be2",
+      "kind": "single-session-preference",
+      "scores": {
+        "adaptive": 29,
+        "bm25": 33,
+        "hybrid": 12,
+        "lexical": 90
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_98f46fc6",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 2,
+        "hybrid": 3,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_98f46fc6",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 4,
+        "bm25": 2,
+        "hybrid": 4,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "6071bd76",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "6071bd76",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_7ca326fa",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 4,
+        "bm25": 5,
+        "hybrid": 8,
+        "lexical": 4
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_7ca326fa",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 7,
+        "bm25": 5,
+        "hybrid": 18,
+        "lexical": 5
+      },
+      "size": 1000
+    },
+    {
+      "id": "61f8c8f8",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 6,
+        "bm25": 6,
+        "hybrid": 6,
+        "lexical": 7
+      },
+      "size": 500
+    },
+    {
+      "id": "61f8c8f8",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 7,
+        "bm25": 8,
+        "hybrid": 8,
+        "lexical": 8
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_385a5000",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 3,
+        "hybrid": 3,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_385a5000",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 5,
+        "bm25": 7,
+        "hybrid": 7,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "2e6d26dc",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 5,
+        "bm25": 5,
+        "hybrid": 4,
+        "lexical": 5
+      },
+      "size": 500
+    },
+    {
+      "id": "2e6d26dc",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 5,
+        "bm25": 7,
+        "hybrid": 4,
+        "lexical": 5
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_21adecb5",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 5,
+        "bm25": 14,
+        "hybrid": 11,
+        "lexical": 4
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_21adecb5",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 6,
+        "bm25": 19,
+        "hybrid": 13,
+        "lexical": 5
+      },
+      "size": 1000
+    },
+    {
+      "id": "21436231",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "21436231",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "e982271f",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "e982271f",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "618f13b2",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "618f13b2",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 3,
+        "hybrid": 3,
+        "lexical": 3
+      },
+      "size": 1000
+    },
+    {
+      "id": "db467c8c",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 3,
+        "hybrid": 2,
+        "lexical": 3
+      },
+      "size": 500
+    },
+    {
+      "id": "db467c8c",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 3,
+        "hybrid": 2,
+        "lexical": 3
+      },
+      "size": 1000
+    },
+    {
+      "id": "1192316e",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 4,
+        "bm25": 9,
+        "hybrid": 6,
+        "lexical": 6
+      },
+      "size": 500
+    },
+    {
+      "id": "1192316e",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 9,
+        "bm25": 22,
+        "hybrid": 12,
+        "lexical": 13
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_68e94288",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 124,
+        "bm25": 328,
+        "hybrid": 72,
+        "lexical": 338
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_68e94288",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 255,
+        "bm25": 674,
+        "hybrid": 136,
+        "lexical": 693
+      },
+      "size": 1000
+    },
+    {
+      "id": "7527f7e2",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "7527f7e2",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "c19f7a0b",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "c19f7a0b",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_0a05b494",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 2,
+        "hybrid": 3,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_0a05b494",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 2,
+        "hybrid": 3,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "6456829e",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 4,
+        "bm25": 3,
+        "hybrid": 3,
+        "lexical": 4
+      },
+      "size": 500
+    },
+    {
+      "id": "6456829e",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 4,
+        "bm25": 3,
+        "hybrid": 3,
+        "lexical": 4
+      },
+      "size": 1000
+    },
+    {
+      "id": "3a704032",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 5,
+        "bm25": 6,
+        "hybrid": 5,
+        "lexical": 5
+      },
+      "size": 500
+    },
+    {
+      "id": "3a704032",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 4,
+        "bm25": 6,
+        "hybrid": 6,
+        "lexical": 5
+      },
+      "size": 1000
+    },
+    {
+      "id": "370a8ff4",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 3,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "370a8ff4",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 4,
+        "hybrid": 3,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "8a2466db",
+      "kind": "single-session-preference",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 2,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "8a2466db",
+      "kind": "single-session-preference",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 4,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "7024f17c",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 9,
+        "bm25": 10,
+        "hybrid": 7,
+        "lexical": 5
+      },
+      "size": 500
+    },
+    {
+      "id": "7024f17c",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 16,
+        "bm25": 16,
+        "hybrid": 11,
+        "lexical": 8
+      },
+      "size": 1000
+    },
+    {
+      "id": "ce6d2d27",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 4,
+        "hybrid": 4,
+        "lexical": 3
+      },
+      "size": 500
+    },
+    {
+      "id": "ce6d2d27",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 4,
+        "hybrid": 6,
+        "lexical": 3
+      },
+      "size": 1000
+    },
+    {
+      "id": "c6853660",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 4,
+        "bm25": 4,
+        "hybrid": 4,
+        "lexical": 3
+      },
+      "size": 500
+    },
+    {
+      "id": "c6853660",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 4,
+        "bm25": 4,
+        "hybrid": 4,
+        "lexical": 4
+      },
+      "size": 1000
+    },
+    {
+      "id": "e493bb7c",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 4,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "e493bb7c",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 7,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "e66b632c",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 4,
+        "bm25": 2,
+        "hybrid": 5,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "e66b632c",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 6,
+        "bm25": 4,
+        "hybrid": 9,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "75499fd8",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "75499fd8",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 2,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "dccbc061",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "dccbc061",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_93159ced",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 24,
+        "bm25": 188,
+        "hybrid": 8,
+        "lexical": 72
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_93159ced",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 34,
+        "bm25": 367,
+        "hybrid": 9,
+        "lexical": 128
+      },
+      "size": 1000
+    },
+    {
+      "id": "5831f84d",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 2,
+        "hybrid": 3,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "5831f84d",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 4,
+        "bm25": 2,
+        "hybrid": 5,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_f420262c",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 6,
+        "bm25": 13,
+        "hybrid": 6,
+        "lexical": 8
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_f420262c",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 10,
+        "bm25": 21,
+        "hybrid": 9,
+        "lexical": 13
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_7f6b06db",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 25,
+        "bm25": 98,
+        "hybrid": 34,
+        "lexical": 51
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_7f6b06db",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 49,
+        "bm25": 176,
+        "hybrid": 63,
+        "lexical": 93
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_ab202e7f",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 10,
+        "bm25": 22,
+        "hybrid": 8,
+        "lexical": 8
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_ab202e7f",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 16,
+        "bm25": 35,
+        "hybrid": 15,
+        "lexical": 13
+      },
+      "size": 1000
+    },
+    {
+      "id": "ba358f49",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 117,
+        "bm25": 276,
+        "hybrid": 109,
+        "lexical": 285
+      },
+      "size": 500
+    },
+    {
+      "id": "ba358f49",
+      "kind": "multi-session",
+      "scores": {
+        "adaptive": 225,
+        "bm25": 563,
+        "hybrid": 216,
+        "lexical": 575
+      },
+      "size": 1000
+    },
+    {
+      "id": "b759caee",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "b759caee",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "51b23612",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "51b23612",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "0ddfec37",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 3,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "0ddfec37",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 3,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_b0863698",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 4,
+        "hybrid": 2,
+        "lexical": 4
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_b0863698",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 4,
+        "bm25": 4,
+        "hybrid": 3,
+        "lexical": 4
+      },
+      "size": 1000
+    },
+    {
+      "id": "f523d9fe",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 2,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "f523d9fe",
+      "kind": "single-session-assistant",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 2,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_8279ba02",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_8279ba02",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "cf22b7bf",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 4,
+        "bm25": 3,
+        "hybrid": 3,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "cf22b7bf",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 4,
+        "bm25": 5,
+        "hybrid": 3,
+        "lexical": 4
+      },
+      "size": 1000
+    },
+    {
+      "id": "2133c1b5",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 500
+    },
+    {
+      "id": "2133c1b5",
+      "kind": "knowledge-update",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 2,
+        "hybrid": 2,
+        "lexical": 2
+      },
+      "size": 1000
+    },
+    {
+      "id": "76d63226",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "76d63226",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "gpt4_2487a7cb",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 11,
+        "bm25": 12,
+        "hybrid": 11,
+        "lexical": 10
+      },
+      "size": 500
+    },
+    {
+      "id": "gpt4_2487a7cb",
+      "kind": "temporal-reasoning",
+      "scores": {
+        "adaptive": 17,
+        "bm25": 18,
+        "hybrid": 16,
+        "lexical": 12
+      },
+      "size": 1000
+    },
+    {
+      "id": "36580ce8",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "36580ce8",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "3b6f954b",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 2,
+        "bm25": 1,
+        "hybrid": 7,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "3b6f954b",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 3,
+        "bm25": 3,
+        "hybrid": 14,
+        "lexical": 1
+      },
+      "size": 1000
+    },
+    {
+      "id": "4fd1909e",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 500
+    },
+    {
+      "id": "4fd1909e",
+      "kind": "single-session-user",
+      "scores": {
+        "adaptive": 1,
+        "bm25": 1,
+        "hybrid": 1,
+        "lexical": 1
+      },
+      "size": 1000
+    }
+  ],
+  "scores": {
+    "1000": {
+      "adaptive": {
+        "k20": 303,
+        "k5": 246,
+        "loss": 5,
+        "win": 13
+      },
+      "bm25": {
+        "k20": 274,
+        "k5": 214,
+        "loss": 41,
+        "win": 17
+      },
+      "hybrid": {
+        "k20": 304,
+        "k5": 238,
+        "loss": 0,
+        "win": 0
+      },
+      "lexical": {
+        "k20": 298,
+        "k5": 244,
+        "loss": 20,
+        "win": 26
+      }
+    },
+    "500": {
+      "adaptive": {
+        "k20": 320,
+        "k5": 273,
+        "loss": 4,
+        "win": 12
+      },
+      "bm25": {
+        "k20": 302,
+        "k5": 244,
+        "loss": 33,
+        "win": 12
+      },
+      "hybrid": {
+        "k20": 318,
+        "k5": 265,
+        "loss": 0,
+        "win": 0
+      },
+      "lexical": {
+        "k20": 309,
+        "k5": 262,
+        "loss": 20,
+        "win": 17
+      }
+    }
+  }
+}

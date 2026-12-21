@@ -1,0 +1,13 @@
+{
+  "trainMiss": 63921,
+  "meanTrainMiss": 499.3828125,
+  "meanTrainingCost": 849.3828125,
+  "maskedSteps": 960,
+  "matchedBeforeScheduleChange": 255,
+  "distinctAfterChange": 9,
+  "solvedMasks": 65536,
+  "timingPairs": 128,
+  "schedulePairs": 128,
+  "growthTables": 36,
+  "patienceTables": 18
+}

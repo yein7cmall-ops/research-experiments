@@ -1,0 +1,15 @@
+{
+  "budget_seconds": 3600.0,
+  "elapsed_seconds": 3600.047,
+  "final_checkpoint": "D:\\rsi\\runs\\formal-003\\step_000002554.pt",
+  "final_evaluation": "D:\\rsi\\runs\\formal-003\\evaluation_final.json",
+  "input_tokens": 83705856,
+  "micro_steps": 10218,
+  "optimizer_steps": 2554,
+  "preflight": false,
+  "resumed_from": null,
+  "run_id": "formal-003",
+  "stop_reason": "budget_exhausted",
+  "target_tokens": 83664984,
+  "unique_parameters": 98601984
+}

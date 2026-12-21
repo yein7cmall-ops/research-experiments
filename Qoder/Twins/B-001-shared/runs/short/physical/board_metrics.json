@@ -1,0 +1,8855 @@
+{
+ "source": "board",
+ "scope": "S01: outputs before outcome; physical actions are binary; test answers withheld. Baselines offline.",
+ "oldCoreChecked": 512,
+ "pages": 16704,
+ "rawSHA": "9b07e4e4a9e3fcdf32cb8f3aceb984afea6c087abb45fc9d1bcf7fee9055baa5",
+ "development": {
+  "3101": {
+   "pairs": {
+    "normal": 13,
+    "relevant": 0,
+    "sham": 16,
+    "noTime": 0,
+    "noRec": 11,
+    "fresh": 16,
+    "position": 13,
+    "frozen": 0,
+    "old": 0,
+    "last": 0,
+    "first": 16,
+    "delay": 16
+   },
+   "outOf": 16,
+   "gates": {
+    "held": true,
+    "control": true,
+    "specific": true
+   },
+   "weak": true,
+   "strong": false
+  },
+  "3102": {
+   "pairs": {
+    "normal": 14,
+    "relevant": 0,
+    "sham": 16,
+    "noTime": 0,
+    "noRec": 12,
+    "fresh": 16,
+    "position": 14,
+    "frozen": 0,
+    "old": 0,
+    "last": 0,
+    "first": 16,
+    "delay": 16
+   },
+   "outOf": 16,
+   "gates": {
+    "held": true,
+    "control": true,
+    "specific": true
+   },
+   "weak": true,
+   "strong": false
+  }
+ },
+ "confirmation": {
+  "4101": {
+   "pairs": {
+    "normal": 16,
+    "relevant": 0,
+    "sham": 16,
+    "noTime": 0,
+    "noRec": 16,
+    "fresh": 16,
+    "position": 16,
+    "frozen": 0,
+    "old": 0,
+    "last": 0,
+    "first": 16,
+    "delay": 16
+   },
+   "outOf": 16,
+   "gates": {
+    "held": true,
+    "control": true,
+    "specific": true
+   },
+   "weak": true,
+   "strong": false
+  },
+  "4102": {
+   "pairs": {
+    "normal": 11,
+    "relevant": 0,
+    "sham": 15,
+    "noTime": 0,
+    "noRec": 9,
+    "fresh": 16,
+    "position": 11,
+    "frozen": 0,
+    "old": 0,
+    "last": 0,
+    "first": 16,
+    "delay": 16
+   },
+   "outOf": 16,
+   "gates": {
+    "held": false,
+    "control": true,
+    "specific": true
+   },
+   "weak": false,
+   "strong": false
+  },
+  "4103": {
+   "pairs": {
+    "normal": 16,
+    "relevant": 0,
+    "sham": 16,
+    "noTime": 0,
+    "noRec": 16,
+    "fresh": 16,
+    "position": 16,
+    "frozen": 0,
+    "old": 0,
+    "last": 0,
+    "first": 16,
+    "delay": 16
+   },
+   "outOf": 16,
+   "gates": {
+    "held": true,
+    "control": true,
+    "specific": true
+   },
+   "weak": true,
+   "strong": false
+  },
+  "4104": {
+   "pairs": {
+    "normal": 16,
+    "relevant": 0,
+    "sham": 16,
+    "noTime": 0,
+    "noRec": 16,
+    "fresh": 16,
+    "position": 16,
+    "frozen": 0,
+    "old": 0,
+    "last": 0,
+    "first": 16,
+    "delay": 16
+   },
+   "outOf": 16,
+   "gates": {
+    "held": true,
+    "control": true,
+    "specific": true
+   },
+   "weak": true,
+   "strong": false
+  },
+  "4105": {
+   "pairs": {
+    "normal": 15,
+    "relevant": 0,
+    "sham": 16,
+    "noTime": 0,
+    "noRec": 15,
+    "fresh": 16,
+    "position": 15,
+    "frozen": 0,
+    "old": 0,
+    "last": 0,
+    "first": 16,
+    "delay": 16
+   },
+   "outOf": 16,
+   "gates": {
+    "held": true,
+    "control": true,
+    "specific": true
+   },
+   "weak": true,
+   "strong": false
+  },
+  "4106": {
+   "pairs": {
+    "normal": 16,
+    "relevant": 0,
+    "sham": 16,
+    "noTime": 0,
+    "noRec": 16,
+    "fresh": 16,
+    "position": 16,
+    "frozen": 0,
+    "old": 0,
+    "last": 0,
+    "first": 16,
+    "delay": 16
+   },
+   "outOf": 16,
+   "gates": {
+    "held": true,
+    "control": true,
+    "specific": true
+   },
+   "weak": true,
+   "strong": false
+  }
+ },
+ "passesOf6": {
+  "weak": 5,
+  "strong": 0
+ },
+ "weak": true,
+ "strong": false,
+ "rows": [
+  {
+   "seed": 3101,
+   "reverse": 0,
+   "layout": 0,
+   "nonzero": 200,
+   "edits": 2760,
+   "first16": 12,
+   "last16": 14,
+   "metrics": {
+    "normal": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "relevant": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 1,
+     "unknown": 4
+    },
+    "sham": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "noTime": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 8
+    },
+    "noRec": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "fresh": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "position": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "frozen": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 8
+    }
+   },
+   "baselines": {
+    "old": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     }
+    },
+    "last": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     }
+    },
+    "first": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    },
+    "delay": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    }
+   },
+   "affectedNZ": {
+    "relevant": [
+     112,
+     112,
+     112,
+     112,
+     88,
+     88,
+     88,
+     88
+    ],
+    "sham": [
+     88,
+     88,
+     88,
+     88,
+     112,
+     112,
+     112,
+     112
+    ]
+   },
+   "examples": [
+    {
+     "page": 1,
+     "tag": "train",
+     "k": 0,
+     "arm": "normal",
+     "senses": [
+      "44c0",
+      "820a",
+      "4205",
+      "0982"
+     ],
+     "need": 1,
+     "side": 0,
+     "activation": [
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       12,
+       12,
+       0,
+       0,
+       12,
+       0,
+       0,
+       0,
+       12,
+       0
+      ],
+      [
+       0,
+       12,
+       0,
+       12,
+       0,
+       0,
+       -9,
+       -9,
+       0,
+       12,
+       -9,
+       0,
+       0,
+       0,
+       -9,
+       12
+      ],
+      [
+       12,
+       -9,
+       12,
+       -9,
+       0,
+       0,
+       6,
+       6,
+       0,
+       3,
+       6,
+       0,
+       0,
+       0,
+       18,
+       -9
+      ],
+      [
+       -9,
+       18,
+       -9,
+       6,
+       0,
+       0,
+       -4,
+       8,
+       12,
+       -2,
+       -4,
+       12,
+       0,
+       0,
+       -13,
+       6
+      ]
+     ],
+     "readout": [
+      0,
+      0
+     ],
+     "drive": [
+      20,
+      20
+     ],
+     "latency": [
+      25,
+      25
+     ],
+     "action": 0,
+     "exploration": 0,
+     "actualAfterChoice": 0,
+     "offlineTarget": 1
+    },
+    {
+     "page": 3,
+     "tag": "train",
+     "k": 1,
+     "arm": "normal",
+     "senses": [
+      "820a",
+      "44c0",
+      "4205",
+      "0982"
+     ],
+     "need": 1,
+     "side": 0,
+     "activation": [
+      [
+       0,
+       12,
+       0,
+       12,
+       0,
+       0,
+       0,
+       0,
+       0,
+       12,
+       0,
+       0,
+       0,
+       0,
+       0,
+       12
+      ],
+      [
+       -1,
+       -10,
+       1,
+       -8,
+       -1,
+       -1,
+       13,
+       13,
+       -1,
+       -10,
+       13,
+       1,
+       -1,
+       -1,
+       13,
+       -8
+      ],
+      [
+       13,
+       8,
+       11,
+       5,
+       1,
+       1,
+       -10,
+       -10,
+       1,
+       20,
+       -10,
+       -1,
+       1,
+       1,
+       2,
+       5
+      ],
+      [
+       -9,
+       6,
+       -8,
+       -3,
+       0,
+       0,
+       7,
+       19,
+       12,
+       -15,
+       7,
+       12,
+       0,
+       0,
+       -1,
+       -3
+      ]
+     ],
+     "readout": [
+      -48,
+      0
+     ],
+     "drive": [
+      14,
+      20
+     ],
+     "latency": [
+      32,
+      25
+     ],
+     "action": 1,
+     "exploration": 0,
+     "actualAfterChoice": 0,
+     "offlineTarget": 0
+    },
+    {
+     "page": 5,
+     "tag": "train",
+     "k": 2,
+     "arm": "normal",
+     "senses": [
+      "0834",
+      "3101",
+      "2428",
+      "0982"
+     ],
+     "need": 0,
+     "side": 0,
+     "activation": [
+      [
+       0,
+       0,
+       12,
+       0,
+       12,
+       12,
+       0,
+       0,
+       0,
+       0,
+       0,
+       12,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       13,
+       -1,
+       -10,
+       1,
+       -8,
+       -10,
+       -1,
+       1,
+       13,
+       -1,
+       -1,
+       -8,
+       13,
+       11,
+       -1,
+       1
+      ],
+      [
+       -10,
+       1,
+       8,
+       11,
+       5,
+       20,
+       1,
+       -1,
+       -10,
+       1,
+       13,
+       5,
+       -10,
+       5,
+       1,
+       -1
+      ],
+      [
+       7,
+       12,
+       -6,
+       -8,
+       -3,
+       -15,
+       0,
+       12,
+       19,
+       0,
+       -9,
+       9,
+       7,
+       -3,
+       0,
+       0
+      ]
+     ],
+     "readout": [
+      -64,
+      -64
+     ],
+     "drive": [
+      28,
+      28
+     ],
+     "latency": [
+      20,
+      20
+     ],
+     "action": 0,
+     "exploration": 0,
+     "actualAfterChoice": 1,
+     "offlineTarget": 1
+    },
+    {
+     "page": 194,
+     "tag": "test",
+     "k": 0,
+     "arm": "normal",
+     "senses": [
+      "3101",
+      "0834",
+      "4205",
+      "0982"
+     ],
+     "need": 0,
+     "side": 0,
+     "activation": [
+      [
+       12,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       12,
+       0,
+       0,
+       0,
+       12,
+       12,
+       0,
+       0
+      ],
+      [
+       -10,
+       1,
+       13,
+       -1,
+       11,
+       13,
+       1,
+       -1,
+       -10,
+       1,
+       1,
+       11,
+       -10,
+       -8,
+       1,
+       -1
+      ],
+      [
+       18,
+       -1,
+       4,
+       1,
+       -9,
+       -10,
+       1,
+       1,
+       6,
+       11,
+       1,
+       -7,
+       6,
+       5,
+       13,
+       1
+      ],
+      [
+       -14,
+       13,
+       -2,
+       -1,
+       5,
+       8,
+       1,
+       11,
+       7,
+       -7,
+       1,
+       16,
+       -5,
+       -2,
+       -8,
+       -1
+      ]
+     ],
+     "readout": [
+      -56,
+      152
+     ],
+     "drive": [
+      27,
+      4
+     ],
+     "latency": [
+      20,
+      82
+     ],
+     "action": 0,
+     "exploration": 0,
+     "actualAfterChoice": null,
+     "offlineTarget": 0
+    },
+    {
+     "page": 196,
+     "tag": "test",
+     "k": 0,
+     "arm": "relevant",
+     "senses": [
+      "3101",
+      "0834",
+      "4205",
+      "0982"
+     ],
+     "need": 0,
+     "side": 0,
+     "activation": [
+      [
+       12,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       12,
+       0,
+       0,
+       0,
+       12,
+       12,
+       0,
+       0
+      ],
+      [
+       -9,
+       0,
+       12,
+       0,
+       12,
+       12,
+       0,
+       0,
+       -9,
+       0,
+       0,
+       12,
+       -9,
+       -9,
+       0,
+       0
+      ],
+      [
+       18,
+       0,
+       3,
+       0,
+       -9,
+       -9,
+       0,
+       0,
+       6,
+       12,
+       0,
+       -9,
+       6,
+       6,
+       12,
+       0
+      ],
+      [
+       -14,
+       13,
+       -1,
+       -1,
+       5,
+       7,
+       1,
+       11,
+       7,
+       -8,
+       1,
+       17,
+       -5,
+       -3,
+       -8,
+       -1
+      ]
+     ],
+     "readout": [
+      32,
+      0
+     ],
+     "drive": [
+      16,
+      20
+     ],
+     "latency": [
+      29,
+      25
+     ],
+     "action": 1,
+     "exploration": 0,
+     "actualAfterChoice": null,
+     "offlineTarget": 0
+    },
+    {
+     "page": 198,
+     "tag": "test",
+     "k": 0,
+     "arm": "sham",
+     "senses": [
+      "3101",
+      "0834",
+      "4205",
+      "0982"
+     ],
+     "need": 0,
+     "side": 0,
+     "activation": [
+      [
+       12,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       12,
+       0,
+       0,
+       0,
+       12,
+       12,
+       0,
+       0
+      ],
+      [
+       -10,
+       1,
+       13,
+       -1,
+       11,
+       13,
+       1,
+       -1,
+       -10,
+       1,
+       1,
+       11,
+       -10,
+       -8,
+       1,
+       -1
+      ],
+      [
+       18,
+       -1,
+       4,
+       1,
+       -9,
+       -10,
+       1,
+       1,
+       6,
+       11,
+       1,
+       -7,
+       6,
+       5,
+       13,
+       1
+      ],
+      [
+       -12,
+       13,
+       -4,
+       -1,
+       7,
+       8,
+       -1,
+       11,
+       9,
+       -7,
+       -1,
+       16,
+       -3,
+       -2,
+       -10,
+       -1
+      ]
+     ],
+     "readout": [
+      -88,
+      152
+     ],
+     "drive": [
+      31,
+      4
+     ],
+     "latency": [
+      19,
+      82
+     ],
+     "action": 0,
+     "exploration": 0,
+     "actualAfterChoice": null,
+     "offlineTarget": 0
+    },
+    {
+     "page": 200,
+     "tag": "test",
+     "k": 0,
+     "arm": "noTime",
+     "senses": [
+      "3101",
+      "0834",
+      "4205",
+      "0982"
+     ],
+     "need": 0,
+     "side": 0,
+     "activation": [
+      [
+       12,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       12,
+       0,
+       0,
+       0,
+       12,
+       12,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       12,
+       0,
+       12,
+       12,
+       0,
+       0,
+       0,
+       0,
+       0,
+       12,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       12,
+       0,
+       12,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       12,
+       0,
+       0,
+       0,
+       0,
+       12,
+       0
+      ],
+      [
+       0,
+       12,
+       0,
+       0,
+       0,
+       0,
+       0,
+       12,
+       12,
+       0,
+       0,
+       12,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "readout": [
+      0,
+      -32
+     ],
+     "drive": [
+      20,
+      24
+     ],
+     "latency": [
+      25,
+      22
+     ],
+     "action": 1,
+     "exploration": 0,
+     "actualAfterChoice": null,
+     "offlineTarget": 0
+    },
+    {
+     "page": 202,
+     "tag": "test",
+     "k": 0,
+     "arm": "noRec",
+     "senses": [
+      "3101",
+      "0834",
+      "4205",
+      "0982"
+     ],
+     "need": 0,
+     "side": 0,
+     "activation": [
+      [
+       12,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       12,
+       0,
+       0,
+       0,
+       12,
+       12,
+       0,
+       0
+      ],
+      [
+       -9,
+       0,
+       12,
+       0,
+       12,
+       12,
+       0,
+       0,
+       -9,
+       0,
+       0,
+       12,
+       -9,
+       -9,
+       0,
+       0
+      ],
+      [
+       18,
+       0,
+       3,
+       0,
+       -9,
+       -9,
+       0,
+       0,
+       6,
+       12,
+       0,
+       -9,
+       6,
+       6,
+       12,
+       0
+      ],
+      [
+       -13,
+       12,
+       -2,
+       0,
+       6,
+       6,
+       0,
+       12,
+       8,
+       -9,
+       0,
+       18,
+       -4,
+       -4,
+       -9,
+       0
+      ]
+     ],
+     "readout": [
+      -56,
+      152
+     ],
+     "drive": [
+      27,
+      4
+     ],
+     "latency": [
+      20,
+      82
+     ],
+     "action": 0,
+     "exploration": 0,
+     "actualAfterChoice": null,
+     "offlineTarget": 0
+    },
+    {
+     "page": 204,
+     "tag": "test",
+     "k": 1,
+     "arm": "normal",
+     "senses": [
+      "0834",
+      "3101",
+      "4205",
+      "0982"
+     ],
+     "need": 0,
+     "side": 0,
+     "activation": [
+      [
+       0,
+       0,
+       12,
+       0,
+       12,
+       12,
+       0,
+       0,
+       0,
+       0,
+       0,
+       12,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       11,
+       -1,
+       -8,
+       1,
+       -10,
+       -10,
+       1,
+       1,
+       11,
+       -1,
+       1,
+       -8,
+       11,
+       11,
+       1,
+       1
+      ],
+      [
+       5,
+       1,
+       17,
+       -1,
+       8,
+       8,
+       -1,
+       -1,
+       -7,
+       13,
+       -1,
+       5,
+       -7,
+       -7,
+       11,
+       -1
+      ],
+      [
+       -4,
+       11,
+       -11,
+       1,
+       -7,
+       -7,
+       1,
+       13,
+       16,
+       -10,
+       1,
+       10,
+       4,
+       4,
+       -7,
+       1
+      ]
+     ],
+     "readout": [
+      200,
+      -200
+     ],
+     "drive": [
+      4,
+      38
+     ],
+     "latency": [
+      82,
+      16
+     ],
+     "action": 1,
+     "exploration": 0,
+     "actualAfterChoice": null,
+     "offlineTarget": 1
+    },
+    {
+     "page": 206,
+     "tag": "test",
+     "k": 1,
+     "arm": "relevant",
+     "senses": [
+      "0834",
+      "3101",
+      "4205",
+      "0982"
+     ],
+     "need": 0,
+     "side": 0,
+     "activation": [
+      [
+       0,
+       0,
+       12,
+       0,
+       12,
+       12,
+       0,
+       0,
+       0,
+       0,
+       0,
+       12,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       12,
+       0,
+       -9,
+       0,
+       -9,
+       -9,
+       0,
+       0,
+       12,
+       0,
+       0,
+       -9,
+       12,
+       12,
+       0,
+       0
+      ],
+      [
+       3,
+       0,
+       18,
+       0,
+       6,
+       6,
+       0,
+       0,
+       -9,
+       12,
+       0,
+       6,
+       -9,
+       -9,
+       12,
+       0
+      ],
+      [
+       -3,
+       13,
+       -12,
+       -1,
+       -5,
+       -3,
+       1,
+       11,
+       17,
+       -8,
+       1,
+       7,
+       5,
+       7,
+       -8,
+       -1
+      ]
+     ],
+     "readout": [
+      32,
+      0
+     ],
+     "drive": [
+      16,
+      20
+     ],
+     "latency": [
+      29,
+      25
+     ],
+     "action": 1,
+     "exploration": 0,
+     "actualAfterChoice": null,
+     "offlineTarget": 1
+    },
+    {
+     "page": 208,
+     "tag": "test",
+     "k": 1,
+     "arm": "sham",
+     "senses": [
+      "0834",
+      "3101",
+      "4205",
+      "0982"
+     ],
+     "need": 0,
+     "side": 0,
+     "activation": [
+      [
+       0,
+       0,
+       12,
+       0,
+       12,
+       12,
+       0,
+       0,
+       0,
+       0,
+       0,
+       12,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       11,
+       -1,
+       -8,
+       1,
+       -10,
+       -10,
+       1,
+       1,
+       11,
+       -1,
+       1,
+       -8,
+       11,
+       11,
+       1,
+       1
+      ],
+      [
+       5,
+       1,
+       17,
+       -1,
+       8,
+       8,
+       -1,
+       -1,
+       -7,
+       13,
+       -1,
+       5,
+       -7,
+       -7,
+       11,
+       -1
+      ],
+      [
+       -4,
+       11,
+       -11,
+       1,
+       -7,
+       -7,
+       1,
+       13,
+       16,
+       -10,
+       1,
+       10,
+       4,
+       4,
+       -7,
+       1
+      ]
+     ],
+     "readout": [
+      168,
+      -200
+     ],
+     "drive": [
+      4,
+      38
+     ],
+     "latency": [
+      82,
+      16
+     ],
+     "action": 1,
+     "exploration": 0,
+     "actualAfterChoice": null,
+     "offlineTarget": 1
+    },
+    {
+     "page": 210,
+     "tag": "test",
+     "k": 1,
+     "arm": "noTime",
+     "senses": [
+      "0834",
+      "3101",
+      "4205",
+      "0982"
+     ],
+     "need": 0,
+     "side": 0,
+     "activation": [
+      [
+       0,
+       0,
+       12,
+       0,
+       12,
+       12,
+       0,
+       0,
+       0,
+       0,
+       0,
+       12,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       12,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       12,
+       0,
+       0,
+       0,
+       12,
+       12,
+       0,
+       0
+      ],
+      [
+       12,
+       0,
+       12,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       12,
+       0,
+       0,
+       0,
+       0,
+       12,
+       0
+      ],
+      [
+       0,
+       12,
+       0,
+       0,
+       0,
+       0,
+       0,
+       12,
+       12,
+       0,
+       0,
+       12,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "readout": [
+      0,
+      -32
+     ],
+     "drive": [
+      20,
+      24
+     ],
+     "latency": [
+      25,
+      22
+     ],
+     "action": 1,
+     "exploration": 0,
+     "actualAfterChoice": null,
+     "offlineTarget": 1
+    },
+    {
+     "page": 212,
+     "tag": "test",
+     "k": 1,
+     "arm": "noRec",
+     "senses": [
+      "0834",
+      "3101",
+      "4205",
+      "0982"
+     ],
+     "need": 0,
+     "side": 0,
+     "activation": [
+      [
+       0,
+       0,
+       12,
+       0,
+       12,
+       12,
+       0,
+       0,
+       0,
+       0,
+       0,
+       12,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       12,
+       0,
+       -9,
+       0,
+       -9,
+       -9,
+       0,
+       0,
+       12,
+       0,
+       0,
+       -9,
+       12,
+       12,
+       0,
+       0
+      ],
+      [
+       3,
+       0,
+       18,
+       0,
+       6,
+       6,
+       0,
+       0,
+       -9,
+       12,
+       0,
+       6,
+       -9,
+       -9,
+       12,
+       0
+      ],
+      [
+       -2,
+       12,
+       -13,
+       0,
+       -4,
+       -4,
+       0,
+       12,
+       18,
+       -9,
+       0,
+       8,
+       6,
+       6,
+       -9,
+       0
+      ]
+     ],
+     "readout": [
+      200,
+      -200
+     ],
+     "drive": [
+      4,
+      38
+     ],
+     "latency": [
+      82,
+      16
+     ],
+     "action": 1,
+     "exploration": 0,
+     "actualAfterChoice": null,
+     "offlineTarget": 1
+    },
+    {
+     "page": 505,
+     "tag": "test",
+     "k": 0,
+     "arm": "frozen",
+     "senses": [
+      "3101",
+      "0834",
+      "4205",
+      "0982"
+     ],
+     "need": 0,
+     "side": 0,
+     "activation": [
+      [
+       12,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       12,
+       0,
+       0,
+       0,
+       12,
+       12,
+       0,
+       0
+      ],
+      [
+       -9,
+       0,
+       12,
+       0,
+       12,
+       12,
+       0,
+       0,
+       -9,
+       0,
+       0,
+       12,
+       -9,
+       -9,
+       0,
+       0
+      ],
+      [
+       18,
+       0,
+       3,
+       0,
+       -9,
+       -9,
+       0,
+       0,
+       6,
+       12,
+       0,
+       -9,
+       6,
+       6,
+       12,
+       0
+      ],
+      [
+       -13,
+       12,
+       -2,
+       0,
+       6,
+       6,
+       0,
+       12,
+       8,
+       -9,
+       0,
+       18,
+       -4,
+       -4,
+       -9,
+       0
+      ]
+     ],
+     "readout": [
+      0,
+      0
+     ],
+     "drive": [
+      20,
+      20
+     ],
+     "latency": [
+      25,
+      25
+     ],
+     "action": 0,
+     "exploration": 0,
+     "actualAfterChoice": null,
+     "offlineTarget": 0
+    },
+    {
+     "page": 507,
+     "tag": "test",
+     "k": 1,
+     "arm": "frozen",
+     "senses": [
+      "0834",
+      "3101",
+      "4205",
+      "0982"
+     ],
+     "need": 0,
+     "side": 0,
+     "activation": [
+      [
+       0,
+       0,
+       12,
+       0,
+       12,
+       12,
+       0,
+       0,
+       0,
+       0,
+       0,
+       12,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       12,
+       0,
+       -9,
+       0,
+       -9,
+       -9,
+       0,
+       0,
+       12,
+       0,
+       0,
+       -9,
+       12,
+       12,
+       0,
+       0
+      ],
+      [
+       3,
+       0,
+       18,
+       0,
+       6,
+       6,
+       0,
+       0,
+       -9,
+       12,
+       0,
+       6,
+       -9,
+       -9,
+       12,
+       0
+      ],
+      [
+       -2,
+       12,
+       -13,
+       0,
+       -4,
+       -4,
+       0,
+       12,
+       18,
+       -9,
+       0,
+       8,
+       6,
+       6,
+       -9,
+       0
+      ]
+     ],
+     "readout": [
+      0,
+      0
+     ],
+     "drive": [
+      20,
+      20
+     ],
+     "latency": [
+      25,
+      25
+     ],
+     "action": 0,
+     "exploration": 0,
+     "actualAfterChoice": null,
+     "offlineTarget": 1
+    }
+   ],
+   "changes": [
+    {
+     "event": 0,
+     "page": 2,
+     "actual": 0,
+     "fromCell": 0,
+     "toCell": 0,
+     "activity": -9,
+     "old": 0,
+     "new": 1
+    },
+    {
+     "event": 0,
+     "page": 2,
+     "actual": 0,
+     "fromCell": 1,
+     "toCell": 0,
+     "activity": 18,
+     "old": 0,
+     "new": -1
+    },
+    {
+     "event": 0,
+     "page": 2,
+     "actual": 0,
+     "fromCell": 2,
+     "toCell": 0,
+     "activity": -9,
+     "old": 0,
+     "new": 1
+    },
+    {
+     "event": 0,
+     "page": 2,
+     "actual": 0,
+     "fromCell": 3,
+     "toCell": 0,
+     "activity": 6,
+     "old": 0,
+     "new": -1
+    },
+    {
+     "event": 1,
+     "page": 4,
+     "actual": 0,
+     "fromCell": 0,
+     "toCell": 0,
+     "activity": -9,
+     "old": 1,
+     "new": 2
+    },
+    {
+     "event": 1,
+     "page": 4,
+     "actual": 0,
+     "fromCell": 1,
+     "toCell": 0,
+     "activity": 6,
+     "old": -1,
+     "new": 0
+    },
+    {
+     "event": 1,
+     "page": 4,
+     "actual": 0,
+     "fromCell": 2,
+     "toCell": 0,
+     "activity": -8,
+     "old": 1,
+     "new": 2
+    },
+    {
+     "event": 1,
+     "page": 4,
+     "actual": 0,
+     "fromCell": 3,
+     "toCell": 0,
+     "activity": -3,
+     "old": -1,
+     "new": -2
+    },
+    {
+     "event": 2,
+     "page": 6,
+     "actual": 1,
+     "fromCell": 0,
+     "toCell": 0,
+     "activity": 7,
+     "old": 2,
+     "new": 3
+    },
+    {
+     "event": 2,
+     "page": 6,
+     "actual": 1,
+     "fromCell": 1,
+     "toCell": 0,
+     "activity": 12,
+     "old": 0,
+     "new": 1
+    },
+    {
+     "event": 2,
+     "page": 6,
+     "actual": 1,
+     "fromCell": 2,
+     "toCell": 0,
+     "activity": -6,
+     "old": 2,
+     "new": 1
+    },
+    {
+     "event": 2,
+     "page": 6,
+     "actual": 1,
+     "fromCell": 3,
+     "toCell": 0,
+     "activity": -8,
+     "old": -2,
+     "new": -3
+    }
+   ]
+  },
+  {
+   "seed": 3101,
+   "reverse": 0,
+   "layout": 1,
+   "nonzero": 208,
+   "edits": 3064,
+   "first16": 13,
+   "last16": 16,
+   "metrics": {
+    "normal": {
+     "pairs": 3,
+     "choices": 8,
+     "predictions": 7,
+     "unknown": 0
+    },
+    "relevant": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 1,
+     "unknown": 0
+    },
+    "sham": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "noTime": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 0
+    },
+    "noRec": {
+     "pairs": 2,
+     "choices": 8,
+     "predictions": 6,
+     "unknown": 0
+    },
+    "fresh": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "position": {
+     "pairs": 3,
+     "choices": 8,
+     "predictions": 7,
+     "unknown": 0
+    },
+    "frozen": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 8
+    }
+   },
+   "baselines": {
+    "old": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     }
+    },
+    "last": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     }
+    },
+    "first": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    },
+    "delay": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    }
+   },
+   "affectedNZ": {
+    "relevant": [
+     96,
+     96,
+     96,
+     96,
+     112,
+     112,
+     112,
+     112
+    ],
+    "sham": [
+     112,
+     112,
+     112,
+     112,
+     96,
+     96,
+     96,
+     96
+    ]
+   },
+   "examples": [],
+   "changes": []
+  },
+  {
+   "seed": 3101,
+   "reverse": 1,
+   "layout": 0,
+   "nonzero": 232,
+   "edits": 2968,
+   "first16": 13,
+   "last16": 16,
+   "metrics": {
+    "normal": {
+     "pairs": 3,
+     "choices": 8,
+     "predictions": 7,
+     "unknown": 0
+    },
+    "relevant": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 1,
+     "unknown": 0
+    },
+    "sham": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "noTime": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 8
+    },
+    "noRec": {
+     "pairs": 2,
+     "choices": 8,
+     "predictions": 6,
+     "unknown": 0
+    },
+    "fresh": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "position": {
+     "pairs": 3,
+     "choices": 8,
+     "predictions": 7,
+     "unknown": 0
+    },
+    "frozen": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 8
+    }
+   },
+   "baselines": {
+    "old": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     }
+    },
+    "last": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     }
+    },
+    "first": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    },
+    "delay": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    }
+   },
+   "affectedNZ": {
+    "relevant": [
+     120,
+     120,
+     120,
+     120,
+     112,
+     112,
+     112,
+     112
+    ],
+    "sham": [
+     112,
+     112,
+     112,
+     112,
+     120,
+     120,
+     120,
+     120
+    ]
+   },
+   "examples": [],
+   "changes": []
+  },
+  {
+   "seed": 3101,
+   "reverse": 1,
+   "layout": 1,
+   "nonzero": 232,
+   "edits": 3368,
+   "first16": 12,
+   "last16": 14,
+   "metrics": {
+    "normal": {
+     "pairs": 3,
+     "choices": 8,
+     "predictions": 7,
+     "unknown": 0
+    },
+    "relevant": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 2,
+     "unknown": 0
+    },
+    "sham": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "noTime": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 4,
+     "unknown": 0
+    },
+    "noRec": {
+     "pairs": 3,
+     "choices": 8,
+     "predictions": 7,
+     "unknown": 0
+    },
+    "fresh": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "position": {
+     "pairs": 3,
+     "choices": 8,
+     "predictions": 7,
+     "unknown": 0
+    },
+    "frozen": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 8
+    }
+   },
+   "baselines": {
+    "old": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     }
+    },
+    "last": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     }
+    },
+    "first": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    },
+    "delay": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    }
+   },
+   "affectedNZ": {
+    "relevant": [
+     120,
+     120,
+     120,
+     120,
+     112,
+     112,
+     112,
+     112
+    ],
+    "sham": [
+     112,
+     112,
+     112,
+     112,
+     120,
+     120,
+     120,
+     120
+    ]
+   },
+   "examples": [],
+   "changes": []
+  },
+  {
+   "seed": 3102,
+   "reverse": 0,
+   "layout": 0,
+   "nonzero": 256,
+   "edits": 3400,
+   "first16": 9,
+   "last16": 13,
+   "metrics": {
+    "normal": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "relevant": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 1,
+     "unknown": 0
+    },
+    "sham": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "noTime": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 0
+    },
+    "noRec": {
+     "pairs": 2,
+     "choices": 8,
+     "predictions": 6,
+     "unknown": 0
+    },
+    "fresh": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "position": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "frozen": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 8
+    }
+   },
+   "baselines": {
+    "old": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     }
+    },
+    "last": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     }
+    },
+    "first": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    },
+    "delay": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    }
+   },
+   "affectedNZ": {
+    "relevant": [
+     128,
+     128,
+     128,
+     128,
+     128,
+     128,
+     128,
+     128
+    ],
+    "sham": [
+     128,
+     128,
+     128,
+     128,
+     128,
+     128,
+     128,
+     128
+    ]
+   },
+   "examples": [],
+   "changes": []
+  },
+  {
+   "seed": 3102,
+   "reverse": 0,
+   "layout": 1,
+   "nonzero": 224,
+   "edits": 3936,
+   "first16": 13,
+   "last16": 14,
+   "metrics": {
+    "normal": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "relevant": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 1,
+     "unknown": 0
+    },
+    "sham": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "noTime": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 8
+    },
+    "noRec": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "fresh": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "position": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "frozen": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 8
+    }
+   },
+   "baselines": {
+    "old": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     }
+    },
+    "last": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 4
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 4
+     }
+    },
+    "first": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    },
+    "delay": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    }
+   },
+   "affectedNZ": {
+    "relevant": [
+     104,
+     104,
+     104,
+     104,
+     120,
+     120,
+     120,
+     120
+    ],
+    "sham": [
+     120,
+     120,
+     120,
+     120,
+     104,
+     104,
+     104,
+     104
+    ]
+   },
+   "examples": [],
+   "changes": []
+  },
+  {
+   "seed": 3102,
+   "reverse": 1,
+   "layout": 0,
+   "nonzero": 232,
+   "edits": 4440,
+   "first16": 13,
+   "last16": 14,
+   "metrics": {
+    "normal": {
+     "pairs": 2,
+     "choices": 8,
+     "predictions": 6,
+     "unknown": 0
+    },
+    "relevant": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 2,
+     "unknown": 0
+    },
+    "sham": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "noTime": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 4,
+     "unknown": 0
+    },
+    "noRec": {
+     "pairs": 2,
+     "choices": 8,
+     "predictions": 6,
+     "unknown": 0
+    },
+    "fresh": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "position": {
+     "pairs": 2,
+     "choices": 8,
+     "predictions": 6,
+     "unknown": 0
+    },
+    "frozen": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 8
+    }
+   },
+   "baselines": {
+    "old": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     }
+    },
+    "last": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 4
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 4
+     }
+    },
+    "first": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    },
+    "delay": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    }
+   },
+   "affectedNZ": {
+    "relevant": [
+     120,
+     120,
+     120,
+     120,
+     112,
+     112,
+     112,
+     112
+    ],
+    "sham": [
+     112,
+     112,
+     112,
+     112,
+     120,
+     120,
+     120,
+     120
+    ]
+   },
+   "examples": [],
+   "changes": []
+  },
+  {
+   "seed": 3102,
+   "reverse": 1,
+   "layout": 1,
+   "nonzero": 216,
+   "edits": 4384,
+   "first16": 10,
+   "last16": 13,
+   "metrics": {
+    "normal": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "relevant": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 1,
+     "unknown": 0
+    },
+    "sham": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "noTime": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 8
+    },
+    "noRec": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "fresh": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "position": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "frozen": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 8
+    }
+   },
+   "baselines": {
+    "old": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     }
+    },
+    "last": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     }
+    },
+    "first": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    },
+    "delay": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    }
+   },
+   "affectedNZ": {
+    "relevant": [
+     96,
+     96,
+     96,
+     96,
+     120,
+     120,
+     120,
+     120
+    ],
+    "sham": [
+     120,
+     120,
+     120,
+     120,
+     96,
+     96,
+     96,
+     96
+    ]
+   },
+   "examples": [],
+   "changes": []
+  },
+  {
+   "seed": 4101,
+   "reverse": 0,
+   "layout": 0,
+   "nonzero": 216,
+   "edits": 3080,
+   "first16": 9,
+   "last16": 15,
+   "metrics": {
+    "normal": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "relevant": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 2,
+     "unknown": 0
+    },
+    "sham": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "noTime": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 8
+    },
+    "noRec": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "fresh": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "position": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "frozen": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 8
+    }
+   },
+   "baselines": {
+    "old": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     }
+    },
+    "last": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     }
+    },
+    "first": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    },
+    "delay": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    }
+   },
+   "affectedNZ": {
+    "relevant": [
+     104,
+     104,
+     104,
+     104,
+     112,
+     112,
+     112,
+     112
+    ],
+    "sham": [
+     112,
+     112,
+     112,
+     112,
+     104,
+     104,
+     104,
+     104
+    ]
+   },
+   "examples": [
+    {
+     "page": 1,
+     "tag": "train",
+     "k": 0,
+     "arm": "normal",
+     "senses": [
+      "8580",
+      "1242",
+      "0116",
+      "a041"
+     ],
+     "need": 0,
+     "side": 0,
+     "activation": [
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       12,
+       12,
+       0,
+       12,
+       0,
+       0,
+       0,
+       0,
+       12
+      ],
+      [
+       0,
+       12,
+       0,
+       0,
+       0,
+       0,
+       12,
+       -9,
+       -9,
+       12,
+       -9,
+       0,
+       12,
+       0,
+       0,
+       -9
+      ],
+      [
+       0,
+       3,
+       12,
+       0,
+       12,
+       0,
+       -9,
+       6,
+       18,
+       -9,
+       6,
+       0,
+       -9,
+       0,
+       0,
+       6
+      ],
+      [
+       12,
+       -2,
+       -9,
+       0,
+       -9,
+       0,
+       18,
+       -4,
+       -13,
+       6,
+       -4,
+       0,
+       6,
+       12,
+       0,
+       8
+      ]
+     ],
+     "readout": [
+      0,
+      0
+     ],
+     "drive": [
+      20,
+      20
+     ],
+     "latency": [
+      25,
+      25
+     ],
+     "action": 1,
+     "exploration": 0,
+     "actualAfterChoice": 1,
+     "offlineTarget": 0
+    },
+    {
+     "page": 3,
+     "tag": "train",
+     "k": 1,
+     "arm": "normal",
+     "senses": [
+      "0039",
+      "6804",
+      "0e08",
+      "a041"
+     ],
+     "need": 1,
+     "side": 0,
+     "activation": [
+      [
+       12,
+       0,
+       0,
+       12,
+       12,
+       12,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       -9,
+       0,
+       12,
+       -9,
+       -9,
+       -9,
+       0,
+       0,
+       0,
+       0,
+       0,
+       12,
+       0,
+       12,
+       12,
+       0
+      ],
+      [
+       5,
+       1,
+       -8,
+       17,
+       5,
+       7,
+       1,
+       -1,
+       -1,
+       13,
+       13,
+       2,
+       -1,
+       -8,
+       -8,
+       -1
+      ],
+      [
+       9,
+       0,
+       6,
+       -12,
+       -3,
+       -5,
+       12,
+       0,
+       0,
+       -9,
+       -9,
+       -1,
+       0,
+       18,
+       6,
+       12
+      ]
+     ],
+     "readout": [
+      0,
+      64
+     ],
+     "drive": [
+      20,
+      28
+     ],
+     "latency": [
+      25,
+      20
+     ],
+     "action": 1,
+     "exploration": 0,
+     "actualAfterChoice": 1,
+     "offlineTarget": 1
+    },
+    {
+     "page": 5,
+     "tag": "train",
+     "k": 2,
+     "arm": "normal",
+     "senses": [
+      "0039",
+      "6804",
+      "0116",
+      "a041"
+     ],
+     "need": 0,
+     "side": 0,
+     "activation": [
+      [
+       12,
+       0,
+       0,
+       12,
+       12,
+       12,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       -8,
+       -1,
+       11,
+       -8,
+       -8,
+       -10,
+       -1,
+       1,
+       1,
+       -1,
+       -1,
+       13,
+       1,
+       11,
+       11,
+       1
+      ],
+      [
+       5,
+       13,
+       5,
+       5,
+       17,
+       8,
+       1,
+       -1,
+       11,
+       1,
+       1,
+       -10,
+       -1,
+       -7,
+       -7,
+       -1
+      ],
+      [
+       10,
+       -10,
+       -4,
+       -2,
+       -11,
+       -7,
+       11,
+       1,
+       -7,
+       -1,
+       -1,
+       8,
+       1,
+       16,
+       4,
+       13
+      ]
+     ],
+     "readout": [
+      0,
+      240
+     ],
+     "drive": [
+      20,
+      4
+     ],
+     "latency": [
+      25,
+      82
+     ],
+     "action": 0,
+     "exploration": 0,
+     "actualAfterChoice": 0,
+     "offlineTarget": 0
+    },
+    {
+     "page": 194,
+     "tag": "test",
+     "k": 0,
+     "arm": "normal",
+     "senses": [
+      "0039",
+      "6804",
+      "0e08",
+      "a041"
+     ],
+     "need": 0,
+     "side": 0,
+     "activation": [
+      [
+       12,
+       0,
+       0,
+       12,
+       12,
+       12,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       -8,
+       1,
+       11,
+       -10,
+       -8,
+       -8,
+       -1,
+       -1,
+       1,
+       1,
+       -1,
+       11,
+       1,
+       13,
+       11,
+       -1
+      ],
+      [
+       5,
+       -1,
+       -7,
+       20,
+       5,
+       5,
+       1,
+       1,
+       -1,
+       11,
+       13,
+       5,
+       -1,
+       -10,
+       -7,
+       1
+      ],
+      [
+       8,
+       1,
+       6,
+       -16,
+       -4,
+       -2,
+       13,
+       -1,
+       -1,
+       -7,
+       -8,
+       -4,
+       -1,
+       20,
+       6,
+       11
+      ]
+     ],
+     "readout": [
+      -152,
+      264
+     ],
+     "drive": [
+      38,
+      4
+     ],
+     "latency": [
+      16,
+      82
+     ],
+     "action": 0,
+     "exploration": 0,
+     "actualAfterChoice": null,
+     "offlineTarget": 0
+    },
+    {
+     "page": 196,
+     "tag": "test",
+     "k": 0,
+     "arm": "relevant",
+     "senses": [
+      "0039",
+      "6804",
+      "0e08",
+      "a041"
+     ],
+     "need": 0,
+     "side": 0,
+     "activation": [
+      [
+       12,
+       0,
+       0,
+       12,
+       12,
+       12,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       -9,
+       0,
+       12,
+       -9,
+       -9,
+       -9,
+       0,
+       0,
+       0,
+       0,
+       0,
+       12,
+       0,
+       12,
+       12,
+       0
+      ],
+      [
+       6,
+       0,
+       -9,
+       18,
+       6,
+       6,
+       0,
+       0,
+       0,
+       12,
+       12,
+       3,
+       0,
+       -9,
+       -9,
+       0
+      ],
+      [
+       7,
+       1,
+       7,
+       -14,
+       -5,
+       -3,
+       13,
+       -1,
+       -1,
+       -8,
+       -8,
+       -3,
+       -1,
+       19,
+       7,
+       11
+      ]
+     ],
+     "readout": [
+      -16,
+      16
+     ],
+     "drive": [
+      22,
+      18
+     ],
+     "latency": [
+      23,
+      27
+     ],
+     "action": 0,
+     "exploration": 0,
+     "actualAfterChoice": null,
+     "offlineTarget": 0
+    },
+    {
+     "page": 198,
+     "tag": "test",
+     "k": 0,
+     "arm": "sham",
+     "senses": [
+      "0039",
+      "6804",
+      "0e08",
+      "a041"
+     ],
+     "need": 0,
+     "side": 0,
+     "activation": [
+      [
+       12,
+       0,
+       0,
+       12,
+       12,
+       12,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       -8,
+       1,
+       11,
+       -10,
+       -8,
+       -8,
+       -1,
+       -1,
+       1,
+       1,
+       -1,
+       11,
+       1,
+       13,
+       11,
+       -1
+      ],
+      [
+       5,
+       -1,
+       -7,
+       20,
+       5,
+       5,
+       1,
+       1,
+       -1,
+       11,
+       13,
+       5,
+       -1,
+       -10,
+       -7,
+       1
+      ],
+      [
+       10,
+       1,
+       4,
+       -16,
+       -2,
+       -2,
+       11,
+       -1,
+       1,
+       -7,
+       -10,
+       -4,
+       1,
+       20,
+       4,
+       11
+      ]
+     ],
+     "readout": [
+      -136,
+      248
+     ],
+     "drive": [
+      37,
+      4
+     ],
+     "latency": [
+      17,
+      82
+     ],
+     "action": 0,
+     "exploration": 0,
+     "actualAfterChoice": null,
+     "offlineTarget": 0
+    },
+    {
+     "page": 200,
+     "tag": "test",
+     "k": 0,
+     "arm": "noTime",
+     "senses": [
+      "0039",
+      "6804",
+      "0e08",
+      "a041"
+     ],
+     "need": 0,
+     "side": 0,
+     "activation": [
+      [
+       12,
+       0,
+       0,
+       12,
+       12,
+       12,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       12,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       12,
+       0,
+       12,
+       12,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       12,
+       0,
+       0,
+       0,
+       0,
+       0,
+       12,
+       12,
+       12,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       12,
+       0,
+       0,
+       0,
+       0,
+       0,
+       12,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       12,
+       0,
+       12
+      ]
+     ],
+     "readout": [
+      -32,
+      0
+     ],
+     "drive": [
+      24,
+      20
+     ],
+     "latency": [
+      22,
+      25
+     ],
+     "action": 0,
+     "exploration": 0,
+     "actualAfterChoice": null,
+     "offlineTarget": 0
+    },
+    {
+     "page": 202,
+     "tag": "test",
+     "k": 0,
+     "arm": "noRec",
+     "senses": [
+      "0039",
+      "6804",
+      "0e08",
+      "a041"
+     ],
+     "need": 0,
+     "side": 0,
+     "activation": [
+      [
+       12,
+       0,
+       0,
+       12,
+       12,
+       12,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       -9,
+       0,
+       12,
+       -9,
+       -9,
+       -9,
+       0,
+       0,
+       0,
+       0,
+       0,
+       12,
+       0,
+       12,
+       12,
+       0
+      ],
+      [
+       6,
+       0,
+       -9,
+       18,
+       6,
+       6,
+       0,
+       0,
+       0,
+       12,
+       12,
+       3,
+       0,
+       -9,
+       -9,
+       0
+      ],
+      [
+       8,
+       0,
+       6,
+       -13,
+       -4,
+       -4,
+       12,
+       0,
+       0,
+       -9,
+       -9,
+       -2,
+       0,
+       18,
+       6,
+       12
+      ]
+     ],
+     "readout": [
+      -152,
+      264
+     ],
+     "drive": [
+      38,
+      4
+     ],
+     "latency": [
+      16,
+      82
+     ],
+     "action": 0,
+     "exploration": 0,
+     "actualAfterChoice": null,
+     "offlineTarget": 0
+    },
+    {
+     "page": 204,
+     "tag": "test",
+     "k": 1,
+     "arm": "normal",
+     "senses": [
+      "6804",
+      "0039",
+      "0e08",
+      "a041"
+     ],
+     "need": 0,
+     "side": 0,
+     "activation": [
+      [
+       0,
+       0,
+       12,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       12,
+       0,
+       12,
+       12,
+       0
+      ],
+      [
+       11,
+       -1,
+       -8,
+       13,
+       11,
+       11,
+       1,
+       1,
+       -1,
+       -1,
+       1,
+       -8,
+       -1,
+       -10,
+       -8,
+       1
+      ],
+      [
+       -7,
+       1,
+       5,
+       2,
+       -7,
+       -7,
+       -1,
+       -1,
+       1,
+       13,
+       11,
+       17,
+       1,
+       8,
+       5,
+       -1
+      ],
+      [
+       16,
+       -1,
+       -2,
+       0,
+       4,
+       4,
+       13,
+       1,
+       -1,
+       -10,
+       -7,
+       -11,
+       -1,
+       5,
+       -2,
+       13
+      ]
+     ],
+     "readout": [
+      136,
+      -248
+     ],
+     "drive": [
+      4,
+      38
+     ],
+     "latency": [
+      82,
+      16
+     ],
+     "action": 1,
+     "exploration": 0,
+     "actualAfterChoice": null,
+     "offlineTarget": 1
+    },
+    {
+     "page": 206,
+     "tag": "test",
+     "k": 1,
+     "arm": "relevant",
+     "senses": [
+      "6804",
+      "0039",
+      "0e08",
+      "a041"
+     ],
+     "need": 0,
+     "side": 0,
+     "activation": [
+      [
+       0,
+       0,
+       12,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       12,
+       0,
+       12,
+       12,
+       0
+      ],
+      [
+       12,
+       0,
+       -9,
+       12,
+       12,
+       12,
+       0,
+       0,
+       0,
+       0,
+       0,
+       -9,
+       0,
+       -9,
+       -9,
+       0
+      ],
+      [
+       -9,
+       0,
+       6,
+       3,
+       -9,
+       -9,
+       0,
+       0,
+       0,
+       12,
+       12,
+       18,
+       0,
+       6,
+       6,
+       0
+      ],
+      [
+       17,
+       1,
+       -3,
+       -3,
+       5,
+       7,
+       13,
+       -1,
+       -1,
+       -8,
+       -8,
+       -14,
+       -1,
+       9,
+       -3,
+       11
+      ]
+     ],
+     "readout": [
+      -16,
+      16
+     ],
+     "drive": [
+      22,
+      18
+     ],
+     "latency": [
+      23,
+      27
+     ],
+     "action": 0,
+     "exploration": 0,
+     "actualAfterChoice": null,
+     "offlineTarget": 1
+    },
+    {
+     "page": 208,
+     "tag": "test",
+     "k": 1,
+     "arm": "sham",
+     "senses": [
+      "6804",
+      "0039",
+      "0e08",
+      "a041"
+     ],
+     "need": 0,
+     "side": 0,
+     "activation": [
+      [
+       0,
+       0,
+       12,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       12,
+       0,
+       12,
+       12,
+       0
+      ],
+      [
+       11,
+       -1,
+       -8,
+       13,
+       11,
+       11,
+       1,
+       1,
+       -1,
+       -1,
+       1,
+       -8,
+       -1,
+       -10,
+       -8,
+       1
+      ],
+      [
+       -7,
+       1,
+       5,
+       2,
+       -7,
+       -7,
+       -1,
+       -1,
+       1,
+       13,
+       11,
+       17,
+       1,
+       8,
+       5,
+       -1
+      ],
+      [
+       16,
+       -1,
+       -2,
+       0,
+       4,
+       4,
+       13,
+       1,
+       -1,
+       -10,
+       -7,
+       -11,
+       -1,
+       5,
+       -2,
+       13
+      ]
+     ],
+     "readout": [
+      152,
+      -264
+     ],
+     "drive": [
+      4,
+      38
+     ],
+     "latency": [
+      82,
+      16
+     ],
+     "action": 1,
+     "exploration": 0,
+     "actualAfterChoice": null,
+     "offlineTarget": 1
+    },
+    {
+     "page": 210,
+     "tag": "test",
+     "k": 1,
+     "arm": "noTime",
+     "senses": [
+      "6804",
+      "0039",
+      "0e08",
+      "a041"
+     ],
+     "need": 0,
+     "side": 0,
+     "activation": [
+      [
+       0,
+       0,
+       12,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       12,
+       0,
+       12,
+       12,
+       0
+      ],
+      [
+       12,
+       0,
+       0,
+       12,
+       12,
+       12,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       12,
+       0,
+       0,
+       0,
+       0,
+       0,
+       12,
+       12,
+       12,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       12,
+       0,
+       0,
+       0,
+       0,
+       0,
+       12,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       12,
+       0,
+       12
+      ]
+     ],
+     "readout": [
+      -32,
+      0
+     ],
+     "drive": [
+      24,
+      20
+     ],
+     "latency": [
+      22,
+      25
+     ],
+     "action": 0,
+     "exploration": 0,
+     "actualAfterChoice": null,
+     "offlineTarget": 1
+    },
+    {
+     "page": 212,
+     "tag": "test",
+     "k": 1,
+     "arm": "noRec",
+     "senses": [
+      "6804",
+      "0039",
+      "0e08",
+      "a041"
+     ],
+     "need": 0,
+     "side": 0,
+     "activation": [
+      [
+       0,
+       0,
+       12,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       12,
+       0,
+       12,
+       12,
+       0
+      ],
+      [
+       12,
+       0,
+       -9,
+       12,
+       12,
+       12,
+       0,
+       0,
+       0,
+       0,
+       0,
+       -9,
+       0,
+       -9,
+       -9,
+       0
+      ],
+      [
+       -9,
+       0,
+       6,
+       3,
+       -9,
+       -9,
+       0,
+       0,
+       0,
+       12,
+       12,
+       18,
+       0,
+       6,
+       6,
+       0
+      ],
+      [
+       18,
+       0,
+       -4,
+       -2,
+       6,
+       6,
+       12,
+       0,
+       0,
+       -9,
+       -9,
+       -13,
+       0,
+       8,
+       -4,
+       12
+      ]
+     ],
+     "readout": [
+      104,
+      -216
+     ],
+     "drive": [
+      7,
+      38
+     ],
+     "latency": [
+      53,
+      16
+     ],
+     "action": 1,
+     "exploration": 0,
+     "actualAfterChoice": null,
+     "offlineTarget": 1
+    },
+    {
+     "page": 505,
+     "tag": "test",
+     "k": 0,
+     "arm": "frozen",
+     "senses": [
+      "0039",
+      "6804",
+      "0e08",
+      "a041"
+     ],
+     "need": 0,
+     "side": 0,
+     "activation": [
+      [
+       12,
+       0,
+       0,
+       12,
+       12,
+       12,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       -9,
+       0,
+       12,
+       -9,
+       -9,
+       -9,
+       0,
+       0,
+       0,
+       0,
+       0,
+       12,
+       0,
+       12,
+       12,
+       0
+      ],
+      [
+       6,
+       0,
+       -9,
+       18,
+       6,
+       6,
+       0,
+       0,
+       0,
+       12,
+       12,
+       3,
+       0,
+       -9,
+       -9,
+       0
+      ],
+      [
+       8,
+       0,
+       6,
+       -13,
+       -4,
+       -4,
+       12,
+       0,
+       0,
+       -9,
+       -9,
+       -2,
+       0,
+       18,
+       6,
+       12
+      ]
+     ],
+     "readout": [
+      0,
+      0
+     ],
+     "drive": [
+      20,
+      20
+     ],
+     "latency": [
+      25,
+      25
+     ],
+     "action": 0,
+     "exploration": 0,
+     "actualAfterChoice": null,
+     "offlineTarget": 0
+    },
+    {
+     "page": 507,
+     "tag": "test",
+     "k": 1,
+     "arm": "frozen",
+     "senses": [
+      "6804",
+      "0039",
+      "0e08",
+      "a041"
+     ],
+     "need": 0,
+     "side": 0,
+     "activation": [
+      [
+       0,
+       0,
+       12,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       12,
+       0,
+       12,
+       12,
+       0
+      ],
+      [
+       12,
+       0,
+       -9,
+       12,
+       12,
+       12,
+       0,
+       0,
+       0,
+       0,
+       0,
+       -9,
+       0,
+       -9,
+       -9,
+       0
+      ],
+      [
+       -9,
+       0,
+       6,
+       3,
+       -9,
+       -9,
+       0,
+       0,
+       0,
+       12,
+       12,
+       18,
+       0,
+       6,
+       6,
+       0
+      ],
+      [
+       18,
+       0,
+       -4,
+       -2,
+       6,
+       6,
+       12,
+       0,
+       0,
+       -9,
+       -9,
+       -13,
+       0,
+       8,
+       -4,
+       12
+      ]
+     ],
+     "readout": [
+      0,
+      0
+     ],
+     "drive": [
+      20,
+      20
+     ],
+     "latency": [
+      25,
+      25
+     ],
+     "action": 0,
+     "exploration": 0,
+     "actualAfterChoice": null,
+     "offlineTarget": 1
+    }
+   ],
+   "changes": [
+    {
+     "event": 0,
+     "page": 2,
+     "actual": 1,
+     "fromCell": 0,
+     "toCell": 0,
+     "activity": 12,
+     "old": 0,
+     "new": 1
+    },
+    {
+     "event": 0,
+     "page": 2,
+     "actual": 1,
+     "fromCell": 1,
+     "toCell": 0,
+     "activity": -2,
+     "old": 0,
+     "new": 1
+    },
+    {
+     "event": 0,
+     "page": 2,
+     "actual": 1,
+     "fromCell": 2,
+     "toCell": 0,
+     "activity": -9,
+     "old": 0,
+     "new": -1
+    },
+    {
+     "event": 0,
+     "page": 2,
+     "actual": 1,
+     "fromCell": 4,
+     "toCell": 0,
+     "activity": -9,
+     "old": 0,
+     "new": -1
+    },
+    {
+     "event": 1,
+     "page": 4,
+     "actual": 1,
+     "fromCell": 0,
+     "toCell": 0,
+     "activity": 9,
+     "old": 1,
+     "new": 2
+    },
+    {
+     "event": 1,
+     "page": 4,
+     "actual": 1,
+     "fromCell": 2,
+     "toCell": 0,
+     "activity": 6,
+     "old": -1,
+     "new": 0
+    },
+    {
+     "event": 1,
+     "page": 4,
+     "actual": 1,
+     "fromCell": 3,
+     "toCell": 0,
+     "activity": -12,
+     "old": 0,
+     "new": 1
+    },
+    {
+     "event": 1,
+     "page": 4,
+     "actual": 1,
+     "fromCell": 4,
+     "toCell": 0,
+     "activity": -3,
+     "old": -1,
+     "new": -2
+    },
+    {
+     "event": 2,
+     "page": 6,
+     "actual": 0,
+     "fromCell": 0,
+     "toCell": 0,
+     "activity": 10,
+     "old": 2,
+     "new": 1
+    },
+    {
+     "event": 2,
+     "page": 6,
+     "actual": 0,
+     "fromCell": 1,
+     "toCell": 0,
+     "activity": -10,
+     "old": 1,
+     "new": 2
+    },
+    {
+     "event": 2,
+     "page": 6,
+     "actual": 0,
+     "fromCell": 2,
+     "toCell": 0,
+     "activity": -4,
+     "old": 0,
+     "new": 1
+    },
+    {
+     "event": 2,
+     "page": 6,
+     "actual": 0,
+     "fromCell": 3,
+     "toCell": 0,
+     "activity": -2,
+     "old": 1,
+     "new": 2
+    }
+   ]
+  },
+  {
+   "seed": 4101,
+   "reverse": 0,
+   "layout": 1,
+   "nonzero": 232,
+   "edits": 3448,
+   "first16": 13,
+   "last16": 12,
+   "metrics": {
+    "normal": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "relevant": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 1,
+     "unknown": 2
+    },
+    "sham": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "noTime": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 8
+    },
+    "noRec": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "fresh": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "position": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "frozen": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 8
+    }
+   },
+   "baselines": {
+    "old": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     }
+    },
+    "last": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     }
+    },
+    "first": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    },
+    "delay": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    }
+   },
+   "affectedNZ": {
+    "relevant": [
+     112,
+     112,
+     112,
+     112,
+     120,
+     120,
+     120,
+     120
+    ],
+    "sham": [
+     120,
+     120,
+     120,
+     120,
+     112,
+     112,
+     112,
+     112
+    ]
+   },
+   "examples": [],
+   "changes": []
+  },
+  {
+   "seed": 4101,
+   "reverse": 1,
+   "layout": 0,
+   "nonzero": 216,
+   "edits": 3408,
+   "first16": 13,
+   "last16": 12,
+   "metrics": {
+    "normal": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "relevant": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 1,
+     "unknown": 0
+    },
+    "sham": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "noTime": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 8
+    },
+    "noRec": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "fresh": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "position": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "frozen": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 8
+    }
+   },
+   "baselines": {
+    "old": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     }
+    },
+    "last": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     }
+    },
+    "first": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    },
+    "delay": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    }
+   },
+   "affectedNZ": {
+    "relevant": [
+     112,
+     112,
+     112,
+     112,
+     104,
+     104,
+     104,
+     104
+    ],
+    "sham": [
+     104,
+     104,
+     104,
+     104,
+     112,
+     112,
+     112,
+     112
+    ]
+   },
+   "examples": [],
+   "changes": []
+  },
+  {
+   "seed": 4101,
+   "reverse": 1,
+   "layout": 1,
+   "nonzero": 192,
+   "edits": 3160,
+   "first16": 9,
+   "last16": 15,
+   "metrics": {
+    "normal": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "relevant": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 4,
+     "unknown": 0
+    },
+    "sham": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "noTime": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 4,
+     "unknown": 0
+    },
+    "noRec": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "fresh": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "position": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "frozen": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 8
+    }
+   },
+   "baselines": {
+    "old": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     }
+    },
+    "last": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     }
+    },
+    "first": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    },
+    "delay": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    }
+   },
+   "affectedNZ": {
+    "relevant": [
+     96,
+     96,
+     96,
+     96,
+     96,
+     96,
+     96,
+     96
+    ],
+    "sham": [
+     96,
+     96,
+     96,
+     96,
+     96,
+     96,
+     96,
+     96
+    ]
+   },
+   "examples": [],
+   "changes": []
+  },
+  {
+   "seed": 4102,
+   "reverse": 0,
+   "layout": 0,
+   "nonzero": 208,
+   "edits": 4200,
+   "first16": 10,
+   "last16": 16,
+   "metrics": {
+    "normal": {
+     "pairs": 3,
+     "choices": 8,
+     "predictions": 7,
+     "unknown": 0
+    },
+    "relevant": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 1,
+     "unknown": 4
+    },
+    "sham": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "noTime": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 0
+    },
+    "noRec": {
+     "pairs": 2,
+     "choices": 8,
+     "predictions": 6,
+     "unknown": 0
+    },
+    "fresh": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "position": {
+     "pairs": 3,
+     "choices": 8,
+     "predictions": 7,
+     "unknown": 0
+    },
+    "frozen": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 8
+    }
+   },
+   "baselines": {
+    "old": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     }
+    },
+    "last": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     }
+    },
+    "first": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    },
+    "delay": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    }
+   },
+   "affectedNZ": {
+    "relevant": [
+     104,
+     104,
+     104,
+     104,
+     104,
+     104,
+     104,
+     104
+    ],
+    "sham": [
+     104,
+     104,
+     104,
+     104,
+     104,
+     104,
+     104,
+     104
+    ]
+   },
+   "examples": [],
+   "changes": []
+  },
+  {
+   "seed": 4102,
+   "reverse": 0,
+   "layout": 1,
+   "nonzero": 224,
+   "edits": 4400,
+   "first16": 12,
+   "last16": 16,
+   "metrics": {
+    "normal": {
+     "pairs": 3,
+     "choices": 8,
+     "predictions": 7,
+     "unknown": 0
+    },
+    "relevant": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 2
+    },
+    "sham": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "noTime": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 0
+    },
+    "noRec": {
+     "pairs": 2,
+     "choices": 8,
+     "predictions": 6,
+     "unknown": 0
+    },
+    "fresh": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "position": {
+     "pairs": 3,
+     "choices": 8,
+     "predictions": 7,
+     "unknown": 0
+    },
+    "frozen": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 8
+    }
+   },
+   "baselines": {
+    "old": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     }
+    },
+    "last": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     }
+    },
+    "first": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    },
+    "delay": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    }
+   },
+   "affectedNZ": {
+    "relevant": [
+     120,
+     120,
+     120,
+     120,
+     104,
+     104,
+     104,
+     104
+    ],
+    "sham": [
+     104,
+     104,
+     104,
+     104,
+     120,
+     120,
+     120,
+     120
+    ]
+   },
+   "examples": [],
+   "changes": []
+  },
+  {
+   "seed": 4102,
+   "reverse": 1,
+   "layout": 0,
+   "nonzero": 224,
+   "edits": 4080,
+   "first16": 13,
+   "last16": 16,
+   "metrics": {
+    "normal": {
+     "pairs": 3,
+     "choices": 8,
+     "predictions": 7,
+     "unknown": 0
+    },
+    "relevant": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 0
+    },
+    "sham": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "noTime": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 8
+    },
+    "noRec": {
+     "pairs": 3,
+     "choices": 8,
+     "predictions": 7,
+     "unknown": 0
+    },
+    "fresh": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "position": {
+     "pairs": 3,
+     "choices": 8,
+     "predictions": 7,
+     "unknown": 0
+    },
+    "frozen": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 8
+    }
+   },
+   "baselines": {
+    "old": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     }
+    },
+    "last": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     }
+    },
+    "first": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    },
+    "delay": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    }
+   },
+   "affectedNZ": {
+    "relevant": [
+     112,
+     112,
+     112,
+     112,
+     112,
+     112,
+     112,
+     112
+    ],
+    "sham": [
+     112,
+     112,
+     112,
+     112,
+     112,
+     112,
+     112,
+     112
+    ]
+   },
+   "examples": [],
+   "changes": []
+  },
+  {
+   "seed": 4102,
+   "reverse": 1,
+   "layout": 1,
+   "nonzero": 232,
+   "edits": 3832,
+   "first16": 11,
+   "last16": 16,
+   "metrics": {
+    "normal": {
+     "pairs": 2,
+     "choices": 8,
+     "predictions": 6,
+     "unknown": 1
+    },
+    "relevant": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 2,
+     "unknown": 0
+    },
+    "sham": {
+     "pairs": 3,
+     "choices": 8,
+     "predictions": 7,
+     "unknown": 0
+    },
+    "noTime": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 8
+    },
+    "noRec": {
+     "pairs": 2,
+     "choices": 8,
+     "predictions": 6,
+     "unknown": 0
+    },
+    "fresh": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "position": {
+     "pairs": 2,
+     "choices": 8,
+     "predictions": 6,
+     "unknown": 1
+    },
+    "frozen": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 8
+    }
+   },
+   "baselines": {
+    "old": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     }
+    },
+    "last": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     }
+    },
+    "first": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    },
+    "delay": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    }
+   },
+   "affectedNZ": {
+    "relevant": [
+     112,
+     112,
+     112,
+     112,
+     120,
+     120,
+     120,
+     120
+    ],
+    "sham": [
+     120,
+     120,
+     120,
+     120,
+     112,
+     112,
+     112,
+     112
+    ]
+   },
+   "examples": [],
+   "changes": []
+  },
+  {
+   "seed": 4103,
+   "reverse": 0,
+   "layout": 0,
+   "nonzero": 216,
+   "edits": 2888,
+   "first16": 12,
+   "last16": 15,
+   "metrics": {
+    "normal": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "relevant": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 2
+    },
+    "sham": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "noTime": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 8
+    },
+    "noRec": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "fresh": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "position": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "frozen": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 8
+    }
+   },
+   "baselines": {
+    "old": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     }
+    },
+    "last": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     }
+    },
+    "first": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    },
+    "delay": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    }
+   },
+   "affectedNZ": {
+    "relevant": [
+     112,
+     112,
+     112,
+     112,
+     104,
+     104,
+     104,
+     104
+    ],
+    "sham": [
+     104,
+     104,
+     104,
+     104,
+     112,
+     112,
+     112,
+     112
+    ]
+   },
+   "examples": [],
+   "changes": []
+  },
+  {
+   "seed": 4103,
+   "reverse": 0,
+   "layout": 1,
+   "nonzero": 216,
+   "edits": 3392,
+   "first16": 10,
+   "last16": 16,
+   "metrics": {
+    "normal": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "relevant": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 1,
+     "unknown": 0
+    },
+    "sham": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "noTime": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 0
+    },
+    "noRec": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "fresh": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "position": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "frozen": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 8
+    }
+   },
+   "baselines": {
+    "old": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     }
+    },
+    "last": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     }
+    },
+    "first": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    },
+    "delay": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    }
+   },
+   "affectedNZ": {
+    "relevant": [
+     112,
+     112,
+     112,
+     112,
+     104,
+     104,
+     104,
+     104
+    ],
+    "sham": [
+     104,
+     104,
+     104,
+     104,
+     112,
+     112,
+     112,
+     112
+    ]
+   },
+   "examples": [],
+   "changes": []
+  },
+  {
+   "seed": 4103,
+   "reverse": 1,
+   "layout": 0,
+   "nonzero": 248,
+   "edits": 3552,
+   "first16": 10,
+   "last16": 16,
+   "metrics": {
+    "normal": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "relevant": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 0
+    },
+    "sham": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "noTime": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 4,
+     "unknown": 0
+    },
+    "noRec": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "fresh": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "position": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "frozen": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 8
+    }
+   },
+   "baselines": {
+    "old": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     }
+    },
+    "last": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     }
+    },
+    "first": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    },
+    "delay": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    }
+   },
+   "affectedNZ": {
+    "relevant": [
+     120,
+     120,
+     120,
+     120,
+     128,
+     128,
+     128,
+     128
+    ],
+    "sham": [
+     128,
+     128,
+     128,
+     128,
+     120,
+     120,
+     120,
+     120
+    ]
+   },
+   "examples": [],
+   "changes": []
+  },
+  {
+   "seed": 4103,
+   "reverse": 1,
+   "layout": 1,
+   "nonzero": 240,
+   "edits": 2992,
+   "first16": 12,
+   "last16": 15,
+   "metrics": {
+    "normal": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "relevant": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 1,
+     "unknown": 2
+    },
+    "sham": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "noTime": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 4,
+     "unknown": 0
+    },
+    "noRec": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "fresh": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "position": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "frozen": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 8
+    }
+   },
+   "baselines": {
+    "old": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     }
+    },
+    "last": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     }
+    },
+    "first": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    },
+    "delay": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    }
+   },
+   "affectedNZ": {
+    "relevant": [
+     128,
+     128,
+     128,
+     128,
+     112,
+     112,
+     112,
+     112
+    ],
+    "sham": [
+     112,
+     112,
+     112,
+     112,
+     128,
+     128,
+     128,
+     128
+    ]
+   },
+   "examples": [],
+   "changes": []
+  },
+  {
+   "seed": 4104,
+   "reverse": 0,
+   "layout": 0,
+   "nonzero": 224,
+   "edits": 3048,
+   "first16": 14,
+   "last16": 15,
+   "metrics": {
+    "normal": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "relevant": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 3,
+     "unknown": 0
+    },
+    "sham": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "noTime": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 4,
+     "unknown": 0
+    },
+    "noRec": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "fresh": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "position": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "frozen": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 8
+    }
+   },
+   "baselines": {
+    "old": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     }
+    },
+    "last": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     }
+    },
+    "first": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    },
+    "delay": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    }
+   },
+   "affectedNZ": {
+    "relevant": [
+     112,
+     112,
+     112,
+     112,
+     112,
+     112,
+     112,
+     112
+    ],
+    "sham": [
+     112,
+     112,
+     112,
+     112,
+     112,
+     112,
+     112,
+     112
+    ]
+   },
+   "examples": [],
+   "changes": []
+  },
+  {
+   "seed": 4104,
+   "reverse": 0,
+   "layout": 1,
+   "nonzero": 208,
+   "edits": 2840,
+   "first16": 12,
+   "last16": 16,
+   "metrics": {
+    "normal": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "relevant": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 1,
+     "unknown": 2
+    },
+    "sham": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "noTime": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 4,
+     "unknown": 0
+    },
+    "noRec": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "fresh": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "position": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "frozen": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 8
+    }
+   },
+   "baselines": {
+    "old": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     }
+    },
+    "last": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 4
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 4
+     }
+    },
+    "first": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    },
+    "delay": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    }
+   },
+   "affectedNZ": {
+    "relevant": [
+     104,
+     104,
+     104,
+     104,
+     104,
+     104,
+     104,
+     104
+    ],
+    "sham": [
+     104,
+     104,
+     104,
+     104,
+     104,
+     104,
+     104,
+     104
+    ]
+   },
+   "examples": [],
+   "changes": []
+  },
+  {
+   "seed": 4104,
+   "reverse": 1,
+   "layout": 0,
+   "nonzero": 216,
+   "edits": 2704,
+   "first16": 12,
+   "last16": 16,
+   "metrics": {
+    "normal": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "relevant": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 1,
+     "unknown": 0
+    },
+    "sham": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "noTime": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 8
+    },
+    "noRec": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "fresh": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "position": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "frozen": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 8
+    }
+   },
+   "baselines": {
+    "old": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     }
+    },
+    "last": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 4
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 4
+     }
+    },
+    "first": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    },
+    "delay": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    }
+   },
+   "affectedNZ": {
+    "relevant": [
+     112,
+     112,
+     112,
+     112,
+     104,
+     104,
+     104,
+     104
+    ],
+    "sham": [
+     104,
+     104,
+     104,
+     104,
+     112,
+     112,
+     112,
+     112
+    ]
+   },
+   "examples": [],
+   "changes": []
+  },
+  {
+   "seed": 4104,
+   "reverse": 1,
+   "layout": 1,
+   "nonzero": 248,
+   "edits": 2992,
+   "first16": 14,
+   "last16": 15,
+   "metrics": {
+    "normal": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "relevant": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 1,
+     "unknown": 0
+    },
+    "sham": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "noTime": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 4,
+     "unknown": 0
+    },
+    "noRec": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "fresh": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "position": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "frozen": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 8
+    }
+   },
+   "baselines": {
+    "old": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     }
+    },
+    "last": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     }
+    },
+    "first": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    },
+    "delay": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    }
+   },
+   "affectedNZ": {
+    "relevant": [
+     128,
+     128,
+     128,
+     128,
+     120,
+     120,
+     120,
+     120
+    ],
+    "sham": [
+     120,
+     120,
+     120,
+     120,
+     128,
+     128,
+     128,
+     128
+    ]
+   },
+   "examples": [],
+   "changes": []
+  },
+  {
+   "seed": 4105,
+   "reverse": 0,
+   "layout": 0,
+   "nonzero": 208,
+   "edits": 2776,
+   "first16": 13,
+   "last16": 13,
+   "metrics": {
+    "normal": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "relevant": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 0
+    },
+    "sham": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "noTime": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 8
+    },
+    "noRec": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "fresh": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "position": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "frozen": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 8
+    }
+   },
+   "baselines": {
+    "old": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     }
+    },
+    "last": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     }
+    },
+    "first": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    },
+    "delay": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    }
+   },
+   "affectedNZ": {
+    "relevant": [
+     96,
+     96,
+     96,
+     96,
+     112,
+     112,
+     112,
+     112
+    ],
+    "sham": [
+     112,
+     112,
+     112,
+     112,
+     96,
+     96,
+     96,
+     96
+    ]
+   },
+   "examples": [],
+   "changes": []
+  },
+  {
+   "seed": 4105,
+   "reverse": 0,
+   "layout": 1,
+   "nonzero": 232,
+   "edits": 2912,
+   "first16": 13,
+   "last16": 15,
+   "metrics": {
+    "normal": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "relevant": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 1,
+     "unknown": 2
+    },
+    "sham": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "noTime": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 0
+    },
+    "noRec": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "fresh": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "position": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "frozen": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 8
+    }
+   },
+   "baselines": {
+    "old": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     }
+    },
+    "last": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 4
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 4
+     }
+    },
+    "first": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    },
+    "delay": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    }
+   },
+   "affectedNZ": {
+    "relevant": [
+     120,
+     120,
+     120,
+     120,
+     112,
+     112,
+     112,
+     112
+    ],
+    "sham": [
+     112,
+     112,
+     112,
+     112,
+     120,
+     120,
+     120,
+     120
+    ]
+   },
+   "examples": [],
+   "changes": []
+  },
+  {
+   "seed": 4105,
+   "reverse": 1,
+   "layout": 0,
+   "nonzero": 208,
+   "edits": 3544,
+   "first16": 13,
+   "last16": 15,
+   "metrics": {
+    "normal": {
+     "pairs": 3,
+     "choices": 8,
+     "predictions": 7,
+     "unknown": 0
+    },
+    "relevant": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 1,
+     "unknown": 0
+    },
+    "sham": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "noTime": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 8
+    },
+    "noRec": {
+     "pairs": 3,
+     "choices": 8,
+     "predictions": 7,
+     "unknown": 0
+    },
+    "fresh": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "position": {
+     "pairs": 3,
+     "choices": 8,
+     "predictions": 7,
+     "unknown": 0
+    },
+    "frozen": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 8
+    }
+   },
+   "baselines": {
+    "old": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     }
+    },
+    "last": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 4
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 4
+     }
+    },
+    "first": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    },
+    "delay": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    }
+   },
+   "affectedNZ": {
+    "relevant": [
+     104,
+     104,
+     104,
+     104,
+     104,
+     104,
+     104,
+     104
+    ],
+    "sham": [
+     104,
+     104,
+     104,
+     104,
+     104,
+     104,
+     104,
+     104
+    ]
+   },
+   "examples": [],
+   "changes": []
+  },
+  {
+   "seed": 4105,
+   "reverse": 1,
+   "layout": 1,
+   "nonzero": 224,
+   "edits": 3504,
+   "first16": 13,
+   "last16": 13,
+   "metrics": {
+    "normal": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "relevant": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 2
+    },
+    "sham": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "noTime": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 4,
+     "unknown": 0
+    },
+    "noRec": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "fresh": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "position": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "frozen": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 8
+    }
+   },
+   "baselines": {
+    "old": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     }
+    },
+    "last": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     }
+    },
+    "first": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    },
+    "delay": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    }
+   },
+   "affectedNZ": {
+    "relevant": [
+     112,
+     112,
+     112,
+     112,
+     112,
+     112,
+     112,
+     112
+    ],
+    "sham": [
+     112,
+     112,
+     112,
+     112,
+     112,
+     112,
+     112,
+     112
+    ]
+   },
+   "examples": [],
+   "changes": []
+  },
+  {
+   "seed": 4106,
+   "reverse": 0,
+   "layout": 0,
+   "nonzero": 216,
+   "edits": 3424,
+   "first16": 12,
+   "last16": 16,
+   "metrics": {
+    "normal": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "relevant": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 1,
+     "unknown": 2
+    },
+    "sham": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "noTime": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 8
+    },
+    "noRec": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "fresh": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "position": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "frozen": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 8
+    }
+   },
+   "baselines": {
+    "old": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     }
+    },
+    "last": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 2,
+      "unknown": 4
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 2,
+      "unknown": 4
+     }
+    },
+    "first": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    },
+    "delay": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    }
+   },
+   "affectedNZ": {
+    "relevant": [
+     112,
+     112,
+     112,
+     112,
+     104,
+     104,
+     104,
+     104
+    ],
+    "sham": [
+     104,
+     104,
+     104,
+     104,
+     112,
+     112,
+     112,
+     112
+    ]
+   },
+   "examples": [],
+   "changes": []
+  },
+  {
+   "seed": 4106,
+   "reverse": 0,
+   "layout": 1,
+   "nonzero": 168,
+   "edits": 3296,
+   "first16": 10,
+   "last16": 15,
+   "metrics": {
+    "normal": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "relevant": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 1,
+     "unknown": 0
+    },
+    "sham": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "noTime": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 0
+    },
+    "noRec": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "fresh": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "position": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "frozen": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 8
+    }
+   },
+   "baselines": {
+    "old": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     }
+    },
+    "last": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     }
+    },
+    "first": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    },
+    "delay": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    }
+   },
+   "affectedNZ": {
+    "relevant": [
+     88,
+     88,
+     88,
+     88,
+     80,
+     80,
+     80,
+     80
+    ],
+    "sham": [
+     80,
+     80,
+     80,
+     80,
+     88,
+     88,
+     88,
+     88
+    ]
+   },
+   "examples": [],
+   "changes": []
+  },
+  {
+   "seed": 4106,
+   "reverse": 1,
+   "layout": 0,
+   "nonzero": 184,
+   "edits": 4040,
+   "first16": 11,
+   "last16": 15,
+   "metrics": {
+    "normal": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "relevant": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 2
+    },
+    "sham": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "noTime": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 8
+    },
+    "noRec": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "fresh": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "position": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "frozen": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 8
+    }
+   },
+   "baselines": {
+    "old": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     }
+    },
+    "last": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 0
+     }
+    },
+    "first": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    },
+    "delay": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    }
+   },
+   "affectedNZ": {
+    "relevant": [
+     80,
+     80,
+     80,
+     80,
+     104,
+     104,
+     104,
+     104
+    ],
+    "sham": [
+     104,
+     104,
+     104,
+     104,
+     80,
+     80,
+     80,
+     80
+    ]
+   },
+   "examples": [],
+   "changes": []
+  },
+  {
+   "seed": 4106,
+   "reverse": 1,
+   "layout": 1,
+   "nonzero": 256,
+   "edits": 4336,
+   "first16": 12,
+   "last16": 16,
+   "metrics": {
+    "normal": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "relevant": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 0
+    },
+    "sham": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "noTime": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 8
+    },
+    "noRec": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "fresh": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "position": {
+     "pairs": 4,
+     "choices": 8,
+     "predictions": 8,
+     "unknown": 0
+    },
+    "frozen": {
+     "pairs": 0,
+     "choices": 4,
+     "predictions": 0,
+     "unknown": 8
+    }
+   },
+   "baselines": {
+    "old": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     }
+    },
+    "last": {
+     "test": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 2,
+      "unknown": 4
+     },
+     "fresh": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 0,
+      "unknown": 8
+     },
+     "position": {
+      "pairs": 0,
+      "choices": 4,
+      "predictions": 2,
+      "unknown": 4
+     }
+    },
+    "first": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    },
+    "delay": {
+     "test": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "fresh": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     },
+     "position": {
+      "pairs": 4,
+      "choices": 8,
+      "predictions": 8,
+      "unknown": 0
+     }
+    }
+   },
+   "affectedNZ": {
+    "relevant": [
+     128,
+     128,
+     128,
+     128,
+     128,
+     128,
+     128,
+     128
+    ],
+    "sham": [
+     128,
+     128,
+     128,
+     128,
+     128,
+     128,
+     128,
+     128
+    ]
+   },
+   "examples": [],
+   "changes": []
+  }
+ ]
+}

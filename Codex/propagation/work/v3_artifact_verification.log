@@ -1,0 +1,9 @@
+PASS follow-up provenance; 96 Kimi contexts, 24 arithmetic diagnostics, 32 paired Qwen contexts, 12 amendments and 36 sequential transitions
+PASS main analysis: every statistic, interval, attack and state aggregate
+PASS maintenance: exact/containment, record bootstrap, six independent sequence groups
+PASS Qwen: all paired suffix summaries, record bootstrap and Wilson intervals
+PASS primary precision: every own-reference metric, paired difference and own arithmetic diagnostic
+PASS secondary precision: every own-reference metric, paired difference and own arithmetic diagnostic
+PASS complete exploratory off-diagonal AUC sensitivity
+NOTE 5 floating-point values matched to within 1e-12 relative rather than bit for bit (expected off Apple silicon); all other values matched exactly.
+All comparisons used released data, recorded source provenance and CPU statistics only. External weight SHA claims were not independently repeated.

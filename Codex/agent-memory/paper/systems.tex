@@ -1,0 +1,39 @@
+\subsection{Backend-specific reads}
+We use Mem0 2.2.1 with explicit writes and dense search in local Qdrant, Graphiti 0.32.1 with Episode full-text search in isolated Relate stores, and Letta 0.16.8 with a five-block core-memory window. Mem0 inference is disabled. The Letta window is an experimental read policy. Graphiti is the local open-source component of a broader stack. We have no hosted Zep measurements. The same application controls the edits, read budget and Qwen reader. The shared retriever uses a single excerpt per session here. The two lexical channels consequently coincide and their weights sum to 0.45.
+
+\begin{table}[ht]
+\centering\small
+\caption{Paired short-answer exact matches with direct-read invalidation and with revalidation. Misses count changed prompts that direct tracking missed. Restorations and replacements overlap. The shared policy produces identical input across stores and is reported once.}
+\label{tab:stores}
+\smallskip
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+& \multicolumn{3}{c}{Restoration ($n=72$)} & \multicolumn{3}{c}{Replacement ($n=68$)}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Read policy & Misses & Direct & Recheck & Misses & Direct & Recheck\\
+\midrule
+Mem0 dense & 3 & 34 & 36 & 0 & 35 & 35\\
+Graphiti full text & 13 & 33 & 43 & 2 & 41 & 42\\
+Letta last five positions & 0 & 18 & 18 & 0 & 18 & 18\\
+Shared hybrid & 5 & 36 & 40 & 1 & 38 & 39\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+The Graphiti restoration contrast has ten exact-match gains and no losses ($p=0.00195$, or $0.01563$ after Bonferroni correction for the eight contrasts in Table~\ref{tab:stores}). This family was assembled after inspection and is exploratory. Letta's fixed window missed no invalidations but covered both annotated sessions on just one of 72 restorations. Perfect reconstruction of a weak read policy can still yield poor QA.
+
+Across 840 paired observations we generated one response per distinct prompt (690 prompts). Equal prompts reuse the same output. Output agreement in this test follows by construction once the messages match. The backend projection changed on 138 of the 140 attempted edits. For question \texttt{e66b632c} both edits fell beyond the 1,200-character user excerpt. We keep both attempts in the denominator.
+\input{ordering.tex}
+
+\subsection{Graph repair, concurrent workers and sandbox recovery}
+\paragraph{Structured office tasks.}
+We construct 12 graphs with a deadline, dependent artifacts and unrelated facts. Each graph receives one correction and one withdrawal in separate trials. Updating only the target leaves stale content in all 24 trials. Both full and selective repair match the independently specified target in all 24. The generator must reproduce declared template values, which we check before commit. Selective repair used 36 Qwen calls and 2,850 input plus output tokens, compared with 144 calls and 10,530 tokens for uncached full replay. A full traversal with a warm cache also used 36 calls and 2,850 tokens. Selective repair advanced versions or removed records 96 times, versus 204 for cached full replay. A scan that skips unaffected descendants also used 36 calls, 2,850 tokens and 96 version changes or removals. The index avoids scanning the full dependency graph. The implementation also passed 2,048 edits on 256 random acyclic graphs. Neither suite measures extraction of implicit dependencies from prose.
+
+\paragraph{Interrupted writes.}
+For each backend, each office edit requires four writes. We interrupt immediately after the first, second or third acknowledgement. Across $3\times24\times3=216$ trials, an uncoordinated reader saw a partial state in every induced window. A reader through the coordinator waited and then received a retryable failure. With the backend still live in the same process, a new coordinator used the host journal to recover every final state, completing 432 writes without repeating any acknowledged update. A rerun after strengthening scope checks reproduced the results. These are controlled interleavings on a single host. The frequency of partial reads under a production workload remains unknown.
+
+\paragraph{Runtime rollback.}
+We ran Cube Sandbox v0.9.0 inside an OpenCloudOS QEMU guest launched from local WSL2 with nested KVM \cite{cube090}. The host retained the committed semantic revision. In four planned tests we deliberately held the interval between guest rollback and resynchronization open. Direct guest reads returned old state four times. The coordinator refused those reads, then exposed the recovered target. A publication using a capture from the correct edited state just before rollback was rejected both during the window and after resynchronization. The four completions required 21 launch attempts, including 15 creation failures and two resume failures. We report failures separately because those attempts never reached the semantic check. Three completions advanced the revision after resynchronization and one before it. Later journal-identity checks were tested locally, outside these four runs. A guest snapshot can preserve withdrawn content.
+
+\paragraph{Independent QA scoring.}
+For FactConsolidation \cite{hu2026memoryagentbench,factscorer}, we ran the authors' post-processing and substring metric on frozen predictions. The earliest-version graph scores 121/800. A rule-based temporal path solver with either selective refresh or full replay scores 590/800, including 371/400 single-hop and 219/400 multi-hop. The 800 instances comprise 760 distinct strings and just four shared contexts. The local exact-match diagnostic gives 119/800 for the earliest graph. On the original 500 LongMemEval-S questions the same local Qwen model judged its own free-form outputs favorably on 241. This is a self-judged diagnostic. No official LongMemEval judge score is available.

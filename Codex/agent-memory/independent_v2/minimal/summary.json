@@ -1,0 +1,53 @@
+{
+  "protocol": "c892b32c9a7a6fd893325699b3b188cf6841ab7c1ae95ff89ddca6265856a165",
+  "queue": "6cc6388466aaecd0672b064a46977747ae663893ed1517efaead31856caf4f04",
+  "prompts": 4,
+  "observations": 488,
+  "requests": 135,
+  "independent_subsets": 2296,
+  "test": {
+    "n": 46,
+    "targets": 250,
+    "target_supported": 249,
+    "target_eliminated": 249,
+    "unrelated_facts": 1475,
+    "unrelated_retained": 1458,
+    "unrelated_lost": 17,
+    "removed_turns": 723,
+    "derived": {
+      "n": 13,
+      "lost": 14,
+      "all_ancestors_lost": 31
+    }
+  },
+  "dev": {
+    "n": 4,
+    "targets": 18,
+    "target_supported": 18,
+    "target_eliminated": 18,
+    "unrelated_facts": 72,
+    "unrelated_retained": 72,
+    "unrelated_lost": 0,
+    "removed_turns": 32,
+    "derived": {
+      "n": 0,
+      "lost": 0,
+      "all_ancestors_lost": 0
+    }
+  },
+  "all": {
+    "n": 50,
+    "targets": 268,
+    "target_supported": 267,
+    "target_eliminated": 267,
+    "unrelated_facts": 1547,
+    "unrelated_retained": 1530,
+    "unrelated_lost": 17,
+    "removed_turns": 755,
+    "derived": {
+      "n": 13,
+      "lost": 14,
+      "all_ancestors_lost": 31
+    }
+  }
+}

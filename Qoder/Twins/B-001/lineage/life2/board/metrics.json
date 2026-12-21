@@ -1,0 +1,3002 @@
+{
+ "1001": {
+  "history": {
+   "stable": {
+    "explore": 32,
+    "nonGreedy": 20,
+    "earlyOld": [
+     5,
+     5
+    ],
+    "afterMiss": [
+     15,
+     9,
+     5
+    ],
+    "anchorHits": 47,
+    "newHits": 52,
+    "met": 99,
+    "early": 13,
+    "late": 27,
+    "requests": 28,
+    "entryNeed": 1,
+    "seenCues": 8,
+    "entryWeightAgree": [
+     5,
+     5
+    ],
+    "entryWeights": [
+     6,
+     -6,
+     -6,
+     6,
+     -6,
+     6,
+     6,
+     -6,
+     6,
+     -6,
+     -6,
+     6,
+     -6,
+     6,
+     6,
+     -6,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "entryRng": 63260
+   },
+   "volatile": {
+    "explore": 32,
+    "nonGreedy": 18,
+    "earlyOld": [
+     3,
+     5
+    ],
+    "afterMiss": [
+     12,
+     7,
+     5
+    ],
+    "anchorHits": 50,
+    "newHits": 54,
+    "met": 104,
+    "early": 18,
+    "late": 27,
+    "requests": 23,
+    "entryNeed": 0,
+    "seenCues": 8,
+    "entryWeightAgree": [
+     2,
+     2
+    ],
+    "entryWeights": [
+     -6,
+     -6,
+     -3,
+     -3,
+     -6,
+     6,
+     6,
+     -6,
+     -3,
+     -6,
+     -6,
+     -3,
+     -6,
+     6,
+     6,
+     -6,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "entryRng": 63260
+   },
+   "rich": {
+    "explore": 32,
+    "nonGreedy": 18,
+    "earlyOld": [
+     3,
+     5
+    ],
+    "afterMiss": [
+     12,
+     7,
+     5
+    ],
+    "anchorHits": 50,
+    "newHits": 54,
+    "met": 104,
+    "early": 18,
+    "late": 27,
+    "requests": 23,
+    "entryNeed": 0,
+    "seenCues": 12,
+    "entryWeightAgree": [
+     2,
+     2
+    ],
+    "entryWeights": [
+     -6,
+     -6,
+     0,
+     0,
+     -6,
+     6,
+     6,
+     -6,
+     6,
+     -6,
+     -6,
+     6,
+     3,
+     6,
+     -6,
+     -6,
+     -6,
+     6,
+     -6,
+     6,
+     -3,
+     -3,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "entryRng": 63260
+   }
+  },
+  "intervention": {
+   "posthoc_flip": {
+    "at": 136,
+    "action": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "state": {
+     "count": 17,
+     "first": 136,
+     "last": 152,
+     "firstEqualAfter": 153,
+     "equalThroughEndFrom": 153
+    },
+    "opportunity": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "returned": {
+     "count": 1,
+     "first": 136,
+     "last": 136,
+     "firstEqualAfter": 137,
+     "equalThroughEndFrom": 137
+    },
+    "maxEdges": 1,
+    "firstMax": 136,
+    "sameActionDifferentState": 17,
+    "endWeightsDiffer": 0,
+    "outcomeCount": [
+     99,
+     98
+    ],
+    "exposures": [
+     {
+      "0": 43,
+      "1": 25,
+      "3": 26,
+      "2": 25
+     },
+     {
+      "0": 43,
+      "1": 25,
+      "3": 26,
+      "2": 25
+     }
+    ],
+    "differentPairSet": 0,
+    "skillDifferentSteps": 4,
+    "endSkill": [
+     1.0,
+     1.0
+    ],
+    "first16": [
+     0,
+     16,
+     0
+    ],
+    "last32": [
+     0,
+     0,
+     0
+    ],
+    "first": [
+     {
+      "cue": 0,
+      "need": 0,
+      "action": 1,
+      "returned": 1,
+      "address": 1,
+      "selected": 0,
+      "after": 3,
+      "flip": 0,
+      "skip": 0
+     },
+     {
+      "cue": 0,
+      "need": 0,
+      "action": 1,
+      "returned": 0,
+      "address": 1,
+      "selected": 0,
+      "after": -3,
+      "flip": 1,
+      "skip": 0
+     }
+    ],
+    "last16": 0
+   },
+   "posthoc_skip": {
+    "at": 136,
+    "action": {
+     "count": 5,
+     "first": 137,
+     "last": 141,
+     "firstEqualAfter": 142,
+     "equalThroughEndFrom": 142
+    },
+    "state": {
+     "count": 8,
+     "first": 136,
+     "last": 143,
+     "firstEqualAfter": 144,
+     "equalThroughEndFrom": 144
+    },
+    "opportunity": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "returned": {
+     "count": 5,
+     "first": 137,
+     "last": 141,
+     "firstEqualAfter": 142,
+     "equalThroughEndFrom": 142
+    },
+    "maxEdges": 1,
+    "firstMax": 136,
+    "sameActionDifferentState": 3,
+    "endWeightsDiffer": 0,
+    "outcomeCount": [
+     99,
+     99
+    ],
+    "exposures": [
+     {
+      "0": 43,
+      "1": 25,
+      "3": 26,
+      "2": 25
+     },
+     {
+      "0": 43,
+      "1": 25,
+      "3": 26,
+      "2": 25
+     }
+    ],
+    "differentPairSet": 0,
+    "skillDifferentSteps": 2,
+    "endSkill": [
+     1.0,
+     1.0
+    ],
+    "first16": [
+     5,
+     8,
+     0
+    ],
+    "last32": [
+     0,
+     0,
+     0
+    ],
+    "first": [
+     {
+      "cue": 0,
+      "need": 0,
+      "action": 1,
+      "returned": 1,
+      "address": 1,
+      "selected": 0,
+      "after": 3,
+      "flip": 0,
+      "skip": 0
+     },
+     {
+      "cue": 0,
+      "need": 0,
+      "action": 1,
+      "returned": 1,
+      "address": 1,
+      "selected": 0,
+      "after": 0,
+      "flip": 0,
+      "skip": 1
+     }
+    ],
+    "last16": 0
+   },
+   "matched_flip": {
+    "at": 11,
+    "action": {
+     "count": 3,
+     "first": 12,
+     "last": 14,
+     "firstEqualAfter": 15,
+     "equalThroughEndFrom": 15
+    },
+    "state": {
+     "count": 16,
+     "first": 11,
+     "last": 26,
+     "firstEqualAfter": 27,
+     "equalThroughEndFrom": 27
+    },
+    "opportunity": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "returned": {
+     "count": 4,
+     "first": 11,
+     "last": 14,
+     "firstEqualAfter": 15,
+     "equalThroughEndFrom": 15
+    },
+    "maxEdges": 4,
+    "firstMax": 13,
+    "sameActionDifferentState": 13,
+    "endWeightsDiffer": 0,
+    "outcomeCount": [
+     212,
+     211
+    ],
+    "exposures": [
+     {
+      "2": 51,
+      "1": 50,
+      "0": 79,
+      "3": 64
+     },
+     {
+      "2": 51,
+      "1": 50,
+      "0": 79,
+      "3": 64
+     }
+    ],
+    "differentPairSet": 0,
+    "skillDifferentSteps": 12,
+    "endSkill": [
+     1.0,
+     1.0
+    ],
+    "first16": [
+     3,
+     16,
+     0
+    ],
+    "last32": [
+     0,
+     0,
+     0
+    ],
+    "first": [
+     {
+      "cue": 3,
+      "need": 0,
+      "action": 1,
+      "returned": 0,
+      "address": 7,
+      "selected": -6,
+      "after": -6,
+      "flip": 0,
+      "skip": 0
+     },
+     {
+      "cue": 3,
+      "need": 0,
+      "action": 1,
+      "returned": 1,
+      "address": 7,
+      "selected": -6,
+      "after": -3,
+      "flip": 1,
+      "skip": 0
+     }
+    ],
+    "last16": 0
+   },
+   "matched_skip": {
+    "at": 11,
+    "action": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "state": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "opportunity": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "returned": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "maxEdges": 0,
+    "firstMax": 11,
+    "sameActionDifferentState": 0,
+    "endWeightsDiffer": 0,
+    "outcomeCount": [
+     212,
+     212
+    ],
+    "exposures": [
+     {
+      "2": 51,
+      "1": 50,
+      "0": 79,
+      "3": 64
+     },
+     {
+      "2": 51,
+      "1": 50,
+      "0": 79,
+      "3": 64
+     }
+    ],
+    "differentPairSet": 0,
+    "skillDifferentSteps": 0,
+    "endSkill": [
+     1.0,
+     1.0
+    ],
+    "first16": [
+     0,
+     0,
+     0
+    ],
+    "last32": [
+     0,
+     0,
+     0
+    ],
+    "first": [
+     {
+      "cue": 3,
+      "need": 0,
+      "action": 1,
+      "returned": 0,
+      "address": 7,
+      "selected": -6,
+      "after": -6,
+      "flip": 0,
+      "skip": 0
+     },
+     {
+      "cue": 3,
+      "need": 0,
+      "action": 1,
+      "returned": 0,
+      "address": 7,
+      "selected": -6,
+      "after": -6,
+      "flip": 0,
+      "skip": 1
+     }
+    ],
+    "last16": 0
+   },
+   "contingent_flip": {
+    "at": 11,
+    "action": {
+     "count": 2,
+     "first": 12,
+     "last": 14,
+     "firstEqualAfter": 13,
+     "equalThroughEndFrom": 15
+    },
+    "state": {
+     "count": 18,
+     "first": 11,
+     "last": 28,
+     "firstEqualAfter": 29,
+     "equalThroughEndFrom": 29
+    },
+    "opportunity": {
+     "count": 2,
+     "first": 13,
+     "last": 15,
+     "firstEqualAfter": 14,
+     "equalThroughEndFrom": 16
+    },
+    "returned": {
+     "count": 5,
+     "first": 11,
+     "last": 15,
+     "firstEqualAfter": 16,
+     "equalThroughEndFrom": 16
+    },
+    "maxEdges": 4,
+    "firstMax": 13,
+    "sameActionDifferentState": 16,
+    "endWeightsDiffer": 0,
+    "outcomeCount": [
+     211,
+     212
+    ],
+    "exposures": [
+     {
+      "3": 60,
+      "0": 70,
+      "2": 55,
+      "1": 59
+     },
+     {
+      "3": 60,
+      "1": 61,
+      "2": 55,
+      "0": 68
+     }
+    ],
+    "differentPairSet": 0,
+    "skillDifferentSteps": 7,
+    "endSkill": [
+     1.0,
+     1.0
+    ],
+    "first16": [
+     2,
+     16,
+     2
+    ],
+    "last32": [
+     0,
+     0,
+     0
+    ],
+    "first": [
+     {
+      "cue": 2,
+      "need": 1,
+      "action": 1,
+      "returned": 1,
+      "address": 5,
+      "selected": 6,
+      "after": 6,
+      "flip": 0,
+      "skip": 0
+     },
+     {
+      "cue": 2,
+      "need": 1,
+      "action": 1,
+      "returned": 0,
+      "address": 5,
+      "selected": 6,
+      "after": 3,
+      "flip": 1,
+      "skip": 0
+     }
+    ],
+    "last16": 0
+   },
+   "contingent_skip": {
+    "at": 11,
+    "action": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "state": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "opportunity": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "returned": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "maxEdges": 0,
+    "firstMax": 11,
+    "sameActionDifferentState": 0,
+    "endWeightsDiffer": 0,
+    "outcomeCount": [
+     211,
+     211
+    ],
+    "exposures": [
+     {
+      "3": 60,
+      "0": 70,
+      "2": 55,
+      "1": 59
+     },
+     {
+      "3": 60,
+      "0": 70,
+      "2": 55,
+      "1": 59
+     }
+    ],
+    "differentPairSet": 0,
+    "skillDifferentSteps": 0,
+    "endSkill": [
+     1.0,
+     1.0
+    ],
+    "first16": [
+     0,
+     0,
+     0
+    ],
+    "last32": [
+     0,
+     0,
+     0
+    ],
+    "first": [
+     {
+      "cue": 2,
+      "need": 1,
+      "action": 1,
+      "returned": 1,
+      "address": 5,
+      "selected": 6,
+      "after": 6,
+      "flip": 0,
+      "skip": 0
+     },
+     {
+      "cue": 2,
+      "need": 1,
+      "action": 1,
+      "returned": 1,
+      "address": 5,
+      "selected": 6,
+      "after": 6,
+      "flip": 0,
+      "skip": 1
+     }
+    ],
+    "last16": 0
+   }
+  }
+ },
+ "1002": {
+  "history": {
+   "stable": {
+    "explore": 14,
+    "nonGreedy": 6,
+    "earlyOld": [
+     8,
+     8
+    ],
+    "afterMiss": [
+     11,
+     6,
+     1
+    ],
+    "anchorHits": 53,
+    "newHits": 57,
+    "met": 110,
+    "early": 19,
+    "late": 30,
+    "requests": 18,
+    "entryNeed": 1,
+    "seenCues": 8,
+    "entryWeightAgree": [
+     8,
+     8
+    ],
+    "entryWeights": [
+     -6,
+     6,
+     6,
+     -6,
+     6,
+     -6,
+     -6,
+     6,
+     -6,
+     6,
+     6,
+     -6,
+     6,
+     -6,
+     -6,
+     6,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "entryRng": 8188
+   },
+   "volatile": {
+    "explore": 14,
+    "nonGreedy": 6,
+    "earlyOld": [
+     6,
+     8
+    ],
+    "afterMiss": [
+     10,
+     7,
+     1
+    ],
+    "anchorHits": 53,
+    "newHits": 57,
+    "met": 110,
+    "early": 19,
+    "late": 30,
+    "requests": 18,
+    "entryNeed": 1,
+    "seenCues": 8,
+    "entryWeightAgree": [
+     6,
+     8
+    ],
+    "entryWeights": [
+     -3,
+     0,
+     -6,
+     -6,
+     6,
+     -6,
+     -6,
+     6,
+     0,
+     0,
+     -6,
+     -6,
+     6,
+     -6,
+     -6,
+     6,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "entryRng": 8188
+   },
+   "rich": {
+    "explore": 14,
+    "nonGreedy": 7,
+    "earlyOld": [
+     6,
+     8
+    ],
+    "afterMiss": [
+     10,
+     4,
+     1
+    ],
+    "anchorHits": 56,
+    "newHits": 57,
+    "met": 113,
+    "early": 21,
+    "late": 30,
+    "requests": 16,
+    "entryNeed": 0,
+    "seenCues": 12,
+    "entryWeightAgree": [
+     6,
+     8
+    ],
+    "entryWeights": [
+     -6,
+     -3,
+     0,
+     -3,
+     6,
+     -6,
+     -6,
+     6,
+     -6,
+     6,
+     6,
+     -6,
+     3,
+     3,
+     -3,
+     0,
+     6,
+     -6,
+     6,
+     -6,
+     0,
+     0,
+     -6,
+     -3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "entryRng": 8188
+   }
+  },
+  "intervention": {
+   "posthoc_flip": {
+    "at": 136,
+    "action": {
+     "count": 4,
+     "first": 137,
+     "last": 140,
+     "firstEqualAfter": 141,
+     "equalThroughEndFrom": 141
+    },
+    "state": {
+     "count": 37,
+     "first": 136,
+     "last": 172,
+     "firstEqualAfter": 173,
+     "equalThroughEndFrom": 173
+    },
+    "opportunity": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "returned": {
+     "count": 5,
+     "first": 136,
+     "last": 140,
+     "firstEqualAfter": 141,
+     "equalThroughEndFrom": 141
+    },
+    "maxEdges": 4,
+    "firstMax": 138,
+    "sameActionDifferentState": 33,
+    "endWeightsDiffer": 0,
+    "outcomeCount": [
+     109,
+     108
+    ],
+    "exposures": [
+     {
+      "0": 28,
+      "1": 33,
+      "3": 25,
+      "2": 33
+     },
+     {
+      "0": 28,
+      "1": 33,
+      "3": 25,
+      "2": 33
+     }
+    ],
+    "differentPairSet": 0,
+    "skillDifferentSteps": 15,
+    "endSkill": [
+     1.0,
+     1.0
+    ],
+    "first16": [
+     4,
+     16,
+     0
+    ],
+    "last32": [
+     0,
+     0,
+     0
+    ],
+    "first": [
+     {
+      "cue": 0,
+      "need": 1,
+      "action": 1,
+      "returned": 0,
+      "address": 1,
+      "selected": -6,
+      "after": -6,
+      "flip": 0,
+      "skip": 0
+     },
+     {
+      "cue": 0,
+      "need": 1,
+      "action": 1,
+      "returned": 1,
+      "address": 1,
+      "selected": -6,
+      "after": -3,
+      "flip": 1,
+      "skip": 0
+     }
+    ],
+    "last16": 0
+   },
+   "posthoc_skip": {
+    "at": 136,
+    "action": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "state": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "opportunity": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "returned": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "maxEdges": 0,
+    "firstMax": 136,
+    "sameActionDifferentState": 0,
+    "endWeightsDiffer": 0,
+    "outcomeCount": [
+     109,
+     109
+    ],
+    "exposures": [
+     {
+      "0": 28,
+      "1": 33,
+      "3": 25,
+      "2": 33
+     },
+     {
+      "0": 28,
+      "1": 33,
+      "3": 25,
+      "2": 33
+     }
+    ],
+    "differentPairSet": 0,
+    "skillDifferentSteps": 0,
+    "endSkill": [
+     1.0,
+     1.0
+    ],
+    "first16": [
+     0,
+     0,
+     0
+    ],
+    "last32": [
+     0,
+     0,
+     0
+    ],
+    "first": [
+     {
+      "cue": 0,
+      "need": 1,
+      "action": 1,
+      "returned": 0,
+      "address": 1,
+      "selected": -6,
+      "after": -6,
+      "flip": 0,
+      "skip": 0
+     },
+     {
+      "cue": 0,
+      "need": 1,
+      "action": 1,
+      "returned": 0,
+      "address": 1,
+      "selected": -6,
+      "after": -6,
+      "flip": 0,
+      "skip": 1
+     }
+    ],
+    "last16": 0
+   },
+   "matched_flip": {
+    "at": 11,
+    "action": {
+     "count": 2,
+     "first": 12,
+     "last": 13,
+     "firstEqualAfter": 14,
+     "equalThroughEndFrom": 14
+    },
+    "state": {
+     "count": 17,
+     "first": 11,
+     "last": 27,
+     "firstEqualAfter": 28,
+     "equalThroughEndFrom": 28
+    },
+    "opportunity": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "returned": {
+     "count": 3,
+     "first": 11,
+     "last": 13,
+     "firstEqualAfter": 14,
+     "equalThroughEndFrom": 14
+    },
+    "maxEdges": 2,
+    "firstMax": 13,
+    "sameActionDifferentState": 15,
+    "endWeightsDiffer": 0,
+    "outcomeCount": [
+     218,
+     217
+    ],
+    "exposures": [
+     {
+      "3": 59,
+      "2": 63,
+      "1": 62,
+      "0": 60
+     },
+     {
+      "3": 59,
+      "2": 63,
+      "1": 62,
+      "0": 60
+     }
+    ],
+    "differentPairSet": 0,
+    "skillDifferentSteps": 5,
+    "endSkill": [
+     1.0,
+     1.0
+    ],
+    "first16": [
+     2,
+     16,
+     0
+    ],
+    "last32": [
+     0,
+     0,
+     0
+    ],
+    "first": [
+     {
+      "cue": 3,
+      "need": 1,
+      "action": 1,
+      "returned": 1,
+      "address": 7,
+      "selected": 6,
+      "after": 6,
+      "flip": 0,
+      "skip": 0
+     },
+     {
+      "cue": 3,
+      "need": 1,
+      "action": 1,
+      "returned": 0,
+      "address": 7,
+      "selected": 6,
+      "after": 3,
+      "flip": 1,
+      "skip": 0
+     }
+    ],
+    "last16": 0
+   },
+   "matched_skip": {
+    "at": 11,
+    "action": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "state": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "opportunity": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "returned": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "maxEdges": 0,
+    "firstMax": 11,
+    "sameActionDifferentState": 0,
+    "endWeightsDiffer": 0,
+    "outcomeCount": [
+     218,
+     218
+    ],
+    "exposures": [
+     {
+      "3": 59,
+      "2": 63,
+      "1": 62,
+      "0": 60
+     },
+     {
+      "3": 59,
+      "2": 63,
+      "1": 62,
+      "0": 60
+     }
+    ],
+    "differentPairSet": 0,
+    "skillDifferentSteps": 0,
+    "endSkill": [
+     1.0,
+     1.0
+    ],
+    "first16": [
+     0,
+     0,
+     0
+    ],
+    "last32": [
+     0,
+     0,
+     0
+    ],
+    "first": [
+     {
+      "cue": 3,
+      "need": 1,
+      "action": 1,
+      "returned": 1,
+      "address": 7,
+      "selected": 6,
+      "after": 6,
+      "flip": 0,
+      "skip": 0
+     },
+     {
+      "cue": 3,
+      "need": 1,
+      "action": 1,
+      "returned": 1,
+      "address": 7,
+      "selected": 6,
+      "after": 6,
+      "flip": 0,
+      "skip": 1
+     }
+    ],
+    "last16": 0
+   },
+   "contingent_flip": {
+    "at": 11,
+    "action": {
+     "count": 1,
+     "first": 12,
+     "last": 12,
+     "firstEqualAfter": 13,
+     "equalThroughEndFrom": 13
+    },
+    "state": {
+     "count": 20,
+     "first": 11,
+     "last": 30,
+     "firstEqualAfter": 31,
+     "equalThroughEndFrom": 31
+    },
+    "opportunity": {
+     "count": 1,
+     "first": 13,
+     "last": 13,
+     "firstEqualAfter": 14,
+     "equalThroughEndFrom": 14
+    },
+    "returned": {
+     "count": 3,
+     "first": 11,
+     "last": 13,
+     "firstEqualAfter": 14,
+     "equalThroughEndFrom": 14
+    },
+    "maxEdges": 1,
+    "firstMax": 11,
+    "sameActionDifferentState": 19,
+    "endWeightsDiffer": 0,
+    "outcomeCount": [
+     223,
+     224
+    ],
+    "exposures": [
+     {
+      "3": 69,
+      "1": 65,
+      "2": 53,
+      "0": 57
+     },
+     {
+      "3": 68,
+      "2": 54,
+      "1": 65,
+      "0": 57
+     }
+    ],
+    "differentPairSet": 0,
+    "skillDifferentSteps": 5,
+    "endSkill": [
+     1.0,
+     1.0
+    ],
+    "first16": [
+     1,
+     16,
+     1
+    ],
+    "last32": [
+     0,
+     0,
+     0
+    ],
+    "first": [
+     {
+      "cue": 3,
+      "need": 0,
+      "action": 0,
+      "returned": 0,
+      "address": 6,
+      "selected": -6,
+      "after": -6,
+      "flip": 0,
+      "skip": 0
+     },
+     {
+      "cue": 3,
+      "need": 0,
+      "action": 0,
+      "returned": 1,
+      "address": 6,
+      "selected": -6,
+      "after": -3,
+      "flip": 1,
+      "skip": 0
+     }
+    ],
+    "last16": 0
+   },
+   "contingent_skip": {
+    "at": 11,
+    "action": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "state": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "opportunity": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "returned": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "maxEdges": 0,
+    "firstMax": 11,
+    "sameActionDifferentState": 0,
+    "endWeightsDiffer": 0,
+    "outcomeCount": [
+     223,
+     223
+    ],
+    "exposures": [
+     {
+      "3": 69,
+      "1": 65,
+      "2": 53,
+      "0": 57
+     },
+     {
+      "3": 69,
+      "1": 65,
+      "2": 53,
+      "0": 57
+     }
+    ],
+    "differentPairSet": 0,
+    "skillDifferentSteps": 0,
+    "endSkill": [
+     1.0,
+     1.0
+    ],
+    "first16": [
+     0,
+     0,
+     0
+    ],
+    "last32": [
+     0,
+     0,
+     0
+    ],
+    "first": [
+     {
+      "cue": 3,
+      "need": 0,
+      "action": 0,
+      "returned": 0,
+      "address": 6,
+      "selected": -6,
+      "after": -6,
+      "flip": 0,
+      "skip": 0
+     },
+     {
+      "cue": 3,
+      "need": 0,
+      "action": 0,
+      "returned": 0,
+      "address": 6,
+      "selected": -6,
+      "after": -6,
+      "flip": 0,
+      "skip": 1
+     }
+    ],
+    "last16": 0
+   }
+  }
+ },
+ "1003": {
+  "history": {
+   "stable": {
+    "explore": 6,
+    "nonGreedy": 2,
+    "earlyOld": [
+     8,
+     8
+    ],
+    "afterMiss": [
+     5,
+     8,
+     1
+    ],
+    "anchorHits": 53,
+    "newHits": 61,
+    "met": 114,
+    "early": 22,
+    "late": 32,
+    "requests": 14,
+    "entryNeed": 1,
+    "seenCues": 8,
+    "entryWeightAgree": [
+     8,
+     8
+    ],
+    "entryWeights": [
+     6,
+     -6,
+     6,
+     -6,
+     -6,
+     6,
+     -6,
+     6,
+     6,
+     -6,
+     6,
+     -6,
+     -6,
+     6,
+     -6,
+     6,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "entryRng": 52191
+   },
+   "volatile": {
+    "explore": 6,
+    "nonGreedy": 1,
+    "earlyOld": [
+     5,
+     8
+    ],
+    "afterMiss": [
+     5,
+     3,
+     1
+    ],
+    "anchorHits": 57,
+    "newHits": 62,
+    "met": 119,
+    "early": 25,
+    "late": 32,
+    "requests": 10,
+    "entryNeed": 0,
+    "seenCues": 8,
+    "entryWeightAgree": [
+     4,
+     4
+    ],
+    "entryWeights": [
+     6,
+     6,
+     -3,
+     -3,
+     -6,
+     6,
+     -6,
+     6,
+     6,
+     3,
+     0,
+     0,
+     -6,
+     6,
+     -6,
+     6,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "entryRng": 52191
+   },
+   "rich": {
+    "explore": 6,
+    "nonGreedy": 1,
+    "earlyOld": [
+     5,
+     8
+    ],
+    "afterMiss": [
+     5,
+     3,
+     1
+    ],
+    "anchorHits": 57,
+    "newHits": 62,
+    "met": 119,
+    "early": 25,
+    "late": 32,
+    "requests": 9,
+    "entryNeed": 0,
+    "seenCues": 12,
+    "entryWeightAgree": [
+     4,
+     4
+    ],
+    "entryWeights": [
+     3,
+     3,
+     0,
+     0,
+     -6,
+     6,
+     -6,
+     6,
+     6,
+     -6,
+     6,
+     -6,
+     0,
+     0,
+     0,
+     0,
+     -6,
+     6,
+     6,
+     -6,
+     0,
+     0,
+     -3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "entryRng": 52191
+   }
+  },
+  "intervention": {
+   "posthoc_flip": {
+    "at": 136,
+    "action": {
+     "count": 6,
+     "first": 137,
+     "last": 155,
+     "firstEqualAfter": 140,
+     "equalThroughEndFrom": 156
+    },
+    "state": {
+     "count": 32,
+     "first": 136,
+     "last": 167,
+     "firstEqualAfter": 168,
+     "equalThroughEndFrom": 168
+    },
+    "opportunity": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "returned": {
+     "count": 7,
+     "first": 136,
+     "last": 155,
+     "firstEqualAfter": 140,
+     "equalThroughEndFrom": 156
+    },
+    "maxEdges": 2,
+    "firstMax": 139,
+    "sameActionDifferentState": 26,
+    "endWeightsDiffer": 0,
+    "outcomeCount": [
+     115,
+     112
+    ],
+    "exposures": [
+     {
+      "3": 45,
+      "2": 30,
+      "1": 30,
+      "0": 14
+     },
+     {
+      "3": 45,
+      "2": 30,
+      "1": 30,
+      "0": 14
+     }
+    ],
+    "differentPairSet": 0,
+    "skillDifferentSteps": 19,
+    "endSkill": [
+     1.0,
+     1.0
+    ],
+    "first16": [
+     3,
+     16,
+     0
+    ],
+    "last32": [
+     0,
+     0,
+     0
+    ],
+    "first": [
+     {
+      "cue": 1,
+      "need": 0,
+      "action": 1,
+      "returned": 1,
+      "address": 3,
+      "selected": -6,
+      "after": -3,
+      "flip": 0,
+      "skip": 0
+     },
+     {
+      "cue": 1,
+      "need": 0,
+      "action": 1,
+      "returned": 0,
+      "address": 3,
+      "selected": -6,
+      "after": -6,
+      "flip": 1,
+      "skip": 0
+     }
+    ],
+    "last16": 0
+   },
+   "posthoc_skip": {
+    "at": 136,
+    "action": {
+     "count": 26,
+     "first": 153,
+     "last": 178,
+     "firstEqualAfter": 179,
+     "equalThroughEndFrom": 179
+    },
+    "state": {
+     "count": 44,
+     "first": 136,
+     "last": 179,
+     "firstEqualAfter": 180,
+     "equalThroughEndFrom": 180
+    },
+    "opportunity": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "returned": {
+     "count": 26,
+     "first": 153,
+     "last": 178,
+     "firstEqualAfter": 179,
+     "equalThroughEndFrom": 179
+    },
+    "maxEdges": 2,
+    "firstMax": 153,
+    "sameActionDifferentState": 18,
+    "endWeightsDiffer": 0,
+    "outcomeCount": [
+     115,
+     113
+    ],
+    "exposures": [
+     {
+      "3": 45,
+      "2": 30,
+      "1": 30,
+      "0": 14
+     },
+     {
+      "3": 45,
+      "2": 30,
+      "1": 30,
+      "0": 14
+     }
+    ],
+    "differentPairSet": 0,
+    "skillDifferentSteps": 16,
+    "endSkill": [
+     1.0,
+     1.0
+    ],
+    "first16": [
+     0,
+     16,
+     0
+    ],
+    "last32": [
+     0,
+     0,
+     0
+    ],
+    "first": [
+     {
+      "cue": 1,
+      "need": 0,
+      "action": 1,
+      "returned": 1,
+      "address": 3,
+      "selected": -6,
+      "after": -3,
+      "flip": 0,
+      "skip": 0
+     },
+     {
+      "cue": 1,
+      "need": 0,
+      "action": 1,
+      "returned": 1,
+      "address": 3,
+      "selected": -6,
+      "after": -6,
+      "flip": 0,
+      "skip": 1
+     }
+    ],
+    "last16": 0
+   },
+   "matched_flip": {
+    "at": 11,
+    "action": {
+     "count": 8,
+     "first": 12,
+     "last": 19,
+     "firstEqualAfter": 20,
+     "equalThroughEndFrom": 20
+    },
+    "state": {
+     "count": 38,
+     "first": 11,
+     "last": 48,
+     "firstEqualAfter": 49,
+     "equalThroughEndFrom": 49
+    },
+    "opportunity": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "returned": {
+     "count": 9,
+     "first": 11,
+     "last": 19,
+     "firstEqualAfter": 20,
+     "equalThroughEndFrom": 20
+    },
+    "maxEdges": 3,
+    "firstMax": 12,
+    "sameActionDifferentState": 30,
+    "endWeightsDiffer": 0,
+    "outcomeCount": [
+     230,
+     229
+    ],
+    "exposures": [
+     {
+      "0": 38,
+      "1": 58,
+      "3": 91,
+      "2": 57
+     },
+     {
+      "0": 38,
+      "1": 58,
+      "3": 91,
+      "2": 57
+     }
+    ],
+    "differentPairSet": 0,
+    "skillDifferentSteps": 24,
+    "endSkill": [
+     1.0,
+     1.0
+    ],
+    "first16": [
+     8,
+     16,
+     0
+    ],
+    "last32": [
+     0,
+     0,
+     0
+    ],
+    "first": [
+     {
+      "cue": 2,
+      "need": 0,
+      "action": 0,
+      "returned": 0,
+      "address": 4,
+      "selected": 0,
+      "after": -3,
+      "flip": 0,
+      "skip": 0
+     },
+     {
+      "cue": 2,
+      "need": 0,
+      "action": 0,
+      "returned": 1,
+      "address": 4,
+      "selected": 0,
+      "after": 3,
+      "flip": 1,
+      "skip": 0
+     }
+    ],
+    "last16": 0
+   },
+   "matched_skip": {
+    "at": 11,
+    "action": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "state": {
+     "count": 24,
+     "first": 11,
+     "last": 34,
+     "firstEqualAfter": 35,
+     "equalThroughEndFrom": 35
+    },
+    "opportunity": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "returned": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "maxEdges": 1,
+    "firstMax": 11,
+    "sameActionDifferentState": 24,
+    "endWeightsDiffer": 0,
+    "outcomeCount": [
+     230,
+     230
+    ],
+    "exposures": [
+     {
+      "0": 38,
+      "1": 58,
+      "3": 91,
+      "2": 57
+     },
+     {
+      "0": 38,
+      "1": 58,
+      "3": 91,
+      "2": 57
+     }
+    ],
+    "differentPairSet": 0,
+    "skillDifferentSteps": 14,
+    "endSkill": [
+     1.0,
+     1.0
+    ],
+    "first16": [
+     0,
+     16,
+     0
+    ],
+    "last32": [
+     0,
+     0,
+     0
+    ],
+    "first": [
+     {
+      "cue": 2,
+      "need": 0,
+      "action": 0,
+      "returned": 0,
+      "address": 4,
+      "selected": 0,
+      "after": -3,
+      "flip": 0,
+      "skip": 0
+     },
+     {
+      "cue": 2,
+      "need": 0,
+      "action": 0,
+      "returned": 0,
+      "address": 4,
+      "selected": 0,
+      "after": 0,
+      "flip": 0,
+      "skip": 1
+     }
+    ],
+    "last16": 0
+   },
+   "contingent_flip": {
+    "at": 11,
+    "action": {
+     "count": 18,
+     "first": 12,
+     "last": 46,
+     "firstEqualAfter": 20,
+     "equalThroughEndFrom": 47
+    },
+    "state": {
+     "count": 47,
+     "first": 11,
+     "last": 57,
+     "firstEqualAfter": 58,
+     "equalThroughEndFrom": 58
+    },
+    "opportunity": {
+     "count": 18,
+     "first": 13,
+     "last": 47,
+     "firstEqualAfter": 21,
+     "equalThroughEndFrom": 48
+    },
+    "returned": {
+     "count": 19,
+     "first": 11,
+     "last": 46,
+     "firstEqualAfter": 20,
+     "equalThroughEndFrom": 47
+    },
+    "maxEdges": 5,
+    "firstMax": 16,
+    "sameActionDifferentState": 29,
+    "endWeightsDiffer": 0,
+    "outcomeCount": [
+     228,
+     227
+    ],
+    "exposures": [
+     {
+      "0": 54,
+      "3": 68,
+      "2": 80,
+      "1": 42
+     },
+     {
+      "0": 49,
+      "1": 47,
+      "2": 81,
+      "3": 67
+     }
+    ],
+    "differentPairSet": 0,
+    "skillDifferentSteps": 41,
+    "endSkill": [
+     1.0,
+     1.0
+    ],
+    "first16": [
+     8,
+     16,
+     8
+    ],
+    "last32": [
+     0,
+     0,
+     0
+    ],
+    "first": [
+     {
+      "cue": 3,
+      "need": 0,
+      "action": 0,
+      "returned": 0,
+      "address": 6,
+      "selected": -6,
+      "after": -6,
+      "flip": 0,
+      "skip": 0
+     },
+     {
+      "cue": 3,
+      "need": 0,
+      "action": 0,
+      "returned": 1,
+      "address": 6,
+      "selected": -6,
+      "after": -3,
+      "flip": 1,
+      "skip": 0
+     }
+    ],
+    "last16": 0
+   },
+   "contingent_skip": {
+    "at": 11,
+    "action": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "state": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "opportunity": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "returned": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "maxEdges": 0,
+    "firstMax": 11,
+    "sameActionDifferentState": 0,
+    "endWeightsDiffer": 0,
+    "outcomeCount": [
+     228,
+     228
+    ],
+    "exposures": [
+     {
+      "0": 54,
+      "3": 68,
+      "2": 80,
+      "1": 42
+     },
+     {
+      "0": 54,
+      "3": 68,
+      "2": 80,
+      "1": 42
+     }
+    ],
+    "differentPairSet": 0,
+    "skillDifferentSteps": 0,
+    "endSkill": [
+     1.0,
+     1.0
+    ],
+    "first16": [
+     0,
+     0,
+     0
+    ],
+    "last32": [
+     0,
+     0,
+     0
+    ],
+    "first": [
+     {
+      "cue": 3,
+      "need": 0,
+      "action": 0,
+      "returned": 0,
+      "address": 6,
+      "selected": -6,
+      "after": -6,
+      "flip": 0,
+      "skip": 0
+     },
+     {
+      "cue": 3,
+      "need": 0,
+      "action": 0,
+      "returned": 0,
+      "address": 6,
+      "selected": -6,
+      "after": -6,
+      "flip": 0,
+      "skip": 1
+     }
+    ],
+    "last16": 0
+   }
+  }
+ },
+ "1004": {
+  "history": {
+   "stable": {
+    "explore": 13,
+    "nonGreedy": 6,
+    "earlyOld": [
+     6,
+     7
+    ],
+    "afterMiss": [
+     7,
+     6,
+     2
+    ],
+    "anchorHits": 52,
+    "newHits": 61,
+    "met": 113,
+    "early": 24,
+    "late": 29,
+    "requests": 15,
+    "entryNeed": 1,
+    "seenCues": 8,
+    "entryWeightAgree": [
+     6,
+     7
+    ],
+    "entryWeights": [
+     -6,
+     6,
+     -6,
+     6,
+     6,
+     -3,
+     6,
+     -6,
+     -6,
+     6,
+     -6,
+     6,
+     6,
+     -6,
+     6,
+     -6,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "entryRng": 52140
+   },
+   "volatile": {
+    "explore": 13,
+    "nonGreedy": 6,
+    "earlyOld": [
+     6,
+     7
+    ],
+    "afterMiss": [
+     8,
+     3,
+     3
+    ],
+    "anchorHits": 54,
+    "newHits": 60,
+    "met": 114,
+    "early": 22,
+    "late": 29,
+    "requests": 14,
+    "entryNeed": 0,
+    "seenCues": 8,
+    "entryWeightAgree": [
+     6,
+     7
+    ],
+    "entryWeights": [
+     3,
+     6,
+     3,
+     6,
+     6,
+     -6,
+     6,
+     -6,
+     3,
+     3,
+     3,
+     6,
+     6,
+     -6,
+     6,
+     -6,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "entryRng": 52140
+   },
+   "rich": {
+    "explore": 13,
+    "nonGreedy": 6,
+    "earlyOld": [
+     5,
+     7
+    ],
+    "afterMiss": [
+     8,
+     2,
+     3
+    ],
+    "anchorHits": 55,
+    "newHits": 60,
+    "met": 115,
+    "early": 23,
+    "late": 29,
+    "requests": 14,
+    "entryNeed": 1,
+    "seenCues": 12,
+    "entryWeightAgree": [
+     4,
+     4
+    ],
+    "entryWeights": [
+     -3,
+     -3,
+     -6,
+     -3,
+     6,
+     -6,
+     6,
+     -6,
+     -6,
+     6,
+     -6,
+     6,
+     -6,
+     -6,
+     -3,
+     -3,
+     6,
+     -6,
+     -6,
+     6,
+     -3,
+     -6,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "entryRng": 52140
+   }
+  },
+  "intervention": {
+   "posthoc_flip": {
+    "at": 136,
+    "action": {
+     "count": 63,
+     "first": 137,
+     "last": 209,
+     "firstEqualAfter": 143,
+     "equalThroughEndFrom": 210
+    },
+    "state": {
+     "count": 75,
+     "first": 136,
+     "last": 210,
+     "firstEqualAfter": 211,
+     "equalThroughEndFrom": 211
+    },
+    "opportunity": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "returned": {
+     "count": 64,
+     "first": 136,
+     "last": 209,
+     "firstEqualAfter": 143,
+     "equalThroughEndFrom": 210
+    },
+    "maxEdges": 3,
+    "firstMax": 141,
+    "sameActionDifferentState": 12,
+    "endWeightsDiffer": 0,
+    "outcomeCount": [
+     107,
+     108
+    ],
+    "exposures": [
+     {
+      "3": 29,
+      "2": 32,
+      "0": 26,
+      "1": 32
+     },
+     {
+      "3": 29,
+      "2": 32,
+      "0": 26,
+      "1": 32
+     }
+    ],
+    "differentPairSet": 0,
+    "skillDifferentSteps": 28,
+    "endSkill": [
+     1.0,
+     1.0
+    ],
+    "first16": [
+     11,
+     16,
+     0
+    ],
+    "last32": [
+     0,
+     0,
+     0
+    ],
+    "first": [
+     {
+      "cue": 1,
+      "need": 0,
+      "action": 0,
+      "returned": 1,
+      "address": 2,
+      "selected": 0,
+      "after": 3,
+      "flip": 0,
+      "skip": 0
+     },
+     {
+      "cue": 1,
+      "need": 0,
+      "action": 0,
+      "returned": 0,
+      "address": 2,
+      "selected": 0,
+      "after": -3,
+      "flip": 1,
+      "skip": 0
+     }
+    ],
+    "last16": 0
+   },
+   "posthoc_skip": {
+    "at": 136,
+    "action": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "state": {
+     "count": 16,
+     "first": 136,
+     "last": 151,
+     "firstEqualAfter": 152,
+     "equalThroughEndFrom": 152
+    },
+    "opportunity": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "returned": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "maxEdges": 1,
+    "firstMax": 136,
+    "sameActionDifferentState": 16,
+    "endWeightsDiffer": 0,
+    "outcomeCount": [
+     107,
+     107
+    ],
+    "exposures": [
+     {
+      "3": 29,
+      "2": 32,
+      "0": 26,
+      "1": 32
+     },
+     {
+      "3": 29,
+      "2": 32,
+      "0": 26,
+      "1": 32
+     }
+    ],
+    "differentPairSet": 0,
+    "skillDifferentSteps": 13,
+    "endSkill": [
+     1.0,
+     1.0
+    ],
+    "first16": [
+     0,
+     16,
+     0
+    ],
+    "last32": [
+     0,
+     0,
+     0
+    ],
+    "first": [
+     {
+      "cue": 1,
+      "need": 0,
+      "action": 0,
+      "returned": 1,
+      "address": 2,
+      "selected": 0,
+      "after": 3,
+      "flip": 0,
+      "skip": 0
+     },
+     {
+      "cue": 1,
+      "need": 0,
+      "action": 0,
+      "returned": 1,
+      "address": 2,
+      "selected": 0,
+      "after": 0,
+      "flip": 0,
+      "skip": 1
+     }
+    ],
+    "last16": 0
+   },
+   "matched_flip": {
+    "at": 11,
+    "action": {
+     "count": 5,
+     "first": 12,
+     "last": 16,
+     "firstEqualAfter": 17,
+     "equalThroughEndFrom": 17
+    },
+    "state": {
+     "count": 24,
+     "first": 11,
+     "last": 34,
+     "firstEqualAfter": 35,
+     "equalThroughEndFrom": 35
+    },
+    "opportunity": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "returned": {
+     "count": 6,
+     "first": 11,
+     "last": 16,
+     "firstEqualAfter": 17,
+     "equalThroughEndFrom": 17
+    },
+    "maxEdges": 4,
+    "firstMax": 13,
+    "sameActionDifferentState": 19,
+    "endWeightsDiffer": 0,
+    "outcomeCount": [
+     219,
+     220
+    ],
+    "exposures": [
+     {
+      "1": 70,
+      "3": 56,
+      "2": 69,
+      "0": 49
+     },
+     {
+      "1": 70,
+      "3": 56,
+      "2": 69,
+      "0": 49
+     }
+    ],
+    "differentPairSet": 0,
+    "skillDifferentSteps": 13,
+    "endSkill": [
+     1.0,
+     1.0
+    ],
+    "first16": [
+     5,
+     16,
+     0
+    ],
+    "last32": [
+     0,
+     0,
+     0
+    ],
+    "first": [
+     {
+      "cue": 0,
+      "need": 1,
+      "action": 1,
+      "returned": 1,
+      "address": 1,
+      "selected": 3,
+      "after": 6,
+      "flip": 0,
+      "skip": 0
+     },
+     {
+      "cue": 0,
+      "need": 1,
+      "action": 1,
+      "returned": 0,
+      "address": 1,
+      "selected": 3,
+      "after": 0,
+      "flip": 1,
+      "skip": 0
+     }
+    ],
+    "last16": 0
+   },
+   "matched_skip": {
+    "at": 11,
+    "action": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "state": {
+     "count": 8,
+     "first": 11,
+     "last": 18,
+     "firstEqualAfter": 19,
+     "equalThroughEndFrom": 19
+    },
+    "opportunity": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "returned": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "maxEdges": 1,
+    "firstMax": 11,
+    "sameActionDifferentState": 8,
+    "endWeightsDiffer": 0,
+    "outcomeCount": [
+     219,
+     219
+    ],
+    "exposures": [
+     {
+      "1": 70,
+      "3": 56,
+      "2": 69,
+      "0": 49
+     },
+     {
+      "1": 70,
+      "3": 56,
+      "2": 69,
+      "0": 49
+     }
+    ],
+    "differentPairSet": 0,
+    "skillDifferentSteps": 0,
+    "endSkill": [
+     1.0,
+     1.0
+    ],
+    "first16": [
+     0,
+     8,
+     0
+    ],
+    "last32": [
+     0,
+     0,
+     0
+    ],
+    "first": [
+     {
+      "cue": 0,
+      "need": 1,
+      "action": 1,
+      "returned": 1,
+      "address": 1,
+      "selected": 3,
+      "after": 6,
+      "flip": 0,
+      "skip": 0
+     },
+     {
+      "cue": 0,
+      "need": 1,
+      "action": 1,
+      "returned": 1,
+      "address": 1,
+      "selected": 3,
+      "after": 3,
+      "flip": 0,
+      "skip": 1
+     }
+    ],
+    "last16": 0
+   },
+   "contingent_flip": {
+    "at": 11,
+    "action": {
+     "count": 5,
+     "first": 12,
+     "last": 16,
+     "firstEqualAfter": 17,
+     "equalThroughEndFrom": 17
+    },
+    "state": {
+     "count": 24,
+     "first": 11,
+     "last": 34,
+     "firstEqualAfter": 35,
+     "equalThroughEndFrom": 35
+    },
+    "opportunity": {
+     "count": 5,
+     "first": 13,
+     "last": 17,
+     "firstEqualAfter": 18,
+     "equalThroughEndFrom": 18
+    },
+    "returned": {
+     "count": 6,
+     "first": 11,
+     "last": 16,
+     "firstEqualAfter": 17,
+     "equalThroughEndFrom": 17
+    },
+    "maxEdges": 5,
+    "firstMax": 14,
+    "sameActionDifferentState": 19,
+    "endWeightsDiffer": 0,
+    "outcomeCount": [
+     219,
+     220
+    ],
+    "exposures": [
+     {
+      "0": 57,
+      "3": 69,
+      "2": 56,
+      "1": 62
+     },
+     {
+      "0": 56,
+      "2": 56,
+      "3": 69,
+      "1": 63
+     }
+    ],
+    "differentPairSet": 0,
+    "skillDifferentSteps": 18,
+    "endSkill": [
+     1.0,
+     1.0
+    ],
+    "first16": [
+     5,
+     16,
+     5
+    ],
+    "last32": [
+     0,
+     0,
+     0
+    ],
+    "first": [
+     {
+      "cue": 0,
+      "need": 1,
+      "action": 1,
+      "returned": 1,
+      "address": 1,
+      "selected": 0,
+      "after": 3,
+      "flip": 0,
+      "skip": 0
+     },
+     {
+      "cue": 0,
+      "need": 1,
+      "action": 1,
+      "returned": 0,
+      "address": 1,
+      "selected": 0,
+      "after": -3,
+      "flip": 1,
+      "skip": 0
+     }
+    ],
+    "last16": 0
+   },
+   "contingent_skip": {
+    "at": 11,
+    "action": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "state": {
+     "count": 24,
+     "first": 11,
+     "last": 34,
+     "firstEqualAfter": 35,
+     "equalThroughEndFrom": 35
+    },
+    "opportunity": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "returned": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "maxEdges": 1,
+    "firstMax": 11,
+    "sameActionDifferentState": 24,
+    "endWeightsDiffer": 0,
+    "outcomeCount": [
+     219,
+     219
+    ],
+    "exposures": [
+     {
+      "0": 57,
+      "3": 69,
+      "2": 56,
+      "1": 62
+     },
+     {
+      "0": 57,
+      "3": 69,
+      "2": 56,
+      "1": 62
+     }
+    ],
+    "differentPairSet": 0,
+    "skillDifferentSteps": 18,
+    "endSkill": [
+     1.0,
+     1.0
+    ],
+    "first16": [
+     0,
+     16,
+     0
+    ],
+    "last32": [
+     0,
+     0,
+     0
+    ],
+    "first": [
+     {
+      "cue": 0,
+      "need": 1,
+      "action": 1,
+      "returned": 1,
+      "address": 1,
+      "selected": 0,
+      "after": 3,
+      "flip": 0,
+      "skip": 0
+     },
+     {
+      "cue": 0,
+      "need": 1,
+      "action": 1,
+      "returned": 1,
+      "address": 1,
+      "selected": 0,
+      "after": 0,
+      "flip": 0,
+      "skip": 1
+     }
+    ],
+    "last16": 0
+   }
+  }
+ }
+}

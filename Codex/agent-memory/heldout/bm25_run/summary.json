@@ -1,0 +1,74 @@
+{
+  "dataset_sha256": "24d5c3f09ce0ce15625cb9f8a98f44f0d864ca6c94d7b4ad04eb697ca3a5ff45",
+  "dataset_commit": "7ea066982b140a19337e17e60d45d4076e042faf",
+  "official_repo_commit": "538026089d1a8a8eff05121d0db89b388f360eba",
+  "items": 800,
+  "all": {
+    "n": 800,
+    "answer_line@1": 0.23625,
+    "answer_line@5": 0.53375,
+    "answer_line@10": 0.5675
+  },
+  "single-hop": {
+    "n": 400,
+    "answer_line@1": 0.4675,
+    "answer_line@5": 0.9975,
+    "answer_line@10": 0.9975
+  },
+  "multi-hop": {
+    "n": 400,
+    "answer_line@1": 0.005,
+    "answer_line@5": 0.07,
+    "answer_line@10": 0.1375
+  },
+  "factconsolidation_mh_262k": {
+    "n": 100,
+    "answer_line@1": 0,
+    "answer_line@5": 0.09,
+    "answer_line@10": 0.11
+  },
+  "factconsolidation_mh_32k": {
+    "n": 100,
+    "answer_line@1": 0.01,
+    "answer_line@5": 0.06,
+    "answer_line@10": 0.09
+  },
+  "factconsolidation_mh_64k": {
+    "n": 100,
+    "answer_line@1": 0.01,
+    "answer_line@5": 0.04,
+    "answer_line@10": 0.09
+  },
+  "factconsolidation_mh_6k": {
+    "n": 100,
+    "answer_line@1": 0,
+    "answer_line@5": 0.09,
+    "answer_line@10": 0.26
+  },
+  "factconsolidation_sh_262k": {
+    "n": 100,
+    "answer_line@1": 0.38,
+    "answer_line@5": 0.99,
+    "answer_line@10": 0.99
+  },
+  "factconsolidation_sh_32k": {
+    "n": 100,
+    "answer_line@1": 0.51,
+    "answer_line@5": 1,
+    "answer_line@10": 1
+  },
+  "factconsolidation_sh_64k": {
+    "n": 100,
+    "answer_line@1": 0.52,
+    "answer_line@5": 1,
+    "answer_line@10": 1
+  },
+  "factconsolidation_sh_6k": {
+    "n": 100,
+    "answer_line@1": 0.46,
+    "answer_line@5": 1,
+    "answer_line@10": 1
+  },
+  "wall_time_seconds": 38.218,
+  "metric_note": "Answer-bearing line coverage after BM25 ranking. The ranker did not read released answers. This is an evidence retrieval metric, not the official LLM QA score."
+}

@@ -1,0 +1,16 @@
+{
+  "cfg": {
+    "budget": 3000,
+    "dense": 0.65,
+    "k": 8,
+    "mode": "mix"
+  },
+  "key": "c2c2efffa358",
+  "n": 930,
+  "number": 3,
+  "prediction": "2e1b0d3cdd00a0d9d015dfdd9e20a7d06466a129b890fe8b97ee2f968685f903",
+  "reused": 137,
+  "split": "hold",
+  "when": "2026-12-13T19:28:21+09:00",
+  "why": "冻结的独立外测"
+}

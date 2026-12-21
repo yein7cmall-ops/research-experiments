@@ -1,0 +1,20 @@
+{
+  "objective": "代理已开启后，按批准计划完成单机约0.1B从零训练的一小时首跑及可恢复实验骨架",
+  "status": "completed",
+  "requirements": [
+    {"id": "proxy_dataset_access", "requirement": "代理开启后官方中文语料可访问并固定revision/许可", "evidence": ["data/license_verification.json", "HF API 200 revision b04c8d1ceb2f5cd4588862100d08de323dccfbaa"], "verified": true},
+    {"id": "bounded_corpus", "requirement": "有界下载并本地化中文语料", "evidence": ["data/raw/wiki_zh_sample.jsonl", "约1GiB/297034条"], "verified": true},
+    {"id": "environment", "requirement": "隔离环境补齐数据依赖且不破坏torch/transformers", "evidence": ["requirements.txt", ".venv", "核心依赖冲突检查为空"], "verified": true},
+    {"id": "random_init_0.1b", "requirement": "约0.1B随机初始化，不加载预训练权重", "evidence": ["model.py build_model", "meta/CPU构造唯一参数98601984"], "verified": true},
+    {"id": "data_schema_splits", "requirement": "schema、来源记录、去重、按文档/任务族切分、train-only tokenizer", "evidence": ["data.py", "prepare.py", "tokenizer.py", "tests/test_data.py"], "verified": true},
+    {"id": "synthetic_experience", "requirement": "程序可验证合成经历，不假称人类亲历", "evidence": ["experience.py", "tests/test_evaluate.py"], "verified": true},
+    {"id": "charm_insight_interfaces", "requirement": "魅力/见解从首轮进入数据与评测接口，人工评审未评为null", "evidence": ["experience.py记录字段", "evaluate.py build_review_sheet", "tests/test_evaluate.py"], "verified": true},
+    {"id": "chunked_loss_equivalence", "requirement": "分块CE与全量loss/梯度等价，正确shift/ignore", "evidence": ["tests/test_model.py 29 passed"], "verified": true},
+    {"id": "checkpoint_resume", "requirement": "完整checkpoint、原子提交、损坏回退、指纹拒绝、逐位恢复", "evidence": ["tests/test_resume.py 17 passed"], "verified": true},
+    {"id": "evaluation_independence", "requirement": "学生评测不含老师输出/参考答案，holdout不用于调参", "evidence": ["evaluate.py", "tests/test_evaluate.py 11 passed", "train.py初始/最终holdout仅报告"], "verified": true},
+    {"id": "gpu_preflight", "requirement": "真实数据GPU短预检，验证显存/吞吐/恢复/生成", "evidence": ["runs/preflight-002/summary.json", "runs/preflight-002/train_log.jsonl", "75.062s/79优化步/2613248输入token/约35k tok/s/4.323GiB"], "verified": true},
+    {"id": "formal_one_hour", "requirement": "正式训练3600秒，记录真实token/吞吐/用时并保存", "evidence": ["formal-002因混合器合成流耗尽bug提前停止，已修复并测试", "runs/formal-003/summary.json", "3600.047s/2554优化步/83705856输入token/stop_reason=budget_exhausted"], "verified": true},
+    {"id": "final_artifacts", "requirement": "交付可恢复权重、tokenizer、配置、日志、初始/最终评测", "evidence": ["runs/formal-003/step_000002554.pt", "tokenizer/tokenizer.json", "runs/formal-003/config_snapshot.json", "runs/formal-003/train_log.jsonl", "runs/formal-003/evaluation_initial.json", "runs/formal-003/evaluation_final.json", "runs/formal-003/audit_report.json"], "verified": true},
+    {"id": "no_overclaim", "requirement": "不宣称已产生文采/人格/自主RSI，不自动部署", "evidence": ["config.state", "audit_report human_fields_null=true", "初始loss10.555/最终loss5.801仅语言建模指标", "未自动部署/未自动重训"], "verified": true}
+  ]
+}

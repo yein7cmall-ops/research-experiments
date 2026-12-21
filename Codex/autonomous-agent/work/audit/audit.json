@@ -1,0 +1,1107 @@
+{
+  "sha256": "28601e1c42a4ec77b44c6a679d51fdc527d92885df5f80f800f52430ba3a9f1b",
+  "source": "legacy/legacy.js",
+  "price": 0.07,
+  "seedRange": [
+    49,
+    72
+  ],
+  "trainingAndValidationIndices": [
+    0,
+    999
+  ],
+  "streamIndices": [
+    3000,
+    3959
+  ],
+  "uniqueWorldInitialStates": 47040,
+  "collidedWorldDrawStates": 0,
+  "actionsAcrossFivePolicies": 115200,
+  "duplicateReferenceActionsExcluded": 23040,
+  "matchesArchivedIntegerCounts": true,
+  "switches": 15,
+  "totals": {
+    "start": {
+      "initial": {
+        "actions": 5760,
+        "miss": 10,
+        "probes": 9758,
+        "extra": 0,
+        "error": 0.001736111111111111,
+        "loss": 0.12032291666666667
+      },
+      "robust": {
+        "actions": 5760,
+        "miss": 10,
+        "probes": 9758,
+        "extra": 0,
+        "error": 0.001736111111111111,
+        "loss": 0.12032291666666667
+      },
+      "fixedGate": {
+        "actions": 5760,
+        "miss": 1,
+        "probes": 10050,
+        "extra": 0,
+        "error": 0.00017361111111111112,
+        "loss": 0.12230902777777777
+      },
+      "monitor": {
+        "actions": 5760,
+        "miss": 10,
+        "probes": 9758,
+        "extra": 0,
+        "error": 0.001736111111111111,
+        "loss": 0.12032291666666667
+      },
+      "live": {
+        "actions": 5760,
+        "miss": 10,
+        "probes": 9818,
+        "extra": 60,
+        "error": 0.001736111111111111,
+        "loss": 0.12105208333333334
+      }
+    },
+    "shift": {
+      "initial": {
+        "actions": 11520,
+        "miss": 3202,
+        "probes": 19429,
+        "extra": 0,
+        "error": 0.2779513888888889,
+        "loss": 0.3960095486111111
+      },
+      "robust": {
+        "actions": 11520,
+        "miss": 2217,
+        "probes": 19429,
+        "extra": 0,
+        "error": 0.19244791666666666,
+        "loss": 0.3105060763888889
+      },
+      "fixedGate": {
+        "actions": 11520,
+        "miss": 1731,
+        "probes": 20030,
+        "extra": 0,
+        "error": 0.15026041666666667,
+        "loss": 0.27197048611111113
+      },
+      "monitor": {
+        "actions": 11520,
+        "miss": 2235,
+        "probes": 19429,
+        "extra": 0,
+        "error": 0.19401041666666666,
+        "loss": 0.3120685763888889
+      },
+      "live": {
+        "actions": 11520,
+        "miss": 2293,
+        "probes": 20569,
+        "extra": 1140,
+        "error": 0.1990451388888889,
+        "loss": 0.32403038194444445
+      }
+    },
+    "return": {
+      "initial": {
+        "actions": 5760,
+        "miss": 10,
+        "probes": 9719,
+        "extra": 0,
+        "error": 0.001736111111111111,
+        "loss": 0.11984895833333334
+      },
+      "robust": {
+        "actions": 5760,
+        "miss": 10,
+        "probes": 9719,
+        "extra": 0,
+        "error": 0.001736111111111111,
+        "loss": 0.11984895833333334
+      },
+      "fixedGate": {
+        "actions": 5760,
+        "miss": 1,
+        "probes": 10013,
+        "extra": 0,
+        "error": 0.00017361111111111112,
+        "loss": 0.121859375
+      },
+      "monitor": {
+        "actions": 5760,
+        "miss": 10,
+        "probes": 9719,
+        "extra": 0,
+        "error": 0.001736111111111111,
+        "loss": 0.11984895833333334
+      },
+      "live": {
+        "actions": 5760,
+        "miss": 10,
+        "probes": 9719,
+        "extra": 0,
+        "error": 0.001736111111111111,
+        "loss": 0.11984895833333334
+      }
+    },
+    "all": {
+      "initial": {
+        "actions": 23040,
+        "miss": 3222,
+        "probes": 38906,
+        "extra": 0,
+        "error": 0.13984375,
+        "loss": 0.25804774305555556
+      },
+      "robust": {
+        "actions": 23040,
+        "miss": 2237,
+        "probes": 38906,
+        "extra": 0,
+        "error": 0.09709201388888888,
+        "loss": 0.21529600694444445
+      },
+      "fixedGate": {
+        "actions": 23040,
+        "miss": 1733,
+        "probes": 40093,
+        "extra": 0,
+        "error": 0.07521701388888889,
+        "loss": 0.19702734375
+      },
+      "monitor": {
+        "actions": 23040,
+        "miss": 2255,
+        "probes": 38906,
+        "extra": 0,
+        "error": 0.0978732638888889,
+        "loss": 0.21607725694444443
+      },
+      "live": {
+        "actions": 23040,
+        "miss": 2313,
+        "probes": 40106,
+        "extra": 1200,
+        "error": 0.100390625,
+        "loss": 0.2222404513888889
+      }
+    }
+  },
+  "seeds": [
+    {
+      "seed": 49,
+      "shift": {
+        "initial": {
+          "actions": 480,
+          "miss": 75,
+          "probes": 821,
+          "extra": 0
+        },
+        "robust": {
+          "actions": 480,
+          "miss": 75,
+          "probes": 821,
+          "extra": 0
+        },
+        "fixedGate": {
+          "actions": 480,
+          "miss": 75,
+          "probes": 821,
+          "extra": 0
+        },
+        "monitor": {
+          "actions": 480,
+          "miss": 75,
+          "probes": 821,
+          "extra": 0
+        },
+        "live": {
+          "actions": 480,
+          "miss": 75,
+          "probes": 857,
+          "extra": 36
+        }
+      },
+      "alert": 256,
+      "closed": 323,
+      "switched": false
+    },
+    {
+      "seed": 50,
+      "shift": {
+        "initial": {
+          "actions": 480,
+          "miss": 188,
+          "probes": 780,
+          "extra": 0
+        },
+        "robust": {
+          "actions": 480,
+          "miss": 116,
+          "probes": 780,
+          "extra": 0
+        },
+        "fixedGate": {
+          "actions": 480,
+          "miss": 88,
+          "probes": 833,
+          "extra": 0
+        },
+        "monitor": {
+          "actions": 480,
+          "miss": 118,
+          "probes": 780,
+          "extra": 0
+        },
+        "live": {
+          "actions": 480,
+          "miss": 109,
+          "probes": 828,
+          "extra": 48
+        }
+      },
+      "alert": 245,
+      "closed": 322,
+      "switched": true
+    },
+    {
+      "seed": 51,
+      "shift": {
+        "initial": {
+          "actions": 480,
+          "miss": 169,
+          "probes": 844,
+          "extra": 0
+        },
+        "robust": {
+          "actions": 480,
+          "miss": 100,
+          "probes": 844,
+          "extra": 0
+        },
+        "fixedGate": {
+          "actions": 480,
+          "miss": 71,
+          "probes": 873,
+          "extra": 0
+        },
+        "monitor": {
+          "actions": 480,
+          "miss": 103,
+          "probes": 844,
+          "extra": 0
+        },
+        "live": {
+          "actions": 480,
+          "miss": 89,
+          "probes": 904,
+          "extra": 60
+        }
+      },
+      "alert": 245,
+      "closed": 328,
+      "switched": true
+    },
+    {
+      "seed": 52,
+      "shift": {
+        "initial": {
+          "actions": 480,
+          "miss": 68,
+          "probes": 871,
+          "extra": 0
+        },
+        "robust": {
+          "actions": 480,
+          "miss": 68,
+          "probes": 871,
+          "extra": 0
+        },
+        "fixedGate": {
+          "actions": 480,
+          "miss": 68,
+          "probes": 871,
+          "extra": 0
+        },
+        "monitor": {
+          "actions": 480,
+          "miss": 68,
+          "probes": 871,
+          "extra": 0
+        },
+        "live": {
+          "actions": 480,
+          "miss": 68,
+          "probes": 907,
+          "extra": 36
+        }
+      },
+      "alert": 260,
+      "closed": 318,
+      "switched": false
+    },
+    {
+      "seed": 53,
+      "shift": {
+        "initial": {
+          "actions": 480,
+          "miss": 168,
+          "probes": 803,
+          "extra": 0
+        },
+        "robust": {
+          "actions": 480,
+          "miss": 116,
+          "probes": 803,
+          "extra": 0
+        },
+        "fixedGate": {
+          "actions": 480,
+          "miss": 75,
+          "probes": 837,
+          "extra": 0
+        },
+        "monitor": {
+          "actions": 480,
+          "miss": 115,
+          "probes": 803,
+          "extra": 0
+        },
+        "live": {
+          "actions": 480,
+          "miss": 89,
+          "probes": 851,
+          "extra": 48
+        }
+      },
+      "alert": 248,
+      "closed": 318,
+      "switched": true
+    },
+    {
+      "seed": 54,
+      "shift": {
+        "initial": {
+          "actions": 480,
+          "miss": 174,
+          "probes": 793,
+          "extra": 0
+        },
+        "robust": {
+          "actions": 480,
+          "miss": 105,
+          "probes": 793,
+          "extra": 0
+        },
+        "fixedGate": {
+          "actions": 480,
+          "miss": 77,
+          "probes": 870,
+          "extra": 0
+        },
+        "monitor": {
+          "actions": 480,
+          "miss": 108,
+          "probes": 793,
+          "extra": 0
+        },
+        "live": {
+          "actions": 480,
+          "miss": 118,
+          "probes": 853,
+          "extra": 60
+        }
+      },
+      "alert": 246,
+      "closed": 341,
+      "switched": true
+    },
+    {
+      "seed": 55,
+      "shift": {
+        "initial": {
+          "actions": 480,
+          "miss": 201,
+          "probes": 843,
+          "extra": 0
+        },
+        "robust": {
+          "actions": 480,
+          "miss": 99,
+          "probes": 843,
+          "extra": 0
+        },
+        "fixedGate": {
+          "actions": 480,
+          "miss": 60,
+          "probes": 877,
+          "extra": 0
+        },
+        "monitor": {
+          "actions": 480,
+          "miss": 101,
+          "probes": 843,
+          "extra": 0
+        },
+        "live": {
+          "actions": 480,
+          "miss": 134,
+          "probes": 891,
+          "extra": 48
+        }
+      },
+      "alert": 252,
+      "closed": 313,
+      "switched": true
+    },
+    {
+      "seed": 56,
+      "shift": {
+        "initial": {
+          "actions": 480,
+          "miss": 179,
+          "probes": 874,
+          "extra": 0
+        },
+        "robust": {
+          "actions": 480,
+          "miss": 98,
+          "probes": 874,
+          "extra": 0
+        },
+        "fixedGate": {
+          "actions": 480,
+          "miss": 77,
+          "probes": 875,
+          "extra": 0
+        },
+        "monitor": {
+          "actions": 480,
+          "miss": 97,
+          "probes": 874,
+          "extra": 0
+        },
+        "live": {
+          "actions": 480,
+          "miss": 90,
+          "probes": 922,
+          "extra": 48
+        }
+      },
+      "alert": 260,
+      "closed": 319,
+      "switched": true
+    },
+    {
+      "seed": 57,
+      "shift": {
+        "initial": {
+          "actions": 480,
+          "miss": 153,
+          "probes": 776,
+          "extra": 0
+        },
+        "robust": {
+          "actions": 480,
+          "miss": 109,
+          "probes": 776,
+          "extra": 0
+        },
+        "fixedGate": {
+          "actions": 480,
+          "miss": 69,
+          "probes": 870,
+          "extra": 0
+        },
+        "monitor": {
+          "actions": 480,
+          "miss": 112,
+          "probes": 776,
+          "extra": 0
+        },
+        "live": {
+          "actions": 480,
+          "miss": 136,
+          "probes": 836,
+          "extra": 60
+        }
+      },
+      "alert": 243,
+      "closed": 344,
+      "switched": true
+    },
+    {
+      "seed": 58,
+      "shift": {
+        "initial": {
+          "actions": 480,
+          "miss": 79,
+          "probes": 774,
+          "extra": 0
+        },
+        "robust": {
+          "actions": 480,
+          "miss": 79,
+          "probes": 774,
+          "extra": 0
+        },
+        "fixedGate": {
+          "actions": 480,
+          "miss": 79,
+          "probes": 774,
+          "extra": 0
+        },
+        "monitor": {
+          "actions": 480,
+          "miss": 79,
+          "probes": 774,
+          "extra": 0
+        },
+        "live": {
+          "actions": 480,
+          "miss": 79,
+          "probes": 810,
+          "extra": 36
+        }
+      },
+      "alert": 249,
+      "closed": 328,
+      "switched": false
+    },
+    {
+      "seed": 59,
+      "shift": {
+        "initial": {
+          "actions": 480,
+          "miss": 72,
+          "probes": 750,
+          "extra": 0
+        },
+        "robust": {
+          "actions": 480,
+          "miss": 72,
+          "probes": 750,
+          "extra": 0
+        },
+        "fixedGate": {
+          "actions": 480,
+          "miss": 72,
+          "probes": 750,
+          "extra": 0
+        },
+        "monitor": {
+          "actions": 480,
+          "miss": 72,
+          "probes": 750,
+          "extra": 0
+        },
+        "live": {
+          "actions": 480,
+          "miss": 72,
+          "probes": 798,
+          "extra": 48
+        }
+      },
+      "alert": 253,
+      "closed": 374,
+      "switched": false
+    },
+    {
+      "seed": 60,
+      "shift": {
+        "initial": {
+          "actions": 480,
+          "miss": 66,
+          "probes": 763,
+          "extra": 0
+        },
+        "robust": {
+          "actions": 480,
+          "miss": 66,
+          "probes": 763,
+          "extra": 0
+        },
+        "fixedGate": {
+          "actions": 480,
+          "miss": 66,
+          "probes": 763,
+          "extra": 0
+        },
+        "monitor": {
+          "actions": 480,
+          "miss": 66,
+          "probes": 763,
+          "extra": 0
+        },
+        "live": {
+          "actions": 480,
+          "miss": 66,
+          "probes": 811,
+          "extra": 48
+        }
+      },
+      "alert": 258,
+      "closed": 357,
+      "switched": false
+    },
+    {
+      "seed": 61,
+      "shift": {
+        "initial": {
+          "actions": 480,
+          "miss": 78,
+          "probes": 743,
+          "extra": 0
+        },
+        "robust": {
+          "actions": 480,
+          "miss": 78,
+          "probes": 743,
+          "extra": 0
+        },
+        "fixedGate": {
+          "actions": 480,
+          "miss": 78,
+          "probes": 743,
+          "extra": 0
+        },
+        "monitor": {
+          "actions": 480,
+          "miss": 78,
+          "probes": 743,
+          "extra": 0
+        },
+        "live": {
+          "actions": 480,
+          "miss": 118,
+          "probes": 791,
+          "extra": 48
+        }
+      },
+      "alert": 258,
+      "closed": 365,
+      "switched": true
+    },
+    {
+      "seed": 62,
+      "shift": {
+        "initial": {
+          "actions": 480,
+          "miss": 78,
+          "probes": 776,
+          "extra": 0
+        },
+        "robust": {
+          "actions": 480,
+          "miss": 78,
+          "probes": 776,
+          "extra": 0
+        },
+        "fixedGate": {
+          "actions": 480,
+          "miss": 78,
+          "probes": 776,
+          "extra": 0
+        },
+        "monitor": {
+          "actions": 480,
+          "miss": 78,
+          "probes": 776,
+          "extra": 0
+        },
+        "live": {
+          "actions": 480,
+          "miss": 78,
+          "probes": 824,
+          "extra": 48
+        }
+      },
+      "alert": 256,
+      "closed": 350,
+      "switched": false
+    },
+    {
+      "seed": 63,
+      "shift": {
+        "initial": {
+          "actions": 480,
+          "miss": 79,
+          "probes": 864,
+          "extra": 0
+        },
+        "robust": {
+          "actions": 480,
+          "miss": 79,
+          "probes": 864,
+          "extra": 0
+        },
+        "fixedGate": {
+          "actions": 480,
+          "miss": 79,
+          "probes": 864,
+          "extra": 0
+        },
+        "monitor": {
+          "actions": 480,
+          "miss": 79,
+          "probes": 864,
+          "extra": 0
+        },
+        "live": {
+          "actions": 480,
+          "miss": 122,
+          "probes": 912,
+          "extra": 48
+        }
+      },
+      "alert": 251,
+      "closed": 324,
+      "switched": true
+    },
+    {
+      "seed": 64,
+      "shift": {
+        "initial": {
+          "actions": 480,
+          "miss": 159,
+          "probes": 820,
+          "extra": 0
+        },
+        "robust": {
+          "actions": 480,
+          "miss": 116,
+          "probes": 820,
+          "extra": 0
+        },
+        "fixedGate": {
+          "actions": 480,
+          "miss": 61,
+          "probes": 880,
+          "extra": 0
+        },
+        "monitor": {
+          "actions": 480,
+          "miss": 116,
+          "probes": 820,
+          "extra": 0
+        },
+        "live": {
+          "actions": 480,
+          "miss": 85,
+          "probes": 880,
+          "extra": 60
+        }
+      },
+      "alert": 247,
+      "closed": 327,
+      "switched": true
+    },
+    {
+      "seed": 65,
+      "shift": {
+        "initial": {
+          "actions": 480,
+          "miss": 177,
+          "probes": 843,
+          "extra": 0
+        },
+        "robust": {
+          "actions": 480,
+          "miss": 106,
+          "probes": 843,
+          "extra": 0
+        },
+        "fixedGate": {
+          "actions": 480,
+          "miss": 65,
+          "probes": 886,
+          "extra": 0
+        },
+        "monitor": {
+          "actions": 480,
+          "miss": 106,
+          "probes": 843,
+          "extra": 0
+        },
+        "live": {
+          "actions": 480,
+          "miss": 90,
+          "probes": 903,
+          "extra": 60
+        }
+      },
+      "alert": 249,
+      "closed": 335,
+      "switched": true
+    },
+    {
+      "seed": 66,
+      "shift": {
+        "initial": {
+          "actions": 480,
+          "miss": 192,
+          "probes": 842,
+          "extra": 0
+        },
+        "robust": {
+          "actions": 480,
+          "miss": 97,
+          "probes": 842,
+          "extra": 0
+        },
+        "fixedGate": {
+          "actions": 480,
+          "miss": 63,
+          "probes": 869,
+          "extra": 0
+        },
+        "monitor": {
+          "actions": 480,
+          "miss": 100,
+          "probes": 842,
+          "extra": 0
+        },
+        "live": {
+          "actions": 480,
+          "miss": 93,
+          "probes": 902,
+          "extra": 60
+        }
+      },
+      "alert": 249,
+      "closed": 327,
+      "switched": true
+    },
+    {
+      "seed": 67,
+      "shift": {
+        "initial": {
+          "actions": 480,
+          "miss": 160,
+          "probes": 802,
+          "extra": 0
+        },
+        "robust": {
+          "actions": 480,
+          "miss": 93,
+          "probes": 802,
+          "extra": 0
+        },
+        "fixedGate": {
+          "actions": 480,
+          "miss": 65,
+          "probes": 828,
+          "extra": 0
+        },
+        "monitor": {
+          "actions": 480,
+          "miss": 93,
+          "probes": 802,
+          "extra": 0
+        },
+        "live": {
+          "actions": 480,
+          "miss": 160,
+          "probes": 802,
+          "extra": 0
+        }
+      },
+      "alert": 35,
+      "closed": 118,
+      "switched": false
+    },
+    {
+      "seed": 68,
+      "shift": {
+        "initial": {
+          "actions": 480,
+          "miss": 178,
+          "probes": 769,
+          "extra": 0
+        },
+        "robust": {
+          "actions": 480,
+          "miss": 104,
+          "probes": 769,
+          "extra": 0
+        },
+        "fixedGate": {
+          "actions": 480,
+          "miss": 82,
+          "probes": 874,
+          "extra": 0
+        },
+        "monitor": {
+          "actions": 480,
+          "miss": 105,
+          "probes": 769,
+          "extra": 0
+        },
+        "live": {
+          "actions": 480,
+          "miss": 102,
+          "probes": 817,
+          "extra": 48
+        }
+      },
+      "alert": 253,
+      "closed": 329,
+      "switched": true
+    },
+    {
+      "seed": 69,
+      "shift": {
+        "initial": {
+          "actions": 480,
+          "miss": 75,
+          "probes": 763,
+          "extra": 0
+        },
+        "robust": {
+          "actions": 480,
+          "miss": 75,
+          "probes": 763,
+          "extra": 0
+        },
+        "fixedGate": {
+          "actions": 480,
+          "miss": 75,
+          "probes": 763,
+          "extra": 0
+        },
+        "monitor": {
+          "actions": 480,
+          "miss": 75,
+          "probes": 763,
+          "extra": 0
+        },
+        "live": {
+          "actions": 480,
+          "miss": 75,
+          "probes": 811,
+          "extra": 48
+        }
+      },
+      "alert": 268,
+      "closed": 359,
+      "switched": false
+    },
+    {
+      "seed": 70,
+      "shift": {
+        "initial": {
+          "actions": 480,
+          "miss": 73,
+          "probes": 813,
+          "extra": 0
+        },
+        "robust": {
+          "actions": 480,
+          "miss": 73,
+          "probes": 813,
+          "extra": 0
+        },
+        "fixedGate": {
+          "actions": 480,
+          "miss": 73,
+          "probes": 813,
+          "extra": 0
+        },
+        "monitor": {
+          "actions": 480,
+          "miss": 73,
+          "probes": 813,
+          "extra": 0
+        },
+        "live": {
+          "actions": 480,
+          "miss": 73,
+          "probes": 849,
+          "extra": 36
+        }
+      },
+      "alert": 258,
+      "closed": 324,
+      "switched": false
+    },
+    {
+      "seed": 71,
+      "shift": {
+        "initial": {
+          "actions": 480,
+          "miss": 191,
+          "probes": 839,
+          "extra": 0
+        },
+        "robust": {
+          "actions": 480,
+          "miss": 112,
+          "probes": 839,
+          "extra": 0
+        },
+        "fixedGate": {
+          "actions": 480,
+          "miss": 75,
+          "probes": 844,
+          "extra": 0
+        },
+        "monitor": {
+          "actions": 480,
+          "miss": 114,
+          "probes": 839,
+          "extra": 0
+        },
+        "live": {
+          "actions": 480,
+          "miss": 98,
+          "probes": 899,
+          "extra": 60
+        }
+      },
+      "alert": 247,
+      "closed": 328,
+      "switched": true
+    },
+    {
+      "seed": 72,
+      "shift": {
+        "initial": {
+          "actions": 480,
+          "miss": 170,
+          "probes": 863,
+          "extra": 0
+        },
+        "robust": {
+          "actions": 480,
+          "miss": 103,
+          "probes": 863,
+          "extra": 0
+        },
+        "fixedGate": {
+          "actions": 480,
+          "miss": 60,
+          "probes": 876,
+          "extra": 0
+        },
+        "monitor": {
+          "actions": 480,
+          "miss": 104,
+          "probes": 863,
+          "extra": 0
+        },
+        "live": {
+          "actions": 480,
+          "miss": 74,
+          "probes": 911,
+          "extra": 48
+        }
+      },
+      "alert": 246,
+      "closed": 302,
+      "switched": true
+    }
+  ]
+}

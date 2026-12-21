@@ -1,0 +1,59 @@
+% Paper-ready section. Standard LaTeX/BibTeX, no custom macros.
+\section{Related work}
+\label{sec:retraction-related}
+
+\paragraph{Memory organization and temporal validity.}
+MemGPT moves information across memory tiers, A-MEM links and revises notes, and Mem0 extracts and consolidates conversational memories
+\cite{packer2024memgpt,xu2025amem,chhikara2025mem0}.
+Zep uses a temporal graph to retain historical relationships \cite{rasmussen2025zep}.
+These choices affect which evidence a reader can see.
+A record may carry an invalidation time yet still reach the reader, as shown in a study of read-time revocation \cite{shen2026revoked}.
+MemGov repairs incompatible sets of retrieved objects, and LEDGER separately scores evidence selection and answer quality \cite{christou2026memgov,islam2026ledger}.
+We ask when a previously assembled input ceases to represent the active corpus.
+Our component experiments describe specific local read policies.
+The open-source Graphiti engine and Letta memory blocks each expose only part of the corresponding service or agent stack \cite{graphitidocs,lettablocks}.
+
+\paragraph{Repair after a correction or withdrawal.}
+MemoRepair first hides affected descendants and then selects a validated set for republication \cite{zhao2026memorepair}.
+Wang et al.\ trace dependencies from memory to actions, preserve independent support, and selectively replay affected work \cite{wang2026rollback}.
+Chae et al.\ distinguish historical lineage, sensitivity to an update, and error in the stored value \cite{chae2026lineage}.
+Xu et al.\ examine the persistence of claims after source revocation and index generated artifacts by the chunks that entered their prompts \cite{xu2026revocation}.
+Our unit of validation is the evidence actually assembled for a reader, including identities, selected passages, and their presentation order.
+A withdrawal outside the previous top-$k$ can change this evidence through collection statistics or score normalization.
+Conversely, an edit to a retrieved document may leave its displayed excerpt unchanged.
+We test both cases against a fresh retrieval over the edited corpus.
+A changed input triggers revalidation even if the eventual answer would happen to be the same.
+
+\paragraph{Incremental maintenance of ranked evidence.}
+Maintaining derived relations after insertions and deletions is a classical database problem.
+Counting alternative derivations and deleting then rederiving affected tuples are established techniques \cite{gupta1993views}.
+Search systems likewise predict when incremental indexes make cached results stale \cite{blanco2010cache}.
+Continuous text queries use thresholds to handle arrivals and expirations, and two-stage ranking can avoid fully scoring unpromising candidates \cite{mouratidis2011continuous,broder2003wand}.
+We specialize these ideas to a fixed query and a deterministic reader projection.
+For the nonnegative BM25 variant studied here, changes to document frequency and average length bound the new contribution of each unchanged term.
+The hybrid implementation also recomputes the extrema used for normalization and keeps ties until they can be resolved.
+Our empirical checks compare the resulting view with exhaustive retrieval.
+We separately measure ranking work, downstream writes, and model tokens, including a control that caches complete reader inputs.
+
+\paragraph{Publication, recovery, and runtime boundaries.}
+REVISE revalidates reusable work in revised workflows, and Qiu and Chen study how to protect reads that assemble evidence across multiple operations \cite{qi2026revise,qiu2026read}.
+MemTX stages belief commits and models cascading repair of tool effects.
+MemTxn verifies source support and restores application-visible state \cite{li2026memtx,cui2026memtxn}.
+ChronoMem selects historical memory snapshots in response to natural-language rollback requests \cite{su2026chrono}.
+Replay from a LangGraph checkpoint can re-execute subsequent calls, while a full Cube Sandbox snapshot can restore a sandbox in place \cite{langgraphtime,cube090}.
+We use runtime restoration as an interruption boundary and check the active application revision before exposing results.
+Our claim concerns visibility within the tested branch.
+Archives, snapshots, model parameters, and effects already committed outside the controlled store require separate guarantees.
+Lineage-based cryptographic erasure, for instance, has a stronger storage-level objective \cite{ameur2026linera}.
+
+\paragraph{Evidence and evaluation.}
+LongMemEval separates memory retrieval from question answering.
+MemoryAgentBench includes conflict resolution over streams of updated facts \cite{wu2025longmemeval,hu2026memoryagentbench}.
+On FactConsolidation, competing earlier statements can mislead a reader even when the newest fact is present \cite{poikarayil2026obsolete}.
+StaleBench derives temporal labels from TempLAMA and measures whether current and superseded versions reach the same context \cite{dhingra2022templama,murshed2026stalebench}.
+Bemula pairs forgetting requests with controls and tests preservation and relearning.
+AfterDeleteBench uses never-exposed controls to distinguish residual disclosure from guessing \cite{xie2026bemula,saleh2026afterdelete}.
+These designs motivate separate endpoints for visible evidence, agreement with reconstruction, and answer correctness.
+We use the released FactConsolidation answer metric and StaleBench retrieval evaluator for their original tasks \cite{factscorer,stalescorer}.
+The original labels do not define the correct answer after a new counterfactual edit.
+We report those additional edits as consistency tests and keep local answer proxies separate from the LongMemEval judge \cite{longmemjudge}.

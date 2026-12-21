@@ -1,0 +1,23 @@
+{
+  "run_id": "f3e72956-d092-443c-b7d0-45a21116f4f6",
+  "mode": "local",
+  "model": "deterministic-test-model",
+  "initial_answer": "The current project deadline is 2026-12-20.",
+  "corrected_answer": "The corrected deadline is 2026-12-27.",
+  "replacement_fact_id": "fact-d4437cb0a6e7",
+  "affected_node_ids": [
+    "derived-email-v1",
+    "derived-summary-v1"
+  ],
+  "stale_leakage": 1,
+  "active_memory_count": 5,
+  "event_counts": {
+    "memory.fact.created": 4,
+    "memory.derived.created": 2,
+    "memory.retrieval": 2,
+    "model.call.completed": 2,
+    "agent.run.completed": 2,
+    "memory.derived.recomputed": 2,
+    "memory.fact.retracted": 1
+  }
+}

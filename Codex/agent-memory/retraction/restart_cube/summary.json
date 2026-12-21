@@ -1,0 +1,34 @@
+[
+  {
+    "case_id": "correct-02",
+    "writer_pid": 14328,
+    "reader_pid": 16952,
+    "rejected": "Snapshot would overwrite a newer or conflicting version",
+    "state_exact": true,
+    "digest": "9e691b9286471a8891cdc2697db72c5072f0e91aa16a8264c521809d2f8fbcb3"
+  },
+  {
+    "case_id": "forget-02",
+    "writer_pid": 2524,
+    "reader_pid": 22764,
+    "rejected": "Snapshot would resurrect a retracted record",
+    "state_exact": true,
+    "digest": "40ce7cc278ffc945dd04ab4a217ede0cb31945967cd9f6c5018d8ce47a0a73ec"
+  },
+  {
+    "case_id": "correct-03",
+    "writer_pid": 4708,
+    "reader_pid": 19920,
+    "rejected": "Snapshot would overwrite a newer or conflicting version",
+    "state_exact": true,
+    "digest": "5d317bca50b52abcda72084d75426cd72360ca55c97315e202f6210cf7da04e7"
+  },
+  {
+    "case_id": "forget-03",
+    "writer_pid": 20576,
+    "reader_pid": 17228,
+    "rejected": "Snapshot would resurrect a retracted record",
+    "state_exact": true,
+    "digest": "0d418ab17e5db56b7e2221a42ea87207f8ce2a697ce908aaf0c270805efe3da5"
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "best": false,
+  "cfg": {
+    "c": 5.0,
+    "floor": 0.0,
+    "method": "relative",
+    "model": "linear",
+    "pool": "mix",
+    "word": true
+  },
+  "key": "b063c0fa4126a2d0",
+  "metrics": {
+    "exact": 15,
+    "extra_cells": 0,
+    "good_write": 7,
+    "min_coverage": 1,
+    "missed": 6,
+    "n": 24,
+    "need": 16,
+    "omitted_cells": 24,
+    "unexpected": 0,
+    "unresolved": 3,
+    "utility": 2.25,
+    "write": 10,
+    "wrong_scope": 3,
+    "wrong_write": 3
+  },
+  "number": 5,
+  "predictions": "fb3b76adaefbd9b24734fc729a2b99c3a814ea2acf8b46fc6abc32afcd64a61e",
+  "reason": "换成词语和位置标记，检验表面差异",
+  "seconds": 0.14
+}

@@ -1,0 +1,36 @@
+{
+  "seeds": [
+    44001,
+    44128
+  ],
+  "warm": 64,
+  "test": 32,
+  "conditions": [
+    "own",
+    "always",
+    "never",
+    "noRevision",
+    "static",
+    "teacher"
+  ],
+  "design": "Free actions, no social conditioning, changing positions/costs and delayed resource returns, no imposed first English question. Snapshot after 64 independently completed inquiry tasks. Continue the SAME lifetime in each arm until 32 more inquiries end and 64 new 16-example learning-method episodes finish. Cost = final sensor risk over 16 cases plus 0.06 per purchase; grade never enters learner. Log single/pair/triple reversals, hidden and noise separately. Method comparison: equal paired learning episode IDs and pre-feedback prediction errors; no return fed to the meta-learner except the actual exercise labels. Measure elapsed decisions and price as outcomes, not held fixed. Local teacher is the pinned offline model cache; only observations without test labels queried.",
+  "gates": "Count seeds, not episodes. On hidden and noise combined, learned cost beats both always and never by >.005 and majority wins; buys >70% helpful and <30% noise pooled. Under reversals, improve final risk by >.05 vs noRevision. Adaptive vs static: lower mean Brier by >.01 with majority wins, no loss >.01 in first four episodes of a channel change. Teacher: report asked, verified, adopted and Brier without requiring benefit. No assertion of open-ended reasoning.",
+  "pins": {
+    "field_trial.cjs": "9c60dcef583ccc5811bafd8757f8b3dc687671a83864aaf4e7830ec009c48896",
+    "teacher_output.json": "913fc0398233cef3d9a4c9a47276294b001f77b4efc9a25866a87452ea9b3def",
+    "agency.js": "1c3f9123e056e5623bdb60269a977799d581bfdedb678484bddc1b8a858f8a51",
+    "habitat.js": "4adbf15bcb6186d6545c954c600a8e7a90100a5001453e78b4c0f2ae2fa9677f",
+    "credit.js": "024446be44ab00b82e5864cd140d4faf34d76f8100eba26797e5c0d1d622ef9d",
+    "student.js": "2bbd5a47da22cc9b3bcb137f809fab5ad37a3184c9ac88c43f7fbaa81c42f91e",
+    "school.js": "62c6ab00e4e98bf1654d4294576984a5bd11b79e4334a84f02eeec6cfc8c5092",
+    "english.js": "232fcec46992114361a49655a4e63a1fdfb1d9714f32edf9031bf6743fea90f1",
+    "inquiry_world.js": "a0c4fd253923ef78890313662da7b29f7c415d47dd6f223a2200fa356258f667",
+    "scientist.js": "3030aeb49f1a5ed244a2ee7f972afccf610785161083024f6f683fb7f76ad828",
+    "check_inquiry.js": "132239300e95c2918820751f8ebefe3ad2a720dbf0947b4dc1b17077188a13ca",
+    "retention.js": "f154a154dde9aea1db2721171de3e0df1285031c857da8bc8b175d71916671da",
+    "plastic.js": "510694495cf2d2a177e812cc454f4df41063ec7a0fee7f36bf96eab2e52ec476",
+    "transfer.js": "ed1532050702ddffed7a064450bd40c596ba3e7cb9e1fcbe85dafb305f8b390d",
+    "../neuro/circuit.js": "efe10f442771173594a117e6ec53ce84328a48a84e0f528c65d87bf38c76c79d",
+    "archive.cjs": "c0fb6a5fffe4f1e8e43044e7cc69bb5ee6f2b464ee7179cf97a4d650aac35c39"
+  }
+}

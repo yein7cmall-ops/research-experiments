@@ -1,0 +1,5291 @@
+{
+  "plan": "5dc6edc5b84cd879eb8cfcab8b78867a301e74b368a1039fa1743f553266a5c7",
+  "summary": [
+    {
+      "environment": "stimulus",
+      "exposure": "rotating",
+      "intact": {
+        "mean": 0.246063232421875,
+        "up": 128,
+        "down": 0,
+        "equal": 0
+      },
+      "cutFeature": {
+        "mean": -0.000213623046875,
+        "up": 36,
+        "down": 45,
+        "equal": 47
+      },
+      "cutPlace": {
+        "mean": 0.247467041015625,
+        "up": 128,
+        "down": 0,
+        "equal": 0
+      },
+      "cutBoth": {
+        "mean": 0,
+        "up": 0,
+        "down": 0,
+        "equal": 128
+      },
+      "extinguish": {
+        "mean": -0.000030517578125,
+        "up": 27,
+        "down": 28,
+        "equal": 73
+      }
+    },
+    {
+      "environment": "stimulus",
+      "exposure": "stationary",
+      "intact": {
+        "mean": 0.001922607421875,
+        "up": 46,
+        "down": 38,
+        "equal": 44
+      },
+      "cutFeature": {
+        "mean": -0.1329345703125,
+        "up": 0,
+        "down": 125,
+        "equal": 3
+      },
+      "cutPlace": {
+        "mean": 0.138153076171875,
+        "up": 125,
+        "down": 0,
+        "equal": 3
+      },
+      "cutBoth": {
+        "mean": 0,
+        "up": 0,
+        "down": 0,
+        "equal": 128
+      },
+      "extinguish": {
+        "mean": -0.00018310546875,
+        "up": 23,
+        "down": 29,
+        "equal": 76
+      }
+    },
+    {
+      "environment": "location",
+      "exposure": "rotating",
+      "intact": {
+        "mean": 0.28143310546875,
+        "up": 128,
+        "down": 0,
+        "equal": 0
+      },
+      "cutFeature": {
+        "mean": 0.28179931640625,
+        "up": 128,
+        "down": 0,
+        "equal": 0
+      },
+      "cutPlace": {
+        "mean": 0.0040283203125,
+        "up": 44,
+        "down": 35,
+        "equal": 49
+      },
+      "cutBoth": {
+        "mean": 0,
+        "up": 0,
+        "down": 0,
+        "equal": 128
+      },
+      "extinguish": {
+        "mean": -0.000244140625,
+        "up": 18,
+        "down": 26,
+        "equal": 84
+      }
+    },
+    {
+      "environment": "location",
+      "exposure": "stationary",
+      "intact": {
+        "mean": 0.002166748046875,
+        "up": 46,
+        "down": 37,
+        "equal": 45
+      },
+      "cutFeature": {
+        "mean": 0.140106201171875,
+        "up": 125,
+        "down": 1,
+        "equal": 2
+      },
+      "cutPlace": {
+        "mean": -0.1378173828125,
+        "up": 0,
+        "down": 127,
+        "equal": 1
+      },
+      "cutBoth": {
+        "mean": 0,
+        "up": 0,
+        "down": 0,
+        "equal": 128
+      },
+      "extinguish": {
+        "mean": 0.000335693359375,
+        "up": 28,
+        "down": 17,
+        "equal": 83
+      }
+    }
+  ],
+  "gates": [
+    true,
+    true
+  ],
+  "rows": [
+    {
+      "environment": "stimulus",
+      "exposure": "rotating",
+      "samples": [
+        {
+          "seed": 34001,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.16796875,
+          "cutFeature": -0.09765625,
+          "cutPlace": 0.30078125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34002,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0.046875,
+          "cutFeature": -0.0390625,
+          "cutPlace": 0.1484375,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34003,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0.19921875,
+          "cutFeature": 0.00390625,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34004,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.25,
+          "cutFeature": -0.00390625,
+          "cutPlace": 0.28125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34005,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.11328125,
+          "cutFeature": 0.01171875,
+          "cutPlace": 0.2109375,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34006,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0.25,
+          "cutFeature": -0.015625,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34007,
+          "pos": 2,
+          "alt": 0,
+          "intact": 0.25,
+          "cutFeature": -0.00390625,
+          "cutPlace": 0.1484375,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34008,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0.25,
+          "cutFeature": -0.00390625,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34009,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0.26171875,
+          "cutFeature": 0.00390625,
+          "cutPlace": 0.27734375,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34010,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0.25,
+          "cutFeature": -0.00390625,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34011,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0.25,
+          "cutFeature": 0,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34012,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.125,
+          "cutFeature": 0,
+          "cutPlace": 0.15234375,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34013,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.33203125,
+          "cutFeature": 0.00390625,
+          "cutPlace": 0.25390625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34014,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.34765625,
+          "cutFeature": 0.1640625,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34015,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.30078125,
+          "cutFeature": 0.00390625,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34016,
+          "pos": 2,
+          "alt": 0,
+          "intact": 0.3359375,
+          "cutFeature": 0.00390625,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34017,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0.1484375,
+          "cutFeature": 0.00390625,
+          "cutPlace": 0.1953125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34018,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0.19921875,
+          "cutFeature": 0.00390625,
+          "cutPlace": 0.1796875,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34019,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.08203125,
+          "cutFeature": 0,
+          "cutPlace": 0.1484375,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34020,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.1640625,
+          "cutFeature": 0.08203125,
+          "cutPlace": 0.1796875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34021,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.30078125,
+          "cutFeature": -0.00390625,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34022,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.1640625,
+          "cutFeature": 0.00390625,
+          "cutPlace": 0.1484375,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34023,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0.30078125,
+          "cutFeature": 0,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34024,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0.2578125,
+          "cutFeature": 0,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34025,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.25,
+          "cutFeature": -0.04296875,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34026,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0.25,
+          "cutFeature": -0.00390625,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34027,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0.17578125,
+          "cutFeature": 0,
+          "cutPlace": 0.1796875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34028,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.17578125,
+          "cutFeature": 0,
+          "cutPlace": 0.1484375,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34029,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0.33203125,
+          "cutFeature": 0.03515625,
+          "cutPlace": 0.3359375,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34030,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.1953125,
+          "cutFeature": -0.00390625,
+          "cutPlace": 0.1484375,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34031,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.45703125,
+          "cutFeature": 0.04296875,
+          "cutPlace": 0.33203125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34032,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0.33203125,
+          "cutFeature": 0,
+          "cutPlace": 0.33203125,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34033,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0.1484375,
+          "cutFeature": -0.00390625,
+          "cutPlace": 0.203125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34034,
+          "pos": 2,
+          "alt": 0,
+          "intact": 0.21484375,
+          "cutFeature": 0,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34035,
+          "pos": 2,
+          "alt": 0,
+          "intact": 0.30078125,
+          "cutFeature": 0,
+          "cutPlace": 0.30078125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34036,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0.09765625,
+          "cutFeature": 0,
+          "cutPlace": 0.1953125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34037,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.4296875,
+          "cutFeature": 0,
+          "cutPlace": 0.4296875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34038,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0.25,
+          "cutFeature": -0.00390625,
+          "cutPlace": 0.3046875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34039,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0.1484375,
+          "cutFeature": 0.00390625,
+          "cutPlace": 0.30078125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34040,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0.25,
+          "cutFeature": -0.00390625,
+          "cutPlace": 0.2890625,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34041,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.25,
+          "cutFeature": 0,
+          "cutPlace": 0.296875,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34042,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.30078125,
+          "cutFeature": -0.00390625,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34043,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.1484375,
+          "cutFeature": 0.00390625,
+          "cutPlace": 0.1953125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34044,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.1796875,
+          "cutFeature": 0,
+          "cutPlace": 0.1796875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34045,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0.30078125,
+          "cutFeature": -0.00390625,
+          "cutPlace": 0.15234375,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34046,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0.25,
+          "cutFeature": 0,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34047,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.25,
+          "cutFeature": -0.00390625,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34048,
+          "pos": 2,
+          "alt": 0,
+          "intact": 0.1796875,
+          "cutFeature": 0,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34049,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.34765625,
+          "cutFeature": 0.03125,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34050,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.3515625,
+          "cutFeature": -0.00390625,
+          "cutPlace": 0.34765625,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34051,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.25,
+          "cutFeature": 0,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34052,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.30078125,
+          "cutFeature": -0.04296875,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34053,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0.25,
+          "cutFeature": 0.00390625,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34054,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0.21484375,
+          "cutFeature": 0,
+          "cutPlace": 0.2890625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34055,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0.1796875,
+          "cutFeature": 0.00390625,
+          "cutPlace": 0.203125,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34056,
+          "pos": 2,
+          "alt": 0,
+          "intact": 0.25,
+          "cutFeature": 0,
+          "cutPlace": 0.31640625,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34057,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0.08203125,
+          "cutFeature": -0.00390625,
+          "cutPlace": 0.16796875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34058,
+          "pos": 2,
+          "alt": 0,
+          "intact": 0.2265625,
+          "cutFeature": 0.00390625,
+          "cutPlace": 0.19921875,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34059,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.25,
+          "cutFeature": 0.00390625,
+          "cutPlace": 0.1484375,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34060,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.25,
+          "cutFeature": 0,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34061,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.25,
+          "cutFeature": 0,
+          "cutPlace": 0.3046875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34062,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0.3359375,
+          "cutFeature": 0,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34063,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.25,
+          "cutFeature": 0,
+          "cutPlace": 0.19921875,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34064,
+          "pos": 2,
+          "alt": 0,
+          "intact": 0.25,
+          "cutFeature": 0,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34065,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0.25,
+          "cutFeature": 0,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34066,
+          "pos": 2,
+          "alt": 0,
+          "intact": 0.25,
+          "cutFeature": 0.00390625,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34067,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0.30859375,
+          "cutFeature": 0.03515625,
+          "cutPlace": 0.28125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34068,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0.25,
+          "cutFeature": 0,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34069,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.30078125,
+          "cutFeature": -0.00390625,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34070,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0.1796875,
+          "cutFeature": 0,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34071,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.25,
+          "cutFeature": 0,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34072,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.23046875,
+          "cutFeature": 0,
+          "cutPlace": 0.22265625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34073,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.25,
+          "cutFeature": -0.03125,
+          "cutPlace": 0.3515625,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34074,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.25,
+          "cutFeature": 0,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34075,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0.30078125,
+          "cutFeature": 0.0234375,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34076,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.28515625,
+          "cutFeature": 0,
+          "cutPlace": 0.28125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34077,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.27734375,
+          "cutFeature": 0.00390625,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34078,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.203125,
+          "cutFeature": 0,
+          "cutPlace": 0.23046875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34079,
+          "pos": 2,
+          "alt": 0,
+          "intact": 0.25,
+          "cutFeature": 0.08203125,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34080,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.3515625,
+          "cutFeature": -0.00390625,
+          "cutPlace": 0.37109375,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34081,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.328125,
+          "cutFeature": -0.00390625,
+          "cutPlace": 0.26953125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34082,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.3515625,
+          "cutFeature": 0,
+          "cutPlace": 0.3046875,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34083,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.21875,
+          "cutFeature": 0,
+          "cutPlace": 0.30078125,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34084,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.25,
+          "cutFeature": 0,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34085,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0.25390625,
+          "cutFeature": -0.00390625,
+          "cutPlace": 0.26171875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34086,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0.16796875,
+          "cutFeature": -0.0390625,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34087,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0.3203125,
+          "cutFeature": -0.00390625,
+          "cutPlace": 0.28515625,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34088,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0.35546875,
+          "cutFeature": 0.03125,
+          "cutPlace": 0.30078125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34089,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0.234375,
+          "cutFeature": 0,
+          "cutPlace": 0.2265625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34090,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0.25,
+          "cutFeature": 0.00390625,
+          "cutPlace": 0.30078125,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34091,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.25,
+          "cutFeature": 0.00390625,
+          "cutPlace": 0.1796875,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34092,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.26171875,
+          "cutFeature": -0.00390625,
+          "cutPlace": 0.234375,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34093,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.1875,
+          "cutFeature": -0.08203125,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34094,
+          "pos": 2,
+          "alt": 0,
+          "intact": 0.31640625,
+          "cutFeature": 0,
+          "cutPlace": 0.27734375,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34095,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0.25,
+          "cutFeature": 0,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34096,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0.21484375,
+          "cutFeature": -0.00390625,
+          "cutPlace": 0.3203125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34097,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0.25,
+          "cutFeature": -0.00390625,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34098,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0.23046875,
+          "cutFeature": 0.03515625,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34099,
+          "pos": 2,
+          "alt": 0,
+          "intact": 0.3203125,
+          "cutFeature": 0,
+          "cutPlace": 0.20703125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34100,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0.3515625,
+          "cutFeature": -0.015625,
+          "cutPlace": 0.3046875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34101,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.26171875,
+          "cutFeature": -0.00390625,
+          "cutPlace": 0.27734375,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34102,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0.30078125,
+          "cutFeature": -0.00390625,
+          "cutPlace": 0.2578125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34103,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0.3515625,
+          "cutFeature": 0.015625,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34104,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0.28125,
+          "cutFeature": 0.0390625,
+          "cutPlace": 0.27734375,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34105,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0.25,
+          "cutFeature": 0,
+          "cutPlace": 0.30078125,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34106,
+          "pos": 2,
+          "alt": 0,
+          "intact": 0.25,
+          "cutFeature": 0.00390625,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34107,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0.2265625,
+          "cutFeature": -0.00390625,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34108,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0.27734375,
+          "cutFeature": 0.00390625,
+          "cutPlace": 0.21484375,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34109,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0.30078125,
+          "cutFeature": 0.00390625,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34110,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.25,
+          "cutFeature": 0,
+          "cutPlace": 0.2890625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34111,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.27734375,
+          "cutFeature": -0.00390625,
+          "cutPlace": 0.3046875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34112,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0.25,
+          "cutFeature": -0.00390625,
+          "cutPlace": 0.15234375,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34113,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0.1484375,
+          "cutFeature": -0.03515625,
+          "cutPlace": 0.23828125,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34114,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0.15234375,
+          "cutFeature": -0.00390625,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34115,
+          "pos": 2,
+          "alt": 0,
+          "intact": 0.25,
+          "cutFeature": 0.00390625,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34116,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.3125,
+          "cutFeature": -0.00390625,
+          "cutPlace": 0.359375,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34117,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.15234375,
+          "cutFeature": -0.04296875,
+          "cutPlace": 0.1953125,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34118,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.15234375,
+          "cutFeature": 0,
+          "cutPlace": 0.1796875,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34119,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.25,
+          "cutFeature": 0.00390625,
+          "cutPlace": 0.21484375,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34120,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0.25,
+          "cutFeature": 0,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34121,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0.1796875,
+          "cutFeature": -0.03125,
+          "cutPlace": 0.27734375,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34122,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.1484375,
+          "cutFeature": 0,
+          "cutPlace": 0.1484375,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34123,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0.28125,
+          "cutFeature": 0,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34124,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0.1796875,
+          "cutFeature": -0.05859375,
+          "cutPlace": 0.2890625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34125,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.0703125,
+          "cutFeature": -0.05078125,
+          "cutPlace": 0.1328125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34126,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.3515625,
+          "cutFeature": 0,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34127,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.23046875,
+          "cutFeature": -0.00390625,
+          "cutPlace": 0.1796875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34128,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.3046875,
+          "cutFeature": 0,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        }
+      ]
+    },
+    {
+      "environment": "stimulus",
+      "exposure": "stationary",
+      "samples": [
+        {
+          "seed": 34001,
+          "pos": 2,
+          "alt": 1,
+          "intact": -0.00390625,
+          "cutFeature": -0.125,
+          "cutPlace": 0.203125,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34002,
+          "pos": 1,
+          "alt": 2,
+          "intact": -0.00390625,
+          "cutFeature": -0.16015625,
+          "cutPlace": 0.08984375,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34003,
+          "pos": 1,
+          "alt": 2,
+          "intact": -0.00390625,
+          "cutFeature": 0,
+          "cutPlace": 0.03515625,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34004,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0,
+          "cutFeature": -0.046875,
+          "cutPlace": 0.11328125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34005,
+          "pos": 2,
+          "alt": 1,
+          "intact": -0.0859375,
+          "cutFeature": -0.0625,
+          "cutPlace": 0.125,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34006,
+          "pos": 1,
+          "alt": 2,
+          "intact": -0.00390625,
+          "cutFeature": -0.19921875,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34007,
+          "pos": 2,
+          "alt": 0,
+          "intact": 0.04296875,
+          "cutFeature": -0.125,
+          "cutPlace": 0.30078125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34008,
+          "pos": 1,
+          "alt": 2,
+          "intact": -0.0703125,
+          "cutFeature": -0.16796875,
+          "cutPlace": 0.125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34009,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0.08203125,
+          "cutFeature": -0.1484375,
+          "cutPlace": 0.17578125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34010,
+          "pos": 0,
+          "alt": 1,
+          "intact": -0.0703125,
+          "cutFeature": -0.25,
+          "cutPlace": 0.125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34011,
+          "pos": 0,
+          "alt": 1,
+          "intact": -0.00390625,
+          "cutFeature": -0.09765625,
+          "cutPlace": 0.03125,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34012,
+          "pos": 0,
+          "alt": 2,
+          "intact": -0.0859375,
+          "cutFeature": -0.19921875,
+          "cutPlace": 0.15234375,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34013,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.0859375,
+          "cutFeature": -0.125,
+          "cutPlace": 0.125,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34014,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.00390625,
+          "cutFeature": -0.0625,
+          "cutPlace": 0.08203125,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34015,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.04296875,
+          "cutFeature": -0.08203125,
+          "cutPlace": 0.1328125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34016,
+          "pos": 2,
+          "alt": 0,
+          "intact": -0.05078125,
+          "cutFeature": -0.23046875,
+          "cutPlace": 0.125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34017,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0,
+          "cutFeature": -0.12890625,
+          "cutPlace": 0.17578125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34018,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0.00390625,
+          "cutFeature": -0.04296875,
+          "cutPlace": 0.08203125,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34019,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.05078125,
+          "cutFeature": -0.04296875,
+          "cutPlace": 0,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34020,
+          "pos": 0,
+          "alt": 2,
+          "intact": -0.0859375,
+          "cutFeature": -0.1328125,
+          "cutPlace": 0.1171875,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34021,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.0390625,
+          "cutFeature": -0.203125,
+          "cutPlace": 0.234375,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34022,
+          "pos": 2,
+          "alt": 1,
+          "intact": -0.0859375,
+          "cutFeature": -0.08203125,
+          "cutPlace": 0.125,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34023,
+          "pos": 1,
+          "alt": 0,
+          "intact": -0.06640625,
+          "cutFeature": -0.21484375,
+          "cutPlace": 0.08203125,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34024,
+          "pos": 1,
+          "alt": 0,
+          "intact": -0.00390625,
+          "cutFeature": -0.125,
+          "cutPlace": 0.1796875,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34025,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0,
+          "cutFeature": -0.08203125,
+          "cutPlace": 0.00390625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34026,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0.0234375,
+          "cutFeature": -0.125,
+          "cutPlace": 0.17578125,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34027,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0,
+          "cutFeature": -0.08203125,
+          "cutPlace": 0.11328125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34028,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.0390625,
+          "cutFeature": -0.125,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34029,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0,
+          "cutFeature": -0.16796875,
+          "cutPlace": 0.08203125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34030,
+          "pos": 0,
+          "alt": 2,
+          "intact": -0.00390625,
+          "cutFeature": -0.14453125,
+          "cutPlace": 0.05859375,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34031,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0,
+          "cutFeature": -0.046875,
+          "cutPlace": 0.09765625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34032,
+          "pos": 1,
+          "alt": 0,
+          "intact": -0.046875,
+          "cutFeature": -0.1484375,
+          "cutPlace": 0.11328125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34033,
+          "pos": 1,
+          "alt": 0,
+          "intact": -0.00390625,
+          "cutFeature": -0.1171875,
+          "cutPlace": 0.15625,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34034,
+          "pos": 2,
+          "alt": 0,
+          "intact": 0.06640625,
+          "cutFeature": -0.08203125,
+          "cutPlace": 0.16796875,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34035,
+          "pos": 2,
+          "alt": 0,
+          "intact": -0.04296875,
+          "cutFeature": -0.11328125,
+          "cutPlace": 0.18359375,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34036,
+          "pos": 1,
+          "alt": 0,
+          "intact": -0.125,
+          "cutFeature": -0.16796875,
+          "cutPlace": 0.0859375,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34037,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.00390625,
+          "cutFeature": -0.11328125,
+          "cutPlace": 0.16015625,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34038,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0,
+          "cutFeature": -0.21484375,
+          "cutPlace": 0.203125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34039,
+          "pos": 0,
+          "alt": 1,
+          "intact": -0.00390625,
+          "cutFeature": -0.30078125,
+          "cutPlace": 0.09765625,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34040,
+          "pos": 0,
+          "alt": 1,
+          "intact": -0.0234375,
+          "cutFeature": -0.15234375,
+          "cutPlace": 0.12890625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34041,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0,
+          "cutFeature": -0.1484375,
+          "cutPlace": 0.19921875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34042,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0,
+          "cutFeature": -0.2109375,
+          "cutPlace": 0.08984375,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34043,
+          "pos": 2,
+          "alt": 1,
+          "intact": -0.04296875,
+          "cutFeature": -0.21484375,
+          "cutPlace": 0.08203125,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34044,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0,
+          "cutFeature": -0.109375,
+          "cutPlace": 0.06640625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34045,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0.046875,
+          "cutFeature": -0.171875,
+          "cutPlace": 0.1484375,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34046,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0,
+          "cutFeature": -0.140625,
+          "cutPlace": 0.11328125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34047,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0,
+          "cutFeature": -0.078125,
+          "cutPlace": 0.08203125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34048,
+          "pos": 2,
+          "alt": 0,
+          "intact": 0,
+          "cutFeature": -0.06640625,
+          "cutPlace": 0.08203125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34049,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0,
+          "cutFeature": -0.16015625,
+          "cutPlace": 0.203125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34050,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.08984375,
+          "cutFeature": -0.125,
+          "cutPlace": 0.21484375,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34051,
+          "pos": 0,
+          "alt": 2,
+          "intact": -0.0234375,
+          "cutFeature": -0.203125,
+          "cutPlace": 0.1796875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34052,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.00390625,
+          "cutFeature": -0.08203125,
+          "cutPlace": 0.07421875,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34053,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0.00390625,
+          "cutFeature": -0.08203125,
+          "cutPlace": 0.0625,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34054,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0,
+          "cutFeature": -0.16796875,
+          "cutPlace": 0.08203125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34055,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0.00390625,
+          "cutFeature": -0.12890625,
+          "cutPlace": 0.03125,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34056,
+          "pos": 2,
+          "alt": 0,
+          "intact": 0.04296875,
+          "cutFeature": -0.125,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34057,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0,
+          "cutFeature": -0.08984375,
+          "cutPlace": 0.10546875,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34058,
+          "pos": 2,
+          "alt": 0,
+          "intact": 0.046875,
+          "cutFeature": -0.125,
+          "cutPlace": 0.2109375,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34059,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0,
+          "cutFeature": -0.1796875,
+          "cutPlace": 0.16015625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34060,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.0859375,
+          "cutFeature": -0.125,
+          "cutPlace": 0.23046875,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34061,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0,
+          "cutFeature": -0.125,
+          "cutPlace": 0.08203125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34062,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0.0859375,
+          "cutFeature": -0.1484375,
+          "cutPlace": 0.16796875,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34063,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.0390625,
+          "cutFeature": -0.0859375,
+          "cutPlace": 0.16796875,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34064,
+          "pos": 2,
+          "alt": 0,
+          "intact": -0.08984375,
+          "cutFeature": -0.25390625,
+          "cutPlace": 0.08984375,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34065,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0.08203125,
+          "cutFeature": -0.17578125,
+          "cutPlace": 0.125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34066,
+          "pos": 2,
+          "alt": 0,
+          "intact": 0.08203125,
+          "cutFeature": -0.12890625,
+          "cutPlace": 0.17578125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34067,
+          "pos": 1,
+          "alt": 2,
+          "intact": -0.02734375,
+          "cutFeature": -0.14453125,
+          "cutPlace": 0.21484375,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34068,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0.0390625,
+          "cutFeature": -0.25,
+          "cutPlace": 0.21484375,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34069,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.05078125,
+          "cutFeature": -0.17578125,
+          "cutPlace": 0.1484375,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34070,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0.0703125,
+          "cutFeature": -0.046875,
+          "cutPlace": 0.09765625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34071,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0,
+          "cutFeature": -0.125,
+          "cutPlace": 0.08203125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34072,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0,
+          "cutFeature": -0.08203125,
+          "cutPlace": 0.0859375,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34073,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.015625,
+          "cutFeature": -0.1796875,
+          "cutPlace": 0.21484375,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34074,
+          "pos": 0,
+          "alt": 2,
+          "intact": -0.0859375,
+          "cutFeature": -0.04296875,
+          "cutPlace": 0.11328125,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34075,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0,
+          "cutFeature": -0.125,
+          "cutPlace": 0.1796875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34076,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.03515625,
+          "cutFeature": -0.15234375,
+          "cutPlace": 0.17578125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34077,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0,
+          "cutFeature": -0.16015625,
+          "cutPlace": 0.125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34078,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0,
+          "cutFeature": -0.10546875,
+          "cutPlace": 0.125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34079,
+          "pos": 2,
+          "alt": 0,
+          "intact": 0.03125,
+          "cutFeature": -0.08984375,
+          "cutPlace": 0.30078125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34080,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0,
+          "cutFeature": -0.16796875,
+          "cutPlace": 0.125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34081,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.03125,
+          "cutFeature": -0.08203125,
+          "cutPlace": 0.16796875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34082,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0,
+          "cutFeature": -0.1484375,
+          "cutPlace": 0.14453125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34083,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.0390625,
+          "cutFeature": -0.1796875,
+          "cutPlace": 0.21484375,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34084,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0,
+          "cutFeature": -0.08203125,
+          "cutPlace": 0.12890625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34085,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0,
+          "cutFeature": -0.10546875,
+          "cutPlace": 0.08203125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34086,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0,
+          "cutFeature": -0.0859375,
+          "cutPlace": 0.07421875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34087,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0,
+          "cutFeature": -0.04296875,
+          "cutPlace": 0.171875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34088,
+          "pos": 1,
+          "alt": 2,
+          "intact": -0.03515625,
+          "cutFeature": -0.125,
+          "cutPlace": 0.203125,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34089,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0.00390625,
+          "cutFeature": -0.15234375,
+          "cutPlace": 0.16796875,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34090,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0.0234375,
+          "cutFeature": -0.16796875,
+          "cutPlace": 0.0859375,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34091,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0,
+          "cutFeature": -0.16015625,
+          "cutPlace": 0.1796875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34092,
+          "pos": 0,
+          "alt": 2,
+          "intact": -0.04296875,
+          "cutFeature": -0.23828125,
+          "cutPlace": 0.1484375,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34093,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0,
+          "cutFeature": -0.04296875,
+          "cutPlace": 0.08203125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34094,
+          "pos": 2,
+          "alt": 0,
+          "intact": 0,
+          "cutFeature": -0.04296875,
+          "cutPlace": 0,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34095,
+          "pos": 1,
+          "alt": 2,
+          "intact": -0.0546875,
+          "cutFeature": -0.14453125,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34096,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0,
+          "cutFeature": -0.16796875,
+          "cutPlace": 0.21484375,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34097,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0.06640625,
+          "cutFeature": -0.25,
+          "cutPlace": 0.21484375,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34098,
+          "pos": 0,
+          "alt": 1,
+          "intact": -0.09765625,
+          "cutFeature": 0,
+          "cutPlace": 0.03125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34099,
+          "pos": 2,
+          "alt": 0,
+          "intact": 0.08203125,
+          "cutFeature": -0.19921875,
+          "cutPlace": 0.23046875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34100,
+          "pos": 0,
+          "alt": 1,
+          "intact": -0.06640625,
+          "cutFeature": -0.21484375,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34101,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.03515625,
+          "cutFeature": -0.11328125,
+          "cutPlace": 0.1328125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34102,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0,
+          "cutFeature": -0.125,
+          "cutPlace": 0.125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34103,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0.00390625,
+          "cutFeature": -0.11328125,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34104,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0,
+          "cutFeature": -0.1328125,
+          "cutPlace": 0.15625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34105,
+          "pos": 1,
+          "alt": 2,
+          "intact": -0.00390625,
+          "cutFeature": -0.1796875,
+          "cutPlace": 0.21484375,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34106,
+          "pos": 2,
+          "alt": 0,
+          "intact": -0.05078125,
+          "cutFeature": -0.16796875,
+          "cutPlace": 0.08203125,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34107,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0,
+          "cutFeature": -0.1484375,
+          "cutPlace": 0.17578125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34108,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0,
+          "cutFeature": -0.09375,
+          "cutPlace": 0.0703125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34109,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0,
+          "cutFeature": -0.1796875,
+          "cutPlace": 0.1796875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34110,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0,
+          "cutFeature": -0.1015625,
+          "cutPlace": 0.16796875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34111,
+          "pos": 0,
+          "alt": 2,
+          "intact": -0.00390625,
+          "cutFeature": -0.08203125,
+          "cutPlace": 0.15625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34112,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0.00390625,
+          "cutFeature": -0.09375,
+          "cutPlace": 0,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34113,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0,
+          "cutFeature": -0.125,
+          "cutPlace": 0.06640625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34114,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0,
+          "cutFeature": -0.125,
+          "cutPlace": 0.171875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34115,
+          "pos": 2,
+          "alt": 0,
+          "intact": -0.06640625,
+          "cutFeature": -0.16015625,
+          "cutPlace": 0.125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34116,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.04296875,
+          "cutFeature": -0.03125,
+          "cutPlace": 0.0859375,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34117,
+          "pos": 2,
+          "alt": 1,
+          "intact": -0.00390625,
+          "cutFeature": -0.11328125,
+          "cutPlace": 0.08203125,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34118,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.00390625,
+          "cutFeature": -0.1796875,
+          "cutPlace": 0.08203125,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34119,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0,
+          "cutFeature": 0,
+          "cutPlace": 0.08203125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34120,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0.0625,
+          "cutFeature": -0.125,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34121,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0.0390625,
+          "cutFeature": -0.125,
+          "cutPlace": 0.22265625,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34122,
+          "pos": 0,
+          "alt": 2,
+          "intact": -0.00390625,
+          "cutFeature": -0.20703125,
+          "cutPlace": 0.1953125,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34123,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0,
+          "cutFeature": -0.17578125,
+          "cutPlace": 0.04296875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34124,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0.00390625,
+          "cutFeature": -0.16796875,
+          "cutPlace": 0.08203125,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34125,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0,
+          "cutFeature": -0.11328125,
+          "cutPlace": 0.08203125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34126,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.01953125,
+          "cutFeature": -0.1796875,
+          "cutPlace": 0.25,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34127,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.05078125,
+          "cutFeature": -0.04296875,
+          "cutPlace": 0.08203125,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34128,
+          "pos": 0,
+          "alt": 2,
+          "intact": -0.03125,
+          "cutFeature": -0.2421875,
+          "cutPlace": 0.08203125,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        }
+      ]
+    },
+    {
+      "environment": "location",
+      "exposure": "rotating",
+      "samples": [
+        {
+          "seed": 34001,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.296875,
+          "cutFeature": 0.30078125,
+          "cutPlace": 0,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34002,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0.25,
+          "cutFeature": 0.25,
+          "cutPlace": 0.00390625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34003,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0.3828125,
+          "cutFeature": 0.33203125,
+          "cutPlace": -0.00390625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34004,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.30078125,
+          "cutFeature": 0.33203125,
+          "cutPlace": -0.00390625,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34005,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.1484375,
+          "cutFeature": 0.1640625,
+          "cutPlace": 0,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34006,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0.125,
+          "cutFeature": 0.34765625,
+          "cutPlace": -0.14453125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34007,
+          "pos": 2,
+          "alt": 0,
+          "intact": 0.1796875,
+          "cutFeature": 0.19921875,
+          "cutPlace": 0.04296875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34008,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0.35546875,
+          "cutFeature": 0.33203125,
+          "cutPlace": 0.00390625,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34009,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0.23828125,
+          "cutFeature": 0.25390625,
+          "cutPlace": 0,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34010,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0.35546875,
+          "cutFeature": 0.32421875,
+          "cutPlace": 0,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34011,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0.3359375,
+          "cutFeature": 0.25,
+          "cutPlace": 0,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34012,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.0703125,
+          "cutFeature": 0.2421875,
+          "cutPlace": -0.05859375,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34013,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.296875,
+          "cutFeature": 0.25,
+          "cutPlace": 0.05078125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34014,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.33203125,
+          "cutFeature": 0.33203125,
+          "cutPlace": 0,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34015,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.33203125,
+          "cutFeature": 0.28125,
+          "cutPlace": 0.00390625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34016,
+          "pos": 2,
+          "alt": 0,
+          "intact": 0.26171875,
+          "cutFeature": 0.19921875,
+          "cutPlace": 0.00390625,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34017,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0.1484375,
+          "cutFeature": 0.33203125,
+          "cutPlace": -0.0234375,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34018,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0.23046875,
+          "cutFeature": 0.26953125,
+          "cutPlace": -0.00390625,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34019,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.28515625,
+          "cutFeature": 0.33203125,
+          "cutPlace": 0.046875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34020,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.33203125,
+          "cutFeature": 0.25,
+          "cutPlace": 0.03125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34021,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.30078125,
+          "cutFeature": 0.31640625,
+          "cutPlace": -0.00390625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34022,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.15234375,
+          "cutFeature": 0.1484375,
+          "cutPlace": -0.02734375,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34023,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0.25,
+          "cutFeature": 0.25,
+          "cutPlace": 0,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34024,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0.3203125,
+          "cutFeature": 0.3203125,
+          "cutPlace": 0,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34025,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.11328125,
+          "cutFeature": 0.25,
+          "cutPlace": 0,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34026,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0.30078125,
+          "cutFeature": 0.30078125,
+          "cutPlace": 0.04296875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34027,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0.19921875,
+          "cutFeature": 0.25390625,
+          "cutPlace": -0.00390625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34028,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.35546875,
+          "cutFeature": 0.24609375,
+          "cutPlace": 0,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34029,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0.30078125,
+          "cutFeature": 0.31640625,
+          "cutPlace": -0.00390625,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34030,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.30078125,
+          "cutFeature": 0.34765625,
+          "cutPlace": -0.00390625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34031,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.25,
+          "cutFeature": 0.25,
+          "cutPlace": -0.0390625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34032,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0.25,
+          "cutFeature": 0.25,
+          "cutPlace": 0.00390625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34033,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0.12890625,
+          "cutFeature": 0.1640625,
+          "cutPlace": -0.09375,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34034,
+          "pos": 2,
+          "alt": 0,
+          "intact": 0.1484375,
+          "cutFeature": 0.17578125,
+          "cutPlace": 0,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34035,
+          "pos": 2,
+          "alt": 0,
+          "intact": 0.33203125,
+          "cutFeature": 0.29296875,
+          "cutPlace": 0,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34036,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0.296875,
+          "cutFeature": 0.27734375,
+          "cutPlace": 0.09765625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34037,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.40625,
+          "cutFeature": 0.35546875,
+          "cutPlace": 0,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34038,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0.25,
+          "cutFeature": 0.265625,
+          "cutPlace": 0.04296875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34039,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0.25,
+          "cutFeature": 0.25,
+          "cutPlace": 0,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34040,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0.30078125,
+          "cutFeature": 0.125,
+          "cutPlace": 0,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34041,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.1875,
+          "cutFeature": 0.28125,
+          "cutPlace": -0.03125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34042,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.33203125,
+          "cutFeature": 0.30078125,
+          "cutPlace": 0.00390625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34043,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.35546875,
+          "cutFeature": 0.25,
+          "cutPlace": 0.1484375,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34044,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.30078125,
+          "cutFeature": 0.34765625,
+          "cutPlace": 0.00390625,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34045,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0.21484375,
+          "cutFeature": 0.25,
+          "cutPlace": 0,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34046,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0.3203125,
+          "cutFeature": 0.25,
+          "cutPlace": -0.015625,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34047,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.30078125,
+          "cutFeature": 0.19921875,
+          "cutPlace": 0.046875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34048,
+          "pos": 2,
+          "alt": 0,
+          "intact": 0.23046875,
+          "cutFeature": 0.33203125,
+          "cutPlace": -0.00390625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34049,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.359375,
+          "cutFeature": 0.33203125,
+          "cutPlace": 0.0859375,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34050,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.33203125,
+          "cutFeature": 0.33203125,
+          "cutPlace": 0,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34051,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.40234375,
+          "cutFeature": 0.3515625,
+          "cutPlace": 0.0546875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34052,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.25,
+          "cutFeature": 0.27734375,
+          "cutPlace": 0.01953125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34053,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0.38671875,
+          "cutFeature": 0.3515625,
+          "cutPlace": 0.00390625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34054,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0.34765625,
+          "cutFeature": 0.2890625,
+          "cutPlace": 0.04296875,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34055,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0.42578125,
+          "cutFeature": 0.30078125,
+          "cutPlace": 0.046875,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34056,
+          "pos": 2,
+          "alt": 0,
+          "intact": 0.35546875,
+          "cutFeature": 0.34765625,
+          "cutPlace": 0.00390625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34057,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0.1640625,
+          "cutFeature": 0.17578125,
+          "cutPlace": -0.00390625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34058,
+          "pos": 2,
+          "alt": 0,
+          "intact": 0.19140625,
+          "cutFeature": 0.1484375,
+          "cutPlace": 0,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34059,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.3046875,
+          "cutFeature": 0.30078125,
+          "cutPlace": -0.00390625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34060,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.16796875,
+          "cutFeature": 0.28125,
+          "cutPlace": -0.04296875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34061,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.33203125,
+          "cutFeature": 0.33203125,
+          "cutPlace": 0.00390625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34062,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0.25,
+          "cutFeature": 0.25,
+          "cutPlace": 0.00390625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34063,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.203125,
+          "cutFeature": 0.16796875,
+          "cutPlace": 0.00390625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34064,
+          "pos": 2,
+          "alt": 0,
+          "intact": 0.453125,
+          "cutFeature": 0.375,
+          "cutPlace": 0,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34065,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0.23046875,
+          "cutFeature": 0.2109375,
+          "cutPlace": 0,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34066,
+          "pos": 2,
+          "alt": 0,
+          "intact": 0.34765625,
+          "cutFeature": 0.34765625,
+          "cutPlace": -0.04296875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34067,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0.33203125,
+          "cutFeature": 0.30078125,
+          "cutPlace": 0.0390625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34068,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0.37109375,
+          "cutFeature": 0.375,
+          "cutPlace": 0.00390625,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34069,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.1484375,
+          "cutFeature": 0.25,
+          "cutPlace": -0.00390625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34070,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0.16796875,
+          "cutFeature": 0.19921875,
+          "cutPlace": 0.02734375,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34071,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.23828125,
+          "cutFeature": 0.30078125,
+          "cutPlace": 0.06640625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34072,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.09765625,
+          "cutFeature": 0.21484375,
+          "cutPlace": -0.046875,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34073,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.34765625,
+          "cutFeature": 0.25,
+          "cutPlace": 0,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34074,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.30078125,
+          "cutFeature": 0.3125,
+          "cutPlace": 0,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34075,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0.45703125,
+          "cutFeature": 0.3359375,
+          "cutPlace": 0.06640625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34076,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.21875,
+          "cutFeature": 0.24609375,
+          "cutPlace": -0.00390625,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34077,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.30078125,
+          "cutFeature": 0.25,
+          "cutPlace": -0.00390625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34078,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.33203125,
+          "cutFeature": 0.30078125,
+          "cutPlace": -0.00390625,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34079,
+          "pos": 2,
+          "alt": 0,
+          "intact": 0.33203125,
+          "cutFeature": 0.40234375,
+          "cutPlace": 0,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34080,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.37109375,
+          "cutFeature": 0.3203125,
+          "cutPlace": -0.00390625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34081,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.30078125,
+          "cutFeature": 0.30078125,
+          "cutPlace": 0.00390625,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34082,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.37109375,
+          "cutFeature": 0.3984375,
+          "cutPlace": 0,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34083,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.34765625,
+          "cutFeature": 0.34765625,
+          "cutPlace": 0,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34084,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.30078125,
+          "cutFeature": 0.2734375,
+          "cutPlace": 0.00390625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34085,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0.45703125,
+          "cutFeature": 0.38671875,
+          "cutPlace": 0,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34086,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0.1796875,
+          "cutFeature": 0.25,
+          "cutPlace": -0.0859375,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34087,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0.40234375,
+          "cutFeature": 0.33203125,
+          "cutPlace": -0.00390625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34088,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0.27734375,
+          "cutFeature": 0.34375,
+          "cutPlace": 0.00390625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34089,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0.21484375,
+          "cutFeature": 0.3046875,
+          "cutPlace": -0.09765625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34090,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0.35546875,
+          "cutFeature": 0.30078125,
+          "cutPlace": 0,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34091,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.3828125,
+          "cutFeature": 0.35546875,
+          "cutPlace": 0,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34092,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.23046875,
+          "cutFeature": 0.25,
+          "cutPlace": 0,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34093,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.33203125,
+          "cutFeature": 0.25,
+          "cutPlace": 0,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34094,
+          "pos": 2,
+          "alt": 0,
+          "intact": 0.35546875,
+          "cutFeature": 0.33203125,
+          "cutPlace": 0.00390625,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34095,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0.27734375,
+          "cutFeature": 0.25,
+          "cutPlace": 0,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34096,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0.41015625,
+          "cutFeature": 0.37890625,
+          "cutPlace": 0,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34097,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0.33203125,
+          "cutFeature": 0.33203125,
+          "cutPlace": 0,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34098,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0.234375,
+          "cutFeature": 0.23046875,
+          "cutPlace": 0.00390625,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34099,
+          "pos": 2,
+          "alt": 0,
+          "intact": 0.23046875,
+          "cutFeature": 0.23046875,
+          "cutPlace": -0.00390625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34100,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0.2890625,
+          "cutFeature": 0.33203125,
+          "cutPlace": 0.00390625,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34101,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.21875,
+          "cutFeature": 0.25,
+          "cutPlace": 0.046875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34102,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0.40234375,
+          "cutFeature": 0.23046875,
+          "cutPlace": 0.16796875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34103,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0.30078125,
+          "cutFeature": 0.28515625,
+          "cutPlace": 0,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34104,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0.33203125,
+          "cutFeature": 0.30078125,
+          "cutPlace": 0,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34105,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0.1953125,
+          "cutFeature": 0.35546875,
+          "cutPlace": -0.00390625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34106,
+          "pos": 2,
+          "alt": 0,
+          "intact": 0.25,
+          "cutFeature": 0.33203125,
+          "cutPlace": 0,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34107,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0.19921875,
+          "cutFeature": 0.30859375,
+          "cutPlace": 0,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34108,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0.34765625,
+          "cutFeature": 0.25,
+          "cutPlace": 0.00390625,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34109,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0.33203125,
+          "cutFeature": 0.34375,
+          "cutPlace": 0,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34110,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.24609375,
+          "cutFeature": 0.2890625,
+          "cutPlace": 0,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34111,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.37109375,
+          "cutFeature": 0.3203125,
+          "cutPlace": 0.046875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34112,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0.3125,
+          "cutFeature": 0.25,
+          "cutPlace": 0,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34113,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0.234375,
+          "cutFeature": 0.19921875,
+          "cutPlace": 0.03515625,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34114,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0.40234375,
+          "cutFeature": 0.375,
+          "cutPlace": 0,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34115,
+          "pos": 2,
+          "alt": 0,
+          "intact": 0.2734375,
+          "cutFeature": 0.19921875,
+          "cutPlace": 0.00390625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34116,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.3203125,
+          "cutFeature": 0.34765625,
+          "cutPlace": -0.00390625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34117,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.25,
+          "cutFeature": 0.1953125,
+          "cutPlace": 0.04296875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34118,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.1328125,
+          "cutFeature": 0.21484375,
+          "cutPlace": 0,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34119,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.25,
+          "cutFeature": 0.3203125,
+          "cutPlace": 0,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34120,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0.33203125,
+          "cutFeature": 0.3359375,
+          "cutPlace": 0,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34121,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0.2890625,
+          "cutFeature": 0.25,
+          "cutPlace": 0,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34122,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.21484375,
+          "cutFeature": 0.25,
+          "cutPlace": -0.015625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34123,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0.125,
+          "cutFeature": 0.22265625,
+          "cutPlace": -0.01953125,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34124,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0.23046875,
+          "cutFeature": 0.30859375,
+          "cutPlace": -0.046875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34125,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.1484375,
+          "cutFeature": 0.234375,
+          "cutPlace": 0,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34126,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.265625,
+          "cutFeature": 0.25,
+          "cutPlace": 0,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34127,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.2265625,
+          "cutFeature": 0.25,
+          "cutPlace": 0,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34128,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.3125,
+          "cutFeature": 0.25,
+          "cutPlace": 0,
+          "cutBoth": 0,
+          "extinguish": 0
+        }
+      ]
+    },
+    {
+      "environment": "location",
+      "exposure": "stationary",
+      "samples": [
+        {
+          "seed": 34001,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.00390625,
+          "cutFeature": 0.25,
+          "cutPlace": -0.1015625,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34002,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0.00390625,
+          "cutFeature": 0.078125,
+          "cutPlace": -0.17578125,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34003,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0.00390625,
+          "cutFeature": 0,
+          "cutPlace": -0.0625,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34004,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0,
+          "cutFeature": 0.09765625,
+          "cutPlace": -0.12890625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34005,
+          "pos": 2,
+          "alt": 1,
+          "intact": -0.08203125,
+          "cutFeature": 0.03125,
+          "cutPlace": -0.1640625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34006,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0.00390625,
+          "cutFeature": 0.1484375,
+          "cutPlace": -0.25,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34007,
+          "pos": 2,
+          "alt": 0,
+          "intact": 0.0390625,
+          "cutFeature": 0.25,
+          "cutPlace": -0.1484375,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34008,
+          "pos": 1,
+          "alt": 2,
+          "intact": -0.0625,
+          "cutFeature": 0.08203125,
+          "cutPlace": -0.25,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34009,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0.08203125,
+          "cutFeature": 0.17578125,
+          "cutPlace": -0.1484375,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34010,
+          "pos": 0,
+          "alt": 1,
+          "intact": -0.0625,
+          "cutFeature": 0.125,
+          "cutPlace": -0.25,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34011,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0.00390625,
+          "cutFeature": 0.046875,
+          "cutPlace": -0.05859375,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34012,
+          "pos": 0,
+          "alt": 2,
+          "intact": -0.08203125,
+          "cutFeature": 0.203125,
+          "cutPlace": -0.17578125,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34013,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.08203125,
+          "cutFeature": 0.125,
+          "cutPlace": -0.125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34014,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0,
+          "cutFeature": 0.03515625,
+          "cutPlace": -0.0859375,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34015,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.0390625,
+          "cutFeature": 0.16796875,
+          "cutPlace": -0.1171875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34016,
+          "pos": 2,
+          "alt": 0,
+          "intact": -0.05078125,
+          "cutFeature": 0.11328125,
+          "cutPlace": -0.25,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34017,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0,
+          "cutFeature": 0.1640625,
+          "cutPlace": -0.1484375,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34018,
+          "pos": 0,
+          "alt": 1,
+          "intact": -0.00390625,
+          "cutFeature": 0.08203125,
+          "cutPlace": -0.04296875,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34019,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.046875,
+          "cutFeature": 0.08203125,
+          "cutPlace": -0.00390625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34020,
+          "pos": 0,
+          "alt": 2,
+          "intact": -0.08203125,
+          "cutFeature": 0.06640625,
+          "cutPlace": -0.2265625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34021,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.04296875,
+          "cutFeature": 0.2265625,
+          "cutPlace": -0.21484375,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34022,
+          "pos": 2,
+          "alt": 1,
+          "intact": -0.08203125,
+          "cutFeature": 0.04296875,
+          "cutPlace": -0.125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34023,
+          "pos": 1,
+          "alt": 0,
+          "intact": -0.06640625,
+          "cutFeature": 0.1796875,
+          "cutPlace": -0.16796875,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34024,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0.00390625,
+          "cutFeature": 0.25,
+          "cutPlace": -0.08984375,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34025,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0,
+          "cutFeature": 0.08203125,
+          "cutPlace": -0.00390625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34026,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0.01953125,
+          "cutFeature": 0.125,
+          "cutPlace": -0.15234375,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34027,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0,
+          "cutFeature": 0.08203125,
+          "cutPlace": -0.11328125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34028,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.04296875,
+          "cutFeature": 0.25,
+          "cutPlace": -0.125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34029,
+          "pos": 1,
+          "alt": 0,
+          "intact": -0.00390625,
+          "cutFeature": 0.08203125,
+          "cutPlace": -0.16796875,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34030,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0,
+          "cutFeature": 0.14453125,
+          "cutPlace": -0.12109375,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34031,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0,
+          "cutFeature": 0.09375,
+          "cutPlace": -0.1171875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34032,
+          "pos": 1,
+          "alt": 0,
+          "intact": -0.05078125,
+          "cutFeature": 0.07421875,
+          "cutPlace": -0.2265625,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34033,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0.00390625,
+          "cutFeature": 0.23046875,
+          "cutPlace": -0.078125,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34034,
+          "pos": 2,
+          "alt": 0,
+          "intact": 0.06640625,
+          "cutFeature": 0.16796875,
+          "cutPlace": -0.0859375,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34035,
+          "pos": 2,
+          "alt": 0,
+          "intact": -0.0390625,
+          "cutFeature": 0.12890625,
+          "cutPlace": -0.1640625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34036,
+          "pos": 1,
+          "alt": 0,
+          "intact": -0.125,
+          "cutFeature": 0.0859375,
+          "cutPlace": -0.16796875,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34037,
+          "pos": 2,
+          "alt": 1,
+          "intact": -0.00390625,
+          "cutFeature": 0.11328125,
+          "cutPlace": -0.20703125,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34038,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0,
+          "cutFeature": 0.1796875,
+          "cutPlace": -0.2265625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34039,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0.00390625,
+          "cutFeature": 0.1484375,
+          "cutPlace": -0.19921875,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34040,
+          "pos": 0,
+          "alt": 1,
+          "intact": -0.0234375,
+          "cutFeature": 0.1015625,
+          "cutPlace": -0.1796875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34041,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0,
+          "cutFeature": 0.17578125,
+          "cutPlace": -0.1953125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34042,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0,
+          "cutFeature": 0.16015625,
+          "cutPlace": -0.1796875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34043,
+          "pos": 2,
+          "alt": 1,
+          "intact": -0.0390625,
+          "cutFeature": 0.17578125,
+          "cutPlace": -0.16796875,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34044,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0,
+          "cutFeature": 0.11328125,
+          "cutPlace": -0.03125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34045,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0.046875,
+          "cutFeature": 0.1484375,
+          "cutPlace": -0.17578125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34046,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0,
+          "cutFeature": 0.14453125,
+          "cutPlace": -0.12890625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34047,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0,
+          "cutFeature": 0.08203125,
+          "cutPlace": -0.04296875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34048,
+          "pos": 2,
+          "alt": 0,
+          "intact": 0,
+          "cutFeature": 0.13671875,
+          "cutPlace": -0.04296875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34049,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0,
+          "cutFeature": 0.20703125,
+          "cutPlace": -0.16015625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34050,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.08984375,
+          "cutFeature": 0.25,
+          "cutPlace": -0.10546875,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34051,
+          "pos": 0,
+          "alt": 2,
+          "intact": -0.0234375,
+          "cutFeature": 0.2265625,
+          "cutPlace": -0.21484375,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34052,
+          "pos": 2,
+          "alt": 1,
+          "intact": -0.00390625,
+          "cutFeature": 0.04296875,
+          "cutPlace": -0.1484375,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34053,
+          "pos": 1,
+          "alt": 0,
+          "intact": -0.00390625,
+          "cutFeature": 0.04296875,
+          "cutPlace": -0.125,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34054,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0,
+          "cutFeature": 0.08203125,
+          "cutPlace": -0.16796875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34055,
+          "pos": 1,
+          "alt": 0,
+          "intact": -0.00390625,
+          "cutFeature": 0.06640625,
+          "cutPlace": -0.05859375,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34056,
+          "pos": 2,
+          "alt": 0,
+          "intact": 0.0390625,
+          "cutFeature": 0.25,
+          "cutPlace": -0.125,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34057,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0,
+          "cutFeature": 0.109375,
+          "cutPlace": -0.08984375,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34058,
+          "pos": 2,
+          "alt": 0,
+          "intact": 0.046875,
+          "cutFeature": 0.1875,
+          "cutPlace": -0.14453125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34059,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0,
+          "cutFeature": 0.08984375,
+          "cutPlace": -0.21484375,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34060,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.08203125,
+          "cutFeature": 0.25,
+          "cutPlace": -0.1171875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34061,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0,
+          "cutFeature": 0.125,
+          "cutPlace": -0.04296875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34062,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0.08203125,
+          "cutFeature": 0.17578125,
+          "cutPlace": -0.13671875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34063,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.04296875,
+          "cutFeature": 0.16796875,
+          "cutPlace": -0.0859375,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34064,
+          "pos": 2,
+          "alt": 0,
+          "intact": -0.08984375,
+          "cutFeature": 0.125,
+          "cutPlace": -0.1796875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34065,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0.0859375,
+          "cutFeature": 0.1484375,
+          "cutPlace": -0.125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34066,
+          "pos": 2,
+          "alt": 0,
+          "intact": 0.0859375,
+          "cutFeature": 0.1640625,
+          "cutPlace": -0.15234375,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34067,
+          "pos": 1,
+          "alt": 2,
+          "intact": -0.03125,
+          "cutFeature": 0.14453125,
+          "cutPlace": -0.1796875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34068,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0.04296875,
+          "cutFeature": 0.25,
+          "cutPlace": -0.1796875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34069,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.046875,
+          "cutFeature": 0.1484375,
+          "cutPlace": -0.17578125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34070,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0.0625,
+          "cutFeature": 0.09765625,
+          "cutPlace": -0.046875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34071,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0,
+          "cutFeature": 0.125,
+          "cutPlace": -0.04296875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34072,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0,
+          "cutFeature": 0.08203125,
+          "cutPlace": -0.04296875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34073,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.0234375,
+          "cutFeature": 0.21484375,
+          "cutPlace": -0.1796875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34074,
+          "pos": 0,
+          "alt": 2,
+          "intact": -0.08203125,
+          "cutFeature": 0.0859375,
+          "cutPlace": -0.10546875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34075,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0,
+          "cutFeature": 0.125,
+          "cutPlace": -0.2421875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34076,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.03515625,
+          "cutFeature": 0.17578125,
+          "cutPlace": -0.15234375,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34077,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0,
+          "cutFeature": 0.171875,
+          "cutPlace": -0.12890625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34078,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0,
+          "cutFeature": 0.08984375,
+          "cutPlace": -0.125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34079,
+          "pos": 2,
+          "alt": 0,
+          "intact": 0.03515625,
+          "cutFeature": 0.1796875,
+          "cutPlace": -0.1484375,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34080,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0,
+          "cutFeature": 0.22265625,
+          "cutPlace": -0.125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34081,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.03125,
+          "cutFeature": 0.16796875,
+          "cutPlace": -0.08203125,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34082,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0,
+          "cutFeature": 0.19921875,
+          "cutPlace": -0.14453125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34083,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.03125,
+          "cutFeature": 0.21484375,
+          "cutPlace": -0.17578125,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34084,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0,
+          "cutFeature": 0.04296875,
+          "cutPlace": -0.16796875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34085,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0,
+          "cutFeature": 0.08984375,
+          "cutPlace": -0.04296875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34086,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0,
+          "cutFeature": 0.08203125,
+          "cutPlace": -0.1484375,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34087,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0,
+          "cutFeature": 0.08203125,
+          "cutPlace": -0.140625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34088,
+          "pos": 1,
+          "alt": 2,
+          "intact": -0.03515625,
+          "cutFeature": 0.125,
+          "cutPlace": -0.203125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34089,
+          "pos": 0,
+          "alt": 1,
+          "intact": -0.00390625,
+          "cutFeature": 0.1953125,
+          "cutPlace": -0.08203125,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34090,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0.0234375,
+          "cutFeature": 0.0859375,
+          "cutPlace": -0.16796875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34091,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0,
+          "cutFeature": 0.20703125,
+          "cutPlace": -0.21484375,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34092,
+          "pos": 0,
+          "alt": 2,
+          "intact": -0.04296875,
+          "cutFeature": 0.171875,
+          "cutPlace": -0.19921875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34093,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0,
+          "cutFeature": 0.08203125,
+          "cutPlace": -0.04296875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34094,
+          "pos": 2,
+          "alt": 0,
+          "intact": -0.00390625,
+          "cutFeature": 0.08203125,
+          "cutPlace": -0.00390625,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34095,
+          "pos": 1,
+          "alt": 2,
+          "intact": -0.046875,
+          "cutFeature": 0.14453125,
+          "cutPlace": -0.25,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34096,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0,
+          "cutFeature": 0.15625,
+          "cutPlace": -0.1796875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34097,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0.06640625,
+          "cutFeature": 0.25,
+          "cutPlace": -0.1796875,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34098,
+          "pos": 0,
+          "alt": 1,
+          "intact": -0.1015625,
+          "cutFeature": -0.00390625,
+          "cutPlace": -0.0703125,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34099,
+          "pos": 2,
+          "alt": 0,
+          "intact": 0.0859375,
+          "cutFeature": 0.19921875,
+          "cutPlace": -0.19140625,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34100,
+          "pos": 0,
+          "alt": 1,
+          "intact": -0.06640625,
+          "cutFeature": 0.1796875,
+          "cutPlace": -0.25,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34101,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.03515625,
+          "cutFeature": 0.23046875,
+          "cutPlace": -0.06640625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34102,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0,
+          "cutFeature": 0.125,
+          "cutPlace": -0.125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34103,
+          "pos": 1,
+          "alt": 2,
+          "intact": -0.00390625,
+          "cutFeature": 0.23046875,
+          "cutPlace": -0.125,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34104,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0,
+          "cutFeature": 0.1015625,
+          "cutPlace": -0.20703125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34105,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0.00390625,
+          "cutFeature": 0.1328125,
+          "cutPlace": -0.1796875,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34106,
+          "pos": 2,
+          "alt": 0,
+          "intact": -0.05078125,
+          "cutFeature": 0.08203125,
+          "cutPlace": -0.16796875,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34107,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0,
+          "cutFeature": 0.17578125,
+          "cutPlace": -0.1484375,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34108,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0,
+          "cutFeature": 0.046875,
+          "cutPlace": -0.03515625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34109,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0,
+          "cutFeature": 0.21484375,
+          "cutPlace": -0.21484375,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34110,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0,
+          "cutFeature": 0.203125,
+          "cutPlace": -0.0859375,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34111,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.00390625,
+          "cutFeature": 0.16796875,
+          "cutPlace": -0.12890625,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34112,
+          "pos": 1,
+          "alt": 2,
+          "intact": -0.00390625,
+          "cutFeature": 0.046875,
+          "cutPlace": 0,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34113,
+          "pos": 0,
+          "alt": 1,
+          "intact": 0,
+          "cutFeature": 0.125,
+          "cutPlace": -0.1328125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34114,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0,
+          "cutFeature": 0.125,
+          "cutPlace": -0.18359375,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34115,
+          "pos": 2,
+          "alt": 0,
+          "intact": -0.06640625,
+          "cutFeature": 0.08203125,
+          "cutPlace": -0.25,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34116,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0.04296875,
+          "cutFeature": 0.06640625,
+          "cutPlace": -0.04296875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34117,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.00390625,
+          "cutFeature": 0.22265625,
+          "cutPlace": -0.04296875,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34118,
+          "pos": 2,
+          "alt": 1,
+          "intact": -0.00390625,
+          "cutFeature": 0.08984375,
+          "cutPlace": -0.16796875,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34119,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0,
+          "cutFeature": 0,
+          "cutPlace": -0.04296875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34120,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0.0703125,
+          "cutFeature": 0.25,
+          "cutPlace": -0.125,
+          "cutBoth": 0,
+          "extinguish": 0.00390625
+        },
+        {
+          "seed": 34121,
+          "pos": 1,
+          "alt": 0,
+          "intact": 0.04296875,
+          "cutFeature": 0.25,
+          "cutPlace": -0.11328125,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34122,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0,
+          "cutFeature": 0.16015625,
+          "cutPlace": -0.27734375,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34123,
+          "pos": 1,
+          "alt": 2,
+          "intact": 0,
+          "cutFeature": 0.1484375,
+          "cutPlace": -0.0859375,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34124,
+          "pos": 1,
+          "alt": 0,
+          "intact": -0.00390625,
+          "cutFeature": 0.125,
+          "cutPlace": -0.16796875,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34125,
+          "pos": 0,
+          "alt": 2,
+          "intact": 0,
+          "cutFeature": 0.2265625,
+          "cutPlace": -0.04296875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34126,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.015625,
+          "cutFeature": 0.21484375,
+          "cutPlace": -0.25,
+          "cutBoth": 0,
+          "extinguish": -0.00390625
+        },
+        {
+          "seed": 34127,
+          "pos": 2,
+          "alt": 1,
+          "intact": 0.046875,
+          "cutFeature": 0.08203125,
+          "cutPlace": -0.04296875,
+          "cutBoth": 0,
+          "extinguish": 0
+        },
+        {
+          "seed": 34128,
+          "pos": 0,
+          "alt": 2,
+          "intact": -0.03515625,
+          "cutFeature": 0.1796875,
+          "cutPlace": -0.16796875,
+          "cutBoth": 0,
+          "extinguish": 0
+        }
+      ]
+    }
+  ]
+}

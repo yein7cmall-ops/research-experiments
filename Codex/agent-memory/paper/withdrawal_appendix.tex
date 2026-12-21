@@ -1,0 +1,42 @@
+\clearpage
+\appendix
+\small
+\setlength{\parskip}{1.5pt}
+\section{Locating sources when a request has no annotated links}
+\label{app:source}
+The difference between a request-only method and a method supplied with the true links mixes two questions. Can we identify the right source records? Even if their identities are known, can the allowed number of removals eliminate every support path? We use the same 46 Bemula dialogues as in Section~\ref{sec:forget}, with two evaluation schedules. We had already seen the aggregate BM25, BGE and rank-fusion results for this split. These additional analyses are exploratory.
+
+\paragraph{Nine policies, one access boundary.}
+The selector receives a user instruction and earlier ordinary user utterances, with command positions identified. It sees no fact identifiers, profile, test question or reference answer. Each command can remove at most three live utterances. A lexical policy strips request framing, then uses weighted token coverage, bigrams, character trigrams and nine fixed topic vocabularies. We developed the rules on four dialogues. A six-layer MiniLM cross-encoder \cite{localce} scores each earlier utterance paired either with the original request or with the object of the request extracted by a fixed pattern. The thresholded variant keeps a nonnegative score within four logit units of the maximum. This threshold is a heuristic. In the primary combined policy, lexical matches take priority. The remaining slots use the larger of the two cross-encoder scores, subject to the same threshold. An additional policy fills those slots unconditionally. Both query versions together consumed 63,428 scored pairs over all 50 dialogues. We cached individual scores, then excluded previously removed candidates separately for each policy.
+
+\begin{figure}[ht]
+\centering\includegraphics[width=\linewidth]{source-tradeoff.pdf}
+\caption{Different counting units. A counts distinct facts at the end of each dialogue after sequential removals. B counts request--target pairs when each request starts from the original prefix. Both use annotated support for scoring. Only the optimization in B can use annotations to choose actions.}
+\label{fig:requests}
+\end{figure}
+
+\paragraph{Sequential use.}
+The primary combined policy removed 245 utterances, blocking 57 of 249 targets and losing direct support for 9 of 1,475 non-target facts. BM25 removed 387, blocking 62 and losing 22. The paired difference in target blocking was $-2.01$ percentage points (95\% interval $-5.91$ to $1.97$). The change in collateral loss was $-0.88$ points ($-1.54$ to $-0.30$). Since the combined policy removed fewer utterances, the difference alone does not establish better ranking. Filling all three slots raised the blocked count to 74 and the loss count to 29. Against BM25 at equal deletion count, this gave a $4.82$ point gain in blocking ($0.81$ to $9.75$) and $0.47$ point increase in loss ($-0.15$ to $1.19$). These are exploratory, unadjusted dialogue bootstrap intervals.
+
+\paragraph{Reader outcomes.}
+We also compared the three prespecified new reader arms with BM25. Each arm agreed with full retrieval on all 488 post-edit views across both splits. Of 851 distinct messages, 701 had cached answers and 150 required new local calls. On 191 held-out removal probes, BM25 and the object-only cross-encoder each met the strict paired criterion ten times, lexical rules six times and the gated combination seven times. The gated difference versus BM25 was $-1.57$ percentage points (95\% interval $-4.30$ to $1.10$). Only 41 unedited control answers contained the original value. We did not run additional reader calls for the filled combination.
+
+\subsection{Separating search errors from the deletion budget}
+\paragraph{Matching the number of removals.}
+In a post-hoc sequential replay, we gave each comparator the exact number of removals chosen by the gated combination at each request, including zeros. All policies removed 245 utterances. BM25, the raw cross-encoder, the object-only cross-encoder and the gated combination blocked 49, 53, 53 and 57 targets, respectively. They lost 7, 9, 10 and 9 unrelated facts. The apparent collateral advantage over the original BM25 policy disappeared when removal counts matched. The final blocking difference of 3.21 percentage points against count-matched BM25 had a paired interval of 0.00 to 6.64. This diagnostic shares the gated policy's budget decisions. Each comparator still chooses records from its own evolving history.
+
+\paragraph{An annotation-aware bound.}
+For each request $t$, reset the corpus to its unedited prefix $D_t$. Let $T_t$ be the targets supported before deletion, $P_t$ the directly supported facts never targeted through this request, and $A(D)$ the positive closure of the labels of active utterances. We compute
+\[
+ B_t(b)=\max_{S\subseteq D_t,\ |S|\le b}|T_t\setminus A(D_t\setminus S)|.
+\]
+Among maximizers, minimize the number of facts in $P_t$ that lose their last direct mention, then minimize $|S|$. The optimization is local to the prefix. It does not use future requests. A repeated target can appear twice in this analysis.
+
+\paragraph{Exact search.}
+To block one target, remove all its direct mentions and break every live derivation. A conjunction fails when any one of its premises fails. Recursively combine the resulting deletion sets, removing supersets and sets over budget. For a subset of goals, form unions of these sets and count all targets that actually lose support. An independent implementation enumerates unions of complete mention sets for the targets and their ancestors, then runs forward inference. For any feasible removal, keep only the union of mention sets it fully removes among these relevant facts. Every relevant direct support status is preserved, so the closure on the targets is unchanged. The smaller removal can only reduce collateral loss. This proves sufficiency of the second enumeration for the stated objective. Its search space can grow exponentially. Both implementations agreed for every request and budget, with an additional 400 randomized small-graph checks.
+
+\paragraph{Matched prefix results.}
+There were 251 request--target pairs, of which 250 had support. At budget three, even the annotated optimizer blocked only 110/250, losing 12 of 2,099 protected fact occurrences. The optimum blocked every supported target on 68 requests. At budgets one, five, ten and twenty its totals were 44, 157, 202 and 234. Reapplying the text-only policies to these same unedited prefixes blocked 61 for BM25, 71 for the raw cross-encoder, 56 for the gated combination and 73 for the filled combination. The corresponding collateral losses were 27, 35, 12 and 36. For the strongest observed blocking count, the shortfall of 177 targets splits into 140 beyond the cap and 37 below what the cap allowed with perfect annotation. This decomposition applies only to the reset experiment.
+
+\paragraph{Why the time of scoring matters.}
+We also replay the earlier annotation-assisted runs without resetting the prefix. A whole-session policy left all 250 request--target pairs unsupported immediately after their commands, yet 32 targets were already missing before the first request to withdraw them. Direct links left all 13 derivation-only cases supported immediately after the relevant request. Two disappeared under later commands. Grouping only by final state hides that delay. Across all 13 cases, removing every ancestor versus minimizing loss cost 31 versus 14 non-target facts under either direct or inferable support scoring. At dialogue end, loss over all inferable non-target facts was 53 versus 38 of 1,505, compared with the direct-source counts of 32 versus 17 of 1,475.

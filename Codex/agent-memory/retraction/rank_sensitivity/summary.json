@@ -1,0 +1,138 @@
+{
+  "1": {
+    "total": {
+      "n": 22419,
+      "bm25_changed": 547,
+      "bm25_missed": 77,
+      "bm25_refill_error": 99,
+      "bge_changed": 470,
+      "bge_missed": 0,
+      "bge_refill_error": 0,
+      "fusion_changed": 583,
+      "fusion_missed": 113,
+      "fusion_refill_error": 145,
+      "lexical": 99,
+      "normalization": 6,
+      "neither": 7,
+      "both": 1
+    },
+    "bm25": {
+      "queries": 26,
+      "rate": 0.14076782449725778,
+      "interval": [
+        0.0784313725490196,
+        0.21273031825795644
+      ]
+    },
+    "fusion": {
+      "queries": 15,
+      "rate": 0.19382504288164665,
+      "interval": [
+        0.08914728682170543,
+        0.29003021148036257
+      ]
+    }
+  },
+  "3": {
+    "total": {
+      "n": 22419,
+      "bm25_changed": 1937,
+      "bm25_missed": 527,
+      "bm25_refill_error": 639,
+      "bge_changed": 1410,
+      "bge_missed": 0,
+      "bge_refill_error": 0,
+      "fusion_changed": 1662,
+      "fusion_missed": 252,
+      "fusion_refill_error": 389,
+      "lexical": 216,
+      "normalization": 15,
+      "neither": 18,
+      "both": 3
+    },
+    "bm25": {
+      "queries": 94,
+      "rate": 0.2720702116675271,
+      "interval": [
+        0.21840354767184036,
+        0.3243890752275994
+      ]
+    },
+    "fusion": {
+      "queries": 51,
+      "rate": 0.15162454873646208,
+      "interval": [
+        0.10476190476190476,
+        0.20293951384963257
+      ]
+    }
+  },
+  "5": {
+    "total": {
+      "n": 22419,
+      "bm25_changed": 3245,
+      "bm25_missed": 895,
+      "bm25_refill_error": 1159,
+      "bge_changed": 2350,
+      "bge_missed": 0,
+      "bge_refill_error": 0,
+      "fusion_changed": 2724,
+      "fusion_missed": 374,
+      "fusion_refill_error": 610,
+      "lexical": 296,
+      "neither": 49,
+      "normalization": 25,
+      "both": 4
+    },
+    "bm25": {
+      "queries": 137,
+      "rate": 0.275808936825886,
+      "interval": [
+        0.23202614379084968,
+        0.31725740848343986
+      ]
+    },
+    "fusion": {
+      "queries": 88,
+      "rate": 0.13729809104258445,
+      "interval": [
+        0.10578386605783865,
+        0.1719520789288231
+      ]
+    }
+  },
+  "10": {
+    "total": {
+      "n": 22419,
+      "bm25_changed": 6049,
+      "bm25_missed": 1349,
+      "bm25_refill_error": 2106,
+      "bge_changed": 4700,
+      "bge_missed": 0,
+      "bge_refill_error": 0,
+      "fusion_changed": 5252,
+      "fusion_missed": 552,
+      "fusion_refill_error": 1041,
+      "normalization": 38,
+      "lexical": 450,
+      "neither": 59,
+      "both": 5
+    },
+    "bm25": {
+      "queries": 193,
+      "rate": 0.22301206811043148,
+      "interval": [
+        0.1939632996055565,
+        0.25242564020995706
+      ]
+    },
+    "fusion": {
+      "queries": 125,
+      "rate": 0.1051028179741051,
+      "interval": [
+        0.08274785323965651,
+        0.12752923705216263
+      ]
+    }
+  }
+}

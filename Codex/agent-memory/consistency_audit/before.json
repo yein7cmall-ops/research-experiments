@@ -1,0 +1,166 @@
+{
+  "source_sha256": {
+    "semantic_memory": "40e3cc52c587d91497108b7f06a7ea3fa98e3013d1362ec14e7246b6a5dcca69",
+    "event_protocol": "5d33fbdb39762cebdecc1d9de17a2705268ee961e3a9d61175659eb19c80b168",
+    "live_view": "0e5a52c201734322815b3f9986a8449d95ea23587e49297493be0e7655c970e0",
+    "impact_index": "70a864f190893ff246b2583457ff47548ef3dc2c4b859c8daf264948b7a1780b"
+  },
+  "tests": 24,
+  "passed": 7,
+  "results": [
+    {
+      "group": "scope",
+      "case": "archive_to_main",
+      "passed": false,
+      "error": "AssertionError",
+      "detail": "archive token published on main"
+    },
+    {
+      "group": "scope",
+      "case": "main_to_archive",
+      "passed": false,
+      "error": "AssertionError",
+      "detail": "main token published on archive"
+    },
+    {
+      "group": "scope",
+      "case": "unrelated_store",
+      "passed": false,
+      "error": "AssertionError",
+      "detail": "foreign store capture accepted"
+    },
+    {
+      "group": "scope",
+      "case": "post_reload",
+      "passed": false,
+      "error": "AssertionError",
+      "detail": "pre-restart write accepted"
+    },
+    {
+      "group": "scope",
+      "case": "live_query_collision",
+      "passed": false,
+      "error": "AssertionError",
+      "detail": "one query populated another query's cached answer"
+    },
+    {
+      "group": "scope",
+      "case": "identical_snapshot_fences_old_token",
+      "passed": false,
+      "error": "AssertionError",
+      "detail": "restore reused an in-flight token"
+    },
+    {
+      "group": "restore",
+      "case": "divergent_snapshot_resurrects_withdrawal",
+      "passed": false,
+      "error": "AssertionError",
+      "detail": "withdrawn fact and descendants reappeared in SQLite"
+    },
+    {
+      "group": "restore",
+      "case": "divergent_branch_overrides_correction",
+      "passed": false,
+      "error": "AssertionError",
+      "detail": "higher fork revision rewound main"
+    },
+    {
+      "group": "restore",
+      "case": "rollback_reuses_removed_version",
+      "passed": false,
+      "error": "AssertionError",
+      "detail": "rollback reused a dropped version"
+    },
+    {
+      "group": "restore",
+      "case": "branch_inherits_tombstone",
+      "passed": false,
+      "error": "AssertionError",
+      "detail": "reintroduced branch source reused v1"
+    },
+    {
+      "group": "restore",
+      "case": "trusted_reintroduction",
+      "passed": true
+    },
+    {
+      "group": "restore",
+      "case": "stale_writer_cannot_overwrite",
+      "passed": true
+    },
+    {
+      "group": "input",
+      "case": "null_text",
+      "passed": false,
+      "error": "AssertionError",
+      "detail": "null source admitted, cannot be forgotten"
+    },
+    {
+      "group": "input",
+      "case": "mutable_text",
+      "passed": false,
+      "error": "AssertionError",
+      "detail": "mutable source aliases external state"
+    },
+    {
+      "group": "input",
+      "case": "invalid_snapshot_revision",
+      "passed": false,
+      "error": "AssertionError",
+      "detail": "nonintegral or Boolean revision admitted"
+    },
+    {
+      "group": "callback",
+      "case": "reentrant_withdrawal",
+      "passed": false,
+      "error": "AssertionError",
+      "detail": "nested withdrawal silently overwritten by outer commit"
+    },
+    {
+      "group": "callback",
+      "case": "reentrant_creation",
+      "passed": false,
+      "error": "AssertionError",
+      "detail": "acknowledged nested creation lost on return"
+    },
+    {
+      "group": "callback",
+      "case": "reentrant_publication",
+      "passed": false,
+      "error": "AssertionError",
+      "detail": "acknowledged nested publication lost on return"
+    },
+    {
+      "group": "callback",
+      "case": "callback_read_observes_last_commit",
+      "passed": true
+    },
+    {
+      "group": "preservation",
+      "case": "independent_same_value",
+      "passed": true
+    },
+    {
+      "group": "preservation",
+      "case": "branch_only_edit",
+      "passed": true
+    },
+    {
+      "group": "preservation",
+      "case": "mixed_parent_and_repeated_input",
+      "passed": true
+    },
+    {
+      "group": "preservation",
+      "case": "unrelated_retrieval_update",
+      "passed": true
+    },
+    {
+      "group": "interleaving",
+      "case": "slow_reader_vs_edits",
+      "passed": false,
+      "error": "AssertionError",
+      "detail": "unexpected late writer decision in restore"
+    }
+  ]
+}

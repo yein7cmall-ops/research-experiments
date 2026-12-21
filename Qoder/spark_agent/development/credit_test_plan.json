@@ -1,0 +1,29 @@
+{
+  "seeds": [
+    38001,
+    38256
+  ],
+  "histories": [
+    "reliable",
+    "reversed",
+    "irrelevant"
+  ],
+  "branches": [
+    "noCue",
+    "cue",
+    "cut",
+    "yoked"
+  ],
+  "intent": "Paired complete 2x2 counterfactual for first guessing. Same exact English word and label and user-free future. Only tie phase 0 vs 1 at a zero-weight first answer; test truth is not passed until the prediction is recorded. Report both outcomes per seed, not as independent people. Correctness and cue go into neural credit circuit, never into explicit interest rules. Both siblings receive the same word correction. Confirm no immediate lexical weight difference.",
+  "conditioning": "Before the first English word, train credit circuit on 96 balanced abstract choices with a 3-step delay. Within cue trials, reward corresponds to a match in the reliable history and a mismatch under reverse, absent trials give zero. Uninformative history balanced independently. No lexical tokens in calibration. Swap cue color by seed, all counts and outcome marginals balanced. History is designed, not a measurement of human praise. Condition selects a causal contingency by design; effect magnitude is learned.",
+  "scoring": "Per seed, difference-in-differences (cue - neutral if right) - (cue - neutral if wrong). Early voluntary visits first 24, late visits 97..192, after 192 practice events full unseen-article Brier. Additional controls: disconnect value from motor, clamp choice sequence to neutral (no learning opportunity effect). No feedback answer pre-exposed. Held-out words reused across seeds. Require mean early interaction >1 under reliable, <-1 reversed and absolute <1 under irrelevant; zero residual visit/skill change when disconnected or yoked. Only claim long-term skill if reliable Brier DID <0 and majority improve; late preference requires >1 and majority increased.",
+  "pins": {
+    "credit_test.cjs": "b2de3a711e585abfc516496fe068b55a065c0b51ed502dffbb8fd7cd2778aa41",
+    "credit.js": "c59ef4c7efaa228c676e6048e006a055bc84ea46cd2492c2abbcf329b1f61abf",
+    "english.js": "232fcec46992114361a49655a4e63a1fdfb1d9714f32edf9031bf6743fea90f1",
+    "student.js": "42e4df4d89c2197a503b9cbfc308732832abd1cce4f4635ac07001e6f1affa63",
+    "school.js": "62c6ab00e4e98bf1654d4294576984a5bd11b79e4334a84f02eeec6cfc8c5092",
+    "../neuro/circuit.js": "efe10f442771173594a117e6ec53ce84328a48a84e0f528c65d87bf38c76c79d",
+    "archive.cjs": "c0fb6a5fffe4f1e8e43044e7cc69bb5ee6f2b464ee7179cf97a4d650aac35c39"
+  }
+}

@@ -1,0 +1,320 @@
+{
+  "archives": {
+    "15B": {
+      "bounds": {
+        "default_gained_on_mismatch": [],
+        "default_lost_on_mismatch": [
+          "同词异栏",
+          "临时换格式",
+          "流水队列",
+          "发布白名单"
+        ],
+        "stored": {
+          "arms": {
+            "left": 3,
+            "mismatch": 3,
+            "no_memory": 7,
+            "right": 0
+          },
+          "both": 0,
+          "full": 0
+        },
+        "upper_bound": {
+          "arms": {
+            "left": 3,
+            "mismatch": 7,
+            "no_memory": 7,
+            "right": 0
+          },
+          "both": 0,
+          "full": 0
+        },
+        "without": {
+          "arms": {
+            "left": 0,
+            "mismatch": 7,
+            "no_memory": 7,
+            "right": 0
+          },
+          "both": 0,
+          "full": 0
+        }
+      },
+      "numeric_example": {
+        "left": {
+          "numbers": [
+            48,
+            95,
+            7,
+            150
+          ],
+          "numeric_only": true,
+          "original": false
+        },
+        "mismatch": {
+          "numbers": [
+            57,
+            80,
+            7,
+            144
+          ],
+          "numeric_only": false,
+          "original": false
+        },
+        "no_memory": {
+          "numbers": [
+            48,
+            80,
+            7,
+            135
+          ],
+          "numeric_only": true,
+          "original": false
+        },
+        "right": {
+          "numbers": [
+            57,
+            80,
+            7,
+            144
+          ],
+          "numeric_only": true,
+          "original": false
+        }
+      },
+      "source_hash": "8e307eeca4f52a937a6bcb5556f63ff7d3ff063304ec5191a54a51096d97e3d1",
+      "two_selected_schema_examples": {
+        "发布白名单": {
+          "left": {
+            "after": true,
+            "before": false
+          },
+          "mismatch": {
+            "after": true,
+            "before": false
+          },
+          "no_memory": {
+            "after": true,
+            "before": true
+          },
+          "right": {
+            "after": true,
+            "before": false
+          }
+        },
+        "同词异栏": {
+          "left": {
+            "after": true,
+            "before": false
+          },
+          "mismatch": {
+            "after": true,
+            "before": false
+          },
+          "no_memory": {
+            "after": true,
+            "before": true
+          },
+          "right": {
+            "after": true,
+            "before": false
+          }
+        }
+      }
+    },
+    "2B": {
+      "bounds": {
+        "default_gained_on_mismatch": [],
+        "default_lost_on_mismatch": [
+          "分区查询",
+          "同词异栏",
+          "装箱生效点"
+        ],
+        "stored": {
+          "arms": {
+            "left": 0,
+            "mismatch": 2,
+            "no_memory": 5,
+            "right": 0
+          },
+          "both": 0,
+          "full": 0
+        },
+        "upper_bound": {
+          "arms": {
+            "left": 0,
+            "mismatch": 5,
+            "no_memory": 5,
+            "right": 0
+          },
+          "both": 0,
+          "full": 0
+        },
+        "without": {
+          "arms": {
+            "left": 0,
+            "mismatch": 5,
+            "no_memory": 5,
+            "right": 0
+          },
+          "both": 0,
+          "full": 0
+        }
+      },
+      "numeric_example": {
+        "left": {
+          "numbers": [
+            48,
+            95,
+            7,
+            150
+          ],
+          "numeric_only": true,
+          "original": false
+        },
+        "mismatch": {
+          "numbers": [
+            57,
+            80,
+            7,
+            144
+          ],
+          "numeric_only": false,
+          "original": false
+        },
+        "no_memory": {
+          "numbers": [
+            48,
+            80,
+            7,
+            135
+          ],
+          "numeric_only": true,
+          "original": false
+        },
+        "right": {
+          "numbers": [
+            57,
+            80,
+            7,
+            144
+          ],
+          "numeric_only": true,
+          "original": false
+        }
+      },
+      "source_hash": "1a19305d8f31583800ad61a6a0d010b9cccb08079a233253447a9ae846b67532",
+      "two_selected_schema_examples": {
+        "发布白名单": {
+          "left": {
+            "after": false,
+            "before": false
+          },
+          "mismatch": {
+            "after": true,
+            "before": true
+          },
+          "no_memory": {
+            "after": true,
+            "before": true
+          },
+          "right": {
+            "after": false,
+            "before": false
+          }
+        },
+        "同词异栏": {
+          "left": {
+            "after": false,
+            "before": false
+          },
+          "mismatch": {
+            "after": true,
+            "before": false
+          },
+          "no_memory": {
+            "after": true,
+            "before": true
+          },
+          "right": {
+            "after": false,
+            "before": false
+          }
+        }
+      }
+    }
+  },
+  "code": {
+    "behavior.py": "5b18f158c7142da6b213fde8acb4c1ae0fc9253ccd2b7808bee87feab6b1b412",
+    "failure_chain.py": "edba0eb9493f3b816cb3ef4138d2219483d0df68fab6e20b3cdbaf2ddbd05c18",
+    "scoped_delta.py": "c1a167b95a42d683d3119e110191e7663bf598b22548f1210adc7eb2ba7f105a"
+  },
+  "fork": {
+    "also_switched_outside": [
+      "分区查询"
+    ],
+    "forced_prefix": 9,
+    "gate_passed": false,
+    "max_vocab_switched": [
+      "同词异栏"
+    ],
+    "mean_excluding_largest": 0.12319711538461539,
+    "mean_interaction": 0.23046875,
+    "same_scope_switched": [
+      "分区查询",
+      "同词异栏"
+    ]
+  },
+  "new_inference_calls": 0,
+  "next": [
+    [
+      "2B",
+      "停止把同一批完整输出的保留或删除当作双向交付修复。只作为错项目保护。"
+    ],
+    [
+      "2B",
+      "错项目有损：优先检验作用域绑定。无记忆本来就失败的任务不作为该错误的直接证据。"
+    ],
+    [
+      "2B",
+      "运价：分别记录金额、项目与格式，不能把严格失败都解释为忘记更正。"
+    ],
+    [
+      "2B",
+      "同词异栏：保护其他字段仍不够。先查目标字段的值是否缺失或错误；不调整记忆筛选阈值。"
+    ],
+    [
+      "2B",
+      "发布白名单：保护其他字段仍不够。先查目标字段的值是否缺失或错误；不调整记忆筛选阈值。"
+    ],
+    [
+      "15B",
+      "停止把同一批完整输出的保留或删除当作双向交付修复。只作为错项目保护。"
+    ],
+    [
+      "15B",
+      "错项目有损：优先检验作用域绑定。无记忆本来就失败的任务不作为该错误的直接证据。"
+    ],
+    [
+      "15B",
+      "运价：分别记录金额、项目与格式，不能把严格失败都解释为忘记更正。"
+    ],
+    [
+      "15B",
+      "同词异栏：手工指定允许改动的字段后四条件均通过。下一项未知是能否从独立证据识别可修改范围，不能直接宣称模型学会了。"
+    ],
+    [
+      "15B",
+      "发布白名单：手工指定允许改动的字段后四条件均通过。下一项未知是能否从独立证据识别可修改范围，不能直接宣称模型学会了。"
+    ]
+  ],
+  "official_aggregate_only": {
+    "errors": 65,
+    "ignore_to_dominate": 0,
+    "ignore_to_support": 31,
+    "other": 5,
+    "support_to_dominate": 14,
+    "support_to_ignore": 15
+  },
+  "scope": "已看过的合成案例；只有整组保留/删除的上界适用这批缓存；人工配置字段的回放是事后机制探查，不能并入原始分数。15B 无本地原始推理分片。"
+}

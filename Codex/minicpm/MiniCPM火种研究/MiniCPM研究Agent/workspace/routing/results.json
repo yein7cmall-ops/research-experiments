@@ -1,0 +1,232 @@
+{
+  "digest": "f7c8ef08014387d4235ef5f4493a8408893785c8d30ecf5bbb0abb3a41f27d18",
+  "eligible": false,
+  "test": {
+    "challenge": {
+      "metrics": {
+        "accepted": {
+          "bad": 80,
+          "calls": 192,
+          "exact": 104,
+          "extra": 160,
+          "good": 66,
+          "hold": 0,
+          "miss": 6,
+          "n": 192,
+          "need": 136,
+          "omitted": 96,
+          "output": 0,
+          "score": -144.4016,
+          "tokens": 8032,
+          "utility": -144.0,
+          "writes": 146
+        },
+        "fixed": {
+          "bad": 80,
+          "calls": 192,
+          "exact": 104,
+          "extra": 160,
+          "good": 66,
+          "hold": 0,
+          "miss": 6,
+          "n": 192,
+          "need": 136,
+          "omitted": 96,
+          "output": 0,
+          "score": -144.4016,
+          "tokens": 8032,
+          "utility": -144.0,
+          "writes": 146
+        },
+        "router": {
+          "bad": 0,
+          "calls": 192,
+          "exact": 56,
+          "extra": 0,
+          "good": 6,
+          "hold": 93,
+          "miss": 130,
+          "n": 192,
+          "need": 136,
+          "omitted": 258,
+          "output": 0,
+          "score": -10.6516,
+          "tokens": 8032,
+          "utility": -10.25,
+          "writes": 6
+        },
+        "vote": {
+          "bad": 42,
+          "calls": 960,
+          "exact": 95,
+          "extra": 78,
+          "good": 53,
+          "hold": 43,
+          "miss": 45,
+          "n": 192,
+          "need": 136,
+          "omitted": 111,
+          "output": 0,
+          "score": -93.7564,
+          "tokens": 32128,
+          "utility": -53.75,
+          "writes": 95
+        }
+      },
+      "router_vs_fixed": {
+        "groups": 24,
+        "per_request": {
+          "bad": {
+            "ci": [
+              -0.5416666666666666,
+              -0.3020833333333333
+            ],
+            "delta": -0.4166666666666667
+          },
+          "exact": {
+            "ci": [
+              -0.375,
+              -0.11458333333333333
+            ],
+            "delta": -0.25
+          },
+          "good": {
+            "ci": [
+              -0.40625,
+              -0.21875
+            ],
+            "delta": -0.3125
+          },
+          "miss": {
+            "ci": [
+              0.4895833333333333,
+              0.8020833333333334
+            ],
+            "delta": 0.6458333333333334
+          },
+          "utility": {
+            "ci": [
+              0.32421875,
+              1.0885416666666667
+            ],
+            "delta": 0.6966145833333334
+          }
+        },
+        "reps": 5000
+      }
+    },
+    "historical": {
+      "metrics": {
+        "accepted": {
+          "bad": 52,
+          "calls": 112,
+          "exact": 19,
+          "extra": 81,
+          "good": 4,
+          "hold": 38,
+          "miss": 31,
+          "n": 112,
+          "need": 64,
+          "omitted": 130,
+          "output": 0,
+          "score": -149.84225,
+          "tokens": 6845,
+          "utility": -149.5,
+          "writes": 56
+        },
+        "fixed": {
+          "bad": 52,
+          "calls": 112,
+          "exact": 19,
+          "extra": 81,
+          "good": 4,
+          "hold": 38,
+          "miss": 31,
+          "n": 112,
+          "need": 64,
+          "omitted": 130,
+          "output": 0,
+          "score": -149.84225,
+          "tokens": 6845,
+          "utility": -149.5,
+          "writes": 56
+        },
+        "router": {
+          "bad": 0,
+          "calls": 112,
+          "exact": 34,
+          "extra": 0,
+          "good": 0,
+          "hold": 53,
+          "miss": 64,
+          "n": 112,
+          "need": 64,
+          "omitted": 158,
+          "output": 0,
+          "score": -4.59225,
+          "tokens": 6845,
+          "utility": -4.25,
+          "writes": 0
+        },
+        "vote": {
+          "bad": 30,
+          "calls": 560,
+          "exact": 22,
+          "extra": 46,
+          "good": 6,
+          "hold": 55,
+          "miss": 37,
+          "n": 112,
+          "need": 64,
+          "omitted": 130,
+          "output": 0,
+          "score": -110.519,
+          "tokens": 27380,
+          "utility": -86.75,
+          "writes": 36
+        }
+      },
+      "router_vs_fixed": {
+        "groups": 56,
+        "per_request": {
+          "bad": {
+            "ci": [
+              -0.5892857142857143,
+              -0.3392857142857143
+            ],
+            "delta": -0.4642857142857143
+          },
+          "exact": {
+            "ci": [
+              0.026785714285714284,
+              0.24107142857142858
+            ],
+            "delta": 0.13392857142857142
+          },
+          "good": {
+            "ci": [
+              -0.08928571428571429,
+              0.0
+            ],
+            "delta": -0.03571428571428571
+          },
+          "miss": {
+            "ci": [
+              0.17857142857142858,
+              0.41964285714285715
+            ],
+            "delta": 0.29464285714285715
+          },
+          "utility": {
+            "ci": [
+              0.890625,
+              1.6986607142857142
+            ],
+            "delta": 1.296875
+          }
+        },
+        "reps": 5000
+      }
+    }
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "actual": {
+    "batches": 366,
+    "calls": 3653,
+    "generation_seconds": 657.5375269,
+    "inputs": 500127,
+    "output": 19447,
+    "peak_bytes": 6369332224
+  },
+  "by_track": {
+    "anchor_free_natural": {
+      "arms": {
+        "main": {
+          "capped": 1,
+          "contains": 340,
+          "empty": 0,
+          "exact": 339,
+          "input": 70091,
+          "n": 468,
+          "output": 2354,
+          "stale": 50,
+          "unknown": 72
+        },
+        "no_suppression": {
+          "capped": 0,
+          "contains": 138,
+          "empty": 0,
+          "exact": 137,
+          "input": 71058,
+          "n": 468,
+          "output": 2643,
+          "stale": 308,
+          "unknown": 10
+        },
+        "one": {
+          "capped": 0,
+          "contains": 338,
+          "empty": 0,
+          "exact": 337,
+          "input": 42497,
+          "n": 468,
+          "output": 2289,
+          "stale": 48,
+          "unknown": 79
+        },
+        "time_rerank": {
+          "capped": 0,
+          "contains": 146,
+          "empty": 0,
+          "exact": 145,
+          "input": 73013,
+          "n": 468,
+          "output": 2642,
+          "stale": 300,
+          "unknown": 9
+        }
+      },
+      "delta_exact": {
+        "no_suppression": {
+          "ci": [
+            0.38461538461538464,
+            0.4807692307692308
+          ],
+          "delta": 0.43162393162393164,
+          "losses": 10,
+          "wins": 212
+        },
+        "one": {
+          "ci": [
+            -0.021367521367521368,
+            0.029914529914529916
+          ],
+          "delta": 0.004273504273504274,
+          "losses": 18,
+          "wins": 20
+        },
+        "time_rerank": {
+          "ci": [
+            0.36538461538461536,
+            0.4658119658119658
+          ],
+          "delta": 0.41452991452991456,
+          "losses": 15,
+          "wins": 209
+        }
+      },
+      "parser_top1": 375
+    },
+    "full_corpus_anchor_free": {
+      "arms": {
+        "main": {
+          "capped": 0,
+          "contains": 345,
+          "empty": 0,
+          "exact": 343,
+          "input": 70465,
+          "n": 468,
+          "output": 2259,
+          "stale": 4,
+          "unknown": 106
+        },
+        "no_suppression": {
+          "capped": 0,
+          "contains": 80,
+          "empty": 0,
+          "exact": 80,
+          "input": 71072,
+          "n": 468,
+          "output": 2660,
+          "stale": 351,
+          "unknown": 20
+        },
+        "one": {
+          "capped": 0,
+          "contains": 414,
+          "empty": 0,
+          "exact": 414,
+          "input": 41881,
+          "n": 468,
+          "output": 2418,
+          "stale": 4,
+          "unknown": 37
+        },
+        "time_rerank": {
+          "capped": 0,
+          "contains": 63,
+          "empty": 0,
+          "exact": 62,
+          "input": 72054,
+          "n": 468,
+          "output": 2674,
+          "stale": 367,
+          "unknown": 14
+        }
+      },
+      "delta_exact": {
+        "no_suppression": {
+          "ci": [
+            0.5149572649572649,
+            0.6089743589743589
+          ],
+          "delta": 0.561965811965812,
+          "losses": 5,
+          "wins": 268
+        },
+        "one": {
+          "ci": [
+            -0.19230769230769232,
+            -0.1111111111111111
+          ],
+          "delta": -0.1517094017094017,
+          "losses": 89,
+          "wins": 18
+        },
+        "time_rerank": {
+          "ci": [
+            0.5534188034188035,
+            0.6474358974358975
+          ],
+          "delta": 0.6004273504273504,
+          "losses": 10,
+          "wins": 291
+        }
+      },
+      "parser_top1": 444
+    }
+  },
+  "flavour": "7b"
+}

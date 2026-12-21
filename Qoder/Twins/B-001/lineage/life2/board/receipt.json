@@ -1,0 +1,38 @@
+{
+ "ok": true,
+ "restored": true,
+ "seconds": {
+  "guardSimulation": 6.047,
+  "originalScan": 11.891,
+  "loadLife": 81.407,
+  "session": 4.078,
+  "reloadOriginal": 81.406,
+  "restoreAndReadBack": 24.875
+ },
+ "pages": 256,
+ "build": "291bce9e158039def8fca22056d4b62105fb4e55ab4db8b8d67fee86d75db379",
+ "runner": "fdb4ee2392476defb0359feb266cf66ca310b7e0af41258fe9dfe1bc09a9ef48",
+ "scope": "B-001 life2 / temporary CRAM / no EEPROM or Flash",
+ "beforeSweeps": 611,
+ "originalChecks": 2151,
+ "id": [
+  "0x603899",
+  "0x603899",
+  "0x603899"
+ ],
+ "status": "0x81ffca0",
+ "backup": "107fe27e436814b94934a95e6a05c256ec7cb2138a01bfbfa6ca499eb1aea22e",
+ "replicationPassed": true,
+ "decisions": 15872,
+ "afterSweeps": 616,
+ "verified": 2151,
+ "files": {
+  "before.json": "382a5a2b567181315c7bd8358d0098eb251aa2fa48973ebf0491958a55d9b06f",
+  "board.bin": "eb5b60d484b969c2d65d44233857b4c21c13a8e7f28a7c753b3fef1621f3b44d",
+  "load.json": "a2a8e825ef7ed1afa5eb177cdff822e2e5090eefac8f5872b12260ee1181ce76",
+  "recovered.json": "6c7f454c8b047c28a6624df64abfa08cebce4051563f27b2c83835432187dcd1",
+  "replication.json": "02e07dec302ada60ea769e71e50e08c86284277fb14d5146e152419324beb8c7",
+  "wire.bin": "0f8380e6d063cf9ba6d9b4a81e7a69d16e53c3332e1bc50b5bbc7bb3876042a3"
+ },
+ "wall": 209.75
+}

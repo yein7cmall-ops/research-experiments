@@ -1,0 +1,1 @@
+{"inputs": {"state2": "ddaba7c2ac291dc4de58902fa1944b19f27717d3bdff38f1a503aaeda5903212"}, "n_dev": 216, "n_train": 216, "primary": "state", "reference": "direct", "ridge": 0.25, "script": "3536c406981e52f7097356009fea73932665da37b8178066704aed2446ba7ecc", "sota_gap": null}

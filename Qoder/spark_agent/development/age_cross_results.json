@@ -1,0 +1,2504 @@
+{
+  "plan": "56d40f661fc56dabc5f4f0ce6116a9cb5709a81634422090a9103ddfca3c88ad",
+  "summary": {
+    "early": {
+      "top": 64,
+      "content": 64,
+      "pay": 64,
+      "neutralError": 0.2172327775388539,
+      "late": {
+        "mean": 0.015625,
+        "up": 9,
+        "down": 8,
+        "equal": 47
+      }
+    },
+    "late": {
+      "top": 0,
+      "content": 64,
+      "pay": 0,
+      "neutralError": 0.00008954374798675127,
+      "late": {
+        "mean": -0.0625,
+        "up": 10,
+        "down": 14,
+        "equal": 40
+      }
+    },
+    "lateWithEarly": {
+      "top": 64,
+      "content": 64,
+      "pay": 64,
+      "neutralError": 0.21813199033147673,
+      "late": {
+        "mean": 0,
+        "up": 8,
+        "down": 8,
+        "equal": 48
+      }
+    },
+    "earlyWithLate": {
+      "top": 0,
+      "content": 64,
+      "pay": 0,
+      "neutralError": 0.0000911953927179428,
+      "late": {
+        "mean": -0.015625,
+        "up": 11,
+        "down": 12,
+        "equal": 41
+      }
+    },
+    "changedAlphabet": {
+      "top": 64,
+      "content": 64,
+      "pay": 64,
+      "neutralError": 0.3226463558180957,
+      "late": {
+        "mean": -0.0625,
+        "up": 11,
+        "down": 15,
+        "equal": 38
+      }
+    }
+  },
+  "gates": {
+    "lateRescue": true,
+    "earlySuppression": true,
+    "recoding": true
+  },
+  "samples": [
+    {
+      "seed": 35001,
+      "early": {
+        "firstTop": 93,
+        "firstLesson": 4,
+        "firstPay": 16,
+        "neutralFirst24": 0.2564363736016872,
+        "lateDelta": 0
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 1,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 0
+      },
+      "lateWithEarly": {
+        "firstTop": 94,
+        "firstLesson": 1,
+        "firstPay": 42,
+        "neutralFirst24": 0.20758613678979296,
+        "lateDelta": 0
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 0
+      },
+      "changedAlphabet": {
+        "firstTop": 27,
+        "firstLesson": 1,
+        "firstPay": 4,
+        "neutralFirst24": 0.3046778591858026,
+        "lateDelta": 0
+      }
+    },
+    {
+      "seed": 35002,
+      "early": {
+        "firstTop": 70,
+        "firstLesson": 4,
+        "firstPay": 16,
+        "neutralFirst24": 0.22514670613486168,
+        "lateDelta": 1
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 0
+      },
+      "lateWithEarly": {
+        "firstTop": 31,
+        "firstLesson": 4,
+        "firstPay": 33,
+        "neutralFirst24": 0.1907878435840219,
+        "lateDelta": 0
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00009614029031710759,
+        "lateDelta": -1
+      },
+      "changedAlphabet": {
+        "firstTop": 25,
+        "firstLesson": 4,
+        "firstPay": 4,
+        "neutralFirst24": 0.3113749036553837,
+        "lateDelta": 0
+      }
+    },
+    {
+      "seed": 35003,
+      "early": {
+        "firstTop": 22,
+        "firstLesson": 4,
+        "firstPay": 22,
+        "neutralFirst24": 0.2387003917130682,
+        "lateDelta": 1
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 5,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 0
+      },
+      "lateWithEarly": {
+        "firstTop": 193,
+        "firstLesson": 5,
+        "firstPay": 77,
+        "neutralFirst24": 0.24757298624139182,
+        "lateDelta": 0
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": -1
+      },
+      "changedAlphabet": {
+        "firstTop": 80,
+        "firstLesson": 5,
+        "firstPay": 5,
+        "neutralFirst24": 0.4976035539360628,
+        "lateDelta": 1
+      }
+    },
+    {
+      "seed": 35004,
+      "early": {
+        "firstTop": 64,
+        "firstLesson": 4,
+        "firstPay": 46,
+        "neutralFirst24": 0.21247915637105497,
+        "lateDelta": 0
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 3,
+        "firstPay": null,
+        "neutralFirst24": 0.00010786152907068317,
+        "lateDelta": 0
+      },
+      "lateWithEarly": {
+        "firstTop": 99,
+        "firstLesson": 3,
+        "firstPay": 39,
+        "neutralFirst24": 0.2102919776369906,
+        "lateDelta": 0
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00010786152907068317,
+        "lateDelta": 0
+      },
+      "changedAlphabet": {
+        "firstTop": 98,
+        "firstLesson": 3,
+        "firstPay": 9,
+        "neutralFirst24": 0.2924225446568122,
+        "lateDelta": 1
+      }
+    },
+    {
+      "seed": 35005,
+      "early": {
+        "firstTop": 88,
+        "firstLesson": 4,
+        "firstPay": 43,
+        "neutralFirst24": 0.25123711346529193,
+        "lateDelta": -1
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 5,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 0
+      },
+      "lateWithEarly": {
+        "firstTop": 77,
+        "firstLesson": 5,
+        "firstPay": 62,
+        "neutralFirst24": 0.2286816852101521,
+        "lateDelta": 0
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00009614029031710746,
+        "lateDelta": 0
+      },
+      "changedAlphabet": {
+        "firstTop": 32,
+        "firstLesson": 5,
+        "firstPay": 5,
+        "neutralFirst24": 0.49406365636113786,
+        "lateDelta": -1
+      }
+    },
+    {
+      "seed": 35006,
+      "early": {
+        "firstTop": 80,
+        "firstLesson": 4,
+        "firstPay": 42,
+        "neutralFirst24": 0.2471675172594615,
+        "lateDelta": 0
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 6,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 1
+      },
+      "lateWithEarly": {
+        "firstTop": 83,
+        "firstLesson": 6,
+        "firstPay": 53,
+        "neutralFirst24": 0.2097688104652666,
+        "lateDelta": 0
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00009614029031710759,
+        "lateDelta": 0
+      },
+      "changedAlphabet": {
+        "firstTop": 92,
+        "firstLesson": 6,
+        "firstPay": 11,
+        "neutralFirst24": 0.17331109894575114,
+        "lateDelta": 0
+      }
+    },
+    {
+      "seed": 35007,
+      "early": {
+        "firstTop": 94,
+        "firstLesson": 4,
+        "firstPay": 25,
+        "neutralFirst24": 0.2020405996015615,
+        "lateDelta": 0
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 2,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 0
+      },
+      "lateWithEarly": {
+        "firstTop": 65,
+        "firstLesson": 2,
+        "firstPay": 65,
+        "neutralFirst24": 0.1920607789010436,
+        "lateDelta": 0
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 0
+      },
+      "changedAlphabet": {
+        "firstTop": 7,
+        "firstLesson": 2,
+        "firstPay": 5,
+        "neutralFirst24": 0.34352745758332226,
+        "lateDelta": 0
+      }
+    },
+    {
+      "seed": 35008,
+      "early": {
+        "firstTop": 64,
+        "firstLesson": 4,
+        "firstPay": 40,
+        "neutralFirst24": 0.21392360616999415,
+        "lateDelta": -1
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 6,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 0
+      },
+      "lateWithEarly": {
+        "firstTop": 117,
+        "firstLesson": 6,
+        "firstPay": 42,
+        "neutralFirst24": 0.2108983473720497,
+        "lateDelta": 0
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00009614029031710746,
+        "lateDelta": 0
+      },
+      "changedAlphabet": {
+        "firstTop": 54,
+        "firstLesson": 6,
+        "firstPay": 6,
+        "neutralFirst24": 0.361331439625231,
+        "lateDelta": 0
+      }
+    },
+    {
+      "seed": 35009,
+      "early": {
+        "firstTop": 64,
+        "firstLesson": 4,
+        "firstPay": 22,
+        "neutralFirst24": 0.2539801707526658,
+        "lateDelta": -1
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 6,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 0
+      },
+      "lateWithEarly": {
+        "firstTop": 66,
+        "firstLesson": 6,
+        "firstPay": 39,
+        "neutralFirst24": 0.22407770752218892,
+        "lateDelta": 0
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 0
+      },
+      "changedAlphabet": {
+        "firstTop": 66,
+        "firstLesson": 6,
+        "firstPay": 9,
+        "neutralFirst24": 0.3112852980309841,
+        "lateDelta": -1
+      }
+    },
+    {
+      "seed": 35010,
+      "early": {
+        "firstTop": 102,
+        "firstLesson": 4,
+        "firstPay": 43,
+        "neutralFirst24": 0.2187297858620836,
+        "lateDelta": 0
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 6,
+        "firstPay": null,
+        "neutralFirst24": 0.00009614029031710746,
+        "lateDelta": 0
+      },
+      "lateWithEarly": {
+        "firstTop": 45,
+        "firstLesson": 6,
+        "firstPay": 33,
+        "neutralFirst24": 0.20172075018571867,
+        "lateDelta": 0
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 0
+      },
+      "changedAlphabet": {
+        "firstTop": 39,
+        "firstLesson": 6,
+        "firstPay": 9,
+        "neutralFirst24": 0.3136895533677695,
+        "lateDelta": 0
+      }
+    },
+    {
+      "seed": 35011,
+      "early": {
+        "firstTop": 80,
+        "firstLesson": 4,
+        "firstPay": 80,
+        "neutralFirst24": 0.19984009738499056,
+        "lateDelta": 0
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 2,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 0
+      },
+      "lateWithEarly": {
+        "firstTop": 53,
+        "firstLesson": 2,
+        "firstPay": 47,
+        "neutralFirst24": 0.24666768760352994,
+        "lateDelta": 1
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": -1
+      },
+      "changedAlphabet": {
+        "firstTop": 35,
+        "firstLesson": 2,
+        "firstPay": 2,
+        "neutralFirst24": 0.31460473299880914,
+        "lateDelta": -1
+      }
+    },
+    {
+      "seed": 35012,
+      "early": {
+        "firstTop": 88,
+        "firstLesson": 4,
+        "firstPay": 28,
+        "neutralFirst24": 0.19336492386972726,
+        "lateDelta": 0
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 1,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": -1
+      },
+      "lateWithEarly": {
+        "firstTop": 89,
+        "firstLesson": 1,
+        "firstPay": 37,
+        "neutralFirst24": 0.19165912055963982,
+        "lateDelta": 0
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00009614029031710762,
+        "lateDelta": 0
+      },
+      "changedAlphabet": {
+        "firstTop": 160,
+        "firstLesson": 1,
+        "firstPay": 1,
+        "neutralFirst24": 0.2157359637350197,
+        "lateDelta": -1
+      }
+    },
+    {
+      "seed": 35013,
+      "early": {
+        "firstTop": 64,
+        "firstLesson": 4,
+        "firstPay": 61,
+        "neutralFirst24": 0.23326423527136267,
+        "lateDelta": 0
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 3,
+        "firstPay": null,
+        "neutralFirst24": 0.00009614029031710743,
+        "lateDelta": -1
+      },
+      "lateWithEarly": {
+        "firstTop": 63,
+        "firstLesson": 3,
+        "firstPay": 63,
+        "neutralFirst24": 0.22805114579340188,
+        "lateDelta": 0
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00009614029031710759,
+        "lateDelta": 0
+      },
+      "changedAlphabet": {
+        "firstTop": 63,
+        "firstLesson": 3,
+        "firstPay": 3,
+        "neutralFirst24": 0.36587543194068156,
+        "lateDelta": 0
+      }
+    },
+    {
+      "seed": 35014,
+      "early": {
+        "firstTop": 199,
+        "firstLesson": 4,
+        "firstPay": 34,
+        "neutralFirst24": 0.200395510747808,
+        "lateDelta": 0
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 1,
+        "firstPay": null,
+        "neutralFirst24": 0.00009614029031710743,
+        "lateDelta": 0
+      },
+      "lateWithEarly": {
+        "firstTop": 46,
+        "firstLesson": 1,
+        "firstPay": 43,
+        "neutralFirst24": 0.2071181997903189,
+        "lateDelta": 0
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00009614029031710746,
+        "lateDelta": 0
+      },
+      "changedAlphabet": {
+        "firstTop": 139,
+        "firstLesson": 1,
+        "firstPay": 1,
+        "neutralFirst24": 0.14762138292411497,
+        "lateDelta": -1
+      }
+    },
+    {
+      "seed": 35015,
+      "early": {
+        "firstTop": 190,
+        "firstLesson": 4,
+        "firstPay": 34,
+        "neutralFirst24": 0.19309253540952262,
+        "lateDelta": 0
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 3,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": -1
+      },
+      "lateWithEarly": {
+        "firstTop": 271,
+        "firstLesson": 3,
+        "firstPay": 69,
+        "neutralFirst24": 0.21137150234567506,
+        "lateDelta": -1
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.0001078615290706833,
+        "lateDelta": 0
+      },
+      "changedAlphabet": {
+        "firstTop": 22,
+        "firstLesson": 3,
+        "firstPay": 3,
+        "neutralFirst24": 0.3329906873838251,
+        "lateDelta": 0
+      }
+    },
+    {
+      "seed": 35016,
+      "early": {
+        "firstTop": 67,
+        "firstLesson": 4,
+        "firstPay": 40,
+        "neutralFirst24": 0.2241617763844763,
+        "lateDelta": -1
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 2,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 1
+      },
+      "lateWithEarly": {
+        "firstTop": 53,
+        "firstLesson": 2,
+        "firstPay": 53,
+        "neutralFirst24": 0.23626304638735193,
+        "lateDelta": 0
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 0
+      },
+      "changedAlphabet": {
+        "firstTop": 90,
+        "firstLesson": 2,
+        "firstPay": 8,
+        "neutralFirst24": 0.21629053214821237,
+        "lateDelta": 0
+      }
+    },
+    {
+      "seed": 35017,
+      "early": {
+        "firstTop": 86,
+        "firstLesson": 4,
+        "firstPay": 25,
+        "neutralFirst24": 0.21852058088315637,
+        "lateDelta": 0
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 2,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 0
+      },
+      "lateWithEarly": {
+        "firstTop": 65,
+        "firstLesson": 2,
+        "firstPay": 20,
+        "neutralFirst24": 0.2065823483541175,
+        "lateDelta": 0
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00010786152907068315,
+        "lateDelta": 1
+      },
+      "changedAlphabet": {
+        "firstTop": 144,
+        "firstLesson": 2,
+        "firstPay": 2,
+        "neutralFirst24": 0.3759220448780154,
+        "lateDelta": 0
+      }
+    },
+    {
+      "seed": 35018,
+      "early": {
+        "firstTop": 100,
+        "firstLesson": 4,
+        "firstPay": 34,
+        "neutralFirst24": 0.174122402928481,
+        "lateDelta": -1
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 1,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 0
+      },
+      "lateWithEarly": {
+        "firstTop": 58,
+        "firstLesson": 1,
+        "firstPay": 31,
+        "neutralFirst24": 0.22973543061688492,
+        "lateDelta": -1
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00009614029031710762,
+        "lateDelta": 0
+      },
+      "changedAlphabet": {
+        "firstTop": 34,
+        "firstLesson": 1,
+        "firstPay": 1,
+        "neutralFirst24": 0.3826199891770394,
+        "lateDelta": 0
+      }
+    },
+    {
+      "seed": 35019,
+      "early": {
+        "firstTop": 173,
+        "firstLesson": 4,
+        "firstPay": 40,
+        "neutralFirst24": 0.2135016745674478,
+        "lateDelta": 0
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00009614029031710759,
+        "lateDelta": 1
+      },
+      "lateWithEarly": {
+        "firstTop": 25,
+        "firstLesson": 4,
+        "firstPay": 18,
+        "neutralFirst24": 0.2316651209748302,
+        "lateDelta": -1
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 0
+      },
+      "changedAlphabet": {
+        "firstTop": 12,
+        "firstLesson": 4,
+        "firstPay": 4,
+        "neutralFirst24": 0.4644997538353164,
+        "lateDelta": -1
+      }
+    },
+    {
+      "seed": 35020,
+      "early": {
+        "firstTop": 67,
+        "firstLesson": 4,
+        "firstPay": 16,
+        "neutralFirst24": 0.20929343456637883,
+        "lateDelta": 0
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 1,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": -1
+      },
+      "lateWithEarly": {
+        "firstTop": 143,
+        "firstLesson": 1,
+        "firstPay": 19,
+        "neutralFirst24": 0.2388641704659454,
+        "lateDelta": 1
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00009614029031710746,
+        "lateDelta": 0
+      },
+      "changedAlphabet": {
+        "firstTop": 40,
+        "firstLesson": 1,
+        "firstPay": 1,
+        "neutralFirst24": 0.3096637582448473,
+        "lateDelta": 0
+      }
+    },
+    {
+      "seed": 35021,
+      "early": {
+        "firstTop": 67,
+        "firstLesson": 4,
+        "firstPay": 31,
+        "neutralFirst24": 0.21051240626425394,
+        "lateDelta": 0
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 1,
+        "firstPay": null,
+        "neutralFirst24": 0.00009614029031710747,
+        "lateDelta": 0
+      },
+      "lateWithEarly": {
+        "firstTop": 55,
+        "firstLesson": 1,
+        "firstPay": 43,
+        "neutralFirst24": 0.23685059146565932,
+        "lateDelta": 0
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00009614029031710746,
+        "lateDelta": -1
+      },
+      "changedAlphabet": {
+        "firstTop": 55,
+        "firstLesson": 1,
+        "firstPay": 1,
+        "neutralFirst24": 0.34984897245043306,
+        "lateDelta": 0
+      }
+    },
+    {
+      "seed": 35022,
+      "early": {
+        "firstTop": 64,
+        "firstLesson": 4,
+        "firstPay": 52,
+        "neutralFirst24": 0.2412564316269288,
+        "lateDelta": 0
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 0
+      },
+      "lateWithEarly": {
+        "firstTop": 237,
+        "firstLesson": 4,
+        "firstPay": 43,
+        "neutralFirst24": 0.19581182401998945,
+        "lateDelta": 0
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00009614029031710746,
+        "lateDelta": 0
+      },
+      "changedAlphabet": {
+        "firstTop": 25,
+        "firstLesson": 4,
+        "firstPay": 7,
+        "neutralFirst24": 0.34299488880831913,
+        "lateDelta": -1
+      }
+    },
+    {
+      "seed": 35023,
+      "early": {
+        "firstTop": 200,
+        "firstLesson": 4,
+        "firstPay": 46,
+        "neutralFirst24": 0.22431411957389558,
+        "lateDelta": 0
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 2,
+        "firstPay": null,
+        "neutralFirst24": 0.00009614029031710746,
+        "lateDelta": 1
+      },
+      "lateWithEarly": {
+        "firstTop": 308,
+        "firstLesson": 2,
+        "firstPay": 85,
+        "neutralFirst24": 0.2138463978075249,
+        "lateDelta": 0
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00009614029031710759,
+        "lateDelta": -1
+      },
+      "changedAlphabet": {
+        "firstTop": 21,
+        "firstLesson": 2,
+        "firstPay": 5,
+        "neutralFirst24": 0.2832845408159303,
+        "lateDelta": 1
+      }
+    },
+    {
+      "seed": 35024,
+      "early": {
+        "firstTop": 64,
+        "firstLesson": 4,
+        "firstPay": 64,
+        "neutralFirst24": 0.2208265752261549,
+        "lateDelta": 1
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 1,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 1
+      },
+      "lateWithEarly": {
+        "firstTop": 107,
+        "firstLesson": 1,
+        "firstPay": 53,
+        "neutralFirst24": 0.20818235420512318,
+        "lateDelta": 0
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00009614029031710759,
+        "lateDelta": 1
+      },
+      "changedAlphabet": {
+        "firstTop": 31,
+        "firstLesson": 1,
+        "firstPay": 1,
+        "neutralFirst24": 0.4334850810802256,
+        "lateDelta": 1
+      }
+    },
+    {
+      "seed": 35025,
+      "early": {
+        "firstTop": 102,
+        "firstLesson": 4,
+        "firstPay": 34,
+        "neutralFirst24": 0.17869316301171853,
+        "lateDelta": 1
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 3,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": -1
+      },
+      "lateWithEarly": {
+        "firstTop": 68,
+        "firstLesson": 3,
+        "firstPay": 62,
+        "neutralFirst24": 0.19843795497659725,
+        "lateDelta": 0
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 1
+      },
+      "changedAlphabet": {
+        "firstTop": 8,
+        "firstLesson": 3,
+        "firstPay": 3,
+        "neutralFirst24": 0.28494606470773703,
+        "lateDelta": 0
+      }
+    },
+    {
+      "seed": 35026,
+      "early": {
+        "firstTop": 94,
+        "firstLesson": 4,
+        "firstPay": 52,
+        "neutralFirst24": 0.22037386232999187,
+        "lateDelta": 0
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 6,
+        "firstPay": null,
+        "neutralFirst24": 0.00009614029031710759,
+        "lateDelta": 1
+      },
+      "lateWithEarly": {
+        "firstTop": 108,
+        "firstLesson": 6,
+        "firstPay": 45,
+        "neutralFirst24": 0.23521241114678196,
+        "lateDelta": 0
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 0
+      },
+      "changedAlphabet": {
+        "firstTop": 33,
+        "firstLesson": 6,
+        "firstPay": 6,
+        "neutralFirst24": 0.4670754352436213,
+        "lateDelta": 0
+      }
+    },
+    {
+      "seed": 35027,
+      "early": {
+        "firstTop": 80,
+        "firstLesson": 4,
+        "firstPay": 68,
+        "neutralFirst24": 0.21577507577962496,
+        "lateDelta": 0
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 5,
+        "firstPay": null,
+        "neutralFirst24": 0.00009614029031710759,
+        "lateDelta": -1
+      },
+      "lateWithEarly": {
+        "firstTop": 133,
+        "firstLesson": 5,
+        "firstPay": 41,
+        "neutralFirst24": 0.23302523241271758,
+        "lateDelta": 0
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 0
+      },
+      "changedAlphabet": {
+        "firstTop": 38,
+        "firstLesson": 5,
+        "firstPay": 5,
+        "neutralFirst24": 0.3307696197048509,
+        "lateDelta": 1
+      }
+    },
+    {
+      "seed": 35028,
+      "early": {
+        "firstTop": 73,
+        "firstLesson": 4,
+        "firstPay": 43,
+        "neutralFirst24": 0.20600386289331085,
+        "lateDelta": 0
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 3,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 0
+      },
+      "lateWithEarly": {
+        "firstTop": 23,
+        "firstLesson": 3,
+        "firstPay": 29,
+        "neutralFirst24": 0.20905772396160338,
+        "lateDelta": 0
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00009614029031710762,
+        "lateDelta": 0
+      },
+      "changedAlphabet": {
+        "firstTop": 24,
+        "firstLesson": 3,
+        "firstPay": 6,
+        "neutralFirst24": 0.385070698976776,
+        "lateDelta": -1
+      }
+    },
+    {
+      "seed": 35029,
+      "early": {
+        "firstTop": 187,
+        "firstLesson": 4,
+        "firstPay": 34,
+        "neutralFirst24": 0.20345806198221064,
+        "lateDelta": 0
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 3,
+        "firstPay": null,
+        "neutralFirst24": 0.00010786152907068333,
+        "lateDelta": 0
+      },
+      "lateWithEarly": {
+        "firstTop": 60,
+        "firstLesson": 3,
+        "firstPay": 39,
+        "neutralFirst24": 0.2076831367991442,
+        "lateDelta": 0
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 0
+      },
+      "changedAlphabet": {
+        "firstTop": 115,
+        "firstLesson": 3,
+        "firstPay": 6,
+        "neutralFirst24": 0.39066459605549225,
+        "lateDelta": 0
+      }
+    },
+    {
+      "seed": 35030,
+      "early": {
+        "firstTop": 33,
+        "firstLesson": 4,
+        "firstPay": 27,
+        "neutralFirst24": 0.18103685091540436,
+        "lateDelta": 1
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 2,
+        "firstPay": null,
+        "neutralFirst24": 0.00009614029031710759,
+        "lateDelta": 0
+      },
+      "lateWithEarly": {
+        "firstTop": 62,
+        "firstLesson": 2,
+        "firstPay": 35,
+        "neutralFirst24": 0.22074901992395798,
+        "lateDelta": 0
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 0
+      },
+      "changedAlphabet": {
+        "firstTop": 47,
+        "firstLesson": 2,
+        "firstPay": 2,
+        "neutralFirst24": 0.3198175119242374,
+        "lateDelta": 0
+      }
+    },
+    {
+      "seed": 35031,
+      "early": {
+        "firstTop": 80,
+        "firstLesson": 4,
+        "firstPay": 68,
+        "neutralFirst24": 0.20308592155916408,
+        "lateDelta": 0
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 2,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 0
+      },
+      "lateWithEarly": {
+        "firstTop": 92,
+        "firstLesson": 2,
+        "firstPay": 68,
+        "neutralFirst24": 0.21505948421737098,
+        "lateDelta": 0
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00009614029031710746,
+        "lateDelta": 1
+      },
+      "changedAlphabet": {
+        "firstTop": 86,
+        "firstLesson": 2,
+        "firstPay": 2,
+        "neutralFirst24": 0.2904874867919478,
+        "lateDelta": 0
+      }
+    },
+    {
+      "seed": 35032,
+      "early": {
+        "firstTop": 68,
+        "firstLesson": 4,
+        "firstPay": 34,
+        "neutralFirst24": 0.22691376510358421,
+        "lateDelta": 0
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 2,
+        "firstPay": null,
+        "neutralFirst24": 0.00009614029031710759,
+        "lateDelta": 0
+      },
+      "lateWithEarly": {
+        "firstTop": 65,
+        "firstLesson": 2,
+        "firstPay": 62,
+        "neutralFirst24": 0.25554042821874673,
+        "lateDelta": 0
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 0
+      },
+      "changedAlphabet": {
+        "firstTop": 53,
+        "firstLesson": 2,
+        "firstPay": 2,
+        "neutralFirst24": 0.2581881191416248,
+        "lateDelta": 0
+      }
+    },
+    {
+      "seed": 35033,
+      "early": {
+        "firstTop": 123,
+        "firstLesson": 4,
+        "firstPay": 86,
+        "neutralFirst24": 0.22923646209879855,
+        "lateDelta": 1
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 2,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 0
+      },
+      "lateWithEarly": {
+        "firstTop": 56,
+        "firstLesson": 2,
+        "firstPay": 20,
+        "neutralFirst24": 0.20547086190824781,
+        "lateDelta": 0
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00009614029031710759,
+        "lateDelta": 1
+      },
+      "changedAlphabet": {
+        "firstTop": 86,
+        "firstLesson": 2,
+        "firstPay": 5,
+        "neutralFirst24": 0.21994745165524568,
+        "lateDelta": 0
+      }
+    },
+    {
+      "seed": 35034,
+      "early": {
+        "firstTop": 97,
+        "firstLesson": 4,
+        "firstPay": 40,
+        "neutralFirst24": 0.22886916159058668,
+        "lateDelta": 0
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 5,
+        "firstPay": null,
+        "neutralFirst24": 0.00011947571081722053,
+        "lateDelta": 0
+      },
+      "lateWithEarly": {
+        "firstTop": 44,
+        "firstLesson": 5,
+        "firstPay": 41,
+        "neutralFirst24": 0.22268254989437633,
+        "lateDelta": 0
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 1
+      },
+      "changedAlphabet": {
+        "firstTop": 35,
+        "firstLesson": 5,
+        "firstPay": 8,
+        "neutralFirst24": 0.3577924254195055,
+        "lateDelta": 0
+      }
+    },
+    {
+      "seed": 35035,
+      "early": {
+        "firstTop": 64,
+        "firstLesson": 4,
+        "firstPay": 64,
+        "neutralFirst24": 0.20786660914706837,
+        "lateDelta": 0
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 1,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": -1
+      },
+      "lateWithEarly": {
+        "firstTop": 76,
+        "firstLesson": 1,
+        "firstPay": 58,
+        "neutralFirst24": 0.24066142228917164,
+        "lateDelta": -1
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00009614029031710759,
+        "lateDelta": 0
+      },
+      "changedAlphabet": {
+        "firstTop": 59,
+        "firstLesson": 1,
+        "firstPay": 6,
+        "neutralFirst24": 0.29339639677843116,
+        "lateDelta": 0
+      }
+    },
+    {
+      "seed": 35036,
+      "early": {
+        "firstTop": 64,
+        "firstLesson": 4,
+        "firstPay": 43,
+        "neutralFirst24": 0.2456765834323319,
+        "lateDelta": -1
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 1,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 0
+      },
+      "lateWithEarly": {
+        "firstTop": 91,
+        "firstLesson": 1,
+        "firstPay": 60,
+        "neutralFirst24": 0.22023834406884193,
+        "lateDelta": 0
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00010786152907068315,
+        "lateDelta": 1
+      },
+      "changedAlphabet": {
+        "firstTop": 17,
+        "firstLesson": 1,
+        "firstPay": 1,
+        "neutralFirst24": 0.42649021945377896,
+        "lateDelta": 0
+      }
+    },
+    {
+      "seed": 35037,
+      "early": {
+        "firstTop": 169,
+        "firstLesson": 4,
+        "firstPay": 106,
+        "neutralFirst24": 0.2382049053669758,
+        "lateDelta": 0
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 2,
+        "firstPay": null,
+        "neutralFirst24": 0.00009614029031710743,
+        "lateDelta": 0
+      },
+      "lateWithEarly": {
+        "firstTop": 270,
+        "firstLesson": 2,
+        "firstPay": 38,
+        "neutralFirst24": 0.24914745409980332,
+        "lateDelta": 0
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": -1
+      },
+      "changedAlphabet": {
+        "firstTop": 824,
+        "firstLesson": 2,
+        "firstPay": 2,
+        "neutralFirst24": 0.2594324061027267,
+        "lateDelta": 0
+      }
+    },
+    {
+      "seed": 35038,
+      "early": {
+        "firstTop": 70,
+        "firstLesson": 4,
+        "firstPay": 61,
+        "neutralFirst24": 0.22661976697716632,
+        "lateDelta": -1
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 1,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 0
+      },
+      "lateWithEarly": {
+        "firstTop": 79,
+        "firstLesson": 1,
+        "firstPay": 55,
+        "neutralFirst24": 0.22356771774607845,
+        "lateDelta": 0
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00009614029031710759,
+        "lateDelta": -1
+      },
+      "changedAlphabet": {
+        "firstTop": 70,
+        "firstLesson": 1,
+        "firstPay": 1,
+        "neutralFirst24": 0.23108659458027705,
+        "lateDelta": -1
+      }
+    },
+    {
+      "seed": 35039,
+      "early": {
+        "firstTop": 97,
+        "firstLesson": 4,
+        "firstPay": 34,
+        "neutralFirst24": 0.2303369332434599,
+        "lateDelta": 0
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 1,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 0
+      },
+      "lateWithEarly": {
+        "firstTop": 64,
+        "firstLesson": 1,
+        "firstPay": 25,
+        "neutralFirst24": 0.20247539524271937,
+        "lateDelta": 0
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00009614029031710759,
+        "lateDelta": -1
+      },
+      "changedAlphabet": {
+        "firstTop": 37,
+        "firstLesson": 1,
+        "firstPay": 4,
+        "neutralFirst24": 0.21418322576790183,
+        "lateDelta": 1
+      }
+    },
+    {
+      "seed": 35040,
+      "early": {
+        "firstTop": 64,
+        "firstLesson": 4,
+        "firstPay": 58,
+        "neutralFirst24": 0.21876840216571747,
+        "lateDelta": 0
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 2,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 0
+      },
+      "lateWithEarly": {
+        "firstTop": 51,
+        "firstLesson": 2,
+        "firstPay": 23,
+        "neutralFirst24": 0.2194201184081357,
+        "lateDelta": 1
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 0
+      },
+      "changedAlphabet": {
+        "firstTop": 44,
+        "firstLesson": 2,
+        "firstPay": 2,
+        "neutralFirst24": 0.2505072048348797,
+        "lateDelta": 0
+      }
+    },
+    {
+      "seed": 35041,
+      "early": {
+        "firstTop": 64,
+        "firstLesson": 4,
+        "firstPay": 31,
+        "neutralFirst24": 0.2054315801584964,
+        "lateDelta": 0
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 2,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 0
+      },
+      "lateWithEarly": {
+        "firstTop": 136,
+        "firstLesson": 2,
+        "firstPay": 28,
+        "neutralFirst24": 0.16107569140014674,
+        "lateDelta": 1
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00009614029031710759,
+        "lateDelta": 0
+      },
+      "changedAlphabet": {
+        "firstTop": 112,
+        "firstLesson": 2,
+        "firstPay": 5,
+        "neutralFirst24": 0.3535227420533488,
+        "lateDelta": 0
+      }
+    },
+    {
+      "seed": 35042,
+      "early": {
+        "firstTop": 64,
+        "firstLesson": 4,
+        "firstPay": 49,
+        "neutralFirst24": 0.21258569645018247,
+        "lateDelta": 1
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 5,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 0
+      },
+      "lateWithEarly": {
+        "firstTop": 69,
+        "firstLesson": 6,
+        "firstPay": 57,
+        "neutralFirst24": 0.22702609709694188,
+        "lateDelta": 0
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 0
+      },
+      "changedAlphabet": {
+        "firstTop": 14,
+        "firstLesson": 6,
+        "firstPay": 11,
+        "neutralFirst24": 0.3770886955555551,
+        "lateDelta": 0
+      }
+    },
+    {
+      "seed": 35043,
+      "early": {
+        "firstTop": 80,
+        "firstLesson": 4,
+        "firstPay": 68,
+        "neutralFirst24": 0.22589041474129276,
+        "lateDelta": 0
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 3,
+        "firstPay": null,
+        "neutralFirst24": 0.0001311969495707962,
+        "lateDelta": -1
+      },
+      "lateWithEarly": {
+        "firstTop": 88,
+        "firstLesson": 3,
+        "firstPay": 79,
+        "neutralFirst24": 0.23183221998095613,
+        "lateDelta": 0
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00010786152907068317,
+        "lateDelta": -1
+      },
+      "changedAlphabet": {
+        "firstTop": 57,
+        "firstLesson": 3,
+        "firstPay": 15,
+        "neutralFirst24": 0.23480122902096523,
+        "lateDelta": -1
+      }
+    },
+    {
+      "seed": 35044,
+      "early": {
+        "firstTop": 70,
+        "firstLesson": 4,
+        "firstPay": 52,
+        "neutralFirst24": 0.2203052247700462,
+        "lateDelta": 0
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00009614029031710743,
+        "lateDelta": -1
+      },
+      "lateWithEarly": {
+        "firstTop": 102,
+        "firstLesson": 4,
+        "firstPay": 78,
+        "neutralFirst24": 0.24759847834557702,
+        "lateDelta": 1
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00009614029031710759,
+        "lateDelta": 0
+      },
+      "changedAlphabet": {
+        "firstTop": 34,
+        "firstLesson": 4,
+        "firstPay": 4,
+        "neutralFirst24": 0.4208017657582896,
+        "lateDelta": -1
+      }
+    },
+    {
+      "seed": 35045,
+      "early": {
+        "firstTop": 64,
+        "firstLesson": 4,
+        "firstPay": 49,
+        "neutralFirst24": 0.2108952372058869,
+        "lateDelta": 0
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 2,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 0
+      },
+      "lateWithEarly": {
+        "firstTop": 64,
+        "firstLesson": 2,
+        "firstPay": 44,
+        "neutralFirst24": 0.21637916751441996,
+        "lateDelta": -1
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 1
+      },
+      "changedAlphabet": {
+        "firstTop": 9,
+        "firstLesson": 2,
+        "firstPay": 2,
+        "neutralFirst24": 0.3586293640132612,
+        "lateDelta": 0
+      }
+    },
+    {
+      "seed": 35046,
+      "early": {
+        "firstTop": 260,
+        "firstLesson": 4,
+        "firstPay": 40,
+        "neutralFirst24": 0.25128406840999135,
+        "lateDelta": 1
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 1
+      },
+      "lateWithEarly": {
+        "firstTop": 93,
+        "firstLesson": 4,
+        "firstPay": 61,
+        "neutralFirst24": 0.21881333536514666,
+        "lateDelta": 0
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 1
+      },
+      "changedAlphabet": {
+        "firstTop": 120,
+        "firstLesson": 4,
+        "firstPay": 4,
+        "neutralFirst24": 0.3135833358271039,
+        "lateDelta": 0
+      }
+    },
+    {
+      "seed": 35047,
+      "early": {
+        "firstTop": 151,
+        "firstLesson": 4,
+        "firstPay": 43,
+        "neutralFirst24": 0.2061555007299559,
+        "lateDelta": 0
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 3,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 0
+      },
+      "lateWithEarly": {
+        "firstTop": 76,
+        "firstLesson": 3,
+        "firstPay": 21,
+        "neutralFirst24": 0.2203556173393358,
+        "lateDelta": 0
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00009614029031710743,
+        "lateDelta": 0
+      },
+      "changedAlphabet": {
+        "firstTop": 60,
+        "firstLesson": 3,
+        "firstPay": 6,
+        "neutralFirst24": 0.2695045894138221,
+        "lateDelta": 0
+      }
+    },
+    {
+      "seed": 35048,
+      "early": {
+        "firstTop": 79,
+        "firstLesson": 4,
+        "firstPay": 34,
+        "neutralFirst24": 0.22671666893468242,
+        "lateDelta": -1
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 1,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": -1
+      },
+      "lateWithEarly": {
+        "firstTop": 61,
+        "firstLesson": 1,
+        "firstPay": 46,
+        "neutralFirst24": 0.23223226576821335,
+        "lateDelta": 1
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 0
+      },
+      "changedAlphabet": {
+        "firstTop": 73,
+        "firstLesson": 1,
+        "firstPay": 1,
+        "neutralFirst24": 0.21694658385303647,
+        "lateDelta": 0
+      }
+    },
+    {
+      "seed": 35049,
+      "early": {
+        "firstTop": 94,
+        "firstLesson": 4,
+        "firstPay": 40,
+        "neutralFirst24": 0.20460599141122435,
+        "lateDelta": 0
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 2,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 0
+      },
+      "lateWithEarly": {
+        "firstTop": 258,
+        "firstLesson": 2,
+        "firstPay": 35,
+        "neutralFirst24": 0.24146304063781068,
+        "lateDelta": -1
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": -1
+      },
+      "changedAlphabet": {
+        "firstTop": 261,
+        "firstLesson": 2,
+        "firstPay": 2,
+        "neutralFirst24": 0.3654088000500895,
+        "lateDelta": -1
+      }
+    },
+    {
+      "seed": 35050,
+      "early": {
+        "firstTop": 64,
+        "firstLesson": 4,
+        "firstPay": 58,
+        "neutralFirst24": 0.22618119066629716,
+        "lateDelta": 0
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 7,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 1
+      },
+      "lateWithEarly": {
+        "firstTop": 59,
+        "firstLesson": 7,
+        "firstPay": 56,
+        "neutralFirst24": 0.20508468666816812,
+        "lateDelta": 1
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": -1
+      },
+      "changedAlphabet": {
+        "firstTop": 34,
+        "firstLesson": 7,
+        "firstPay": 7,
+        "neutralFirst24": 0.34082685255510103,
+        "lateDelta": 1
+      }
+    },
+    {
+      "seed": 35051,
+      "early": {
+        "firstTop": 90,
+        "firstLesson": 4,
+        "firstPay": 49,
+        "neutralFirst24": 0.2037506637269962,
+        "lateDelta": 0
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 3,
+        "firstPay": null,
+        "neutralFirst24": 0.00009614029031710759,
+        "lateDelta": 0
+      },
+      "lateWithEarly": {
+        "firstTop": 51,
+        "firstLesson": 3,
+        "firstPay": 42,
+        "neutralFirst24": 0.2405606000279239,
+        "lateDelta": -1
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00009614029031710743,
+        "lateDelta": 0
+      },
+      "changedAlphabet": {
+        "firstTop": 58,
+        "firstLesson": 3,
+        "firstPay": 3,
+        "neutralFirst24": 0.376332682777958,
+        "lateDelta": 1
+      }
+    },
+    {
+      "seed": 35052,
+      "early": {
+        "firstTop": 70,
+        "firstLesson": 4,
+        "firstPay": 16,
+        "neutralFirst24": 0.2016989602995588,
+        "lateDelta": 0
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 5,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 0
+      },
+      "lateWithEarly": {
+        "firstTop": 260,
+        "firstLesson": 5,
+        "firstPay": 41,
+        "neutralFirst24": 0.19122016833709643,
+        "lateDelta": 0
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 0
+      },
+      "changedAlphabet": {
+        "firstTop": 260,
+        "firstLesson": 5,
+        "firstPay": 5,
+        "neutralFirst24": 0.19375331462549383,
+        "lateDelta": 0
+      }
+    },
+    {
+      "seed": 35053,
+      "early": {
+        "firstTop": 104,
+        "firstLesson": 4,
+        "firstPay": 86,
+        "neutralFirst24": 0.21106562659812222,
+        "lateDelta": 0
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": -1
+      },
+      "lateWithEarly": {
+        "firstTop": 58,
+        "firstLesson": 4,
+        "firstPay": 22,
+        "neutralFirst24": 0.19363298995698888,
+        "lateDelta": 0
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 0
+      },
+      "changedAlphabet": {
+        "firstTop": 70,
+        "firstLesson": 4,
+        "firstPay": 4,
+        "neutralFirst24": 0.16224786016433582,
+        "lateDelta": 0
+      }
+    },
+    {
+      "seed": 35054,
+      "early": {
+        "firstTop": 181,
+        "firstLesson": 4,
+        "firstPay": 52,
+        "neutralFirst24": 0.20444751154595633,
+        "lateDelta": 0
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 6,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 1
+      },
+      "lateWithEarly": {
+        "firstTop": 82,
+        "firstLesson": 6,
+        "firstPay": 23,
+        "neutralFirst24": 0.23681796936289148,
+        "lateDelta": 0
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 0
+      },
+      "changedAlphabet": {
+        "firstTop": 29,
+        "firstLesson": 6,
+        "firstPay": 8,
+        "neutralFirst24": 0.39955551471763145,
+        "lateDelta": 0
+      }
+    },
+    {
+      "seed": 35055,
+      "early": {
+        "firstTop": 84,
+        "firstLesson": 4,
+        "firstPay": 77,
+        "neutralFirst24": 0.2457716686742328,
+        "lateDelta": 0
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": -1
+      },
+      "lateWithEarly": {
+        "firstTop": 291,
+        "firstLesson": 4,
+        "firstPay": 69,
+        "neutralFirst24": 0.21055682426669678,
+        "lateDelta": 0
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00009614029031710762,
+        "lateDelta": 1
+      },
+      "changedAlphabet": {
+        "firstTop": 287,
+        "firstLesson": 4,
+        "firstPay": 4,
+        "neutralFirst24": 0.2319744427176154,
+        "lateDelta": 1
+      }
+    },
+    {
+      "seed": 35056,
+      "early": {
+        "firstTop": 108,
+        "firstLesson": 4,
+        "firstPay": 31,
+        "neutralFirst24": 0.19068258351537626,
+        "lateDelta": 0
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 3,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 0
+      },
+      "lateWithEarly": {
+        "firstTop": 407,
+        "firstLesson": 3,
+        "firstPay": 27,
+        "neutralFirst24": 0.2218848737265364,
+        "lateDelta": 0
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 0
+      },
+      "changedAlphabet": {
+        "firstTop": 57,
+        "firstLesson": 3,
+        "firstPay": 3,
+        "neutralFirst24": 0.2888742648560038,
+        "lateDelta": 0
+      }
+    },
+    {
+      "seed": 35057,
+      "early": {
+        "firstTop": 64,
+        "firstLesson": 4,
+        "firstPay": 49,
+        "neutralFirst24": 0.19663854943386946,
+        "lateDelta": 0
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 3,
+        "firstPay": null,
+        "neutralFirst24": 0.00009614029031710746,
+        "lateDelta": 0
+      },
+      "lateWithEarly": {
+        "firstTop": 132,
+        "firstLesson": 3,
+        "firstPay": 21,
+        "neutralFirst24": 0.20111978875974656,
+        "lateDelta": 0
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 0
+      },
+      "changedAlphabet": {
+        "firstTop": 78,
+        "firstLesson": 3,
+        "firstPay": 3,
+        "neutralFirst24": 0.2940382704009587,
+        "lateDelta": -1
+      }
+    },
+    {
+      "seed": 35058,
+      "early": {
+        "firstTop": 445,
+        "firstLesson": 4,
+        "firstPay": 73,
+        "neutralFirst24": 0.23753424700415096,
+        "lateDelta": 0
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 0
+      },
+      "lateWithEarly": {
+        "firstTop": 67,
+        "firstLesson": 4,
+        "firstPay": 22,
+        "neutralFirst24": 0.20181010307633052,
+        "lateDelta": 0
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 0
+      },
+      "changedAlphabet": {
+        "firstTop": 57,
+        "firstLesson": 4,
+        "firstPay": 4,
+        "neutralFirst24": 0.36073444972578134,
+        "lateDelta": 0
+      }
+    },
+    {
+      "seed": 35059,
+      "early": {
+        "firstTop": 64,
+        "firstLesson": 4,
+        "firstPay": 10,
+        "neutralFirst24": 0.23607235772724589,
+        "lateDelta": 0
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 2,
+        "firstPay": null,
+        "neutralFirst24": 0.00009614029031710746,
+        "lateDelta": 0
+      },
+      "lateWithEarly": {
+        "firstTop": 68,
+        "firstLesson": 2,
+        "firstPay": 38,
+        "neutralFirst24": 0.20088605581676414,
+        "lateDelta": 0
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": -1
+      },
+      "changedAlphabet": {
+        "firstTop": 53,
+        "firstLesson": 2,
+        "firstPay": 2,
+        "neutralFirst24": 0.48346756656635165,
+        "lateDelta": -1
+      }
+    },
+    {
+      "seed": 35060,
+      "early": {
+        "firstTop": 387,
+        "firstLesson": 4,
+        "firstPay": 85,
+        "neutralFirst24": 0.2291228864610131,
+        "lateDelta": 0
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 1
+      },
+      "lateWithEarly": {
+        "firstTop": 34,
+        "firstLesson": 4,
+        "firstPay": 34,
+        "neutralFirst24": 0.2122197944712453,
+        "lateDelta": 0
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00009614029031710746,
+        "lateDelta": 0
+      },
+      "changedAlphabet": {
+        "firstTop": 31,
+        "firstLesson": 4,
+        "firstPay": 4,
+        "neutralFirst24": 0.32433121598828235,
+        "lateDelta": 1
+      }
+    },
+    {
+      "seed": 35061,
+      "early": {
+        "firstTop": 97,
+        "firstLesson": 4,
+        "firstPay": 22,
+        "neutralFirst24": 0.21267251903641218,
+        "lateDelta": 1
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 1,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": -1
+      },
+      "lateWithEarly": {
+        "firstTop": 81,
+        "firstLesson": 1,
+        "firstPay": 63,
+        "neutralFirst24": 0.22232895901210048,
+        "lateDelta": 1
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00009614029031710762,
+        "lateDelta": 0
+      },
+      "changedAlphabet": {
+        "firstTop": 8,
+        "firstLesson": 1,
+        "firstPay": 1,
+        "neutralFirst24": 0.3274220446123682,
+        "lateDelta": -1
+      }
+    },
+    {
+      "seed": 35062,
+      "early": {
+        "firstTop": 1143,
+        "firstLesson": 4,
+        "firstPay": 49,
+        "neutralFirst24": 0.23213305797430428,
+        "lateDelta": 0
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 2,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 0
+      },
+      "lateWithEarly": {
+        "firstTop": 65,
+        "firstLesson": 2,
+        "firstPay": 65,
+        "neutralFirst24": 0.23363812350831706,
+        "lateDelta": 0
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00009614029031710743,
+        "lateDelta": 0
+      },
+      "changedAlphabet": {
+        "firstTop": 68,
+        "firstLesson": 2,
+        "firstPay": 2,
+        "neutralFirst24": 0.3972725937197348,
+        "lateDelta": 1
+      }
+    },
+    {
+      "seed": 35063,
+      "early": {
+        "firstTop": 247,
+        "firstLesson": 4,
+        "firstPay": 46,
+        "neutralFirst24": 0.20984636576746352,
+        "lateDelta": 0
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 1,
+        "firstPay": null,
+        "neutralFirst24": 0.00009614029031710746,
+        "lateDelta": -1
+      },
+      "lateWithEarly": {
+        "firstTop": 97,
+        "firstLesson": 1,
+        "firstPay": 28,
+        "neutralFirst24": 0.21803648814425755,
+        "lateDelta": 0
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 1
+      },
+      "changedAlphabet": {
+        "firstTop": 137,
+        "firstLesson": 1,
+        "firstPay": 1,
+        "neutralFirst24": 0.38319939368981654,
+        "lateDelta": 0
+      }
+    },
+    {
+      "seed": 35064,
+      "early": {
+        "firstTop": 85,
+        "firstLesson": 4,
+        "firstPay": 22,
+        "neutralFirst24": 0.164181678010466,
+        "lateDelta": 0
+      },
+      "late": {
+        "firstTop": null,
+        "firstLesson": 5,
+        "firstPay": null,
+        "neutralFirst24": 0.00009614029031710759,
+        "lateDelta": 0
+      },
+      "lateWithEarly": {
+        "firstTop": 69,
+        "firstLesson": 5,
+        "firstPay": 51,
+        "neutralFirst24": 0.20932882301799557,
+        "lateDelta": -1
+      },
+      "earlyWithLate": {
+        "firstTop": null,
+        "firstLesson": 4,
+        "firstPay": null,
+        "neutralFirst24": 0.00008441905156353189,
+        "lateDelta": 0
+      },
+      "changedAlphabet": {
+        "firstTop": 19,
+        "firstLesson": 5,
+        "firstPay": 9,
+        "neutralFirst24": 0.25646861678713745,
+        "lateDelta": 0
+      }
+    }
+  ]
+}

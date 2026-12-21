@@ -1,0 +1,35 @@
+{
+  "config": {
+    "base": {
+      "renew/cache.py": "116aefcf2f657ffbe8ecdad3a3102a5b9add563fa82a42a00998ead835024228",
+      "renew/core.py": "6c9c47aa74d41f2831843ebe8e38e5a65b7c833c63b67937da4b6b190b6810a0",
+      "renew/results/selection.json": "b57a689044cccb422e3fe6168069f738d96187601cad91f68484420f3aba5b62",
+      "renew/sources.py": "e9957b93dff0d381162ea6ccf8eba148a2c8983e4cbf7998e9f58098f7c3b660",
+      "renew/third/fit.py": "d9a8eb2d1b0c8600a91bbb3eca8f6d1b8618dfa05a45b307b05fcdb56636ebe6",
+      "renew/third/lab.py": "062a03f097167dbb92cbd7c81d52b7d4255f6e7d000bb7f44dd703e43da74c04",
+      "renew/tune.py": "0bcd1b78c801c1efdcaae4acf8fc262b3c6f7b6feefcabe8f76b86fcf89d4101"
+    },
+    "code": "7f254f50b29f0886167279837f866216772f1b4056196f85b0a2835515a8078a",
+    "design": "0592787ad18544473a4460984fdb7bf86b99636cc389b33c641d11f3ec22b25e",
+    "model": {
+      "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+      "flavour": "MiniCPM5-2B",
+      "hashes": {
+        "chat_template.jinja": "bc1f78ef8a86b6bdf64a056cf89dd0ac506db4f198ab363d85168e2500ab44dd",
+        "config.json": "59613157e5357d62bcb121e04cb90f2170b43d789b142380c12c3d4277d95180",
+        "generation_config.json": "9ac4f32e5f32358697a9f438a3ea89ef80e6ba786c72c49e932f9f21c122fdb1",
+        "model-00000-of-00001.safetensors": "14fb8e7f0a18d53d1f239773758bf581cee7e456a4523a54622c3a245b64402c",
+        "model.safetensors.index.json": "6d839cd76e8395de548a0e6cc310386f66d1ecbb2c75d198a8dfd3d70892b756",
+        "special_tokens_map.json": "82d96d7a9e6ced037f12394b7ea6a5b02e6ca87e0d11edaa8d60d9be857ce7db",
+        "tokenizer.json": "3e065a558a034185fe299917b398685c1facd0169a9eea1e629eb30c171fed81",
+        "tokenizer_config.json": "e9b1064649e771d7a8e15637c68b2d2749724877ba3648bd74a4ece31c26303b"
+      },
+      "precision": "BF16",
+      "thinking": false,
+      "torch": "2.12.0.dev20260408+cu128",
+      "transformers": "5.6.2"
+    },
+    "training": "5cf6c846ab5ae9456dab080b4ba19e39b9d81d2a91442155bde7490c40a3981f"
+  },
+  "when": "2026-12-15T00:55:26+09:00"
+}

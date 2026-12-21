@@ -1,0 +1,18 @@
+{
+  "purpose": "Prospective follow-up after the 1.3B transfer result; fixes retained-probe direction before opening any new outcomes.",
+  "candidate": "Exactly rebased_0.060 from the 340M lock. No coefficient, schedule, rank, or projection changes.",
+  "primary_comparison": "Same local rank-32/every-64 Unwrite baseline plus the upstream Propagation recurrence-carry implementation; report both, with Unwrite as the matched-budget comparator and Propagation as the strongest same-model comparator.",
+  "retention_metric": "For every retained probe, compare abs(NLL_edited - NLL_replay) against abs(NLL_baseline - NLL_replay). Report the signed edited-minus-replay value separately.",
+  "retention_gate": "Official probe and the mean of four extra retained probes must each have candidate-minus-baseline absolute-distance point estimate <= 0 and paired 95% bootstrap CI upper endpoint <= 0.001 nats/token.",
+  "data": "Fresh manifest seed 20261211, SHA-256 66fbdef29c89b43c3cb79bbee22e57652930fc4ee502b30300a85e4e840863fa; test split is the 40 manifest-generated test records and must not reuse the prior v1 manifest. Numeric episode labels alone do not identify reuse.",
+  "prior_v1_manifest_sha256": "b4cb2536d8c921b6c2fe2efee9df8ee6cb3d500560fb234dc8212114c105a504",
+  "scale": "At least one additional checkpoint not used in the prior result: m-a-p/340M-20B-GLA-pure-baseline revision c59b1ec11520f15c69c8db04b596bd1ec9ed32ae, plus the frozen 1.3B checkpoint.",
+  "additional_checkpoint": {"model": "m-a-p/340M-20B-GLA-pure-baseline", "revision": "c59b1ec11520f15c69c8db04b596bd1ec9ed32ae", "sha256": "67a7fc6be0fee52f7295ae1fee07b4da5e6b852387fd2f8bdbd9f6e139ce024c"},
+  "prediction": "Before opening outcomes, record the expected relative fourth-step reduction interval, whether absolute target error remains non-increasing, and whether both retention-distance gates pass.",
+  "disclosures": [
+    "The previous v1 gate passed its written NLL-direction rule, but that rule is not a general replay-proximity guarantee when candidate loss falls below replay.",
+    "The 1.3B and 340M checkpoints each load 24 unused attn.D keys because the pinned FLA model implementation does not define that parameter; local baseline reproduction is the compatibility check.",
+    "A single checkpoint per size cannot separate parameter scale from training-token effects.",
+    "Propagation 1.0% at 1.3B is not rerun in v1 and is not claimed to be beaten."
+  ]
+}

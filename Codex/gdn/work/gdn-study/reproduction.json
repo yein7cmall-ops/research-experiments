@@ -1,0 +1,52 @@
+{
+  "study": "GDN-340M bounded counterfactual tracking",
+  "primary_report": "gdn340m_holdout_summary.json",
+  "raw_confirmatory_files": ["test-frozen-v1.jsonl", "test-frozen-v1-continuation.jsonl"],
+  "upstream": {
+    "repository": "https://github.com/yihao-qiao/Unwrite",
+    "git_revision": "7690c408844eb132aae460dfd0c65280f2156b21",
+    "paper": "https://arxiv.org/abs/2612.04321",
+    "pythonpath_requirement": "Add the pinned repository's unwrite directory to PYTHONPATH for leaves and rebuild."
+  },
+  "environment_tested": {
+    "operating_system": "Windows",
+    "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+    "python": "3.12.8",
+    "torch": "2.12.0.dev20260408+cu128",
+    "transformers": "4.57.6",
+    "flash-linear-attention": "0.5.2",
+    "fla-core": "0.5.2",
+    "triton-windows": "3.7.1.post27",
+    "huggingface-hub": "0.36.2",
+    "tokenizers": "0.22.2",
+    "numpy": "2.4.4",
+    "test_dtype": "float32, TF32 disabled",
+    "windows_note": "If installing Triton into a PYTHONPATH directory rather than site-packages, point CUDA_HOME at its bundled triton/backends/nvidia and CC at its bundled triton/runtime/tcc/tcc.exe."
+  },
+  "model": {
+    "repository": "https://huggingface.co/m-a-p/340M-20B-GatedDeltaNet-pure-baseline",
+    "revision": "14661a98768e1f5d5493ff7b18f2d6809717a4c8",
+    "model_safetensors_sha256": "57845cdeb5f344785e170dc0aa41ce81f4e956113bb1ec048eac7c1f65e41551",
+    "loader_note": "The pinned FLA implementation does not consume exactly 24 legacy attn.D tensors; the experiment refuses all missing active tensors and all other unexpected tensors. Weight files are unmodified."
+  },
+  "commands": {
+    "rerun_confirmatory": "python -B gdn_bounded_study.py --model <snapshot_path> --split test --episodes 18 --all-pairs --output fresh-test.jsonl",
+    "summarize_recorded": "python -B summarize.py test-frozen-v1.jsonl test-frozen-v1-continuation.jsonl",
+    "recompute_coverage": "python -B coverage.py",
+    "external_check": "python -B gdn_tofu_screen.py --model <snapshot_path> --tofu <pinned_tofu_files> --manifest <Unwrite>/runs/tofu_multi/manifest.json --output fresh-tofu.jsonl",
+    "exploratory_model_sketch": "python -B gdn_sketch_screen.py --model <snapshot_path> --output fresh-sketch.jsonl",
+    "external_and_exploratory_summaries": "python -B other_summaries.py tofu-check.jsonl sketch-exploratory.jsonl",
+    "locked_online_sketch": "python -B gdn_sketch_online.py --model <snapshot_path> --output fresh-online.jsonl",
+    "transfer": "python -B gdn_sketch_transfer.py --model <snapshot_path> --tofu <pinned_tofu_files> --manifest <Unwrite>/runs/tofu_multi/manifest.json --output fresh-transfer.jsonl"
+  },
+  "tofu": {
+    "dataset_revision": "324592d84ae4f482ac7249b9285c2ecdb53e3a68",
+    "selection": "First six fixed test contexts from Unwrite for descriptive pair check; next 18 for sketch transfer. Both have a 512-token suffix and simultaneous, not sequential, omissions."
+  },
+  "deviation_log": [
+    "Before test execution, development was used to fix tokenization and to select a segmentation-matched gold standard.",
+    "The first test process halted after 11 complete episodes because the optional one-forward fast checkpoint failed the existing numerical consistency limit. Episodes 11–17 were resumed without modifying records, primary metrics, estimators, baselines or acceptance criteria. The resumed script records but excludes invalid fast timings and uses the validated segmented replay time for those requests. No residual thresholds were relaxed.",
+    "Replay-built group sketch was exploratory and not included in A or B. Online sketch study B used different contexts and a separate locked protocol. B completed all 18 planned contexts."
+  ],
+  "timing_limitations": "Descriptive single-device runs. Policy execution order shuffled by episode; first episode omitted from timing. Timing includes CUDA synchronization and practical implementation overhead, not an optimized same-FLOPs comparison."
+}

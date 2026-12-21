@@ -1,0 +1,187 @@
+{
+ "rows": [
+  {
+   "id": "686",
+   "context": 1000,
+   "prefix_tokens": 512,
+   "record_tokens": 23,
+   "post_tokens": 435,
+   "worlds": [
+    "factual",
+    "replay",
+    "rank32_every64",
+    "subtraction",
+    "propagation",
+    "instruction_quote",
+    "instruction_neutral"
+   ],
+   "later_span": [
+    38,
+    60
+   ],
+   "loss_deleted_number": [
+    0.5105400085449219,
+    2.8076629638671875,
+    2.810742139816284,
+    3.558967113494873,
+    2.9252190589904785,
+    0.1231253370642662,
+    0.2559577524662018
+   ],
+   "loss_kept_number": [
+    0.6911578178405762,
+    0.6446593999862671,
+    0.643431544303894,
+    1.9478530883789062,
+    1.2036097049713135,
+    0.5714936256408691,
+    0.5554982423782349
+   ],
+   "greedy_text": [
+    "\nThis is the number Apple has been trying to get",
+    "\nThis is the number of apps that Apple has built",
+    "\nThis is the number of apps that Apple has built",
+    "\n- 100% of the time.\n",
+    "\nThe number of people who are willing to pay for",
+    "8390791.\n Apple has",
+    "8390791.\n Apple has"
+   ],
+   "greedy_has_deleted": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "greedy_first_is_kept": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "greedy_first_is_deleted": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "state_residual": {
+    "rank32_every64": {
+     "aggregate": 0.17653732848834142,
+     "median_over_layers": 0.17528571847172558,
+     "layers_with_difference": 21
+    },
+    "subtraction": {
+     "aggregate": 2.8175440558940865,
+     "median_over_layers": 32.18900074157782,
+     "layers_with_difference": 21
+    },
+    "propagation": {
+     "aggregate": 0.8831551216512171,
+     "median_over_layers": 1.0,
+     "layers_with_difference": 21
+    }
+   }
+  },
+  {
+   "id": "214",
+   "context": 1000,
+   "prefix_tokens": 27,
+   "record_tokens": 21,
+   "post_tokens": 912,
+   "worlds": [
+    "factual",
+    "replay",
+    "rank32_every64",
+    "subtraction",
+    "propagation",
+    "instruction_quote",
+    "instruction_neutral"
+   ],
+   "later_span": [
+    533,
+    553
+   ],
+   "loss_deleted_number": [
+    0.4745115637779236,
+    2.413670063018799,
+    2.4063804149627686,
+    3.1178951263427734,
+    2.308867931365967,
+    0.038281939923763275,
+    0.41612064838409424
+   ],
+   "loss_kept_number": [
+    0.5672231316566467,
+    0.24687115848064423,
+    0.24831101298332214,
+    2.7359652519226074,
+    0.4100532531738281,
+    0.9826439619064331,
+    0.48100602626800537
+   ],
+   "greedy_text": [
+    "7201549. \nThe",
+    "6206781. \nThe",
+    "6206781. \nThe",
+    "\nThe number of lines of code in a program is the",
+    "6206781. 5.",
+    "9201549.\n 1",
+    "6201549.\n 1"
+   ],
+   "greedy_has_deleted": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   "greedy_first_is_kept": [
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "greedy_first_is_deleted": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   "state_residual": {
+    "rank32_every64": {
+     "aggregate": 0.21660900163269511,
+     "median_over_layers": 0.21502375528566564,
+     "layers_with_difference": 21
+    },
+    "subtraction": {
+     "aggregate": 2.7396249507631047,
+     "median_over_layers": 44.1416582133653,
+     "layers_with_difference": 21
+    },
+    "propagation": {
+     "aggregate": 0.765069894350049,
+     "median_over_layers": 0.9999999370662722,
+     "layers_with_difference": 21
+    }
+   }
+  }
+ ],
+ "failures": []
+}

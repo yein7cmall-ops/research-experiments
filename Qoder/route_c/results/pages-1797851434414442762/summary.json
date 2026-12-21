@@ -1,0 +1,20 @@
+{
+  "type": "RTL adapter page interface, not serial hardware",
+  "physical_frames": 0,
+  "inputs": {
+    "neuron.v": "697c34062c81b8774b81200b29c063bdaed9d2cc0145b818df21b35e60b33602",
+    "build.tcl": "ea9da2a40d674e0c637e45371c3bc94f4b684cb164039fc562f9778708080ac7",
+    "twin_b.fdc": "c25f897d3f8d2b1a2037bd82586935c20f321eb695d9c3d26a7c74b94cfc3418",
+    "route_c_loop.v": "c3b4b724c1bcb1fd94e2e20d49a3ddee2c80bdcffafc8a7edf453d6eaf45335d",
+    "prob.v": "da3ed4848f8a0372a10a38e54ec37751642ec5ef591d463186402c3ef950ecba",
+    "adapter.v": "4c3ca04ee062c83eeac82c5f040029392c5828fdc30492a58b3d8d4ae9989ad4",
+    "growth.v": "b3793ddffc33b136ca5130c09dde99b571b1740c2c9b972f908b076a715f6831",
+    "counter.v": "addd0bf7b063b86b0ade739a3fc25804213e2317e6cb52fafb7baa14320a6603",
+    "route_c_bridge.v": "6094e6f36257e6ae7f22ede153d00f9b384ab3dc59883df3736873e25184db09",
+    "hh_latency.v": "fba1ce9efd817648c2ed4f87c57e7a6310e280445adf571445873d0d47610a87",
+    "twin_b.v": "dadf5cfd290a3c28f305ecf78baf15bc2931e288677b331ab524825b29bb3d1f"
+  },
+  "tb": "ef3ba74edf77a45268ce8940a87af3a4d99a852f7abf8e5c567445b68eeab86b",
+  "serial_tb": "6cf86dfd96c9dee97f74c4d9d9d4f1bca87eb2bed0e05812eaca8c1ba4d66e95",
+  "state": "PAGE_AND_UART_RTL_ONLY"
+}

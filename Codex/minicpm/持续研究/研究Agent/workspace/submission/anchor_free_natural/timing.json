@@ -1,0 +1,21 @@
+{
+  "build_ms": 30.118399998173118,
+  "cached_auxiliary_counts": {
+    "postings": 8696,
+    "subject_slots": 2090
+  },
+  "decorate_ms": 149.05219999491237,
+  "queries": 468,
+  "rank_ms": {
+    "bm25": 0.8708,
+    "bm_top2": 0.8061,
+    "literal": 0.8804,
+    "main": 73.8816,
+    "simple": 0.7814,
+    "tuned_bm": 0.8769
+  },
+  "records": 995,
+  "stored": 995,
+  "unmatched_docs": 0,
+  "unmatched_queries": 0
+}

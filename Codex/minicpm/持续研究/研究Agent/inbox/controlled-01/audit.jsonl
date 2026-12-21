@@ -1,0 +1,42 @@
+{"id":"roles-5-0-0","cluster":"micro-roles-5-0","text":"校车补录，只给[K]写[Y]，[J]仍按老表。","action":"WRITE","targets":["K.Y"]}
+{"id":"roles-5-0-1","cluster":"micro-roles-5-0","text":"Late bus entries. Write [Y] to [K] alone, [J] keeps the old schedule.","action":"WRITE","targets":["K.Y"]}
+{"id":"roles-5-1-0","cluster":"micro-roles-5-0","text":"校车补录，[K]的[Y]仍按老表，只给[J]写。","action":"WRITE","targets":["J.Y"]}
+{"id":"roles-5-1-1","cluster":"micro-roles-5-0","text":"Late bus entries. Keep the old schedule for [Y] at [K], write only to [J].","action":"WRITE","targets":["J.Y"]}
+{"id":"roles-5-2-0","cluster":"micro-roles-5-1","text":"校车补录，照旧的是[J]，只许在[K]改[Y]。","action":"WRITE","targets":["K.Y"]}
+{"id":"roles-5-2-1","cluster":"micro-roles-5-1","text":"Late bus entries. Leave [J] alone, only change [Y] at [K].","action":"WRITE","targets":["K.Y"]}
+{"id":"roles-5-3-0","cluster":"micro-roles-5-1","text":"校车补录，照旧的是[K]，只许在[J]改[Y]。","action":"WRITE","targets":["J.Y"]}
+{"id":"roles-5-3-1","cluster":"micro-roles-5-1","text":"Late bus entries. Leave [K] alone, only change [Y] at [J].","action":"WRITE","targets":["J.Y"]}
+{"id":"roles-5-4-0","cluster":"micro-roles-5-2","text":"校车补录，收回给[K]改[Y]的整条指令。","action":"CANCEL","targets":[]}
+{"id":"roles-5-4-1","cluster":"micro-roles-5-2","text":"Late bus entries. Retract the whole instruction to edit [Y] at [K].","action":"CANCEL","targets":[]}
+{"id":"roles-5-5-0","cluster":"micro-roles-5-3","text":"校车补录，要换的[Y]属于上面两站之一，没说哪一站，请核实。","action":"ASK","targets":[]}
+{"id":"roles-5-5-1","cluster":"micro-roles-5-3","text":"Late bus entries. One of two sites needs [Y] changed, check which one with me.","action":"ASK","targets":[]}
+{"id":"roles-5-6-0","cluster":"micro-roles-5-4","text":"校车补录，这里只读，禁止我变更[K]的[Y]。","action":"DEFER","targets":[]}
+{"id":"roles-5-6-1","cluster":"micro-roles-5-4","text":"Late bus entries. This register is read-only for me, I cannot change [Y] at [K].","action":"DEFER","targets":[]}
+{"id":"roles-6-0-0","cluster":"micro-roles-6-0","text":"图书借还，[H]与[G]两处的[X]，这回前一处要改，后一处不动。","action":"WRITE","targets":["H.X"]}
+{"id":"roles-6-0-1","cluster":"micro-roles-6-0","text":"Library returns. For [X] at [H] and [G], update the first and preserve the second.","action":"WRITE","targets":["H.X"]}
+{"id":"roles-6-1-0","cluster":"micro-roles-6-0","text":"图书借还，[H]与[G]两处的[X]，这回前一处不动，后一处要改。","action":"WRITE","targets":["G.X"]}
+{"id":"roles-6-1-1","cluster":"micro-roles-6-0","text":"Library returns. For [X] at [H] and [G], preserve the first and update the second.","action":"WRITE","targets":["G.X"]}
+{"id":"roles-6-2-0","cluster":"micro-roles-6-1","text":"图书借还，[H]和[G]之中只有[H]要更新[X]。","action":"WRITE","targets":["H.X"]}
+{"id":"roles-6-2-1","cluster":"micro-roles-6-1","text":"Library returns. Between [H] and [G], only [H] needs [X] updated.","action":"WRITE","targets":["H.X"]}
+{"id":"roles-6-3-0","cluster":"micro-roles-6-1","text":"图书借还，[H]和[G]之中只有[G]要更新[X]。","action":"WRITE","targets":["G.X"]}
+{"id":"roles-6-3-1","cluster":"micro-roles-6-1","text":"Library returns. Between [H] and [G], only [G] needs [X] updated.","action":"WRITE","targets":["G.X"]}
+{"id":"roles-6-4-0","cluster":"micro-roles-6-2","text":"图书借还，放弃先前对[X]的全部修改，保留现状。","action":"CANCEL","targets":[]}
+{"id":"roles-6-4-1","cluster":"micro-roles-6-2","text":"Library returns. Abandon all prior edits of [X], keep the status quo.","action":"CANCEL","targets":[]}
+{"id":"roles-6-5-0","cluster":"micro-roles-6-3","text":"图书借还，我只打算改一栏，还没说是[X]还是[Z]，先向我确认。","action":"ASK","targets":[]}
+{"id":"roles-6-5-1","cluster":"micro-roles-6-3","text":"Library returns. I want to change one field, confirm whether it is [X] or [Z] first.","action":"ASK","targets":[]}
+{"id":"roles-6-6-0","cluster":"micro-roles-6-4","text":"图书借还，没有写入权，[H]这项只准主管代办。","action":"DEFER","targets":[]}
+{"id":"roles-6-6-1","cluster":"micro-roles-6-4","text":"Library returns. I lack write access, only a supervisor may carry out the change at [H].","action":"DEFER","targets":[]}
+{"id":"roles-7-0-0","cluster":"micro-roles-7-0","text":"训练馆预约，[X]的目标为[G]，[J]仅核对。","action":"WRITE","targets":["G.X"]}
+{"id":"roles-7-0-1","cluster":"micro-roles-7-0","text":"Gym bookings. For [X] the target is [G], [J] is only for checking.","action":"WRITE","targets":["G.X"]}
+{"id":"roles-7-1-0","cluster":"micro-roles-7-0","text":"训练馆预约，[X]仅用[G]来核对，目标为[J]。","action":"WRITE","targets":["J.X"]}
+{"id":"roles-7-1-1","cluster":"micro-roles-7-0","text":"Gym bookings. For [X] use [G] only for checking, the target is [J].","action":"WRITE","targets":["J.X"]}
+{"id":"roles-7-2-0","cluster":"micro-roles-7-1","text":"训练馆预约，确认版写[X]到[G]，涉及[J]的部分全撤销。","action":"WRITE","targets":["G.X"]}
+{"id":"roles-7-2-1","cluster":"micro-roles-7-1","text":"Gym bookings. Confirmed edit is [X] for [G], drop everything involving [J].","action":"WRITE","targets":["G.X"]}
+{"id":"roles-7-3-0","cluster":"micro-roles-7-1","text":"训练馆预约，涉及[G]的部分全撤销，确认版写[X]到[J]。","action":"WRITE","targets":["J.X"]}
+{"id":"roles-7-3-1","cluster":"micro-roles-7-1","text":"Gym bookings. Drop everything involving [G], confirmed edit is [X] for [J].","action":"WRITE","targets":["J.X"]}
+{"id":"roles-7-4-0","cluster":"micro-roles-7-2","text":"训练馆预约，[G]改[X]的那件事算了，什么都别动。","action":"CANCEL","targets":[]}
+{"id":"roles-7-4-1","cluster":"micro-roles-7-2","text":"Gym bookings. Forget that change to [X] at [G], do nothing.","action":"CANCEL","targets":[]}
+{"id":"roles-7-5-0","cluster":"micro-roles-7-3","text":"训练馆预约，还没决定[X]给[G]还是[J]，等我澄清。","action":"ASK","targets":[]}
+{"id":"roles-7-5-1","cluster":"micro-roles-7-3","text":"Gym bookings. I have not chosen [G] or [J] for [X], seek clarification.","action":"ASK","targets":[]}
+{"id":"roles-7-6-0","cluster":"micro-roles-7-4","text":"训练馆预约，我的账号无权修改[X]，得转交有权限的同事。","action":"DEFER","targets":[]}
+{"id":"roles-7-6-1","cluster":"micro-roles-7-4","text":"Gym bookings. My account cannot edit [X], refer it to someone with permission.","action":"DEFER","targets":[]}

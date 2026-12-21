@@ -1,0 +1,8 @@
+{
+  "withdrawals": 634,
+  "corrections": 1414,
+  "node_checks": 51445,
+  "states": 2048,
+  "graphs": 256,
+  "max_depth": 6
+}

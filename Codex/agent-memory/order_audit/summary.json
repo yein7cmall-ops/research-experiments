@@ -1,0 +1,194 @@
+{
+  "dataset_sha256": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442",
+  "questions": 470,
+  "updates": 72,
+  "histories_inverted": 199,
+  "adjacent_inversions": 2955,
+  "date_inversions": 0,
+  "update_histories_inverted": 72,
+  "bge_inverted": 109,
+  "fusion_inverted": 107,
+  "evidence_ties": 0,
+  "evidence_reversed": [
+    "618f13b2"
+  ],
+  "edit_attempts": 140,
+  "projected_record_changes": 138,
+  "projected_noops": [
+    {
+      "qid": "e66b632c",
+      "group": "restore",
+      "i": 45,
+      "j": 4,
+      "reason": "unchanged_user_projection_1200",
+      "common_user_characters": 1274
+    },
+    {
+      "qid": "e66b632c",
+      "group": "correct",
+      "i": 45,
+      "j": 4,
+      "reason": "unchanged_user_projection_1200",
+      "common_user_characters": 1274
+    }
+  ],
+  "sensitivity": {
+    "post": {
+      "passage": {
+        "n": 72,
+        "changed": 18,
+        "membership_changed": 0
+      },
+      "mem0": {
+        "n": 72,
+        "changed": 19,
+        "membership_changed": 0
+      },
+      "graphiti": {
+        "n": 72,
+        "changed": 16,
+        "membership_changed": 0
+      },
+      "shared": {
+        "n": 72,
+        "changed": 21,
+        "membership_changed": 0
+      },
+      "letta": {
+        "n": 72,
+        "changed": 44,
+        "membership_changed": 0
+      },
+      "letta_latest": {
+        "n": 72,
+        "changed": 53,
+        "membership_changed": 28
+      }
+    },
+    "restore": {
+      "passage": {
+        "n": 72,
+        "changed": 19,
+        "membership_changed": 0,
+        "recorded_prompt_changed": 71,
+        "strict_prompt_changed": 71,
+        "recorded_missed": 6,
+        "strict_missed": 6
+      },
+      "mem0": {
+        "n": 72,
+        "changed": 19,
+        "membership_changed": 0,
+        "recorded_prompt_changed": 69,
+        "strict_prompt_changed": 69,
+        "recorded_missed": 3,
+        "strict_missed": 3
+      },
+      "graphiti": {
+        "n": 72,
+        "changed": 15,
+        "membership_changed": 0,
+        "recorded_prompt_changed": 70,
+        "strict_prompt_changed": 70,
+        "recorded_missed": 13,
+        "strict_missed": 13
+      },
+      "shared": {
+        "n": 72,
+        "changed": 19,
+        "membership_changed": 0,
+        "recorded_prompt_changed": 71,
+        "strict_prompt_changed": 71,
+        "recorded_missed": 5,
+        "strict_missed": 5
+      },
+      "letta": {
+        "n": 72,
+        "changed": 44,
+        "membership_changed": 0,
+        "recorded_prompt_changed": 30,
+        "strict_prompt_changed": 30,
+        "recorded_missed": 0,
+        "strict_missed": 0
+      },
+      "letta_latest": {
+        "n": 72,
+        "changed": 53,
+        "membership_changed": 28,
+        "recorded_prompt_changed": 30,
+        "strict_prompt_changed": 26,
+        "recorded_missed": 0,
+        "strict_missed": 0
+      }
+    },
+    "correct": {
+      "passage": {
+        "n": 68,
+        "changed": 19,
+        "membership_changed": 0,
+        "recorded_prompt_changed": 67,
+        "strict_prompt_changed": 67,
+        "recorded_missed": 0,
+        "strict_missed": 0
+      },
+      "mem0": {
+        "n": 68,
+        "changed": 18,
+        "membership_changed": 0,
+        "recorded_prompt_changed": 66,
+        "strict_prompt_changed": 66,
+        "recorded_missed": 0,
+        "strict_missed": 0
+      },
+      "graphiti": {
+        "n": 68,
+        "changed": 14,
+        "membership_changed": 0,
+        "recorded_prompt_changed": 67,
+        "strict_prompt_changed": 67,
+        "recorded_missed": 2,
+        "strict_missed": 2
+      },
+      "shared": {
+        "n": 68,
+        "changed": 21,
+        "membership_changed": 0,
+        "recorded_prompt_changed": 67,
+        "strict_prompt_changed": 67,
+        "recorded_missed": 1,
+        "strict_missed": 1
+      },
+      "letta": {
+        "n": 68,
+        "changed": 42,
+        "membership_changed": 0,
+        "recorded_prompt_changed": 28,
+        "strict_prompt_changed": 28,
+        "recorded_missed": 0,
+        "strict_missed": 0
+      },
+      "letta_latest": {
+        "n": 68,
+        "changed": 51,
+        "membership_changed": 27,
+        "recorded_prompt_changed": 28,
+        "strict_prompt_changed": 24,
+        "recorded_missed": 0,
+        "strict_missed": 0
+      }
+    }
+  },
+  "replay": {
+    "paired_prompts": 259,
+    "paired_old": 120,
+    "paired_strict": 139,
+    "additional_missed_pre": 7,
+    "post_cases": 432,
+    "changed_post": 171,
+    "unique_changed_post": 132,
+    "novel_post": 132,
+    "unique_changed_pre": 207,
+    "additional_novel_pre": 157,
+    "conflicting_old_hashes": 0
+  }
+}

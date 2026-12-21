@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "restored": true,
+ "seconds": {
+  "guardSimulation": 6.531,
+  "originalScan": 11.781,
+  "loadShared": 81.438,
+  "session": 262.484,
+  "reloadOriginal": 81.437,
+  "restoreAndReadBack": 24.157
+ },
+ "pages": 16704,
+ "build": "197a99aee55c42ecd567017baf1f53cc5085bcc5e3d231042590cda4c639202a",
+ "runner": "be4b903615fba88676e341064ee71f2e1ab3271987d244185cc4a9776f8874eb",
+ "scope": "S01 / temporary CRAM only / COM13 / 1 Mbps",
+ "beforeSweeps": 845,
+ "originalChecks": 2151,
+ "id": [
+  "0x603899",
+  "0x603899",
+  "0x603899"
+ ],
+ "status": "0x81ffca0",
+ "backup": "107fe27e436814b94934a95e6a05c256ec7cb2138a01bfbfa6ca499eb1aea22e",
+ "pilotPassed": true,
+ "afterSweeps": 859,
+ "verified": 2151,
+ "files": {
+  "before.json": "e1fef4b35034fbb6c670c0f6085460f1a565ce60127601028cf76651eb8e0dc3",
+  "board.bin": "9b07e4e4a9e3fcdf32cb8f3aceb984afea6c087abb45fc9d1bcf7fee9055baa5",
+  "load.json": "d1f27f31064b08c7cd75eabf7368197252a18943513dd7ff4d19a6a4554f2ca3",
+  "pilot.json": "728580b4cfc38b7ad2caffd533e76b1dfc42773eabcec81dc3508919ae637317",
+  "recovered.json": "a94a6a18bc065536d80d0e4f50460bbd5182ed22b1e00322d4e22cdc8563d04d",
+  "wire.bin": "5056da6f1880c7e6f668a44b17700546729549f8f2e1c7f7e2b1f05d64c647d0"
+ },
+ "wall": 468.359
+}

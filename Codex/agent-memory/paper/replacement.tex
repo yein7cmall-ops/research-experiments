@@ -1,0 +1,34 @@
+\clearpage
+\section{The replacement command can reintroduce an old value}
+\label{app:replacement}
+A user asking an assistant to replace a fact can mention both the old and new values in the same request. We hold the annotation-assisted ancestor deletions fixed and vary the record stored at the command position. Among 18 held-out dialogues with 20 replacements, retaining the full command preserved the old reference phrase in 14 active histories. Every occurrence of the old reference in those histories came from the command itself. The original source-label accounting excludes command positions.
+
+\paragraph{Write policies.}
+We compare saving the entire command, saving nothing, and a conservative English pattern that keeps a single unambiguous affirmative clause. The four development dialogues contained just one replacement. After observing the rule's retrieval results we added an exploratory extractor. We gave Qwen the command and asked it to write one short first-person sentence stating the current fact, retaining the user's wording without the old value, history or reason. We discarded empty, multiline and \texttt{UNKNOWN} outputs. We never supplied reference answers to the extractor. All 21 extractions, including the development case, were sealed before rebuilding the reader inputs. The extraction stage used 2,667 prompt tokens and 115 completion tokens.
+
+\begin{table}[ht]
+\centering\small
+\caption{Twenty held-out replacement questions. Old and new count normalized whole-phrase hits in active text and in the displayed top five. For answers we report an old-phrase hit and exact match to the new answer. Lower old counts and higher new counts are desirable.}
+\label{tab:replacement}
+\smallskip
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{Stored text} & \multicolumn{2}{c}{Top five} & \multicolumn{2}{c}{Reader answer}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Write policy & Old & New & Old & New & Old & New EM\\
+\midrule
+Full command & 14 & 20 & 10 & 13 & 0 & 10\\
+Omit command & 0 & 0 & 0 & 0 & 0 & 0\\
+Fixed English rules & 0 & 2 & 0 & 0 & 0 & 0\\
+Qwen extraction & 0 & 12 & 0 & 10 & 0 & 7\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\paragraph{What the checks establish.}
+The original policy returned no old reference string in the 20 new-value answers despite ten prompts containing it. Dropping the command also returned no old reference, but lost every exact match to the new answer. The rule retained just two new phrases, neither of which reached the top five. The model retained twelve and retrieved ten. This illustrates two independent failure points, the write decision and subsequent retrieval. Even a correct reader response says little about what another prompt could recover.
+
+We replayed 171 questions including development and a separate custom probe that asks the original retention question after the change. All three initial policies matched full retrieval on 513 views. The model follow-up compared 342 views including the repeated reference condition. Compared with full-command storage, extraction lost three new-value exact matches and gained none. When replaying the old question wording, matches to the new value fell from 13/20 to 6/20. The other paired removal and preservation outcomes remained at 14/69 and 13/54. We have no evidence that the extractor preserves the utility of the full command.
+
+\paragraph{Inference details.}
+The three initial runs shared 191 historical prompts and generated 35 new answers. The model follow-up reused 210 prompts and generated 17 new answers. Two conventional checkpoint loads failed before these final answers were generated. We streamed the same NF4 linear weights from host memory for CUDA evaluation, using a CPU embedding lookup. Five control batches reproduced all nine historical answers verbatim. This finite check cannot ensure numerical identity on every input. We exclude these calls from timing comparisons. Old and new phrase checks lowercase text, strip ASCII punctuation and English articles, collapse whitespace and require contiguous whole words. These checks can miss paraphrases. The experiment uses synthetic English utterances, privileged removal links and the same local model for extraction and reading.

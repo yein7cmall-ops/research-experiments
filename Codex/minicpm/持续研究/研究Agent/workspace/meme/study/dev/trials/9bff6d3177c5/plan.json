@@ -1,0 +1,20 @@
+{
+  "cfg": {
+    "annotate": true,
+    "bridge": 1.5,
+    "budget": 3000,
+    "dedup": true,
+    "dense": 0.55,
+    "k": 10,
+    "mode": "temporal",
+    "order": "chronological",
+    "prompt": "check",
+    "rule": 1.4,
+    "time": 0.18
+  },
+  "n": 225,
+  "number": 8,
+  "prompt_digest": "7b43899c885671e1ca6e8d37f873030050c640762e3c12c9e7ddba3f2ecd9668",
+  "time": "2026-12-13T18:34:37+09:00",
+  "why": "级联更新仍有 27 题未过，增加条件与后续变化的关联证据"
+}

@@ -1,0 +1,41 @@
+{
+  "best": "step_000001762.pt",
+  "checkpoints": [
+    {
+      "bytes": 1183390235,
+      "created_at": "2026-11-12T14:25:49.705045+00:00",
+      "elapsed_seconds": 2700.343999999808,
+      "filename": "step_000001762.pt",
+      "is_best": true,
+      "sha256": "f927e7eb4ea731f5b4630dd4456bb0f306a32ae94d9deb72926891ebf55e83ff",
+      "step": 1762,
+      "target_tokens": 57725400
+    },
+    {
+      "bytes": 1183390235,
+      "created_at": "2026-11-12T14:36:03.034719+00:00",
+      "elapsed_seconds": 3375.40699999989,
+      "filename": "step_000002338.pt",
+      "is_best": false,
+      "sha256": "8a07c9765b0442d6799e3db1bec35d9d8f925fa0600b6152c948ccac402f9f8f",
+      "step": 2338,
+      "target_tokens": 76598740
+    },
+    {
+      "bytes": 1183390299,
+      "created_at": "2026-11-12T14:39:47.531676+00:00",
+      "elapsed_seconds": 3600.0469999997877,
+      "filename": "step_000002554.pt",
+      "is_best": false,
+      "sha256": "4ceb9f5351167e4e7173c7479e3ebace0d94473db3c7b2cdcedc808d58e016b0",
+      "step": 2554,
+      "target_tokens": 83664984
+    }
+  ],
+  "last": "step_000002554.pt",
+  "prev": "step_000002338.pt",
+  "project": "rsi-baseline-0.1b",
+  "schema_version": 1,
+  "updated_at": "2026-11-12T14:39:47.531676+00:00",
+  "version": 1
+}

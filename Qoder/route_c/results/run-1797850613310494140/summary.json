@@ -1,0 +1,61 @@
+{
+  "backend": "Icarus RTL simulation",
+  "physical_frames": 0,
+  "source": {
+    "growth.v": "b3793ddffc33b136ca5130c09dde99b571b1740c2c9b972f908b076a715f6831",
+    "counter.v": "addd0bf7b063b86b0ade739a3fc25804213e2317e6cb52fafb7baa14320a6603",
+    "hh_latency.v": "fba1ce9efd817648c2ed4f87c57e7a6310e280445adf571445873d0d47610a87",
+    "learn.v": "104e66ccf6a2dbf2725c7be2901c90b7efbb3df65f31df7b9529edb537fa358f",
+    "prob.v": "da3ed4848f8a0372a10a38e54ec37751642ec5ef591d463186402c3ef950ecba",
+    "route_c_bridge.sv": "6094e6f36257e6ae7f22ede153d00f9b384ab3dc59883df3736873e25184db09",
+    "route_c_bridge_tb.sv": "3397e06fde51e95f646bae72070e9730f25582625c5566ab89b9a514eed43ce4",
+    "route_c_loop.sv": "be1fd2c295b44e35cb1c9c006d4c1c4acb9d87ab20db66c1f7227cb1bc2a2f20",
+    "route_c_loop_tb.sv": "76ea58d13225a289d686031275e0a747bf7815830aaa46ba50ccaf7795c78a23"
+  },
+  "checker": "0e191c93b3a86134144296de8164e3359d7de8e321808f5a80e1331300f31da9",
+  "bench": "7aa339e5b59e6cc96b447bbea0f8b1bbef96d3701dba38be59a87a08d46513ac",
+  "package": "f19394cee05ad526e0eb3873bc6c17a5828f56df17fbe2db40cb66513a2d4667",
+  "tests": {
+    "route_c_bridge_tb": {
+      "compile": 0,
+      "simulate": 0,
+      "seconds": 0.658
+    },
+    "route_c_loop_tb": {
+      "compile": 0,
+      "simulate": 0,
+      "seconds": 10.603
+    }
+  },
+  "paired_observation": 0,
+  "decision_audit": {
+    "source": [
+      "explore",
+      "explore",
+      "explore",
+      "explore"
+    ],
+    "latencies": [
+      [
+        23,
+        27
+      ],
+      [
+        27,
+        23
+      ],
+      [
+        25,
+        25
+      ],
+      [
+        25,
+        25
+      ]
+    ],
+    "both_by_latency": false
+  },
+  "reply_sha256": "3b3102ff5a6ae1441dc808e5bde2a891ae2b073493bcf95720c62eddcb50da98",
+  "state": "OFFLINE_CHECKED_ONLY",
+  "seconds": 11.312
+}

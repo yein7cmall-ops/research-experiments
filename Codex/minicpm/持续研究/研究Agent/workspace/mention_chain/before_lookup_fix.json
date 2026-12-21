@@ -1,0 +1,23 @@
+{
+  "counts": {
+    "collision": 7,
+    "odd": 3,
+    "pairs": 1447
+  },
+  "frozen": "2026-12-13T20:36:11+09:00",
+  "queries": "d945bf3a38000e37cf21b8eb4cd9ca277320c79c747ba84823c0a4c43e6ec2d9",
+  "references": "6849e27c48e37382123eba498611af5b7666ffe3536765d13a58cceb6a8a31ba",
+  "source": {
+    "ENDTOEND.md": "f364023e6765092c9d01fcf984b5107f44ecc94c859372c0d04cb08e1a776472",
+    "agent/ask_route.py": "ee2ff8febea3f7266d2100b16aa5696822be8b5d3d40f2b0ccb086c00f7a1a98",
+    "agent/mention_chain.py": "b2374669a4757ad9d78a0732e7f3fbf5779c750d35192db1bbdbfc28da6e0699",
+    "agent/role_study.py": "ab852c3e57bfdb9dc292e52aa413ee9035d5c6c6fde76ac6f4e0089a7729a61f",
+    "agent/role_task.py": "4da6b0b1737e9b249adc9b5afa23ec4661b39309af1da77fcde871d708087075",
+    "agent/scale_link.py": "98aedd052cc611321e2b1d0669bd8a0dec17ea1f3285541387d1d249cf5668f5",
+    "source/stale/release/queries_scale_anchor_free_test.jsonl": "93a4ed5e8fab1b535ad99d06f672b23fb564be69eb013e972efa23504ac4850e",
+    "source/stale/release/statements_scale_anchor_free_test.jsonl": "4757a5e44f52e1aa7a6bd6f7e60f46354bdd74dc805cfb5b65ba63f2b9f2278c",
+    "workspace/multivalue/fit_values.npz": "0a2cad20954205ef06a7bacbcd673c4acac8163cc8410274a3d7f8d67b299d36",
+    "workspace/multivalue/lock.json": "866853235a6977081bcb483d816eedd87c8917806ffc8466b8ce0d6ab7e6d55b",
+    "workspace/roles/frozen.json": "75479187b0d539d505b1fcb105a8ba73e40f2ef90440e46393d6007691c5a63c"
+  }
+}

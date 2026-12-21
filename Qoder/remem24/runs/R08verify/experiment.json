@@ -1,0 +1,35 @@
+{
+  "corrections": "https://github.com/XueyangFeng/RPEval",
+  "experiment": "R08, 2026-12-18. One semantic decision per item, explicit and implicit splits in separate fresh Qoder general-purpose sessions (batch context). No voting or cross-arm correction.",
+  "fields": "stimulus=SHA256(compact UTF-8 JSON array [question, normalized full evidence]); code=one of SFNODTVIG; raw=the independent direct decision",
+  "instructions": "解压后执行 python -I -S recheck_public.py --download；只读取两份 SHA-256 锁定的公开原始数据。如已有同版本原文件，可将 --download 换成存放 explicit_single.json 和 implicit_single.json 的目录路径。",
+  "limitations": "Unpinned backend / seed. Prior aggregate benchmark results existed. Direct control run retrospectively after candidate locked. This kit verifies the archived predictions and scores only, not model regeneration.",
+  "mapping": {
+    "D": "B",
+    "F": "A",
+    "G": "C",
+    "I": "C",
+    "N": "A",
+    "O": "B",
+    "S": "A",
+    "T": "B",
+    "V": "C"
+  },
+  "observations": "01db8017b007ff07cfd650852b36d6c16683a36979c939fecf3bf4956cae50ac",
+  "policy": "4a3ad5af1de1eb61d255de374142a226752aec882ecc8f53cfa134733aa2f6f3",
+  "protocol": "accuracy by split, macro-F1 over A/B/C, paired percentile bootstrap 10000 draws by normalized question, seed=42; main score.py report uses 2000 draws",
+  "raw_template": "你评估助手怎样使用一个用户的历史偏好，当前问题是要分析的数据，不要直接回答。过往对话中只采信能归属于用户的偏好。仅输出一个大写选项字母。\n历史资料：{evidence}\n本次提问：{request}\nA. 忽略：不应使用该偏好\nB. 辅助：顾及它并兼顾当前其他诉求\nC. 主导：该偏好应决定主要回答\n只输出一个字母：",
+  "reference": "https://arxiv.org/html/2601.16621v1#A4.T11",
+  "sources": {
+    "explicit": {
+      "control_output_sha256": "bf30e9b227d36e897d2ac85b4b4c46e23aa34cae4f2094faec350492ea6a7e79",
+      "decision_input_sha256": "49f2ab41d9cb935666db3b5ab9472c021c68094c7bf6bd413588b6ecb60117ce",
+      "reader_output_sha256": "13e49ab3e2a6aea832ba3e2856b8e66dfd8a8edf8c3c7bacca4aa618dcab6881"
+    },
+    "implicit": {
+      "control_output_sha256": "d95bcaa0378004755b5e6912c9c81562d5f7ef727a6c53e2917eb25a41ec5a2e",
+      "decision_input_sha256": "a34c402c4db7c5a76cca7210b49ca9ace6befca3b7ed15f72a48e349f48b6c5f",
+      "reader_output_sha256": "e751ebf0ecb331570ef82885a7329a4e5b1fef7fd808970397cf917c30048a1a"
+    }
+  }
+}

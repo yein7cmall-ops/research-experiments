@@ -1,0 +1,39 @@
+{
+  "pins": {
+    "circuit.js": "efe10f442771173594a117e6ec53ce84328a48a84e0f528c65d87bf38c76c79d",
+    "lab.js": "8cc0484ab7877858cabb540b2445ec47e80226e710a69e8d4e2e203b763a1098",
+    "compare.cjs": "9afba1d1e134879cb30994a1763609c64d50c5e2cc9855ac62b3ce676b3c73ec",
+    "../growth/world.js": "cba56ca5e9e018bc86b0c5161297abf3122ec8b96fa2a0d99609e8a41f9ae8dc",
+    "../growth/exam.js": "2a2a10237700e6238b3686a4f8bf91edcbe1fafdf79896629ab9714908a957a0",
+    "../growth/brain.js": "927eb01de20f5c415e3c2a59c7f14ea8fc19a522ab9e6041706978e8be9957e2",
+    "../growth/branch.js": "f28ee648f107e27370fdf2edefe24d640b4aef672a5d9025a901472361e17aa9"
+  },
+  "version": 1,
+  "seeds": [
+    8101,
+    8148
+  ],
+  "conditions": [
+    [
+      "b",
+      "a^b"
+    ],
+    [
+      "!a",
+      "a^b"
+    ],
+    [
+      "b",
+      "a"
+    ],
+    [
+      "!a",
+      "a"
+    ]
+  ],
+  "combos": "1=homeostatic feedback, 2=delayed nonlinear coincidence branches, 4=reduced HH rather than LIF. Integer bit mask. Each executes alone.",
+  "design": "Reuses the old synthetic family, no private data, no real device. No estimation of biological cognition or hardware efficiency. Each of 48 fresh seeds has 4 paired conditions and 2 alternate histories. One actuator choice per step, 384 steps. No activity from unchosen sites. Same simulator and tick budget, not compute matched.",
+  "endpoint": "Mean of pre-update Brier loss on 8 read-only address probes at site 1, ticks 193..288 (1-based). Average both histories then four conditions per seed. Smaller is better. Secondary: same calculation on a shared round-robin observation stream; end risk at stable and noise sites. Equal inputs in the shared stream by clamping motor outputs, not a free-running benchmark.",
+  "confirmation": "Software developmental check only. Test FULL against pure LIF, three single omissions, and legacy active. Paired percentile bootstrap 10000 draws by seed, simultaneous Bonferroni 95% (0.005,0.995 per comparison). To call full better require all five lower bounds >0.01 with stable and excess noise loss <= pure LIF +0.01. No changing arms or thresholds after seeing results.",
+  "diagnostic": "Default demo seed 42 was used in development. Prior 1-action check gave no strict switches; the widened 6-action check is post hoc. Examine both feedback signs and both sets of weights at all ticks 73..382 on the intervened twin. Follow up to 12 steps with writes frozen for the first revisit to original site. Only compare same time, site, stimulus and target. From that revisit suppress all subsequent error updates. Require prediction increase and a change in up to 6 subsequent actions in both recipient states, absent with the return path cut. Report both denominators. This demonstrates dependence, not prevalence or utility."
+}

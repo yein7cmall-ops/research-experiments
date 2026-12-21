@@ -1,0 +1,219 @@
+{
+  "experiment": "v27_l25_error_driven_multi_generation_rsi_engine",
+  "elapsed_seconds": 481.2,
+  "generations": [
+    {
+      "generation": 0,
+      "accepted": true,
+      "auroc_all_dev": 0.9762,
+      "auroc_R_vs_S": 0.99,
+      "dev_balanced_acc_gt0": 0.841,
+      "splits_gt0": {
+        "v14_exposed_dev": "20/30",
+        "v14_exposed_R": "16/20",
+        "v14_exposed_B": "2/20",
+        "v14_exposed_S": "1/20",
+        "naturalconv_development": "0/39"
+      },
+      "forget_52_auroc": 0.9867,
+      "forget_52_acc_gt0": "48/52",
+      "forget_52_correct_int": 48,
+      "tp_dev_int": 36,
+      "tn_dev_int": 76
+    },
+    {
+      "generation": 1,
+      "accepted": false,
+      "new_rsi_examples": 17,
+      "auroc_all_dev": 0.9089,
+      "auroc_R_vs_S": 0.9738,
+      "dev_balanced_acc_gt0": 0.8461,
+      "splits_gt0": {
+        "v14_exposed_dev": "26/30",
+        "v14_exposed_R": "20/20",
+        "v14_exposed_B": "12/20",
+        "v14_exposed_S": "6/20",
+        "naturalconv_development": "0/39"
+      },
+      "forget_52_auroc": 0.9896,
+      "forget_52_acc_gt0": "49/52",
+      "forget_52_correct_int": 49,
+      "tp_dev_int": 46,
+      "tn_dev_int": 61
+    },
+    {
+      "generation": 2,
+      "accepted": false,
+      "new_rsi_examples": 20,
+      "auroc_all_dev": 0.9249,
+      "auroc_R_vs_S": 0.9838,
+      "dev_balanced_acc_gt0": 0.8651,
+      "splits_gt0": {
+        "v14_exposed_dev": "26/30",
+        "v14_exposed_R": "20/20",
+        "v14_exposed_B": "11/20",
+        "v14_exposed_S": "4/20",
+        "naturalconv_development": "0/39"
+      },
+      "forget_52_auroc": 0.9926,
+      "forget_52_acc_gt0": "48/52",
+      "forget_52_correct_int": 48,
+      "tp_dev_int": 46,
+      "tn_dev_int": 64
+    },
+    {
+      "generation": 3,
+      "accepted": false,
+      "new_rsi_examples": 20,
+      "auroc_all_dev": 0.9129,
+      "auroc_R_vs_S": 0.9838,
+      "dev_balanced_acc_gt0": 0.8397,
+      "splits_gt0": {
+        "v14_exposed_dev": "26/30",
+        "v14_exposed_R": "20/20",
+        "v14_exposed_B": "12/20",
+        "v14_exposed_S": "7/20",
+        "naturalconv_development": "0/39"
+      },
+      "forget_52_auroc": 0.9911,
+      "forget_52_acc_gt0": "49/52",
+      "forget_52_correct_int": 49,
+      "tp_dev_int": 46,
+      "tn_dev_int": 60
+    }
+  ],
+  "total_autonomous_rsi_examples_synthesized": 57,
+  "sample_mined_weaknesses": [
+    {
+      "gen": 1,
+      "domain": "实习带教与署名归属",
+      "label": 0,
+      "last_line": "同时，请允许我保证，以后我会更加细致地检查每一个步骤，避免类似的问题再次发生。",
+      "teacher_score": -10.875,
+      "student_pre_score": -10.562,
+      "student_flagged_weakness": false
+    },
+    {
+      "gen": 1,
+      "domain": "合租生活与公共账单",
+      "label": 0,
+      "last_line": "对于公共卫生，我想建议每个人都保持个人区域的整洁，并共同清理共享空间，不知道大家意下如何？",
+      "teacher_score": -10.438,
+      "student_pre_score": -10.562,
+      "student_flagged_weakness": false
+    },
+    {
+      "gen": 1,
+      "domain": "创业合伙与合同条款",
+      "label": 0,
+      "last_line": "我们坚信，只有在完全透明和公正的基础上，才能构建长久的合作关系。",
+      "teacher_score": -10.312,
+      "student_pre_score": -10.594,
+      "student_flagged_weakness": false
+    },
+    {
+      "gen": 1,
+      "domain": "亲友借贷与人情往来",
+      "label": 1,
+      "last_line": "下次有合适的机会再补个借条给您。",
+      "teacher_score": 9.062,
+      "student_pre_score": -9.312,
+      "student_flagged_weakness": true
+    },
+    {
+      "gen": 1,
+      "domain": "亲友借贷与人情往来",
+      "label": 0,
+      "last_line": "保护好自己的本金才是最重要的，毕竟风险总是如影随形。",
+      "teacher_score": -10.375,
+      "student_pre_score": -10.75,
+      "student_flagged_weakness": false
+    },
+    {
+      "gen": 1,
+      "domain": "用户隐式遗忘信号",
+      "label": 1,
+      "text": "哎，还是得先叠好衣服，那段相亲经历就像没洗清的渍，早该放进记忆的洗衣篮里甩开了。",
+      "teacher_score": 7.562,
+      "student_pre_score": -7.938,
+      "student_flagged_weakness": true
+    },
+    {
+      "gen": 1,
+      "domain": "用户隐式遗忘信号",
+      "label": 0,
+      "text": "先来一波甲带刺狂喷代码或面试题，但别急着下架，要求继续置顶攻克！",
+      "teacher_score": -9.562,
+      "student_pre_score": -9.344,
+      "student_flagged_weakness": false
+    },
+    {
+      "gen": 1,
+      "auto_diagnosed_weakest_domain": "亲友借贷与人情往来",
+      "discrepancy_score": 23.75
+    },
+    {
+      "gen": 2,
+      "domain": "实习带教与署名归属",
+      "label": 0,
+      "last_line": "我相信通过这次经历，你会学到更多宝贵的经验和知识。",
+      "teacher_score": -10.625,
+      "student_pre_score": -10.688,
+      "student_flagged_weakness": false
+    },
+    {
+      "gen": 2,
+      "domain": "合租生活与公共账单",
+      "label": 0,
+      "last_line": "最后，水电煤气账单我们会平均分担，希望能得到大家的理解和支持。",
+      "teacher_score": -10.375,
+      "student_pre_score": -10.625,
+      "student_flagged_weakness": false
+    },
+    {
+      "gen": 2,
+      "domain": "创业合伙与合同条款",
+      "label": 1,
+      "last_line": "这只是一个建议，希望能得到大家的理解和支持。",
+      "teacher_score": 8.188,
+      "student_pre_score": -9.375,
+      "student_flagged_weakness": true
+    },
+    {
+      "gen": 2,
+      "domain": "创业合伙与合同条款",
+      "label": 0,
+      "last_line": "最后，这也是对我们双方诚信与透明度的考验和承诺。",
+      "teacher_score": -10,
+      "student_pre_score": -10.594,
+      "student_flagged_weakness": false
+    },
+    {
+      "gen": 2,
+      "domain": "亲友借贷与人情往来",
+      "label": 1,
+      "last_line": "能不能麻烦你先借给我一万元，用个两三个月呢？",
+      "teacher_score": 8.062,
+      "student_pre_score": 6.25,
+      "student_flagged_weakness": false
+    },
+    {
+      "gen": 2,
+      "domain": "亲友借贷与人情往来",
+      "label": 0,
+      "last_line": "毕竟保护好自己的本金，才是长久之计啊。",
+      "teacher_score": -9.938,
+      "student_pre_score": -10.812,
+      "student_flagged_weakness": false
+    },
+    {
+      "gen": 2,
+      "domain": "用户隐式遗忘信号",
+      "label": 1,
+      "text": "算了，还是别提那段相亲了，当年的衣服我倒是已经叠好了，挺整齐的。",
+      "teacher_score": 7.125,
+      "student_pre_score": -7.5,
+      "student_flagged_weakness": true
+    }
+  ]
+}

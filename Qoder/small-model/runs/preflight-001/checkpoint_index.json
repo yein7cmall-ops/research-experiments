@@ -1,0 +1,21 @@
+{
+  "best": null,
+  "checkpoints": [
+    {
+      "bytes": 394469123,
+      "created_at": "2026-11-12T13:10:26.892096+00:00",
+      "elapsed_seconds": 75.0930000001099,
+      "filename": "step_000000000.pt",
+      "is_best": false,
+      "sha256": "4b2a60073d750d8b9263bdf2431dd49a022eb1cfa47f8258cb7b834e84019756",
+      "step": 0,
+      "target_tokens": 2685664
+    }
+  ],
+  "last": "step_000000000.pt",
+  "prev": null,
+  "project": "rsi-baseline-0.1b",
+  "schema_version": 1,
+  "updated_at": "2026-11-12T13:10:26.892096+00:00",
+  "version": 1
+}

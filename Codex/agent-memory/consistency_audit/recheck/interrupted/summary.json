@@ -1,0 +1,35 @@
+{
+  "mem0": {
+    "trials": 72,
+    "partial_direct": 72,
+    "refused": 72,
+    "final_exact": 72,
+    "recovered_writes": 144,
+    "duplicate_writes": 0,
+    "fresh_publications": 72,
+    "correct": 36,
+    "forget": 36
+  },
+  "graphiti": {
+    "trials": 72,
+    "partial_direct": 72,
+    "refused": 72,
+    "final_exact": 72,
+    "recovered_writes": 144,
+    "duplicate_writes": 0,
+    "fresh_publications": 72,
+    "correct": 36,
+    "forget": 36
+  },
+  "letta": {
+    "trials": 72,
+    "partial_direct": 72,
+    "refused": 72,
+    "final_exact": 72,
+    "recovered_writes": 144,
+    "duplicate_writes": 0,
+    "fresh_publications": 72,
+    "correct": 36,
+    "forget": 36
+  }
+}

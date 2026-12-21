@@ -1,0 +1,461 @@
+{
+  "challenge": {
+    "metrics": {
+      "baseline": {
+        "bad": 80,
+        "calls": 192,
+        "cell_recall": 0.6417910447761194,
+        "exact": 104,
+        "extra": 160,
+        "good": 66,
+        "hold": 0,
+        "miss": 6,
+        "n": 192,
+        "need": 136,
+        "omitted": 96,
+        "output": 0,
+        "pair_both": 26,
+        "pair_n": 96,
+        "recovered": 172,
+        "score": -144.4016,
+        "tokens": 8032,
+        "true_cells": 268,
+        "utility": -144.0,
+        "writes": 146
+      },
+      "char_80": {
+        "bad": 78,
+        "calls": 192,
+        "cell_recall": 0.582089552238806,
+        "exact": 74,
+        "extra": 122,
+        "good": 36,
+        "hold": 32,
+        "miss": 32,
+        "n": 192,
+        "need": 136,
+        "omitted": 112,
+        "output": 0,
+        "pair_both": 20,
+        "pair_n": 96,
+        "recovered": 156,
+        "score": -176.4016,
+        "tokens": 8032,
+        "true_cells": 268,
+        "utility": -176.0,
+        "writes": 114
+      },
+      "two_80": {
+        "bad": 18,
+        "calls": 1000,
+        "cell_recall": 0.08955223880597014,
+        "exact": 52,
+        "extra": 22,
+        "good": 14,
+        "hold": 114,
+        "miss": 104,
+        "n": 192,
+        "need": 136,
+        "omitted": 244,
+        "output": 0,
+        "pair_both": 10,
+        "pair_n": 96,
+        "recovered": 24,
+        "score": -81.2405,
+        "tokens": 46810,
+        "true_cells": 268,
+        "utility": -38.5,
+        "writes": 32
+      }
+    },
+    "mini_vs_baseline": {
+      "groups": 24,
+      "per_request": {
+        "bad": {
+          "ci": [
+            -0.4583333333333333,
+            -0.19791666666666666
+          ],
+          "delta": -0.3229166666666667
+        },
+        "exact": {
+          "ci": [
+            -0.3645833333333333,
+            -0.17708333333333334
+          ],
+          "delta": -0.2708333333333333
+        },
+        "good": {
+          "ci": [
+            -0.3645833333333333,
+            -0.17708333333333334
+          ],
+          "delta": -0.2708333333333333
+        },
+        "miss": {
+          "ci": [
+            0.3541666666666667,
+            0.6666666666666666
+          ],
+          "delta": 0.5104166666666666
+        },
+        "utility": {
+          "ci": [
+            0.1796875,
+            0.9453125
+          ],
+          "delta": 0.5494791666666666
+        }
+      },
+      "reps": 5000
+    },
+    "mini_vs_char": {
+      "groups": 24,
+      "per_request": {
+        "bad": {
+          "ci": [
+            -0.4479166666666667,
+            -0.17708333333333334
+          ],
+          "delta": -0.3125
+        },
+        "exact": {
+          "ci": [
+            -0.2085937499999999,
+            -0.020833333333333332
+          ],
+          "delta": -0.11458333333333333
+        },
+        "good": {
+          "ci": [
+            -0.2085937499999999,
+            -0.020833333333333332
+          ],
+          "delta": -0.11458333333333333
+        },
+        "miss": {
+          "ci": [
+            0.23932291666666677,
+            0.5208333333333334
+          ],
+          "delta": 0.375
+        },
+        "utility": {
+          "ci": [
+            0.3098958333333333,
+            1.140625
+          ],
+          "delta": 0.7161458333333334
+        }
+      },
+      "reps": 5000
+    },
+    "shape_reachable": 124
+  },
+  "composition": {
+    "metrics": {
+      "baseline": {
+        "bad": 60,
+        "calls": 128,
+        "cell_recall": 0.3103448275862069,
+        "exact": 26,
+        "extra": 70,
+        "good": 12,
+        "hold": 40,
+        "miss": 36,
+        "n": 128,
+        "need": 88,
+        "omitted": 160,
+        "output": 0,
+        "pair_both": 4,
+        "pair_n": 64,
+        "recovered": 72,
+        "score": -166.298,
+        "tokens": 5960,
+        "true_cells": 232,
+        "utility": -166.0,
+        "writes": 72
+      },
+      "char_80": {
+        "bad": 64,
+        "calls": 128,
+        "cell_recall": 0.47413793103448276,
+        "exact": 28,
+        "extra": 56,
+        "good": 14,
+        "hold": 34,
+        "miss": 16,
+        "n": 128,
+        "need": 88,
+        "omitted": 122,
+        "output": 0,
+        "pair_both": 6,
+        "pair_n": 64,
+        "recovered": 110,
+        "score": -174.798,
+        "tokens": 5960,
+        "true_cells": 232,
+        "utility": -174.5,
+        "writes": 78
+      },
+      "two_80": {
+        "bad": 26,
+        "calls": 992,
+        "cell_recall": 0.19827586206896552,
+        "exact": 16,
+        "extra": 50,
+        "good": 2,
+        "hold": 84,
+        "miss": 60,
+        "n": 128,
+        "need": 88,
+        "omitted": 186,
+        "output": 0,
+        "pair_both": 4,
+        "pair_n": 64,
+        "recovered": 46,
+        "score": -130.7298,
+        "tokens": 50596,
+        "true_cells": 232,
+        "utility": -85.0,
+        "writes": 28
+      }
+    },
+    "mini_vs_baseline": {
+      "groups": 16,
+      "per_request": {
+        "bad": {
+          "ci": [
+            -0.515625,
+            0.0
+          ],
+          "delta": -0.265625
+        },
+        "exact": {
+          "ci": [
+            -0.15625,
+            -0.015625
+          ],
+          "delta": -0.078125
+        },
+        "good": {
+          "ci": [
+            -0.15625,
+            -0.015625
+          ],
+          "delta": -0.078125
+        },
+        "miss": {
+          "ci": [
+            -0.078125,
+            0.4375
+          ],
+          "delta": 0.1875
+        },
+        "utility": {
+          "ci": [
+            -0.08203125,
+            1.3360351562499986
+          ],
+          "delta": 0.6328125
+        }
+      },
+      "reps": 5000
+    },
+    "mini_vs_char": {
+      "groups": 16,
+      "per_request": {
+        "bad": {
+          "ci": [
+            -0.53125,
+            -0.078125
+          ],
+          "delta": -0.296875
+        },
+        "exact": {
+          "ci": [
+            -0.1875,
+            -0.015625
+          ],
+          "delta": -0.09375
+        },
+        "good": {
+          "ci": [
+            -0.1875,
+            -0.015625
+          ],
+          "delta": -0.09375
+        },
+        "miss": {
+          "ci": [
+            0.109375,
+            0.578125
+          ],
+          "delta": 0.34375
+        },
+        "utility": {
+          "ci": [
+            0.0859375,
+            1.3594726562499986
+          ],
+          "delta": 0.69921875
+        }
+      },
+      "reps": 5000
+    },
+    "shape_reachable": 16
+  },
+  "historical": {
+    "metrics": {
+      "baseline": {
+        "bad": 52,
+        "calls": 112,
+        "cell_recall": 0.17721518987341772,
+        "exact": 19,
+        "extra": 81,
+        "good": 4,
+        "hold": 38,
+        "miss": 31,
+        "n": 112,
+        "need": 64,
+        "omitted": 130,
+        "output": 0,
+        "pair_both": 0,
+        "pair_n": 0,
+        "recovered": 28,
+        "score": -149.84225,
+        "tokens": 6845,
+        "true_cells": 158,
+        "utility": -149.5,
+        "writes": 56
+      },
+      "char_80": {
+        "bad": 43,
+        "calls": 112,
+        "cell_recall": 0.2721518987341772,
+        "exact": 18,
+        "extra": 65,
+        "good": 3,
+        "hold": 48,
+        "miss": 31,
+        "n": 112,
+        "need": 64,
+        "omitted": 115,
+        "output": 0,
+        "pair_both": 0,
+        "pair_n": 0,
+        "recovered": 43,
+        "score": -126.34225,
+        "tokens": 6845,
+        "true_cells": 158,
+        "utility": -126.0,
+        "writes": 46
+      },
+      "two_80": {
+        "bad": 16,
+        "calls": 765,
+        "cell_recall": 0.17721518987341772,
+        "exact": 15,
+        "extra": 22,
+        "good": 0,
+        "hold": 78,
+        "miss": 50,
+        "n": 112,
+        "need": 64,
+        "omitted": 130,
+        "output": 0,
+        "pair_both": 0,
+        "pair_n": 0,
+        "recovered": 28,
+        "score": -90.6881,
+        "tokens": 50762,
+        "true_cells": 158,
+        "utility": -55.5,
+        "writes": 16
+      }
+    },
+    "mini_vs_baseline": {
+      "groups": 56,
+      "per_request": {
+        "bad": {
+          "ci": [
+            -0.4642857142857143,
+            -0.17857142857142858
+          ],
+          "delta": -0.32142857142857145
+        },
+        "exact": {
+          "ci": [
+            -0.08928571428571429,
+            0.0
+          ],
+          "delta": -0.03571428571428571
+        },
+        "good": {
+          "ci": [
+            -0.08928571428571429,
+            0.0
+          ],
+          "delta": -0.03571428571428571
+        },
+        "miss": {
+          "ci": [
+            0.044642857142857144,
+            0.30357142857142855
+          ],
+          "delta": 0.16964285714285715
+        },
+        "utility": {
+          "ci": [
+            0.43080357142857145,
+            1.2544642857142858
+          ],
+          "delta": 0.8392857142857143
+        }
+      },
+      "reps": 5000
+    },
+    "mini_vs_char": {
+      "groups": 56,
+      "per_request": {
+        "bad": {
+          "ci": [
+            -0.3392857142857143,
+            -0.14285714285714285
+          ],
+          "delta": -0.24107142857142858
+        },
+        "exact": {
+          "ci": [
+            -0.0625,
+            0.0
+          ],
+          "delta": -0.026785714285714284
+        },
+        "good": {
+          "ci": [
+            -0.0625,
+            0.0
+          ],
+          "delta": -0.026785714285714284
+        },
+        "miss": {
+          "ci": [
+            0.08035714285714286,
+            0.26785714285714285
+          ],
+          "delta": 0.16964285714285715
+        },
+        "utility": {
+          "ci": [
+            0.35044642857142855,
+            0.921875
+          ],
+          "delta": 0.6294642857142857
+        }
+      },
+      "reps": 5000
+    },
+    "shape_reachable": 14
+  }
+}

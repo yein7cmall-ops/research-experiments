@@ -1,0 +1,53 @@
+PASS 2612 archive file hashes
+PASS day8 re-scored 116 methods and per-family point differences
+PASS 11 event readers on both dialogue groups
+PASS evidence retrieval, isolation of command and target, chronological replay
+PASS 7 BEMULA arms, all conditional denominators and strict request checks
+PASS 432 real MiniCPM CPU KV comparisons
+PASS 961 logged time blocks, 3006566 simulated histories
+PASS single-question simulations and structured edit routing
+PASS MemCtrl annotated visibility and release checks
+PASS day8_full re-scored 260 methods and per-family point differences
+PASS fixed cross-dataset transfer and all 10 held-out domains
+PASS all candidate budget identities
+PASS local Agent previews, source versions and evidence checks
+PASS 1,404 research fields, both training profiles and supplementary model digests
+PASS 80 fact graphs, both lower bounds including alternative optimal witnesses
+PASS 10410 split decisions, cardinality, raw-token costs and budget optima
+PASS 4160 literal evidence masks, operating points and ambiguity checks
+PASS primary review, 4,288 fragment labels, calibrated transfer and retrospective risk frontiers
+PASS paired review, 4,288 fragment labels, calibrated transfer and retrospective risk frontiers
+PASS support versus reader failures in four public QA conditions
+PASS 35-dialogue extraction checks and independent scoring of six reading conditions
+PASS base all MemCtrl conditional outcomes, paired releases and controlled option choices
+PASS review all MemCtrl conditional outcomes, paired releases and controlled option choices
+PASS 216 four-turn sequences, three seeds, all eight scopes and all flat-versus-source transitions
+PASS 3024 four-turn repairs across seeds, all frozen decisions and protected controls
+PASS 19872 action-locked decisions including held-out and regression records
+PASS binding replays on 5,950 gold-command and 5,912 original-message pairs, 8 methods
+PASS 6,912 per-answer source receipts and 96 contextual dependency counterexamples
+PASS five explicit-absence checks, anchored positives, common denominators, and policy calibration
+PASS 12 trained reader heads and 12 replays with explicit abstention, including 4,492 original predictions
+PASS 244 early-exit batches, 36 paired speed tests, 16-layer versus full-depth usage and three seeds
+PASS 7396 question-phase rotations and 42 independent option-reading summaries
+PASS 11,873 external items and 1,152 before/after question pairs across all readers
+PASS 11 frozen bilingual heads, training sizes, model hashes and all token manifests
+PASS 1,190 paired questions in four directions, 11,873 SQuAD questions, 2,044 withdrawal pairs and all 11 policies
+PASS 182613 source proposals, all rates, paired outcomes, inference budgets and cross-sentence checks
+PASS neighboring-annotation and prior-question, paragraph and article sensitivity checks
+PASS 1,536 controlled previews, 2,232 real MiniCPM inputs across six readers, eight per-seed paths and all costs
+PASS deterministic no-model controls on 312 and 240 cases: [('check', 202, 0, 2, {'cells': 936, 'exact': 936}), ('regression', 152, 4, 18, {'cells': 720, 'exact': 720})]
+PASS 37 transfer and abstention arms, 5-dialogue calibration, 35-dialogue evaluation and per-request diagnostic ceiling
+PASS 1,960 visible-prefix checks, 10 phrase-support assumptions, and 1,892 wider MiniCPM reads, scored at three seeds
+PASS 3,219 additional Chinese questions, 848 articles, complete positive set, 11 heads and 3 span policies
+PASS 227,931 original readouts, same-sentence decoding, length penalty and paired withdrawal accounting
+PASS 23,040 independent sample passes, 744 logit decodes, 720 boundary tests and 216 timed groups
+PASS 10 length experiments, all 17 arrays of the repeated head, 7,979 scored readouts × 16 heads, and 35,409 prior CMRC decisions
+PASS 27 stable-batch conditions and per-source comparisons on all 41,472 previews
+PASS DRCD, CMRC trial, MLQA paired Chinese-source questions, 5,503 held inputs and all 21 checkpoint decisions
+PASS small-window 64-case replay at 4 sizes, 255 dispatch groups, and 1,536 isolated revocation-reissue tests
+PASS three ridge models, regularized gradients, 4,548 new readings and all eight decision rules at three seeds
+PASS eight reporting directions, short/long exact-match and token-F1 contrasts including 4,548 previously untouched positives
+PASS 1,024 contextual requests in 16 semantic groups, 256 contrast quartets, thresholds and zero-input comparisons
+PASS 28800.011148999998 active seconds, 1 worker process(es)
+PASS FINAL offline numeric verification. No raw benchmark prompts or language model required.

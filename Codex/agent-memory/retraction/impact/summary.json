@@ -1,0 +1,60 @@
+{
+  "withdraw": {
+    "n": 22419,
+    "questions": 470,
+    "invalidations": 3245,
+    "was_read": 2350,
+    "membership_changed": 3245,
+    "missed_by_readset": 895,
+    "visits": 94806,
+    "available": 1052702
+  },
+  "redact_last_exchange": {
+    "n": 20976,
+    "questions": 470,
+    "invalidations": 2564,
+    "was_read": 2301,
+    "membership_changed": 585,
+    "missed_by_readset": 263,
+    "visits": 60847,
+    "available": 1004987
+  },
+  "timings": {
+    "withdraw": {
+      "probe": [
+        336.4505,
+        339.7074,
+        343.8488,
+        343.7494,
+        345.8914
+      ],
+      "probe_median_ms": 343.7494,
+      "full": [
+        1693.0147,
+        1709.2624,
+        1724.2478,
+        1732.1094,
+        1740.1009
+      ],
+      "full_median_ms": 1724.2478
+    },
+    "redact_last_exchange": {
+      "probe": [
+        253.3454,
+        252.4593,
+        254.4167,
+        259.5097,
+        255.9697
+      ],
+      "probe_median_ms": 254.4167,
+      "full": [
+        1621.9424,
+        1630.6721,
+        1634.4885,
+        1645.6626,
+        1644.1583
+      ],
+      "full_median_ms": 1634.4885
+    }
+  }
+}

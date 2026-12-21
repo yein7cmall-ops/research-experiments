@@ -1,0 +1,47 @@
+{
+ "ok": true,
+ "restored": true,
+ "seconds": {
+  "guardSimulation": 5.828,
+  "originalScan": 12.094,
+  "temporaryLoad": 81.406,
+  "session": 2.266,
+  "reloadOriginal": 81.421,
+  "restoreAndCheck": 24.547
+ },
+ "build": "8357b7b0c32cd8e936fe74ecf3cd4b65e0082a0a178be6a95ac1507948a3b1f2",
+ "runner": "3126a406a46fb03c028744b5510b45d44fe01d6f13684708c5ab4c8972a3bf63",
+ "scope": "K01 volatile CRAM once; fresh challenge after verified cut",
+ "beforeSweeps": 1273,
+ "originalChecks": 2151,
+ "id": [
+  "0x603899",
+  "0x603899",
+  "0x603899"
+ ],
+ "status": "0x81ffca0",
+ "backup": "107fe27e436814b94934a95e6a05c256ec7cb2138a01bfbfa6ca499eb1aea22e",
+ "spaceGuard": {
+  "free": 239202959360,
+  "cumulative": 774212127,
+  "reserve": 134217728
+ },
+ "pages": 135,
+ "teachers": 27,
+ "cut": 27,
+ "locked": 27,
+ "smallPassed": true,
+ "wireBytes": 39691,
+ "timelineBytes": 15756,
+ "sessionWall": 2.2660000000032596,
+ "verified": 2151,
+ "afterSweeps": 1278,
+ "wall": 207.8279999999795,
+ "files": {
+  "before.json": "532cf2fb79a094d72a4c24d7d3104e03c1cce759ac541dff5fe77ce6aea32044",
+  "load.json": "f9147499da700c7152a9e78c5a352547c5570f08ae8217e7d19492ce19fbb078",
+  "recovered.json": "659a4fb7433b5c2e97bd64e27a9d66716f7692599f5ae8d19a52853bac9d28aa",
+  "timeline.jsonl": "45098fc8d14d7945c70bba5df92c09353af59e667b331d371f562ac23ea63200",
+  "wire.zst": "62a4749337505ec4e28e7c4f9cbb1608aa6fab5271c4f5e77cb09fc0948046a9"
+ }
+}

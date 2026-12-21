@@ -1,0 +1,8 @@
+{
+  "folds": {
+    "propose": "fd503a7e7d36afb801dfbf26ec19040ff2a7a554781aa2c1e3bb0c63ada48bbc",
+    "select": "bf564f0e80d5dd417e5f8f8b71ed2ac97ef943094da2378ad4448ee7dd732f4a",
+    "test": "a6277f271d1afb2e60ef5c96a71d9b546094ab0c2ea590a3b3a7c7f97dd7a3f1"
+  },
+  "plan": "9ce70d6df7b243733cff595216bf61688ff0a0e6fe4c5a2bbb2a240735a8a454"
+}

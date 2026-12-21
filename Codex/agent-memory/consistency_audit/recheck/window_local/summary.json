@@ -1,0 +1,8 @@
+{
+  "runtime": "local",
+  "trials": 24,
+  "stale_observed": 24,
+  "refused": 24,
+  "recovered": 24,
+  "late_rejected": 24
+}

@@ -1,0 +1,18 @@
+{
+  "design": "Internal lock before opening any sequential test outcomes. Table 24(a) GDN-340M rank-32 four-retraction column. No test selection by result. Earlier work used some of these records in a different, simultaneous-omission protocol; do not call them unseen dataset items.",
+  "manifest_sha256": "b4cb2536d8c921b6c2fe2efee9df8ee6cb3d500560fb234dc8212114c105a504",
+  "weights_sha256": "57845cdeb5f344785e170dc0aa41ce81f4e956113bb1ec048eac7c1f65e41551",
+  "upstream_code": "7690c408844eb132aae460dfd0c65280f2156b21",
+  "calibration": "Two paired calibration contexts (IDs 0,1) compared gains 0.06 and 0.12. Select 0.06 for better absolute target-loss fidelity despite signed ratio being closer to zero at 0.12. Companion joint branch (separate calibration) was rejected because its rank-constrained final target error grew.",
+  "candidate": "At deletion k, apply alpha = 1 + 0.06*(k-1)/3 to the selected recurrent-cache delta; translate remaining shadows by the same delta. Factor is 1 for first edit. No change to convolution cache edit, branch count, rank, truncation interval, inputs, weights or forwarded token-rows.",
+  "numeric_audit": "Both arms use mixed-precision randomized rank projection for practical local execution. Context 0 against direct author Tracker: max absolute method answer NLL delta 0.000202 nats/token. FP64 implementation and exact author variant remain selectable. Public local reproduction gate is within 0.30 percentage points of 4.8 percent.",
+  "comparison": "Forty official test episode IDs 40..79, both directions. After each edit advance the exact upstream gap; test primary endpoint is after fourth gap. Pool sums of answer NLL reference-minus-edited over deleted targets across contexts and both directions, divided by exact-reference-minus-no-edit sums. Context-clustered paired bootstrap, 20000 replicates seed 192481.",
+  "gate": [
+    "Local same-protocol baseline within 0.30 percentage points of 4.8.",
+    "Fourth signed point estimate is in [0,4.8), and paired difference CI vs local baseline lies below zero.",
+    "Fourth absolute target NLL deviation without signed cancellation does not increase.",
+    "Neither the original retained probe nor the mean of the other four retained probes has a higher average NLL at stage four; each paired two-sided CI upper endpoint at most 0.001 nats/token (disclosed noninferiority margin). Earlier stages and direction differences reported separately.",
+    "Same dense resident tracked bytes, same rank and compaction schedule, no more forwarded write token-rows, no model forward in any deletion."
+  ],
+  "notes": "Only the single candidate is compared on official test. Interim row counts may be checked without evaluating the test summaries. No joint-branch outcome is part of the official test."
+}

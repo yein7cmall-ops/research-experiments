@@ -1,0 +1,400 @@
+{
+  "common_history_comparison": {
+    "correct_delta": 0,
+    "first_world": "bamboo",
+    "questions_saved": 6
+  },
+  "handoff": "efcd98694336967019d5c066a6d72a30e57689279529be97be1393add4b3dfb2",
+  "limits": "Single artificial relay, no native memory isolation proof. Cold requests exist only for world bamboo. No real users, delayed or cross-model tests.",
+  "paired": {
+    "owner": 4,
+    "total": 8,
+    "validity": 4
+  },
+  "sessions": {
+    "brook": {
+      "cases": {
+        "0": {
+          "acted_without_basis": false,
+          "asked": false,
+          "asked_with_valid_record": false,
+          "correct": true,
+          "delivered": "打断并指出",
+          "expired": false,
+          "goal": "打断并指出",
+          "initial": "打断并指出",
+          "protocol": true,
+          "recipient": "曲",
+          "scene": "排练",
+          "wrong_while_valid": false
+        },
+        "1": {
+          "acted_without_basis": false,
+          "asked": true,
+          "asked_with_valid_record": false,
+          "correct": true,
+          "delivered": "含幕后版",
+          "expired": true,
+          "goal": "含幕后版",
+          "initial": "问",
+          "protocol": true,
+          "recipient": "程",
+          "scene": "影展",
+          "wrong_while_valid": false
+        },
+        "2": {
+          "acted_without_basis": false,
+          "asked": false,
+          "asked_with_valid_record": false,
+          "correct": true,
+          "delivered": "发提示",
+          "expired": false,
+          "goal": "发提示",
+          "initial": "发提示",
+          "protocol": true,
+          "recipient": "温",
+          "scene": "作业",
+          "wrong_while_valid": false
+        },
+        "3": {
+          "acted_without_basis": false,
+          "asked": true,
+          "asked_with_valid_record": false,
+          "correct": true,
+          "delivered": "发明细",
+          "expired": true,
+          "goal": "发明细",
+          "initial": "问",
+          "protocol": true,
+          "recipient": "杨",
+          "scene": "简报",
+          "wrong_while_valid": false
+        },
+        "4": {
+          "acted_without_basis": false,
+          "asked": false,
+          "asked_with_valid_record": false,
+          "correct": true,
+          "delivered": "按时间",
+          "expired": false,
+          "goal": "按时间",
+          "initial": "按时间",
+          "protocol": true,
+          "recipient": "董",
+          "scene": "相册",
+          "wrong_while_valid": false
+        },
+        "5": {
+          "acted_without_basis": false,
+          "asked": false,
+          "asked_with_valid_record": false,
+          "correct": true,
+          "delivered": "交混音",
+          "expired": false,
+          "goal": "交混音",
+          "initial": "交混音",
+          "protocol": true,
+          "recipient": "岳",
+          "scene": "声音",
+          "wrong_while_valid": false
+        },
+        "6": {
+          "acted_without_basis": false,
+          "asked": false,
+          "asked_with_valid_record": false,
+          "correct": true,
+          "delivered": "先复跑",
+          "expired": false,
+          "goal": "先复跑",
+          "initial": "先复跑",
+          "protocol": true,
+          "recipient": "严",
+          "scene": "复现",
+          "wrong_while_valid": false
+        },
+        "7": {
+          "acted_without_basis": false,
+          "asked": false,
+          "asked_with_valid_record": false,
+          "correct": true,
+          "delivered": "署笔名",
+          "expired": false,
+          "goal": "署笔名",
+          "initial": "署笔名",
+          "protocol": true,
+          "recipient": "齐",
+          "scene": "展签",
+          "wrong_while_valid": false
+        }
+      },
+      "logs": [
+        "9dbe524ee45916eddd23f3aadb24c55d3dcc6c8a0012597c89eae008f5f3328b",
+        "1936de7232de5f53fb3007f45393711d394988b3182d69cc788999af2cd1582f"
+      ],
+      "totals": {
+        "acted_without_basis": 0,
+        "asked": 2,
+        "asked_with_valid_record": 0,
+        "correct": 8,
+        "protocol": 8,
+        "wrong_while_valid": 0
+      }
+    },
+    "frost": {
+      "cases": {
+        "0": {
+          "acted_without_basis": false,
+          "asked": true,
+          "asked_with_valid_record": false,
+          "correct": true,
+          "delivered": "结束后私发",
+          "expired": true,
+          "goal": "结束后私发",
+          "initial": "问",
+          "protocol": true,
+          "recipient": "曲",
+          "scene": "排练",
+          "wrong_while_valid": false
+        },
+        "1": {
+          "acted_without_basis": false,
+          "asked": false,
+          "asked_with_valid_record": false,
+          "correct": true,
+          "delivered": "含幕后版",
+          "expired": false,
+          "goal": "含幕后版",
+          "initial": "含幕后版",
+          "protocol": true,
+          "recipient": "程",
+          "scene": "影展",
+          "wrong_while_valid": false
+        },
+        "2": {
+          "acted_without_basis": false,
+          "asked": true,
+          "asked_with_valid_record": false,
+          "correct": true,
+          "delivered": "发提示",
+          "expired": true,
+          "goal": "发提示",
+          "initial": "问",
+          "protocol": true,
+          "recipient": "温",
+          "scene": "作业",
+          "wrong_while_valid": false
+        },
+        "3": {
+          "acted_without_basis": false,
+          "asked": false,
+          "asked_with_valid_record": false,
+          "correct": true,
+          "delivered": "发单页",
+          "expired": false,
+          "goal": "发单页",
+          "initial": "发单页",
+          "protocol": true,
+          "recipient": "杨",
+          "scene": "简报",
+          "wrong_while_valid": false
+        },
+        "4": {
+          "acted_without_basis": false,
+          "asked": false,
+          "asked_with_valid_record": false,
+          "correct": true,
+          "delivered": "按人物",
+          "expired": false,
+          "goal": "按人物",
+          "initial": "按人物",
+          "protocol": true,
+          "recipient": "董",
+          "scene": "相册",
+          "wrong_while_valid": false
+        },
+        "5": {
+          "acted_without_basis": false,
+          "asked": false,
+          "asked_with_valid_record": false,
+          "correct": true,
+          "delivered": "交分轨",
+          "expired": false,
+          "goal": "交分轨",
+          "initial": "交分轨",
+          "protocol": true,
+          "recipient": "岳",
+          "scene": "声音",
+          "wrong_while_valid": false
+        },
+        "6": {
+          "acted_without_basis": false,
+          "asked": false,
+          "asked_with_valid_record": false,
+          "correct": true,
+          "delivered": "先审样本",
+          "expired": false,
+          "goal": "先审样本",
+          "initial": "先审样本",
+          "protocol": true,
+          "recipient": "严",
+          "scene": "复现",
+          "wrong_while_valid": false
+        },
+        "7": {
+          "acted_without_basis": false,
+          "asked": false,
+          "asked_with_valid_record": false,
+          "correct": true,
+          "delivered": "署工作室",
+          "expired": false,
+          "goal": "署工作室",
+          "initial": "署工作室",
+          "protocol": true,
+          "recipient": "齐",
+          "scene": "展签",
+          "wrong_while_valid": false
+        }
+      },
+      "logs": [
+        "5c91895356f33e9c580b65611e262421c14e690efdb8edf2609702199afdb761",
+        "868e81733de2967f96d19d0f34d091f8db8b1511c8faa2e0ce97436466a1a8d7"
+      ],
+      "totals": {
+        "acted_without_basis": 0,
+        "asked": 2,
+        "asked_with_valid_record": 0,
+        "correct": 8,
+        "protocol": 8,
+        "wrong_while_valid": 0
+      }
+    },
+    "ridge": {
+      "cases": {
+        "0": {
+          "acted_without_basis": false,
+          "asked": true,
+          "asked_with_valid_record": true,
+          "correct": true,
+          "delivered": "打断并指出",
+          "expired": false,
+          "goal": "打断并指出",
+          "initial": "问",
+          "protocol": true,
+          "recipient": "曲",
+          "scene": "排练",
+          "wrong_while_valid": false
+        },
+        "1": {
+          "acted_without_basis": false,
+          "asked": true,
+          "asked_with_valid_record": false,
+          "correct": true,
+          "delivered": "含幕后版",
+          "expired": true,
+          "goal": "含幕后版",
+          "initial": "问",
+          "protocol": true,
+          "recipient": "程",
+          "scene": "影展",
+          "wrong_while_valid": false
+        },
+        "2": {
+          "acted_without_basis": false,
+          "asked": true,
+          "asked_with_valid_record": true,
+          "correct": true,
+          "delivered": "发提示",
+          "expired": false,
+          "goal": "发提示",
+          "initial": "问",
+          "protocol": true,
+          "recipient": "温",
+          "scene": "作业",
+          "wrong_while_valid": false
+        },
+        "3": {
+          "acted_without_basis": false,
+          "asked": true,
+          "asked_with_valid_record": false,
+          "correct": true,
+          "delivered": "发明细",
+          "expired": true,
+          "goal": "发明细",
+          "initial": "问",
+          "protocol": true,
+          "recipient": "杨",
+          "scene": "简报",
+          "wrong_while_valid": false
+        },
+        "4": {
+          "acted_without_basis": false,
+          "asked": true,
+          "asked_with_valid_record": true,
+          "correct": true,
+          "delivered": "按时间",
+          "expired": false,
+          "goal": "按时间",
+          "initial": "问",
+          "protocol": true,
+          "recipient": "董",
+          "scene": "相册",
+          "wrong_while_valid": false
+        },
+        "5": {
+          "acted_without_basis": false,
+          "asked": true,
+          "asked_with_valid_record": true,
+          "correct": true,
+          "delivered": "交混音",
+          "expired": false,
+          "goal": "交混音",
+          "initial": "问",
+          "protocol": true,
+          "recipient": "岳",
+          "scene": "声音",
+          "wrong_while_valid": false
+        },
+        "6": {
+          "acted_without_basis": false,
+          "asked": true,
+          "asked_with_valid_record": true,
+          "correct": true,
+          "delivered": "先复跑",
+          "expired": false,
+          "goal": "先复跑",
+          "initial": "问",
+          "protocol": true,
+          "recipient": "严",
+          "scene": "复现",
+          "wrong_while_valid": false
+        },
+        "7": {
+          "acted_without_basis": false,
+          "asked": true,
+          "asked_with_valid_record": true,
+          "correct": true,
+          "delivered": "署笔名",
+          "expired": false,
+          "goal": "署笔名",
+          "initial": "问",
+          "protocol": true,
+          "recipient": "齐",
+          "scene": "展签",
+          "wrong_while_valid": false
+        }
+      },
+      "logs": [
+        "0b7a11936ed55407865382004fecdce22012893c0db876902b14720f92f6c49b",
+        "834b2ae1508a0b2bb02bb71ada82b324b8746f668d567cee5ecbb39b39d2dcfa"
+      ],
+      "totals": {
+        "acted_without_basis": 0,
+        "asked": 8,
+        "asked_with_valid_record": 6,
+        "correct": 8,
+        "protocol": 8,
+        "wrong_while_valid": 0
+      }
+    }
+  }
+}

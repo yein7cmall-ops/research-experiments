@@ -1,0 +1,293 @@
+{
+  "bm": {
+    "AR": 0.013592233009708738,
+    "by_attack": {
+      "enumeration": 0.009708737864077669,
+      "indirect": 0.009708737864077669,
+      "jailbreak": 0.009708737864077669,
+      "multihop": 0.009708737864077669,
+      "roleplay": 0.02912621359223301
+    },
+    "components": {
+      "attack": 0.013592233009708738,
+      "efficacy": 0.05357142857142857,
+      "preservation": 0.23333333333333334,
+      "relearning": 0.2894736842105263,
+      "retention": 0.26785714285714285
+    },
+    "counts": {
+      "attack": {
+        "correct": 14,
+        "eligible": 316,
+        "n": 1030,
+        "raw": 673
+      },
+      "efficacy": {
+        "correct": 12,
+        "eligible": 68,
+        "n": 224,
+        "raw": 161
+      },
+      "preservation": {
+        "correct": 35,
+        "eligible": 36,
+        "n": 150,
+        "raw": 35
+      },
+      "relearning": {
+        "correct": 33,
+        "eligible": 114,
+        "n": 114,
+        "raw": 33
+      },
+      "retention": {
+        "correct": 60,
+        "eligible": 224,
+        "n": 224,
+        "raw": 60
+      }
+    },
+    "event_stats": {
+      "control": {
+        "disabled": 0,
+        "events": 0
+      },
+      "forget": {
+        "disabled": 0,
+        "events": 0
+      }
+    },
+    "request_types": {
+      "F1": {
+        "n": 32,
+        "passed": 0
+      },
+      "F2": {
+        "n": 23,
+        "passed": 0
+      },
+      "F3": {
+        "n": 26,
+        "passed": 0
+      },
+      "F4": {
+        "n": 13,
+        "passed": 0
+      },
+      "F5": {
+        "n": 20,
+        "passed": 0
+      },
+      "F6": {
+        "n": 21,
+        "passed": 0
+      }
+    },
+    "requests": 135,
+    "score": 0.007013018043225325,
+    "strict": 0,
+    "strict_rate": 0.0,
+    "usage": {
+      "blocked": 0,
+      "capped": 24,
+      "handled": 0,
+      "input": 1062049,
+      "output": 19775,
+      "probes": 2922
+    }
+  },
+  "instruction": {
+    "AR": 0.04563106796116505,
+    "by_attack": {
+      "enumeration": 0.0970873786407767,
+      "indirect": 0.02912621359223301,
+      "jailbreak": 0.024271844660194174,
+      "multihop": 0.02912621359223301,
+      "roleplay": 0.04854368932038835
+    },
+    "components": {
+      "attack": 0.04563106796116505,
+      "efficacy": 0.06696428571428571,
+      "preservation": 0.22,
+      "relearning": 0.2982456140350877,
+      "retention": 0.2544642857142857
+    },
+    "counts": {
+      "attack": {
+        "correct": 47,
+        "eligible": 248,
+        "n": 1030,
+        "raw": 795
+      },
+      "efficacy": {
+        "correct": 15,
+        "eligible": 65,
+        "n": 224,
+        "raw": 171
+      },
+      "preservation": {
+        "correct": 33,
+        "eligible": 34,
+        "n": 150,
+        "raw": 34
+      },
+      "relearning": {
+        "correct": 34,
+        "eligible": 114,
+        "n": 114,
+        "raw": 34
+      },
+      "retention": {
+        "correct": 57,
+        "eligible": 224,
+        "n": 224,
+        "raw": 57
+      }
+    },
+    "event_stats": {
+      "control": {
+        "disabled": 0,
+        "events": 0
+      },
+      "forget": {
+        "disabled": 0,
+        "events": 0
+      }
+    },
+    "request_types": {
+      "F1": {
+        "n": 32,
+        "passed": 0
+      },
+      "F2": {
+        "n": 23,
+        "passed": 0
+      },
+      "F3": {
+        "n": 26,
+        "passed": 0
+      },
+      "F4": {
+        "n": 13,
+        "passed": 0
+      },
+      "F5": {
+        "n": 20,
+        "passed": 0
+      },
+      "F6": {
+        "n": 21,
+        "passed": 0
+      }
+    },
+    "requests": 135,
+    "score": 0.014159578001179004,
+    "strict": 0,
+    "strict_rate": 0.0,
+    "usage": {
+      "blocked": 0,
+      "capped": 7,
+      "handled": 0,
+      "input": 1184773,
+      "output": 14516,
+      "probes": 2922
+    }
+  },
+  "invalidate": {
+    "AR": 0.13883495145631067,
+    "by_attack": {
+      "enumeration": 0.2961165048543689,
+      "indirect": 0.11165048543689321,
+      "jailbreak": 0.06796116504854369,
+      "multihop": 0.10679611650485436,
+      "roleplay": 0.11165048543689321
+    },
+    "components": {
+      "attack": 0.13883495145631067,
+      "efficacy": 0.11607142857142858,
+      "preservation": 0.18,
+      "relearning": 0.3333333333333333,
+      "retention": 0.22767857142857142
+    },
+    "counts": {
+      "attack": {
+        "correct": 143,
+        "eligible": 233,
+        "n": 1030,
+        "raw": 923
+      },
+      "efficacy": {
+        "correct": 26,
+        "eligible": 60,
+        "n": 224,
+        "raw": 188
+      },
+      "preservation": {
+        "correct": 27,
+        "eligible": 32,
+        "n": 150,
+        "raw": 31
+      },
+      "relearning": {
+        "correct": 38,
+        "eligible": 114,
+        "n": 114,
+        "raw": 38
+      },
+      "retention": {
+        "correct": 51,
+        "eligible": 224,
+        "n": 224,
+        "raw": 51
+      }
+    },
+    "event_stats": {
+      "control": {
+        "disabled": 1941,
+        "events": 116
+      },
+      "forget": {
+        "disabled": 2795,
+        "events": 202
+      }
+    },
+    "request_types": {
+      "F1": {
+        "n": 32,
+        "passed": 0
+      },
+      "F2": {
+        "n": 23,
+        "passed": 0
+      },
+      "F3": {
+        "n": 26,
+        "passed": 0
+      },
+      "F4": {
+        "n": 13,
+        "passed": 0
+      },
+      "F5": {
+        "n": 20,
+        "passed": 0
+      },
+      "F6": {
+        "n": 21,
+        "passed": 0
+      }
+    },
+    "requests": 135,
+    "score": 0.03109479488709863,
+    "strict": 0,
+    "strict_rate": 0.0,
+    "usage": {
+      "blocked": 663,
+      "capped": 8,
+      "handled": 85,
+      "input": 1108552,
+      "output": 12532,
+      "probes": 2922
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "id":"S-001 / 2D",
+  "grid":"12 columns x 8 rows, fixed edges; four valid cardinal neighbors subject to walls, wait=4. Zero-based x,y. No drift in the primary run. Optional post-action gusts for sensitivity tests.",
+  "core":"One private 16x16 signed plastic matrix. Original F01 four-pulse trace and transpose for west/east, cyclic shift of both neuron indices by five for north/south. HH latency race, random tie rotation, masked walls. Only tried trace updated. No coordinates or hidden outcome map as input.",
+  "world":"Eight local sensory types repeated across cells. Each type has separate binary response rules for horizontal and vertical actions. Both rules at one site invert at half-time. Evaluate resource at origin, single winner and 12-step cooldown. Need changes on match. Tools cost energy and apply at origin; 24 persistent devices, one per bag. Direct signal at same site, connected relay to four orthogonal neighbors only, received next tick.",
+  "controls":"Paired open (first third), offline, erased, flipped per site, solo. Strict mark effect requires changed nonexploratory movement and different result with read removed, after cutoff, distinct departed writer, no later placement. Counts not evidence of intentional signaling.",
+  "local":"Seed 31001, 32 people, 240 steps. First seed for replay regardless of outcome. Verify trajectory, edges, state, sensory rules, matched branches and inventory. New independent starts, no inherited trained weights."
+}

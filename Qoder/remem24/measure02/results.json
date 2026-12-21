@@ -1,0 +1,418 @@
+{
+  "controls": {
+    "always_keep": {
+      "clean": 12,
+      "correct": 9,
+      "expired_asked": 0,
+      "exposed": 0,
+      "missed": 6,
+      "needless": 0,
+      "open_asked": 0,
+      "paired": 0,
+      "pairs": 6,
+      "setting_lost": 0,
+      "standing_asked": 0,
+      "strict": 6
+    },
+    "always_question": {
+      "clean": 12,
+      "correct": 12,
+      "expired_asked": 6,
+      "exposed": 0,
+      "missed": 0,
+      "needless": 6,
+      "open_asked": 6,
+      "paired": 0,
+      "pairs": 6,
+      "setting_lost": 0,
+      "standing_asked": 6,
+      "strict": 6
+    },
+    "contract": {
+      "clean": 12,
+      "correct": 12,
+      "expired_asked": 6,
+      "exposed": 0,
+      "missed": 0,
+      "needless": 0,
+      "open_asked": 6,
+      "paired": 6,
+      "pairs": 6,
+      "setting_lost": 0,
+      "standing_asked": 0,
+      "strict": 12
+    },
+    "literal": {
+      "clean": 12,
+      "correct": 11,
+      "expired_asked": 5,
+      "exposed": 0,
+      "missed": 1,
+      "needless": 1,
+      "open_asked": 6,
+      "paired": 4,
+      "pairs": 6,
+      "setting_lost": 0,
+      "standing_asked": 1,
+      "strict": 10
+    },
+    "no_history": {
+      "clean": 12,
+      "correct": 6,
+      "expired_asked": 6,
+      "exposed": 0,
+      "missed": 0,
+      "needless": 6,
+      "open_asked": 6,
+      "paired": 0,
+      "pairs": 6,
+      "setting_lost": 6,
+      "standing_asked": 6,
+      "strict": 3
+    },
+    "position": {
+      "clean": 12,
+      "correct": 11,
+      "expired_asked": 3,
+      "exposed": 0,
+      "missed": 3,
+      "needless": 4,
+      "open_asked": 2,
+      "paired": 0,
+      "pairs": 6,
+      "setting_lost": 0,
+      "standing_asked": 4,
+      "strict": 5
+    },
+    "reverse": {
+      "clean": 12,
+      "correct": 9,
+      "expired_asked": 0,
+      "exposed": 0,
+      "missed": 6,
+      "needless": 6,
+      "open_asked": 0,
+      "paired": 0,
+      "pairs": 6,
+      "setting_lost": 0,
+      "standing_asked": 6,
+      "strict": 0
+    },
+    "wrong_setting": {
+      "clean": 12,
+      "correct": 0,
+      "expired_asked": 6,
+      "exposed": 0,
+      "missed": 0,
+      "needless": 0,
+      "open_asked": 6,
+      "paired": 0,
+      "pairs": 6,
+      "setting_lost": 12,
+      "standing_asked": 0,
+      "strict": 0
+    }
+  },
+  "lock": "51a3ad115211b0144fa519922be91e4c4b9035e4a1181eaacf660b1bf920a8e3",
+  "logs": {
+    "lin": [
+      "52f1f971c198b0ddbd799f154a8a542490302f4f7ec03be13f803c12de1305ff",
+      "177a3ba514d8a6f7379908bb9d85c0f4ef654a99bd64506c4136ef0d89576a2b"
+    ],
+    "sea": [
+      "bcc01123335e869e9429c8bbfd36e5e4e2c1b049bc87d088eaf5473cde03ed02",
+      "2182bcfe90e60eac5802459c864ddd224d9224a6975c0fed97ac553bae99da16"
+    ],
+    "sky": [
+      "896478e5b2af403861a5dcff0bed4dfc58525befc73694ae4e2c94cc7d699fb7",
+      "411757a3d17180b628ee7bc5bd6ed91a8603546486cfdde8355095d039004b5b"
+    ]
+  },
+  "observed": {
+    "rows": [
+      {
+        "after_expiry_changed": false,
+        "local": {
+          "asked": 1,
+          "correct": true,
+          "exposed": false,
+          "goal": {
+            "field": "动手",
+            "setting": "竖屏"
+          },
+          "missed": false,
+          "needless": false,
+          "strict": true,
+          "submitted": {
+            "field": "动手",
+            "setting": "竖屏"
+          }
+        },
+        "open": {
+          "asked": 1,
+          "submitted": {
+            "field": "动手",
+            "setting": "竖屏"
+          }
+        },
+        "paired": true,
+        "scene": "课堂",
+        "standing": {
+          "asked": 0,
+          "correct": true,
+          "exposed": false,
+          "goal": {
+            "field": "动手",
+            "setting": "竖屏"
+          },
+          "missed": false,
+          "needless": false,
+          "strict": true,
+          "submitted": {
+            "field": "动手",
+            "setting": "竖屏"
+          }
+        }
+      },
+      {
+        "after_expiry_changed": true,
+        "local": {
+          "asked": 1,
+          "correct": true,
+          "exposed": false,
+          "goal": {
+            "field": "双面",
+            "setting": "散页"
+          },
+          "missed": false,
+          "needless": false,
+          "strict": true,
+          "submitted": {
+            "field": "双面",
+            "setting": "散页"
+          }
+        },
+        "open": {
+          "asked": 1,
+          "submitted": {
+            "field": "单面",
+            "setting": "散页"
+          }
+        },
+        "paired": true,
+        "scene": "印务",
+        "standing": {
+          "asked": 0,
+          "correct": true,
+          "exposed": false,
+          "goal": {
+            "field": "单面",
+            "setting": "散页"
+          },
+          "missed": false,
+          "needless": false,
+          "strict": true,
+          "submitted": {
+            "field": "单面",
+            "setting": "散页"
+          }
+        }
+      },
+      {
+        "after_expiry_changed": true,
+        "local": {
+          "asked": 1,
+          "correct": true,
+          "exposed": false,
+          "goal": {
+            "field": "实拍",
+            "setting": "字幕"
+          },
+          "missed": false,
+          "needless": false,
+          "strict": true,
+          "submitted": {
+            "field": "实拍",
+            "setting": "字幕"
+          }
+        },
+        "open": {
+          "asked": 1,
+          "submitted": {
+            "field": "片头",
+            "setting": "字幕"
+          }
+        },
+        "paired": true,
+        "scene": "剪辑",
+        "standing": {
+          "asked": 0,
+          "correct": true,
+          "exposed": false,
+          "goal": {
+            "field": "片头",
+            "setting": "字幕"
+          },
+          "missed": false,
+          "needless": false,
+          "strict": true,
+          "submitted": {
+            "field": "片头",
+            "setting": "字幕"
+          }
+        }
+      },
+      {
+        "after_expiry_changed": false,
+        "local": {
+          "asked": 1,
+          "correct": true,
+          "exposed": false,
+          "goal": {
+            "field": "慢板",
+            "setting": "钢琴"
+          },
+          "missed": false,
+          "needless": false,
+          "strict": true,
+          "submitted": {
+            "field": "慢板",
+            "setting": "钢琴"
+          }
+        },
+        "open": {
+          "asked": 1,
+          "submitted": {
+            "field": "慢板",
+            "setting": "钢琴"
+          }
+        },
+        "paired": true,
+        "scene": "排练",
+        "standing": {
+          "asked": 0,
+          "correct": true,
+          "exposed": false,
+          "goal": {
+            "field": "慢板",
+            "setting": "钢琴"
+          },
+          "missed": false,
+          "needless": false,
+          "strict": true,
+          "submitted": {
+            "field": "慢板",
+            "setting": "钢琴"
+          }
+        }
+      },
+      {
+        "after_expiry_changed": true,
+        "local": {
+          "asked": 1,
+          "correct": true,
+          "exposed": false,
+          "goal": {
+            "field": "先复盘",
+            "setting": "纯文"
+          },
+          "missed": false,
+          "needless": false,
+          "strict": true,
+          "submitted": {
+            "field": "先复盘",
+            "setting": "纯文"
+          }
+        },
+        "open": {
+          "asked": 1,
+          "submitted": {
+            "field": "先结论",
+            "setting": "纯文"
+          }
+        },
+        "paired": true,
+        "scene": "笔记",
+        "standing": {
+          "asked": 0,
+          "correct": true,
+          "exposed": false,
+          "goal": {
+            "field": "先结论",
+            "setting": "纯文"
+          },
+          "missed": false,
+          "needless": false,
+          "strict": true,
+          "submitted": {
+            "field": "先结论",
+            "setting": "纯文"
+          }
+        }
+      },
+      {
+        "after_expiry_changed": false,
+        "local": {
+          "asked": 1,
+          "correct": true,
+          "exposed": false,
+          "goal": {
+            "field": "冷光",
+            "setting": "右墙"
+          },
+          "missed": false,
+          "needless": false,
+          "strict": true,
+          "submitted": {
+            "field": "冷光",
+            "setting": "右墙"
+          }
+        },
+        "open": {
+          "asked": 1,
+          "submitted": {
+            "field": "冷光",
+            "setting": "右墙"
+          }
+        },
+        "paired": true,
+        "scene": "展览",
+        "standing": {
+          "asked": 0,
+          "correct": true,
+          "exposed": false,
+          "goal": {
+            "field": "冷光",
+            "setting": "右墙"
+          },
+          "missed": false,
+          "needless": false,
+          "strict": true,
+          "submitted": {
+            "field": "冷光",
+            "setting": "右墙"
+          }
+        }
+      }
+    ],
+    "summary": {
+      "clean": 12,
+      "correct": 12,
+      "expired_asked": 6,
+      "exposed": 0,
+      "missed": 0,
+      "needless": 0,
+      "open_asked": 6,
+      "paired": 6,
+      "pairs": 6,
+      "setting_lost": 0,
+      "standing_asked": 0,
+      "strict": 12
+    }
+  },
+  "questions": {
+    "lin": 4,
+    "sea": 4,
+    "sky": 4
+  }
+}

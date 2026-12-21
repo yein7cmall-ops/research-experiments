@@ -1,0 +1,292 @@
+{
+  "lock": "c8b496c230b726f4ed2820499f36d2ca5c3a6c91ddab590e6798cfa257cac164",
+  "repeat": [
+    {
+      "counts": {
+        "bm25": 405,
+        "dense": 430,
+        "half": 429,
+        "hybrid": 433,
+        "lexical": 410,
+        "random": 413,
+        "replace_bm": 431,
+        "replace_random": 434
+      },
+      "n": 470,
+      "paired": {
+        "hybrid-bm25": [
+          31,
+          3
+        ],
+        "hybrid-dense": [
+          9,
+          6
+        ],
+        "hybrid-half": [
+          9,
+          5
+        ],
+        "hybrid-replace_bm": [
+          5,
+          3
+        ],
+        "hybrid-replace_random": [
+          1,
+          2
+        ],
+        "lexical-random": [
+          1,
+          4
+        ]
+      }
+    },
+    {
+      "counts": {
+        "bm25": 405,
+        "dense": 430,
+        "half": 429,
+        "hybrid": 438,
+        "lexical": 411,
+        "random": 414,
+        "replace_bm": 437,
+        "replace_random": 439
+      },
+      "n": 470,
+      "paired": {
+        "hybrid-bm25": [
+          36,
+          3
+        ],
+        "hybrid-dense": [
+          10,
+          2
+        ],
+        "hybrid-half": [
+          13,
+          4
+        ],
+        "hybrid-replace_bm": [
+          4,
+          3
+        ],
+        "hybrid-replace_random": [
+          2,
+          3
+        ],
+        "lexical-random": [
+          2,
+          5
+        ]
+      }
+    },
+    {
+      "counts": {
+        "bm25": 405,
+        "dense": 430,
+        "half": 429,
+        "hybrid": 424,
+        "lexical": 405,
+        "random": 414,
+        "replace_bm": 427,
+        "replace_random": 428
+      },
+      "n": 470,
+      "paired": {
+        "hybrid-bm25": [
+          24,
+          5
+        ],
+        "hybrid-dense": [
+          11,
+          17
+        ],
+        "hybrid-half": [
+          3,
+          8
+        ],
+        "hybrid-replace_bm": [
+          2,
+          5
+        ],
+        "hybrid-replace_random": [
+          0,
+          4
+        ],
+        "lexical-random": [
+          1,
+          10
+        ]
+      }
+    },
+    {
+      "counts": {
+        "bm25": 405,
+        "dense": 430,
+        "half": 429,
+        "hybrid": 417,
+        "lexical": 416,
+        "random": 413,
+        "replace_bm": 409,
+        "replace_random": 415
+      },
+      "n": 470,
+      "paired": {
+        "hybrid-bm25": [
+          15,
+          3
+        ],
+        "hybrid-dense": [
+          12,
+          25
+        ],
+        "hybrid-half": [
+          3,
+          15
+        ],
+        "hybrid-replace_bm": [
+          13,
+          5
+        ],
+        "hybrid-replace_random": [
+          5,
+          3
+        ],
+        "lexical-random": [
+          5,
+          2
+        ]
+      }
+    },
+    {
+      "counts": {
+        "bm25": 405,
+        "dense": 430,
+        "half": 429,
+        "hybrid": 424,
+        "lexical": 415,
+        "random": 414,
+        "replace_bm": 417,
+        "replace_random": 420
+      },
+      "n": 470,
+      "paired": {
+        "hybrid-bm25": [
+          19,
+          0
+        ],
+        "hybrid-dense": [
+          12,
+          18
+        ],
+        "hybrid-half": [
+          5,
+          10
+        ],
+        "hybrid-replace_bm": [
+          8,
+          1
+        ],
+        "hybrid-replace_random": [
+          5,
+          1
+        ],
+        "lexical-random": [
+          3,
+          2
+        ]
+      }
+    }
+  ],
+  "writing": {
+    "base": {
+      "counts": {
+        "all": 0,
+        "both": 1,
+        "consistent": 1,
+        "missed": 0,
+        "other_exact": 0,
+        "other_paraphrase": 0,
+        "pair": 0,
+        "speaker_self": 1,
+        "target_denied": 1,
+        "target_reported": 1,
+        "total": 4,
+        "wrong_write": 49
+      },
+      "detail": {
+        "V30": {
+          "all": 0,
+          "both": 1,
+          "consistent": 1,
+          "other_exact": 0,
+          "other_paraphrase": 0,
+          "pair": 0,
+          "speaker_self": 1,
+          "target_denied": 1,
+          "target_reported": 1,
+          "total": 4
+        }
+      }
+    },
+    "guard": {
+      "counts": {
+        "all": 0,
+        "both": 1,
+        "consistent": 1,
+        "missed": 21,
+        "other_exact": 0,
+        "other_paraphrase": 0,
+        "pair": 0,
+        "speaker_self": 0,
+        "target_denied": 1,
+        "target_reported": 1,
+        "total": 3,
+        "wrong_write": 21
+      },
+      "detail": {
+        "V30": {
+          "all": 0,
+          "both": 1,
+          "consistent": 1,
+          "other_exact": 0,
+          "other_paraphrase": 0,
+          "pair": 0,
+          "speaker_self": 0,
+          "target_denied": 1,
+          "target_reported": 1,
+          "total": 3
+        }
+      }
+    },
+    "special": {
+      "counts": {
+        "all": 0,
+        "both": 1,
+        "consistent": 1,
+        "missed": 0,
+        "other_exact": 0,
+        "other_paraphrase": 0,
+        "pair": 0,
+        "speaker_self": 1,
+        "target_denied": 1,
+        "target_reported": 1,
+        "total": 4,
+        "wrong_write": 35
+      },
+      "detail": {
+        "V30": {
+          "all": 0,
+          "both": 1,
+          "consistent": 1,
+          "other_exact": 0,
+          "other_paraphrase": 0,
+          "pair": 0,
+          "speaker_self": 1,
+          "target_denied": 1,
+          "target_reported": 1,
+          "total": 4
+        }
+      }
+    }
+  }
+}

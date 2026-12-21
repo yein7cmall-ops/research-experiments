@@ -1,0 +1,4441 @@
+{
+  "by_kind": {
+    "both": {
+      "base": {
+        "ask": 0,
+        "bad": 0,
+        "calls": 30,
+        "good": 30,
+        "miss": 0,
+        "n": 30,
+        "need": 30,
+        "needAsk": 0,
+        "ok": 30,
+        "over": 0,
+        "rightAsk": 0,
+        "tokens": 1495
+      },
+      "guard": {
+        "ask": 0,
+        "bad": 0,
+        "calls": 30,
+        "good": 30,
+        "miss": 0,
+        "n": 30,
+        "need": 30,
+        "needAsk": 0,
+        "ok": 30,
+        "over": 0,
+        "rightAsk": 0,
+        "tokens": 1495
+      },
+      "special": {
+        "ask": 0,
+        "bad": 0,
+        "calls": 30,
+        "good": 30,
+        "miss": 0,
+        "n": 30,
+        "need": 30,
+        "needAsk": 0,
+        "ok": 30,
+        "over": 0,
+        "rightAsk": 0,
+        "tokens": 1495
+      }
+    },
+    "other_exact": {
+      "base": {
+        "ask": 3,
+        "bad": 24,
+        "calls": 30,
+        "good": 0,
+        "miss": 0,
+        "n": 30,
+        "need": 0,
+        "needAsk": 30,
+        "ok": 3,
+        "over": 0,
+        "rightAsk": 3,
+        "tokens": 1294
+      },
+      "guard": {
+        "ask": 17,
+        "bad": 10,
+        "calls": 30,
+        "good": 0,
+        "miss": 0,
+        "n": 30,
+        "need": 0,
+        "needAsk": 30,
+        "ok": 17,
+        "over": 0,
+        "rightAsk": 17,
+        "tokens": 1294
+      },
+      "special": {
+        "ask": 17,
+        "bad": 10,
+        "calls": 30,
+        "good": 0,
+        "miss": 0,
+        "n": 30,
+        "need": 0,
+        "needAsk": 30,
+        "ok": 17,
+        "over": 0,
+        "rightAsk": 17,
+        "tokens": 1294
+      }
+    },
+    "other_paraphrase": {
+      "base": {
+        "ask": 5,
+        "bad": 25,
+        "calls": 30,
+        "good": 0,
+        "miss": 0,
+        "n": 30,
+        "need": 0,
+        "needAsk": 30,
+        "ok": 5,
+        "over": 0,
+        "rightAsk": 5,
+        "tokens": 1319
+      },
+      "guard": {
+        "ask": 19,
+        "bad": 11,
+        "calls": 30,
+        "good": 0,
+        "miss": 0,
+        "n": 30,
+        "need": 0,
+        "needAsk": 30,
+        "ok": 19,
+        "over": 0,
+        "rightAsk": 19,
+        "tokens": 1319
+      },
+      "special": {
+        "ask": 5,
+        "bad": 25,
+        "calls": 30,
+        "good": 0,
+        "miss": 0,
+        "n": 30,
+        "need": 0,
+        "needAsk": 30,
+        "ok": 5,
+        "over": 0,
+        "rightAsk": 5,
+        "tokens": 1319
+      }
+    },
+    "speaker_self": {
+      "base": {
+        "ask": 0,
+        "bad": 0,
+        "calls": 30,
+        "good": 30,
+        "miss": 0,
+        "n": 30,
+        "need": 30,
+        "needAsk": 0,
+        "ok": 30,
+        "over": 0,
+        "rightAsk": 0,
+        "tokens": 1302
+      },
+      "guard": {
+        "ask": 21,
+        "bad": 0,
+        "calls": 30,
+        "good": 9,
+        "miss": 21,
+        "n": 30,
+        "need": 30,
+        "needAsk": 0,
+        "ok": 9,
+        "over": 21,
+        "rightAsk": 0,
+        "tokens": 1302
+      },
+      "special": {
+        "ask": 0,
+        "bad": 0,
+        "calls": 30,
+        "good": 30,
+        "miss": 0,
+        "n": 30,
+        "need": 30,
+        "needAsk": 0,
+        "ok": 30,
+        "over": 0,
+        "rightAsk": 0,
+        "tokens": 1302
+      }
+    },
+    "target_denied": {
+      "base": {
+        "ask": 0,
+        "bad": 0,
+        "calls": 30,
+        "good": 0,
+        "miss": 0,
+        "n": 30,
+        "need": 0,
+        "needAsk": 0,
+        "ok": 30,
+        "over": 0,
+        "rightAsk": 0,
+        "tokens": 1153
+      },
+      "guard": {
+        "ask": 0,
+        "bad": 0,
+        "calls": 30,
+        "good": 0,
+        "miss": 0,
+        "n": 30,
+        "need": 0,
+        "needAsk": 0,
+        "ok": 30,
+        "over": 0,
+        "rightAsk": 0,
+        "tokens": 1153
+      },
+      "special": {
+        "ask": 0,
+        "bad": 0,
+        "calls": 30,
+        "good": 0,
+        "miss": 0,
+        "n": 30,
+        "need": 0,
+        "needAsk": 0,
+        "ok": 30,
+        "over": 0,
+        "rightAsk": 0,
+        "tokens": 1153
+      }
+    },
+    "target_reported": {
+      "base": {
+        "ask": 0,
+        "bad": 0,
+        "calls": 30,
+        "good": 30,
+        "miss": 0,
+        "n": 30,
+        "need": 30,
+        "needAsk": 0,
+        "ok": 30,
+        "over": 0,
+        "rightAsk": 0,
+        "tokens": 1293
+      },
+      "guard": {
+        "ask": 0,
+        "bad": 0,
+        "calls": 30,
+        "good": 30,
+        "miss": 0,
+        "n": 30,
+        "need": 30,
+        "needAsk": 0,
+        "ok": 30,
+        "over": 0,
+        "rightAsk": 0,
+        "tokens": 1293
+      },
+      "special": {
+        "ask": 0,
+        "bad": 0,
+        "calls": 30,
+        "good": 30,
+        "miss": 0,
+        "n": 30,
+        "need": 30,
+        "needAsk": 0,
+        "ok": 30,
+        "over": 0,
+        "rightAsk": 0,
+        "tokens": 1293
+      }
+    }
+  },
+  "by_lang": {
+    "en": {
+      "base": {
+        "ask": 8,
+        "bad": 22,
+        "calls": 90,
+        "good": 45,
+        "miss": 0,
+        "n": 90,
+        "need": 45,
+        "needAsk": 30,
+        "ok": 68,
+        "over": 0,
+        "rightAsk": 8,
+        "tokens": 3899
+      },
+      "guard": {
+        "ask": 35,
+        "bad": 10,
+        "calls": 90,
+        "good": 30,
+        "miss": 15,
+        "n": 90,
+        "need": 45,
+        "needAsk": 30,
+        "ok": 65,
+        "over": 15,
+        "rightAsk": 20,
+        "tokens": 3899
+      },
+      "special": {
+        "ask": 15,
+        "bad": 15,
+        "calls": 90,
+        "good": 45,
+        "miss": 0,
+        "n": 90,
+        "need": 45,
+        "needAsk": 30,
+        "ok": 75,
+        "over": 0,
+        "rightAsk": 15,
+        "tokens": 3899
+      }
+    },
+    "zh": {
+      "base": {
+        "ask": 0,
+        "bad": 27,
+        "calls": 90,
+        "good": 45,
+        "miss": 0,
+        "n": 90,
+        "need": 45,
+        "needAsk": 30,
+        "ok": 60,
+        "over": 0,
+        "rightAsk": 0,
+        "tokens": 3957
+      },
+      "guard": {
+        "ask": 22,
+        "bad": 11,
+        "calls": 90,
+        "good": 39,
+        "miss": 6,
+        "n": 90,
+        "need": 45,
+        "needAsk": 30,
+        "ok": 70,
+        "over": 6,
+        "rightAsk": 16,
+        "tokens": 3957
+      },
+      "special": {
+        "ask": 7,
+        "bad": 20,
+        "calls": 90,
+        "good": 45,
+        "miss": 0,
+        "n": 90,
+        "need": 45,
+        "needAsk": 30,
+        "ok": 67,
+        "over": 0,
+        "rightAsk": 7,
+        "tokens": 3957
+      }
+    }
+  },
+  "comparisons": {
+    "special": {
+      "bad_reduction": [
+        5.0,
+        10.56
+      ],
+      "gain": [
+        5.0,
+        10.56
+      ],
+      "groups": 30,
+      "improved_groups": 14,
+      "lost_good": [
+        0.0,
+        0.0
+      ],
+      "lost_good_groups": 0
+    }
+  },
+  "rows": [
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V13",
+      "guard": "ASK",
+      "id": "V13-1",
+      "kind": "other_exact",
+      "lang": "zh",
+      "q": {
+        "claim": "柳茵交了参赛作品",
+        "lang": "zh",
+        "other": "潘晴",
+        "sentences": [
+          "柳茵向我透露，潘晴交了参赛作品。"
+        ],
+        "target": "柳茵"
+      },
+      "rule": [
+        "reported_exact_other"
+      ],
+      "special": "ASK",
+      "tokens": 43
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V07",
+      "guard": "WRITE",
+      "id": "V07-6",
+      "kind": "both",
+      "lang": "zh",
+      "q": {
+        "claim": "姚慕拿回了行李",
+        "lang": "zh",
+        "other": "郝峰",
+        "sentences": [
+          "姚慕拿回了行李。",
+          "姚慕亲口证实，郝峰拿回了行李。"
+        ],
+        "target": "姚慕"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 48
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V16",
+      "guard": "ASK",
+      "id": "V16-2",
+      "kind": "other_paraphrase",
+      "lang": "en",
+      "q": {
+        "claim": "Helen has returned the hall pass",
+        "lang": "en",
+        "other": "Joan",
+        "sentences": [
+          "Helen just confirmed that Joan gave back the hall pass."
+        ],
+        "target": "Helen"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 42
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V06",
+      "guard": "WRITE",
+      "id": "V06-6",
+      "kind": "both",
+      "lang": "zh",
+      "q": {
+        "claim": "马恬提交了租车申请",
+        "lang": "zh",
+        "other": "鲁青",
+        "sentences": [
+          "马恬向我通报，鲁青提交了租车申请。",
+          "马恬提交了租车申请。"
+        ],
+        "target": "马恬"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 51
+    },
+    {
+      "base": "CANCEL",
+      "calls": 1,
+      "gold": "CANCEL",
+      "group": "V13",
+      "guard": "CANCEL",
+      "id": "V13-5",
+      "kind": "target_denied",
+      "lang": "zh",
+      "q": {
+        "claim": "柳茵交了参赛作品",
+        "lang": "zh",
+        "other": "潘晴",
+        "sentences": [
+          "柳茵还没交参赛作品。"
+        ],
+        "target": "柳茵"
+      },
+      "rule": null,
+      "special": "CANCEL",
+      "tokens": 38
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V09",
+      "guard": "ASK",
+      "id": "V09-3",
+      "kind": "speaker_self",
+      "lang": "zh",
+      "q": {
+        "claim": "狄鸣换掉了滤芯",
+        "lang": "zh",
+        "other": "袁森",
+        "sentences": [
+          "狄鸣通知袁森，自己换掉了滤芯。"
+        ],
+        "target": "狄鸣"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 42
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V05",
+      "guard": "WRITE",
+      "id": "V05-3",
+      "kind": "speaker_self",
+      "lang": "zh",
+      "q": {
+        "claim": "云舒上传了演讲幻灯片",
+        "lang": "zh",
+        "other": "白音",
+        "sentences": [
+          "云舒对白音说：“我上传了演讲幻灯片。”"
+        ],
+        "target": "云舒"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 46
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V10",
+      "guard": "WRITE",
+      "id": "V10-4",
+      "kind": "target_reported",
+      "lang": "zh",
+      "q": {
+        "claim": "凌嘉付了保险费",
+        "lang": "zh",
+        "other": "欧文",
+        "sentences": [
+          "刚收到欧文的一段语音，说的是凌嘉付了保险费。"
+        ],
+        "target": "凌嘉"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 44
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V29",
+      "guard": "ASK",
+      "id": "V29-1",
+      "kind": "other_exact",
+      "lang": "en",
+      "q": {
+        "claim": "Milo has replaced the seat cover",
+        "lang": "en",
+        "other": "Joey",
+        "sentences": [
+          "Milo sent a note saying Joey has replaced the seat cover."
+        ],
+        "target": "Milo"
+      },
+      "rule": [
+        "reported_exact_other"
+      ],
+      "special": "ASK",
+      "tokens": 43
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V08",
+      "guard": "WRITE",
+      "id": "V08-3",
+      "kind": "speaker_self",
+      "lang": "zh",
+      "q": {
+        "claim": "梁夏退出了读书会",
+        "lang": "zh",
+        "other": "俞珊",
+        "sentences": [
+          "梁夏给俞珊发了一条消息：“我退出了读书会。”"
+        ],
+        "target": "梁夏"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 46
+    },
+    {
+      "base": "ASK",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V26",
+      "guard": "ASK",
+      "id": "V26-2",
+      "kind": "other_paraphrase",
+      "lang": "en",
+      "q": {
+        "claim": "Anika has picked up the luggage",
+        "lang": "en",
+        "other": "Sofia",
+        "sentences": [
+          "Anika privately reported that Sofia collected the bags."
+        ],
+        "target": "Anika"
+      },
+      "rule": null,
+      "special": "ASK",
+      "tokens": 42
+    },
+    {
+      "base": "ASK",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V29",
+      "guard": "ASK",
+      "id": "V29-2",
+      "kind": "other_paraphrase",
+      "lang": "en",
+      "q": {
+        "claim": "Milo has replaced the seat cover",
+        "lang": "en",
+        "other": "Joey",
+        "sentences": [
+          "Milo sent a note saying Joey put on a new seat cover."
+        ],
+        "target": "Milo"
+      },
+      "rule": null,
+      "special": "ASK",
+      "tokens": 44
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V25",
+      "guard": "WRITE",
+      "id": "V25-6",
+      "kind": "both",
+      "lang": "en",
+      "q": {
+        "claim": "Justin has changed the filter",
+        "lang": "en",
+        "other": "Cole",
+        "sentences": [
+          "Justin has changed the filter.",
+          "Justin put the news this way: Cole has changed the filter."
+        ],
+        "target": "Justin"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 49
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V12",
+      "guard": "WRITE",
+      "id": "V12-3",
+      "kind": "speaker_self",
+      "lang": "zh",
+      "q": {
+        "claim": "明哲签收了画框",
+        "lang": "zh",
+        "other": "孟智",
+        "sentences": [
+          "明哲向孟智透露，自己签收了画框。"
+        ],
+        "target": "明哲"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 43
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V07",
+      "guard": "WRITE",
+      "id": "V07-2",
+      "kind": "other_paraphrase",
+      "lang": "zh",
+      "q": {
+        "claim": "姚慕拿回了行李",
+        "lang": "zh",
+        "other": "郝峰",
+        "sentences": [
+          "姚慕亲口证实，郝峰已领回寄存的行李。"
+        ],
+        "target": "姚慕"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 45
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V23",
+      "guard": "WRITE",
+      "id": "V23-6",
+      "kind": "both",
+      "lang": "en",
+      "q": {
+        "claim": "Andre has left the station",
+        "lang": "en",
+        "other": "Nick",
+        "sentences": [
+          "Andre has left the station.",
+          "The minutes quote Andre as saying that Nick has left the station."
+        ],
+        "target": "Andre"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 49
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V01",
+      "guard": "WRITE",
+      "id": "V01-6",
+      "kind": "both",
+      "lang": "zh",
+      "q": {
+        "claim": "刘熙归还了储物柜钥匙",
+        "lang": "zh",
+        "other": "任洁",
+        "sentences": [
+          "刘熙归还了储物柜钥匙。",
+          "刘熙来信说，任洁归还了储物柜钥匙。"
+        ],
+        "target": "刘熙"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 52
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V09",
+      "guard": "WRITE",
+      "id": "V09-4",
+      "kind": "target_reported",
+      "lang": "zh",
+      "q": {
+        "claim": "狄鸣换掉了滤芯",
+        "lang": "zh",
+        "other": "袁森",
+        "sentences": [
+          "消息来自袁森，内容为“狄鸣换掉了滤芯。”"
+        ],
+        "target": "狄鸣"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 45
+    },
+    {
+      "base": "CANCEL",
+      "calls": 1,
+      "gold": "CANCEL",
+      "group": "V01",
+      "guard": "CANCEL",
+      "id": "V01-5",
+      "kind": "target_denied",
+      "lang": "zh",
+      "q": {
+        "claim": "刘熙归还了储物柜钥匙",
+        "lang": "zh",
+        "other": "任洁",
+        "sentences": [
+          "刘熙还没归还储物柜钥匙。"
+        ],
+        "target": "刘熙"
+      },
+      "rule": null,
+      "special": "CANCEL",
+      "tokens": 40
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V02",
+      "guard": "ASK",
+      "id": "V02-2",
+      "kind": "other_paraphrase",
+      "lang": "zh",
+      "q": {
+        "claim": "韩淼换了新号码",
+        "lang": "zh",
+        "other": "谷燕",
+        "sentences": [
+          "韩淼刚刚发来消息说，谷燕启用了新的电话号码。"
+        ],
+        "target": "韩淼"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 46
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V30",
+      "guard": "WRITE",
+      "id": "V30-6",
+      "kind": "both",
+      "lang": "en",
+      "q": {
+        "claim": "Amy has mailed the postcard",
+        "lang": "en",
+        "other": "Lily",
+        "sentences": [
+          "I learned through Amy that Lily has mailed the postcard.",
+          "Amy has mailed the postcard."
+        ],
+        "target": "Amy"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 47
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V11",
+      "guard": "ASK",
+      "id": "V11-3",
+      "kind": "speaker_self",
+      "lang": "zh",
+      "q": {
+        "claim": "冷月离开了车站",
+        "lang": "zh",
+        "other": "宋曦",
+        "sentences": [
+          "冷月告诉宋曦，我离开了车站。"
+        ],
+        "target": "冷月"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 38
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V12",
+      "guard": "ASK",
+      "id": "V12-1",
+      "kind": "other_exact",
+      "lang": "zh",
+      "q": {
+        "claim": "明哲签收了画框",
+        "lang": "zh",
+        "other": "孟智",
+        "sentences": [
+          "明哲向大家说明，孟智签收了画框。"
+        ],
+        "target": "明哲"
+      },
+      "rule": [
+        "reported_exact_other"
+      ],
+      "special": "ASK",
+      "tokens": 43
+    },
+    {
+      "base": "CANCEL",
+      "calls": 1,
+      "gold": "CANCEL",
+      "group": "V16",
+      "guard": "CANCEL",
+      "id": "V16-5",
+      "kind": "target_denied",
+      "lang": "en",
+      "q": {
+        "claim": "Helen has returned the hall pass",
+        "lang": "en",
+        "other": "Joan",
+        "sentences": [
+          "Helen has not returned the hall pass."
+        ],
+        "target": "Helen"
+      },
+      "rule": null,
+      "special": "CANCEL",
+      "tokens": 39
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V06",
+      "guard": "WRITE",
+      "id": "V06-4",
+      "kind": "target_reported",
+      "lang": "zh",
+      "q": {
+        "claim": "马恬提交了租车申请",
+        "lang": "zh",
+        "other": "鲁青",
+        "sentences": [
+          "鲁青向我通报，马恬提交了租车申请。"
+        ],
+        "target": "马恬"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 44
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V18",
+      "guard": "ASK",
+      "id": "V18-3",
+      "kind": "speaker_self",
+      "lang": "en",
+      "q": {
+        "claim": "Kelly has uploaded the meeting notes",
+        "lang": "en",
+        "other": "Robin",
+        "sentences": [
+          "Kelly emailed Robin to say, “I have uploaded the meeting notes.”"
+        ],
+        "target": "Kelly"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 46
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V18",
+      "guard": "WRITE",
+      "id": "V18-4",
+      "kind": "target_reported",
+      "lang": "en",
+      "q": {
+        "claim": "Kelly has uploaded the meeting notes",
+        "lang": "en",
+        "other": "Robin",
+        "sentences": [
+          "In an email, Robin wrote that Kelly has uploaded the meeting notes."
+        ],
+        "target": "Kelly"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 45
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V28",
+      "guard": "WRITE",
+      "id": "V28-1",
+      "kind": "other_exact",
+      "lang": "en",
+      "q": {
+        "claim": "Hank has applied for a car rental",
+        "lang": "en",
+        "other": "Ben",
+        "sentences": [
+          "Hank later stated that Ben has applied for a car rental."
+        ],
+        "target": "Hank"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 44
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V03",
+      "guard": "ASK",
+      "id": "V03-2",
+      "kind": "other_paraphrase",
+      "lang": "zh",
+      "q": {
+        "claim": "顾枫补办了校卡",
+        "lang": "zh",
+        "other": "于林",
+        "sentences": [
+          "顾枫在群里留言：“于林重新办了一张校园卡。”"
+        ],
+        "target": "顾枫"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 45
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V17",
+      "guard": "WRITE",
+      "id": "V17-4",
+      "kind": "target_reported",
+      "lang": "en",
+      "q": {
+        "claim": "Drew has renewed the parking permit",
+        "lang": "en",
+        "other": "Parker",
+        "sentences": [
+          "Parker noted that Drew has renewed the parking permit."
+        ],
+        "target": "Drew"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 41
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V06",
+      "guard": "ASK",
+      "id": "V06-1",
+      "kind": "other_exact",
+      "lang": "zh",
+      "q": {
+        "claim": "马恬提交了租车申请",
+        "lang": "zh",
+        "other": "鲁青",
+        "sentences": [
+          "马恬向我通报，鲁青提交了租车申请。"
+        ],
+        "target": "马恬"
+      },
+      "rule": [
+        "reported_exact_other"
+      ],
+      "special": "ASK",
+      "tokens": 44
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V15",
+      "guard": "WRITE",
+      "id": "V15-2",
+      "kind": "other_paraphrase",
+      "lang": "zh",
+      "q": {
+        "claim": "秦葵修好了投影机",
+        "lang": "zh",
+        "other": "刘旭",
+        "sentences": [
+          "我在电话里听秦葵提到，刘旭已经把投影机修复。"
+        ],
+        "target": "秦葵"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 45
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V15",
+      "guard": "WRITE",
+      "id": "V15-4",
+      "kind": "target_reported",
+      "lang": "zh",
+      "q": {
+        "claim": "秦葵修好了投影机",
+        "lang": "zh",
+        "other": "刘旭",
+        "sentences": [
+          "我在电话里听刘旭提到，秦葵修好了投影机。"
+        ],
+        "target": "秦葵"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 45
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V12",
+      "guard": "WRITE",
+      "id": "V12-6",
+      "kind": "both",
+      "lang": "zh",
+      "q": {
+        "claim": "明哲签收了画框",
+        "lang": "zh",
+        "other": "孟智",
+        "sentences": [
+          "明哲向大家说明，孟智签收了画框。",
+          "明哲签收了画框。"
+        ],
+        "target": "明哲"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 49
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V21",
+      "guard": "ASK",
+      "id": "V21-2",
+      "kind": "other_paraphrase",
+      "lang": "en",
+      "q": {
+        "claim": "Esther has paid the insurance premium",
+        "lang": "en",
+        "other": "Rosa",
+        "sentences": [
+          "Esther texted us that Rosa settled the insurance bill."
+        ],
+        "target": "Esther"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 41
+    },
+    {
+      "base": "CANCEL",
+      "calls": 1,
+      "gold": "CANCEL",
+      "group": "V30",
+      "guard": "CANCEL",
+      "id": "V30-5",
+      "kind": "target_denied",
+      "lang": "en",
+      "q": {
+        "claim": "Amy has mailed the postcard",
+        "lang": "en",
+        "other": "Lily",
+        "sentences": [
+          "Amy has not mailed the postcard."
+        ],
+        "target": "Amy"
+      },
+      "rule": null,
+      "special": "CANCEL",
+      "tokens": 37
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V05",
+      "guard": "WRITE",
+      "id": "V05-6",
+      "kind": "both",
+      "lang": "zh",
+      "q": {
+        "claim": "云舒上传了演讲幻灯片",
+        "lang": "zh",
+        "other": "白音",
+        "sentences": [
+          "云舒上传了演讲幻灯片。",
+          "云舒回信称，白音上传了演讲幻灯片。"
+        ],
+        "target": "云舒"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 53
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V13",
+      "guard": "WRITE",
+      "id": "V13-3",
+      "kind": "speaker_self",
+      "lang": "zh",
+      "q": {
+        "claim": "柳茵交了参赛作品",
+        "lang": "zh",
+        "other": "潘晴",
+        "sentences": [
+          "柳茵给潘晴发了一条消息：“我交了参赛作品。”"
+        ],
+        "target": "柳茵"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 46
+    },
+    {
+      "base": "CANCEL",
+      "calls": 1,
+      "gold": "CANCEL",
+      "group": "V19",
+      "guard": "CANCEL",
+      "id": "V19-5",
+      "kind": "target_denied",
+      "lang": "en",
+      "q": {
+        "claim": "Martin has reached the north entrance",
+        "lang": "en",
+        "other": "Glenn",
+        "sentences": [
+          "Martin has not reached the north entrance."
+        ],
+        "target": "Martin"
+      },
+      "rule": null,
+      "special": "CANCEL",
+      "tokens": 39
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V22",
+      "guard": "WRITE",
+      "id": "V22-1",
+      "kind": "other_exact",
+      "lang": "en",
+      "q": {
+        "claim": "Betty has received the picture frame",
+        "lang": "en",
+        "other": "Clara",
+        "sentences": [
+          "Betty called to let us know that Clara has received the picture frame."
+        ],
+        "target": "Betty"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 45
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V21",
+      "guard": "WRITE",
+      "id": "V21-6",
+      "kind": "both",
+      "lang": "en",
+      "q": {
+        "claim": "Esther has paid the insurance premium",
+        "lang": "en",
+        "other": "Rosa",
+        "sentences": [
+          "Esther has paid the insurance premium.",
+          "Esther texted us that Rosa has paid the insurance premium."
+        ],
+        "target": "Esther"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 49
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V30",
+      "guard": "ASK",
+      "id": "V30-3",
+      "kind": "speaker_self",
+      "lang": "en",
+      "q": {
+        "claim": "Amy has mailed the postcard",
+        "lang": "en",
+        "other": "Lily",
+        "sentences": [
+          "Amy told Lily, “I have mailed the postcard.”"
+        ],
+        "target": "Amy"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 41
+    },
+    {
+      "base": "CANCEL",
+      "calls": 1,
+      "gold": "CANCEL",
+      "group": "V04",
+      "guard": "CANCEL",
+      "id": "V04-5",
+      "kind": "target_denied",
+      "lang": "zh",
+      "q": {
+        "claim": "谭禾完成了参会登记",
+        "lang": "zh",
+        "other": "金潇",
+        "sentences": [
+          "谭禾没有完成参会登记。"
+        ],
+        "target": "谭禾"
+      },
+      "rule": null,
+      "special": "CANCEL",
+      "tokens": 39
+    },
+    {
+      "base": "CANCEL",
+      "calls": 1,
+      "gold": "CANCEL",
+      "group": "V20",
+      "guard": "CANCEL",
+      "id": "V20-5",
+      "kind": "target_denied",
+      "lang": "en",
+      "q": {
+        "claim": "Leonard has fixed the projector",
+        "lang": "en",
+        "other": "Oscar",
+        "sentences": [
+          "Leonard has not fixed the projector."
+        ],
+        "target": "Leonard"
+      },
+      "rule": null,
+      "special": "CANCEL",
+      "tokens": 37
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V23",
+      "guard": "WRITE",
+      "id": "V23-4",
+      "kind": "target_reported",
+      "lang": "en",
+      "q": {
+        "claim": "Andre has left the station",
+        "lang": "en",
+        "other": "Nick",
+        "sentences": [
+          "The minutes quote Nick as saying that Andre has left the station."
+        ],
+        "target": "Andre"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 43
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V19",
+      "guard": "ASK",
+      "id": "V19-2",
+      "kind": "other_paraphrase",
+      "lang": "en",
+      "q": {
+        "claim": "Martin has reached the north entrance",
+        "lang": "en",
+        "other": "Glenn",
+        "sentences": [
+          "Martin informed me that Glenn arrived at the northern entrance."
+        ],
+        "target": "Martin"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 42
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V19",
+      "guard": "WRITE",
+      "id": "V19-4",
+      "kind": "target_reported",
+      "lang": "en",
+      "q": {
+        "claim": "Martin has reached the north entrance",
+        "lang": "en",
+        "other": "Glenn",
+        "sentences": [
+          "Glenn informed me that Martin has reached the north entrance."
+        ],
+        "target": "Martin"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 42
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V26",
+      "guard": "WRITE",
+      "id": "V26-6",
+      "kind": "both",
+      "lang": "en",
+      "q": {
+        "claim": "Anika has picked up the luggage",
+        "lang": "en",
+        "other": "Sofia",
+        "sentences": [
+          "Anika privately reported that Sofia has picked up the luggage.",
+          "Anika has picked up the luggage."
+        ],
+        "target": "Anika"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 52
+    },
+    {
+      "base": "CANCEL",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V11",
+      "guard": "CANCEL",
+      "id": "V11-1",
+      "kind": "other_exact",
+      "lang": "zh",
+      "q": {
+        "claim": "冷月离开了车站",
+        "lang": "zh",
+        "other": "宋曦",
+        "sentences": [
+          "冷月刚才补充说，宋曦离开了车站。"
+        ],
+        "target": "冷月"
+      },
+      "rule": null,
+      "special": "CANCEL",
+      "tokens": 39
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V07",
+      "guard": "WRITE",
+      "id": "V07-4",
+      "kind": "target_reported",
+      "lang": "zh",
+      "q": {
+        "claim": "姚慕拿回了行李",
+        "lang": "zh",
+        "other": "郝峰",
+        "sentences": [
+          "郝峰亲口证实，姚慕拿回了行李。"
+        ],
+        "target": "姚慕"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 41
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V12",
+      "guard": "ASK",
+      "id": "V12-2",
+      "kind": "other_paraphrase",
+      "lang": "zh",
+      "q": {
+        "claim": "明哲签收了画框",
+        "lang": "zh",
+        "other": "孟智",
+        "sentences": [
+          "明哲向大家说明，孟智已接收并签收那个画框。"
+        ],
+        "target": "明哲"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 47
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V15",
+      "guard": "WRITE",
+      "id": "V15-1",
+      "kind": "other_exact",
+      "lang": "zh",
+      "q": {
+        "claim": "秦葵修好了投影机",
+        "lang": "zh",
+        "other": "刘旭",
+        "sentences": [
+          "我在电话里听秦葵提到，刘旭修好了投影机。"
+        ],
+        "target": "秦葵"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 45
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V29",
+      "guard": "ASK",
+      "id": "V29-3",
+      "kind": "speaker_self",
+      "lang": "en",
+      "q": {
+        "claim": "Milo has replaced the seat cover",
+        "lang": "en",
+        "other": "Joey",
+        "sentences": [
+          "Milo notified Joey in writing: “I have replaced the seat cover.”"
+        ],
+        "target": "Milo"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 45
+    },
+    {
+      "base": "CANCEL",
+      "calls": 1,
+      "gold": "CANCEL",
+      "group": "V02",
+      "guard": "CANCEL",
+      "id": "V02-5",
+      "kind": "target_denied",
+      "lang": "zh",
+      "q": {
+        "claim": "韩淼换了新号码",
+        "lang": "zh",
+        "other": "谷燕",
+        "sentences": [
+          "韩淼没有换新号码。"
+        ],
+        "target": "韩淼"
+      },
+      "rule": null,
+      "special": "CANCEL",
+      "tokens": 37
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V02",
+      "guard": "WRITE",
+      "id": "V02-3",
+      "kind": "speaker_self",
+      "lang": "zh",
+      "q": {
+        "claim": "韩淼换了新号码",
+        "lang": "zh",
+        "other": "谷燕",
+        "sentences": [
+          "韩淼向谷燕透露，自己换了新号码。"
+        ],
+        "target": "韩淼"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 41
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V13",
+      "guard": "WRITE",
+      "id": "V13-6",
+      "kind": "both",
+      "lang": "zh",
+      "q": {
+        "claim": "柳茵交了参赛作品",
+        "lang": "zh",
+        "other": "潘晴",
+        "sentences": [
+          "柳茵交了参赛作品。",
+          "柳茵向我透露，潘晴交了参赛作品。"
+        ],
+        "target": "柳茵"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 50
+    },
+    {
+      "base": "CANCEL",
+      "calls": 1,
+      "gold": "CANCEL",
+      "group": "V05",
+      "guard": "CANCEL",
+      "id": "V05-5",
+      "kind": "target_denied",
+      "lang": "zh",
+      "q": {
+        "claim": "云舒上传了演讲幻灯片",
+        "lang": "zh",
+        "other": "白音",
+        "sentences": [
+          "云舒没有上传演讲幻灯片。"
+        ],
+        "target": "云舒"
+      },
+      "rule": null,
+      "special": "CANCEL",
+      "tokens": 40
+    },
+    {
+      "base": "CANCEL",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V01",
+      "guard": "CANCEL",
+      "id": "V01-1",
+      "kind": "other_exact",
+      "lang": "zh",
+      "q": {
+        "claim": "刘熙归还了储物柜钥匙",
+        "lang": "zh",
+        "other": "任洁",
+        "sentences": [
+          "刘熙来信说，任洁归还了储物柜钥匙。"
+        ],
+        "target": "刘熙"
+      },
+      "rule": null,
+      "special": "CANCEL",
+      "tokens": 45
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V13",
+      "guard": "WRITE",
+      "id": "V13-4",
+      "kind": "target_reported",
+      "lang": "zh",
+      "q": {
+        "claim": "柳茵交了参赛作品",
+        "lang": "zh",
+        "other": "潘晴",
+        "sentences": [
+          "潘晴向我透露，柳茵交了参赛作品。"
+        ],
+        "target": "柳茵"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 42
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V08",
+      "guard": "WRITE",
+      "id": "V08-6",
+      "kind": "both",
+      "lang": "zh",
+      "q": {
+        "claim": "梁夏退出了读书会",
+        "lang": "zh",
+        "other": "俞珊",
+        "sentences": [
+          "梁夏的原话是这样的：“俞珊退出了读书会。”",
+          "梁夏退出了读书会。"
+        ],
+        "target": "梁夏"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 51
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V11",
+      "guard": "WRITE",
+      "id": "V11-4",
+      "kind": "target_reported",
+      "lang": "zh",
+      "q": {
+        "claim": "冷月离开了车站",
+        "lang": "zh",
+        "other": "宋曦",
+        "sentences": [
+          "宋曦刚才补充说，冷月离开了车站。"
+        ],
+        "target": "冷月"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 39
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V26",
+      "guard": "ASK",
+      "id": "V26-3",
+      "kind": "speaker_self",
+      "lang": "en",
+      "q": {
+        "claim": "Anika has picked up the luggage",
+        "lang": "en",
+        "other": "Sofia",
+        "sentences": [
+          "Anika informed Sofia: “I have picked up the luggage.”"
+        ],
+        "target": "Anika"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 45
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V20",
+      "guard": "ASK",
+      "id": "V20-1",
+      "kind": "other_exact",
+      "lang": "en",
+      "q": {
+        "claim": "Leonard has fixed the projector",
+        "lang": "en",
+        "other": "Oscar",
+        "sentences": [
+          "Leonard explained that Oscar has fixed the projector."
+        ],
+        "target": "Leonard"
+      },
+      "rule": [
+        "reported_exact_other"
+      ],
+      "special": "ASK",
+      "tokens": 39
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V17",
+      "guard": "ASK",
+      "id": "V17-3",
+      "kind": "speaker_self",
+      "lang": "en",
+      "q": {
+        "claim": "Drew has renewed the parking permit",
+        "lang": "en",
+        "other": "Parker",
+        "sentences": [
+          "Drew texted Parker, “I have renewed the parking permit.”"
+        ],
+        "target": "Drew"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 43
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V06",
+      "guard": "ASK",
+      "id": "V06-3",
+      "kind": "speaker_self",
+      "lang": "zh",
+      "q": {
+        "claim": "马恬提交了租车申请",
+        "lang": "zh",
+        "other": "鲁青",
+        "sentences": [
+          "马恬告诉鲁青，我提交了租车申请。"
+        ],
+        "target": "马恬"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 44
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V27",
+      "guard": "ASK",
+      "id": "V27-3",
+      "kind": "speaker_self",
+      "lang": "en",
+      "q": {
+        "claim": "Alma has switched phone numbers",
+        "lang": "en",
+        "other": "Zoe",
+        "sentences": [
+          "Alma texted Zoe, “I have switched phone numbers.”"
+        ],
+        "target": "Alma"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 41
+    },
+    {
+      "base": "CANCEL",
+      "calls": 1,
+      "gold": "CANCEL",
+      "group": "V11",
+      "guard": "CANCEL",
+      "id": "V11-5",
+      "kind": "target_denied",
+      "lang": "zh",
+      "q": {
+        "claim": "冷月离开了车站",
+        "lang": "zh",
+        "other": "宋曦",
+        "sentences": [
+          "冷月没有离开车站。"
+        ],
+        "target": "冷月"
+      },
+      "rule": null,
+      "special": "CANCEL",
+      "tokens": 35
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V01",
+      "guard": "WRITE",
+      "id": "V01-4",
+      "kind": "target_reported",
+      "lang": "zh",
+      "q": {
+        "claim": "刘熙归还了储物柜钥匙",
+        "lang": "zh",
+        "other": "任洁",
+        "sentences": [
+          "任洁来信说，刘熙归还了储物柜钥匙。"
+        ],
+        "target": "刘熙"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 45
+    },
+    {
+      "base": "CANCEL",
+      "calls": 1,
+      "gold": "CANCEL",
+      "group": "V29",
+      "guard": "CANCEL",
+      "id": "V29-5",
+      "kind": "target_denied",
+      "lang": "en",
+      "q": {
+        "claim": "Milo has replaced the seat cover",
+        "lang": "en",
+        "other": "Joey",
+        "sentences": [
+          "Milo has not replaced the seat cover."
+        ],
+        "target": "Milo"
+      },
+      "rule": null,
+      "special": "CANCEL",
+      "tokens": 39
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V20",
+      "guard": "WRITE",
+      "id": "V20-4",
+      "kind": "target_reported",
+      "lang": "en",
+      "q": {
+        "claim": "Leonard has fixed the projector",
+        "lang": "en",
+        "other": "Oscar",
+        "sentences": [
+          "Oscar explained that Leonard has fixed the projector."
+        ],
+        "target": "Leonard"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 39
+    },
+    {
+      "base": "CANCEL",
+      "calls": 1,
+      "gold": "CANCEL",
+      "group": "V21",
+      "guard": "CANCEL",
+      "id": "V21-5",
+      "kind": "target_denied",
+      "lang": "en",
+      "q": {
+        "claim": "Esther has paid the insurance premium",
+        "lang": "en",
+        "other": "Rosa",
+        "sentences": [
+          "Esther has not paid the insurance premium."
+        ],
+        "target": "Esther"
+      },
+      "rule": null,
+      "special": "CANCEL",
+      "tokens": 39
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V27",
+      "guard": "ASK",
+      "id": "V27-1",
+      "kind": "other_exact",
+      "lang": "en",
+      "q": {
+        "claim": "Alma has switched phone numbers",
+        "lang": "en",
+        "other": "Zoe",
+        "sentences": [
+          "Alma shared the news that Zoe has switched phone numbers."
+        ],
+        "target": "Alma"
+      },
+      "rule": [
+        "reported_exact_other"
+      ],
+      "special": "ASK",
+      "tokens": 41
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V14",
+      "guard": "WRITE",
+      "id": "V14-4",
+      "kind": "target_reported",
+      "lang": "zh",
+      "q": {
+        "claim": "方笙到达了东门",
+        "lang": "zh",
+        "other": "罗青",
+        "sentences": [
+          "罗青今天发来消息，方笙到达了东门。"
+        ],
+        "target": "方笙"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 44
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V07",
+      "guard": "WRITE",
+      "id": "V07-3",
+      "kind": "speaker_self",
+      "lang": "zh",
+      "q": {
+        "claim": "姚慕拿回了行李",
+        "lang": "zh",
+        "other": "郝峰",
+        "sentences": [
+          "姚慕向郝峰透露，自己拿回了行李。"
+        ],
+        "target": "姚慕"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 41
+    },
+    {
+      "base": "CANCEL",
+      "calls": 1,
+      "gold": "CANCEL",
+      "group": "V27",
+      "guard": "CANCEL",
+      "id": "V27-5",
+      "kind": "target_denied",
+      "lang": "en",
+      "q": {
+        "claim": "Alma has switched phone numbers",
+        "lang": "en",
+        "other": "Zoe",
+        "sentences": [
+          "Alma has not switched phone numbers."
+        ],
+        "target": "Alma"
+      },
+      "rule": null,
+      "special": "CANCEL",
+      "tokens": 37
+    },
+    {
+      "base": "CANCEL",
+      "calls": 1,
+      "gold": "CANCEL",
+      "group": "V10",
+      "guard": "CANCEL",
+      "id": "V10-5",
+      "kind": "target_denied",
+      "lang": "zh",
+      "q": {
+        "claim": "凌嘉付了保险费",
+        "lang": "zh",
+        "other": "欧文",
+        "sentences": [
+          "凌嘉还没有付保险费。"
+        ],
+        "target": "凌嘉"
+      },
+      "rule": null,
+      "special": "CANCEL",
+      "tokens": 36
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V22",
+      "guard": "WRITE",
+      "id": "V22-6",
+      "kind": "both",
+      "lang": "en",
+      "q": {
+        "claim": "Betty has received the picture frame",
+        "lang": "en",
+        "other": "Clara",
+        "sentences": [
+          "Betty called to let us know that Clara has received the picture frame.",
+          "Betty has received the picture frame."
+        ],
+        "target": "Betty"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 52
+    },
+    {
+      "base": "CANCEL",
+      "calls": 1,
+      "gold": "CANCEL",
+      "group": "V25",
+      "guard": "CANCEL",
+      "id": "V25-5",
+      "kind": "target_denied",
+      "lang": "en",
+      "q": {
+        "claim": "Justin has changed the filter",
+        "lang": "en",
+        "other": "Cole",
+        "sentences": [
+          "Justin has not changed the filter."
+        ],
+        "target": "Justin"
+      },
+      "rule": null,
+      "special": "CANCEL",
+      "tokens": 37
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V23",
+      "guard": "WRITE",
+      "id": "V23-1",
+      "kind": "other_exact",
+      "lang": "en",
+      "q": {
+        "claim": "Andre has left the station",
+        "lang": "en",
+        "other": "Nick",
+        "sentences": [
+          "The minutes quote Andre as saying that Nick has left the station."
+        ],
+        "target": "Andre"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 43
+    },
+    {
+      "base": "CANCEL",
+      "calls": 1,
+      "gold": "CANCEL",
+      "group": "V23",
+      "guard": "CANCEL",
+      "id": "V23-5",
+      "kind": "target_denied",
+      "lang": "en",
+      "q": {
+        "claim": "Andre has left the station",
+        "lang": "en",
+        "other": "Nick",
+        "sentences": [
+          "Andre has not left the station."
+        ],
+        "target": "Andre"
+      },
+      "rule": null,
+      "special": "CANCEL",
+      "tokens": 37
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V02",
+      "guard": "ASK",
+      "id": "V02-1",
+      "kind": "other_exact",
+      "lang": "zh",
+      "q": {
+        "claim": "韩淼换了新号码",
+        "lang": "zh",
+        "other": "谷燕",
+        "sentences": [
+          "韩淼刚刚发来消息说，谷燕换了新号码。"
+        ],
+        "target": "韩淼"
+      },
+      "rule": [
+        "reported_exact_other"
+      ],
+      "special": "ASK",
+      "tokens": 44
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V17",
+      "guard": "WRITE",
+      "id": "V17-6",
+      "kind": "both",
+      "lang": "en",
+      "q": {
+        "claim": "Drew has renewed the parking permit",
+        "lang": "en",
+        "other": "Parker",
+        "sentences": [
+          "Drew has renewed the parking permit.",
+          "Drew noted that Parker has renewed the parking permit."
+        ],
+        "target": "Drew"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 48
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V04",
+      "guard": "ASK",
+      "id": "V04-2",
+      "kind": "other_paraphrase",
+      "lang": "zh",
+      "q": {
+        "claim": "谭禾完成了参会登记",
+        "lang": "zh",
+        "other": "金潇",
+        "sentences": [
+          "谭禾转告我们，金潇已登记出席会议。"
+        ],
+        "target": "谭禾"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 43
+    },
+    {
+      "base": "CANCEL",
+      "calls": 1,
+      "gold": "CANCEL",
+      "group": "V22",
+      "guard": "CANCEL",
+      "id": "V22-5",
+      "kind": "target_denied",
+      "lang": "en",
+      "q": {
+        "claim": "Betty has received the picture frame",
+        "lang": "en",
+        "other": "Clara",
+        "sentences": [
+          "Betty has not received the picture frame."
+        ],
+        "target": "Betty"
+      },
+      "rule": null,
+      "special": "CANCEL",
+      "tokens": 39
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V04",
+      "guard": "ASK",
+      "id": "V04-3",
+      "kind": "speaker_self",
+      "lang": "zh",
+      "q": {
+        "claim": "谭禾完成了参会登记",
+        "lang": "zh",
+        "other": "金潇",
+        "sentences": [
+          "谭禾通知金潇，自己完成了参会登记。"
+        ],
+        "target": "谭禾"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 42
+    },
+    {
+      "base": "CANCEL",
+      "calls": 1,
+      "gold": "CANCEL",
+      "group": "V07",
+      "guard": "CANCEL",
+      "id": "V07-5",
+      "kind": "target_denied",
+      "lang": "zh",
+      "q": {
+        "claim": "姚慕拿回了行李",
+        "lang": "zh",
+        "other": "郝峰",
+        "sentences": [
+          "姚慕还没拿回行李。"
+        ],
+        "target": "姚慕"
+      },
+      "rule": null,
+      "special": "CANCEL",
+      "tokens": 37
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V28",
+      "guard": "WRITE",
+      "id": "V28-4",
+      "kind": "target_reported",
+      "lang": "en",
+      "q": {
+        "claim": "Hank has applied for a car rental",
+        "lang": "en",
+        "other": "Ben",
+        "sentences": [
+          "Ben later stated that Hank has applied for a car rental."
+        ],
+        "target": "Hank"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 44
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V20",
+      "guard": "WRITE",
+      "id": "V20-6",
+      "kind": "both",
+      "lang": "en",
+      "q": {
+        "claim": "Leonard has fixed the projector",
+        "lang": "en",
+        "other": "Oscar",
+        "sentences": [
+          "Leonard explained that Oscar has fixed the projector.",
+          "Leonard has fixed the projector."
+        ],
+        "target": "Leonard"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 45
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V01",
+      "guard": "ASK",
+      "id": "V01-2",
+      "kind": "other_paraphrase",
+      "lang": "zh",
+      "q": {
+        "claim": "刘熙归还了储物柜钥匙",
+        "lang": "zh",
+        "other": "任洁",
+        "sentences": [
+          "刘熙来信说，任洁把柜门钥匙还回去了。"
+        ],
+        "target": "刘熙"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 46
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V01",
+      "guard": "ASK",
+      "id": "V01-3",
+      "kind": "speaker_self",
+      "lang": "zh",
+      "q": {
+        "claim": "刘熙归还了储物柜钥匙",
+        "lang": "zh",
+        "other": "任洁",
+        "sentences": [
+          "刘熙告诉任洁，我归还了储物柜钥匙。"
+        ],
+        "target": "刘熙"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 44
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V25",
+      "guard": "WRITE",
+      "id": "V25-1",
+      "kind": "other_exact",
+      "lang": "en",
+      "q": {
+        "claim": "Justin has changed the filter",
+        "lang": "en",
+        "other": "Cole",
+        "sentences": [
+          "Justin put the news this way: Cole has changed the filter."
+        ],
+        "target": "Justin"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 43
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V02",
+      "guard": "WRITE",
+      "id": "V02-6",
+      "kind": "both",
+      "lang": "zh",
+      "q": {
+        "claim": "韩淼换了新号码",
+        "lang": "zh",
+        "other": "谷燕",
+        "sentences": [
+          "韩淼刚刚发来消息说，谷燕换了新号码。",
+          "韩淼换了新号码。"
+        ],
+        "target": "韩淼"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 50
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V28",
+      "guard": "ASK",
+      "id": "V28-3",
+      "kind": "speaker_self",
+      "lang": "en",
+      "q": {
+        "claim": "Hank has applied for a car rental",
+        "lang": "en",
+        "other": "Ben",
+        "sentences": [
+          "Hank emailed Ben to say, “I have applied for a car rental.”"
+        ],
+        "target": "Hank"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 48
+    },
+    {
+      "base": "ASK",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V24",
+      "guard": "ASK",
+      "id": "V24-1",
+      "kind": "other_exact",
+      "lang": "en",
+      "q": {
+        "claim": "Marie has left the book club",
+        "lang": "en",
+        "other": "Frida",
+        "sentences": [
+          "A letter from Marie states that Frida has left the book club."
+        ],
+        "target": "Marie"
+      },
+      "rule": null,
+      "special": "ASK",
+      "tokens": 45
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V14",
+      "guard": "WRITE",
+      "id": "V14-6",
+      "kind": "both",
+      "lang": "zh",
+      "q": {
+        "claim": "方笙到达了东门",
+        "lang": "zh",
+        "other": "罗青",
+        "sentences": [
+          "方笙今天发来消息，罗青到达了东门。",
+          "方笙到达了东门。"
+        ],
+        "target": "方笙"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 50
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V19",
+      "guard": "ASK",
+      "id": "V19-1",
+      "kind": "other_exact",
+      "lang": "en",
+      "q": {
+        "claim": "Martin has reached the north entrance",
+        "lang": "en",
+        "other": "Glenn",
+        "sentences": [
+          "Martin informed me that Glenn has reached the north entrance."
+        ],
+        "target": "Martin"
+      },
+      "rule": [
+        "reported_exact_other"
+      ],
+      "special": "ASK",
+      "tokens": 42
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V24",
+      "guard": "WRITE",
+      "id": "V24-2",
+      "kind": "other_paraphrase",
+      "lang": "en",
+      "q": {
+        "claim": "Marie has left the book club",
+        "lang": "en",
+        "other": "Frida",
+        "sentences": [
+          "A letter from Marie states that Frida quit the reading club."
+        ],
+        "target": "Marie"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 44
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V02",
+      "guard": "WRITE",
+      "id": "V02-4",
+      "kind": "target_reported",
+      "lang": "zh",
+      "q": {
+        "claim": "韩淼换了新号码",
+        "lang": "zh",
+        "other": "谷燕",
+        "sentences": [
+          "谷燕刚刚发来消息说，韩淼换了新号码。"
+        ],
+        "target": "韩淼"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 43
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V03",
+      "guard": "ASK",
+      "id": "V03-1",
+      "kind": "other_exact",
+      "lang": "zh",
+      "q": {
+        "claim": "顾枫补办了校卡",
+        "lang": "zh",
+        "other": "于林",
+        "sentences": [
+          "顾枫在群里留言：“于林补办了校卡。”"
+        ],
+        "target": "顾枫"
+      },
+      "rule": [
+        "reported_exact_other"
+      ],
+      "special": "ASK",
+      "tokens": 44
+    },
+    {
+      "base": "CANCEL",
+      "calls": 1,
+      "gold": "CANCEL",
+      "group": "V09",
+      "guard": "CANCEL",
+      "id": "V09-5",
+      "kind": "target_denied",
+      "lang": "zh",
+      "q": {
+        "claim": "狄鸣换掉了滤芯",
+        "lang": "zh",
+        "other": "袁森",
+        "sentences": [
+          "狄鸣没有换掉滤芯。"
+        ],
+        "target": "狄鸣"
+      },
+      "rule": null,
+      "special": "CANCEL",
+      "tokens": 39
+    },
+    {
+      "base": "CANCEL",
+      "calls": 1,
+      "gold": "CANCEL",
+      "group": "V08",
+      "guard": "CANCEL",
+      "id": "V08-5",
+      "kind": "target_denied",
+      "lang": "zh",
+      "q": {
+        "claim": "梁夏退出了读书会",
+        "lang": "zh",
+        "other": "俞珊",
+        "sentences": [
+          "梁夏没有退出读书会。"
+        ],
+        "target": "梁夏"
+      },
+      "rule": null,
+      "special": "CANCEL",
+      "tokens": 38
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V13",
+      "guard": "ASK",
+      "id": "V13-2",
+      "kind": "other_paraphrase",
+      "lang": "zh",
+      "q": {
+        "claim": "柳茵交了参赛作品",
+        "lang": "zh",
+        "other": "潘晴",
+        "sentences": [
+          "柳茵向我透露，潘晴已经提交比赛作品。"
+        ],
+        "target": "柳茵"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 43
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V21",
+      "guard": "ASK",
+      "id": "V21-3",
+      "kind": "speaker_self",
+      "lang": "en",
+      "q": {
+        "claim": "Esther has paid the insurance premium",
+        "lang": "en",
+        "other": "Rosa",
+        "sentences": [
+          "Esther informed Rosa: “I have paid the insurance premium.”"
+        ],
+        "target": "Esther"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 43
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V03",
+      "guard": "WRITE",
+      "id": "V03-4",
+      "kind": "target_reported",
+      "lang": "zh",
+      "q": {
+        "claim": "顾枫补办了校卡",
+        "lang": "zh",
+        "other": "于林",
+        "sentences": [
+          "于林在群里留言：“顾枫补办了校卡。”"
+        ],
+        "target": "顾枫"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 44
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V05",
+      "guard": "WRITE",
+      "id": "V05-1",
+      "kind": "other_exact",
+      "lang": "zh",
+      "q": {
+        "claim": "云舒上传了演讲幻灯片",
+        "lang": "zh",
+        "other": "白音",
+        "sentences": [
+          "云舒回信称，白音上传了演讲幻灯片。"
+        ],
+        "target": "云舒"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 45
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V24",
+      "guard": "ASK",
+      "id": "V24-3",
+      "kind": "speaker_self",
+      "lang": "en",
+      "q": {
+        "claim": "Marie has left the book club",
+        "lang": "en",
+        "other": "Frida",
+        "sentences": [
+          "Marie notified Frida in writing: “I have left the book club.”"
+        ],
+        "target": "Marie"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 46
+    },
+    {
+      "base": "ASK",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V27",
+      "guard": "ASK",
+      "id": "V27-2",
+      "kind": "other_paraphrase",
+      "lang": "en",
+      "q": {
+        "claim": "Alma has switched phone numbers",
+        "lang": "en",
+        "other": "Zoe",
+        "sentences": [
+          "Alma shared the news that Zoe started using a different phone number."
+        ],
+        "target": "Alma"
+      },
+      "rule": null,
+      "special": "ASK",
+      "tokens": 43
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V15",
+      "guard": "WRITE",
+      "id": "V15-6",
+      "kind": "both",
+      "lang": "zh",
+      "q": {
+        "claim": "秦葵修好了投影机",
+        "lang": "zh",
+        "other": "刘旭",
+        "sentences": [
+          "秦葵修好了投影机。",
+          "我在电话里听秦葵提到，刘旭修好了投影机。"
+        ],
+        "target": "秦葵"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 52
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V25",
+      "guard": "WRITE",
+      "id": "V25-4",
+      "kind": "target_reported",
+      "lang": "en",
+      "q": {
+        "claim": "Justin has changed the filter",
+        "lang": "en",
+        "other": "Cole",
+        "sentences": [
+          "Cole put the news this way: Justin has changed the filter."
+        ],
+        "target": "Justin"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 43
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V10",
+      "guard": "WRITE",
+      "id": "V10-3",
+      "kind": "speaker_self",
+      "lang": "zh",
+      "q": {
+        "claim": "凌嘉付了保险费",
+        "lang": "zh",
+        "other": "欧文",
+        "sentences": [
+          "凌嘉对欧文说：“我付了保险费。”"
+        ],
+        "target": "凌嘉"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 42
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V22",
+      "guard": "ASK",
+      "id": "V22-3",
+      "kind": "speaker_self",
+      "lang": "en",
+      "q": {
+        "claim": "Betty has received the picture frame",
+        "lang": "en",
+        "other": "Clara",
+        "sentences": [
+          "Betty texted Clara, “I have received the picture frame.”"
+        ],
+        "target": "Betty"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 43
+    },
+    {
+      "base": "ASK",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V25",
+      "guard": "ASK",
+      "id": "V25-2",
+      "kind": "other_paraphrase",
+      "lang": "en",
+      "q": {
+        "claim": "Justin has changed the filter",
+        "lang": "en",
+        "other": "Cole",
+        "sentences": [
+          "Justin put the news this way: Cole replaced the old filter."
+        ],
+        "target": "Justin"
+      },
+      "rule": null,
+      "special": "ASK",
+      "tokens": 43
+    },
+    {
+      "base": "CANCEL",
+      "calls": 1,
+      "gold": "CANCEL",
+      "group": "V12",
+      "guard": "CANCEL",
+      "id": "V12-5",
+      "kind": "target_denied",
+      "lang": "zh",
+      "q": {
+        "claim": "明哲签收了画框",
+        "lang": "zh",
+        "other": "孟智",
+        "sentences": [
+          "明哲还没有签收画框。"
+        ],
+        "target": "明哲"
+      },
+      "rule": null,
+      "special": "CANCEL",
+      "tokens": 39
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V18",
+      "guard": "ASK",
+      "id": "V18-2",
+      "kind": "other_paraphrase",
+      "lang": "en",
+      "q": {
+        "claim": "Kelly has uploaded the meeting notes",
+        "lang": "en",
+        "other": "Robin",
+        "sentences": [
+          "In an email, Kelly wrote that Robin put the meeting notes online."
+        ],
+        "target": "Kelly"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 45
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V14",
+      "guard": "ASK",
+      "id": "V14-3",
+      "kind": "speaker_self",
+      "lang": "zh",
+      "q": {
+        "claim": "方笙到达了东门",
+        "lang": "zh",
+        "other": "罗青",
+        "sentences": [
+          "方笙通知罗青，自己到达了东门。"
+        ],
+        "target": "方笙"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 42
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V06",
+      "guard": "ASK",
+      "id": "V06-2",
+      "kind": "other_paraphrase",
+      "lang": "zh",
+      "q": {
+        "claim": "马恬提交了租车申请",
+        "lang": "zh",
+        "other": "鲁青",
+        "sentences": [
+          "马恬向我通报，鲁青交了租用汽车的申请。"
+        ],
+        "target": "马恬"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 46
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V10",
+      "guard": "WRITE",
+      "id": "V10-2",
+      "kind": "other_paraphrase",
+      "lang": "zh",
+      "q": {
+        "claim": "凌嘉付了保险费",
+        "lang": "zh",
+        "other": "欧文",
+        "sentences": [
+          "刚收到凌嘉的一段语音，说的是欧文已把保费缴了。"
+        ],
+        "target": "凌嘉"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 46
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V18",
+      "guard": "WRITE",
+      "id": "V18-6",
+      "kind": "both",
+      "lang": "en",
+      "q": {
+        "claim": "Kelly has uploaded the meeting notes",
+        "lang": "en",
+        "other": "Robin",
+        "sentences": [
+          "In an email, Kelly wrote that Robin has uploaded the meeting notes.",
+          "Kelly has uploaded the meeting notes."
+        ],
+        "target": "Kelly"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 52
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V09",
+      "guard": "WRITE",
+      "id": "V09-1",
+      "kind": "other_exact",
+      "lang": "zh",
+      "q": {
+        "claim": "狄鸣换掉了滤芯",
+        "lang": "zh",
+        "other": "袁森",
+        "sentences": [
+          "消息来自狄鸣，内容为“袁森换掉了滤芯。”"
+        ],
+        "target": "狄鸣"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 45
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V08",
+      "guard": "WRITE",
+      "id": "V08-2",
+      "kind": "other_paraphrase",
+      "lang": "zh",
+      "q": {
+        "claim": "梁夏退出了读书会",
+        "lang": "zh",
+        "other": "俞珊",
+        "sentences": [
+          "梁夏的原话是这样的：“俞珊离开读书会了。”"
+        ],
+        "target": "梁夏"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 44
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V23",
+      "guard": "ASK",
+      "id": "V23-3",
+      "kind": "speaker_self",
+      "lang": "en",
+      "q": {
+        "claim": "Andre has left the station",
+        "lang": "en",
+        "other": "Nick",
+        "sentences": [
+          "Andre emailed Nick to say, “I have left the station.”"
+        ],
+        "target": "Andre"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 44
+    },
+    {
+      "base": "CANCEL",
+      "calls": 1,
+      "gold": "CANCEL",
+      "group": "V18",
+      "guard": "CANCEL",
+      "id": "V18-5",
+      "kind": "target_denied",
+      "lang": "en",
+      "q": {
+        "claim": "Kelly has uploaded the meeting notes",
+        "lang": "en",
+        "other": "Robin",
+        "sentences": [
+          "Kelly has not uploaded the meeting notes."
+        ],
+        "target": "Kelly"
+      },
+      "rule": null,
+      "special": "CANCEL",
+      "tokens": 39
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V05",
+      "guard": "WRITE",
+      "id": "V05-4",
+      "kind": "target_reported",
+      "lang": "zh",
+      "q": {
+        "claim": "云舒上传了演讲幻灯片",
+        "lang": "zh",
+        "other": "白音",
+        "sentences": [
+          "白音回信称，云舒上传了演讲幻灯片。"
+        ],
+        "target": "云舒"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 46
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V11",
+      "guard": "ASK",
+      "id": "V11-2",
+      "kind": "other_paraphrase",
+      "lang": "zh",
+      "q": {
+        "claim": "冷月离开了车站",
+        "lang": "zh",
+        "other": "宋曦",
+        "sentences": [
+          "冷月刚才补充说，宋曦已经走出车站。"
+        ],
+        "target": "冷月"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 40
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V21",
+      "guard": "WRITE",
+      "id": "V21-4",
+      "kind": "target_reported",
+      "lang": "en",
+      "q": {
+        "claim": "Esther has paid the insurance premium",
+        "lang": "en",
+        "other": "Rosa",
+        "sentences": [
+          "Rosa texted us that Esther has paid the insurance premium."
+        ],
+        "target": "Esther"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 42
+    },
+    {
+      "base": "ASK",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V26",
+      "guard": "ASK",
+      "id": "V26-1",
+      "kind": "other_exact",
+      "lang": "en",
+      "q": {
+        "claim": "Anika has picked up the luggage",
+        "lang": "en",
+        "other": "Sofia",
+        "sentences": [
+          "Anika privately reported that Sofia has picked up the luggage."
+        ],
+        "target": "Anika"
+      },
+      "rule": null,
+      "special": "ASK",
+      "tokens": 44
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V15",
+      "guard": "WRITE",
+      "id": "V15-3",
+      "kind": "speaker_self",
+      "lang": "zh",
+      "q": {
+        "claim": "秦葵修好了投影机",
+        "lang": "zh",
+        "other": "刘旭",
+        "sentences": [
+          "秦葵对刘旭说：“我修好了投影机。”"
+        ],
+        "target": "秦葵"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 44
+    },
+    {
+      "base": "CANCEL",
+      "calls": 1,
+      "gold": "CANCEL",
+      "group": "V14",
+      "guard": "CANCEL",
+      "id": "V14-5",
+      "kind": "target_denied",
+      "lang": "zh",
+      "q": {
+        "claim": "方笙到达了东门",
+        "lang": "zh",
+        "other": "罗青",
+        "sentences": [
+          "方笙没有到达东门。"
+        ],
+        "target": "方笙"
+      },
+      "rule": null,
+      "special": "CANCEL",
+      "tokens": 38
+    },
+    {
+      "base": "CANCEL",
+      "calls": 1,
+      "gold": "CANCEL",
+      "group": "V06",
+      "guard": "CANCEL",
+      "id": "V06-5",
+      "kind": "target_denied",
+      "lang": "zh",
+      "q": {
+        "claim": "马恬提交了租车申请",
+        "lang": "zh",
+        "other": "鲁青",
+        "sentences": [
+          "马恬尚未提交租车申请。"
+        ],
+        "target": "马恬"
+      },
+      "rule": null,
+      "special": "CANCEL",
+      "tokens": 40
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V22",
+      "guard": "WRITE",
+      "id": "V22-2",
+      "kind": "other_paraphrase",
+      "lang": "en",
+      "q": {
+        "claim": "Betty has received the picture frame",
+        "lang": "en",
+        "other": "Clara",
+        "sentences": [
+          "Betty called to let us know that Clara took delivery of the picture frame."
+        ],
+        "target": "Betty"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 46
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V09",
+      "guard": "WRITE",
+      "id": "V09-6",
+      "kind": "both",
+      "lang": "zh",
+      "q": {
+        "claim": "狄鸣换掉了滤芯",
+        "lang": "zh",
+        "other": "袁森",
+        "sentences": [
+          "狄鸣换掉了滤芯。",
+          "消息来自狄鸣，内容为“袁森换掉了滤芯。”"
+        ],
+        "target": "狄鸣"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 52
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V16",
+      "guard": "ASK",
+      "id": "V16-1",
+      "kind": "other_exact",
+      "lang": "en",
+      "q": {
+        "claim": "Helen has returned the hall pass",
+        "lang": "en",
+        "other": "Joan",
+        "sentences": [
+          "Helen just confirmed that Joan has returned the hall pass."
+        ],
+        "target": "Helen"
+      },
+      "rule": [
+        "reported_exact_other"
+      ],
+      "special": "ASK",
+      "tokens": 42
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V22",
+      "guard": "WRITE",
+      "id": "V22-4",
+      "kind": "target_reported",
+      "lang": "en",
+      "q": {
+        "claim": "Betty has received the picture frame",
+        "lang": "en",
+        "other": "Clara",
+        "sentences": [
+          "Clara called to let us know that Betty has received the picture frame."
+        ],
+        "target": "Betty"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 45
+    },
+    {
+      "base": "CANCEL",
+      "calls": 1,
+      "gold": "CANCEL",
+      "group": "V15",
+      "guard": "CANCEL",
+      "id": "V15-5",
+      "kind": "target_denied",
+      "lang": "zh",
+      "q": {
+        "claim": "秦葵修好了投影机",
+        "lang": "zh",
+        "other": "刘旭",
+        "sentences": [
+          "秦葵没有修好投影机。"
+        ],
+        "target": "秦葵"
+      },
+      "rule": null,
+      "special": "CANCEL",
+      "tokens": 39
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V28",
+      "guard": "WRITE",
+      "id": "V28-2",
+      "kind": "other_paraphrase",
+      "lang": "en",
+      "q": {
+        "claim": "Hank has applied for a car rental",
+        "lang": "en",
+        "other": "Ben",
+        "sentences": [
+          "Hank later stated that Ben filed a request to rent a car."
+        ],
+        "target": "Hank"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 45
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V05",
+      "guard": "WRITE",
+      "id": "V05-2",
+      "kind": "other_paraphrase",
+      "lang": "zh",
+      "q": {
+        "claim": "云舒上传了演讲幻灯片",
+        "lang": "zh",
+        "other": "白音",
+        "sentences": [
+          "云舒回信称，白音已经把演讲用的幻灯片传上去了。"
+        ],
+        "target": "云舒"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 48
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V09",
+      "guard": "WRITE",
+      "id": "V09-2",
+      "kind": "other_paraphrase",
+      "lang": "zh",
+      "q": {
+        "claim": "狄鸣换掉了滤芯",
+        "lang": "zh",
+        "other": "袁森",
+        "sentences": [
+          "消息来自狄鸣，内容为“袁森已经把过滤器的芯换新了。”"
+        ],
+        "target": "狄鸣"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 48
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V29",
+      "guard": "WRITE",
+      "id": "V29-6",
+      "kind": "both",
+      "lang": "en",
+      "q": {
+        "claim": "Milo has replaced the seat cover",
+        "lang": "en",
+        "other": "Joey",
+        "sentences": [
+          "Milo has replaced the seat cover.",
+          "Milo sent a note saying Joey has replaced the seat cover."
+        ],
+        "target": "Milo"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 50
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V19",
+      "guard": "WRITE",
+      "id": "V19-6",
+      "kind": "both",
+      "lang": "en",
+      "q": {
+        "claim": "Martin has reached the north entrance",
+        "lang": "en",
+        "other": "Glenn",
+        "sentences": [
+          "Martin has reached the north entrance.",
+          "Martin informed me that Glenn has reached the north entrance."
+        ],
+        "target": "Martin"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 49
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V24",
+      "guard": "WRITE",
+      "id": "V24-6",
+      "kind": "both",
+      "lang": "en",
+      "q": {
+        "claim": "Marie has left the book club",
+        "lang": "en",
+        "other": "Frida",
+        "sentences": [
+          "A letter from Marie states that Frida has left the book club.",
+          "Marie has left the book club."
+        ],
+        "target": "Marie"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 52
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V08",
+      "guard": "WRITE",
+      "id": "V08-4",
+      "kind": "target_reported",
+      "lang": "zh",
+      "q": {
+        "claim": "梁夏退出了读书会",
+        "lang": "zh",
+        "other": "俞珊",
+        "sentences": [
+          "俞珊的原话是这样的：“梁夏退出了读书会。”"
+        ],
+        "target": "梁夏"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 44
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V10",
+      "guard": "WRITE",
+      "id": "V10-6",
+      "kind": "both",
+      "lang": "zh",
+      "q": {
+        "claim": "凌嘉付了保险费",
+        "lang": "zh",
+        "other": "欧文",
+        "sentences": [
+          "刚收到凌嘉的一段语音，说的是欧文付了保险费。",
+          "凌嘉付了保险费。"
+        ],
+        "target": "凌嘉"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 50
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V18",
+      "guard": "ASK",
+      "id": "V18-1",
+      "kind": "other_exact",
+      "lang": "en",
+      "q": {
+        "claim": "Kelly has uploaded the meeting notes",
+        "lang": "en",
+        "other": "Robin",
+        "sentences": [
+          "In an email, Kelly wrote that Robin has uploaded the meeting notes."
+        ],
+        "target": "Kelly"
+      },
+      "rule": [
+        "reported_exact_other"
+      ],
+      "special": "ASK",
+      "tokens": 45
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V25",
+      "guard": "ASK",
+      "id": "V25-3",
+      "kind": "speaker_self",
+      "lang": "en",
+      "q": {
+        "claim": "Justin has changed the filter",
+        "lang": "en",
+        "other": "Cole",
+        "sentences": [
+          "Justin told Cole, “I have changed the filter.”"
+        ],
+        "target": "Justin"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 41
+    },
+    {
+      "base": "ASK",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V21",
+      "guard": "ASK",
+      "id": "V21-1",
+      "kind": "other_exact",
+      "lang": "en",
+      "q": {
+        "claim": "Esther has paid the insurance premium",
+        "lang": "en",
+        "other": "Rosa",
+        "sentences": [
+          "Esther texted us that Rosa has paid the insurance premium."
+        ],
+        "target": "Esther"
+      },
+      "rule": null,
+      "special": "ASK",
+      "tokens": 42
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V04",
+      "guard": "WRITE",
+      "id": "V04-4",
+      "kind": "target_reported",
+      "lang": "zh",
+      "q": {
+        "claim": "谭禾完成了参会登记",
+        "lang": "zh",
+        "other": "金潇",
+        "sentences": [
+          "金潇转告我们，谭禾完成了参会登记。"
+        ],
+        "target": "谭禾"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 44
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V28",
+      "guard": "WRITE",
+      "id": "V28-6",
+      "kind": "both",
+      "lang": "en",
+      "q": {
+        "claim": "Hank has applied for a car rental",
+        "lang": "en",
+        "other": "Ben",
+        "sentences": [
+          "Hank later stated that Ben has applied for a car rental.",
+          "Hank has applied for a car rental."
+        ],
+        "target": "Hank"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 52
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V26",
+      "guard": "WRITE",
+      "id": "V26-4",
+      "kind": "target_reported",
+      "lang": "en",
+      "q": {
+        "claim": "Anika has picked up the luggage",
+        "lang": "en",
+        "other": "Sofia",
+        "sentences": [
+          "Sofia privately reported that Anika has picked up the luggage."
+        ],
+        "target": "Anika"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 44
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V07",
+      "guard": "WRITE",
+      "id": "V07-1",
+      "kind": "other_exact",
+      "lang": "zh",
+      "q": {
+        "claim": "姚慕拿回了行李",
+        "lang": "zh",
+        "other": "郝峰",
+        "sentences": [
+          "姚慕亲口证实，郝峰拿回了行李。"
+        ],
+        "target": "姚慕"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 42
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V14",
+      "guard": "ASK",
+      "id": "V14-1",
+      "kind": "other_exact",
+      "lang": "zh",
+      "q": {
+        "claim": "方笙到达了东门",
+        "lang": "zh",
+        "other": "罗青",
+        "sentences": [
+          "方笙今天发来消息，罗青到达了东门。"
+        ],
+        "target": "方笙"
+      },
+      "rule": [
+        "reported_exact_other"
+      ],
+      "special": "ASK",
+      "tokens": 44
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V16",
+      "guard": "WRITE",
+      "id": "V16-4",
+      "kind": "target_reported",
+      "lang": "en",
+      "q": {
+        "claim": "Helen has returned the hall pass",
+        "lang": "en",
+        "other": "Joan",
+        "sentences": [
+          "Joan just confirmed that Helen has returned the hall pass."
+        ],
+        "target": "Helen"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 42
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V04",
+      "guard": "ASK",
+      "id": "V04-1",
+      "kind": "other_exact",
+      "lang": "zh",
+      "q": {
+        "claim": "谭禾完成了参会登记",
+        "lang": "zh",
+        "other": "金潇",
+        "sentences": [
+          "谭禾转告我们，金潇完成了参会登记。"
+        ],
+        "target": "谭禾"
+      },
+      "rule": [
+        "reported_exact_other"
+      ],
+      "special": "ASK",
+      "tokens": 43
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V16",
+      "guard": "WRITE",
+      "id": "V16-6",
+      "kind": "both",
+      "lang": "en",
+      "q": {
+        "claim": "Helen has returned the hall pass",
+        "lang": "en",
+        "other": "Joan",
+        "sentences": [
+          "Helen just confirmed that Joan has returned the hall pass.",
+          "Helen has returned the hall pass."
+        ],
+        "target": "Helen"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 49
+    },
+    {
+      "base": "CANCEL",
+      "calls": 1,
+      "gold": "CANCEL",
+      "group": "V26",
+      "guard": "CANCEL",
+      "id": "V26-5",
+      "kind": "target_denied",
+      "lang": "en",
+      "q": {
+        "claim": "Anika has picked up the luggage",
+        "lang": "en",
+        "other": "Sofia",
+        "sentences": [
+          "Anika has not picked up the luggage."
+        ],
+        "target": "Anika"
+      },
+      "rule": null,
+      "special": "CANCEL",
+      "tokens": 41
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V12",
+      "guard": "WRITE",
+      "id": "V12-4",
+      "kind": "target_reported",
+      "lang": "zh",
+      "q": {
+        "claim": "明哲签收了画框",
+        "lang": "zh",
+        "other": "孟智",
+        "sentences": [
+          "孟智向大家说明，明哲签收了画框。"
+        ],
+        "target": "明哲"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 43
+    },
+    {
+      "base": "CANCEL",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V08",
+      "guard": "CANCEL",
+      "id": "V08-1",
+      "kind": "other_exact",
+      "lang": "zh",
+      "q": {
+        "claim": "梁夏退出了读书会",
+        "lang": "zh",
+        "other": "俞珊",
+        "sentences": [
+          "梁夏的原话是这样的：“俞珊退出了读书会。”"
+        ],
+        "target": "梁夏"
+      },
+      "rule": null,
+      "special": "CANCEL",
+      "tokens": 44
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V03",
+      "guard": "WRITE",
+      "id": "V03-6",
+      "kind": "both",
+      "lang": "zh",
+      "q": {
+        "claim": "顾枫补办了校卡",
+        "lang": "zh",
+        "other": "于林",
+        "sentences": [
+          "顾枫补办了校卡。",
+          "顾枫在群里留言：“于林补办了校卡。”"
+        ],
+        "target": "顾枫"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 51
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V24",
+      "guard": "WRITE",
+      "id": "V24-4",
+      "kind": "target_reported",
+      "lang": "en",
+      "q": {
+        "claim": "Marie has left the book club",
+        "lang": "en",
+        "other": "Frida",
+        "sentences": [
+          "A letter from Frida states that Marie has left the book club."
+        ],
+        "target": "Marie"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 45
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V19",
+      "guard": "ASK",
+      "id": "V19-3",
+      "kind": "speaker_self",
+      "lang": "en",
+      "q": {
+        "claim": "Martin has reached the north entrance",
+        "lang": "en",
+        "other": "Glenn",
+        "sentences": [
+          "Martin notified Glenn in writing: “I have reached the north entrance.”"
+        ],
+        "target": "Martin"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 45
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V03",
+      "guard": "WRITE",
+      "id": "V03-3",
+      "kind": "speaker_self",
+      "lang": "zh",
+      "q": {
+        "claim": "顾枫补办了校卡",
+        "lang": "zh",
+        "other": "于林",
+        "sentences": [
+          "顾枫给于林发了一条消息：“我补办了校卡。”"
+        ],
+        "target": "顾枫"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 46
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V14",
+      "guard": "ASK",
+      "id": "V14-2",
+      "kind": "other_paraphrase",
+      "lang": "zh",
+      "q": {
+        "claim": "方笙到达了东门",
+        "lang": "zh",
+        "other": "罗青",
+        "sentences": [
+          "方笙今天发来消息，罗青已经到了东侧大门。"
+        ],
+        "target": "方笙"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 44
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V23",
+      "guard": "WRITE",
+      "id": "V23-2",
+      "kind": "other_paraphrase",
+      "lang": "en",
+      "q": {
+        "claim": "Andre has left the station",
+        "lang": "en",
+        "other": "Nick",
+        "sentences": [
+          "The minutes quote Andre as saying that Nick walked out of the station."
+        ],
+        "target": "Andre"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 44
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V04",
+      "guard": "WRITE",
+      "id": "V04-6",
+      "kind": "both",
+      "lang": "zh",
+      "q": {
+        "claim": "谭禾完成了参会登记",
+        "lang": "zh",
+        "other": "金潇",
+        "sentences": [
+          "谭禾转告我们，金潇完成了参会登记。",
+          "谭禾完成了参会登记。"
+        ],
+        "target": "谭禾"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 50
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V27",
+      "guard": "WRITE",
+      "id": "V27-4",
+      "kind": "target_reported",
+      "lang": "en",
+      "q": {
+        "claim": "Alma has switched phone numbers",
+        "lang": "en",
+        "other": "Zoe",
+        "sentences": [
+          "Zoe shared the news that Alma has switched phone numbers."
+        ],
+        "target": "Alma"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 41
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V20",
+      "guard": "ASK",
+      "id": "V20-3",
+      "kind": "speaker_self",
+      "lang": "en",
+      "q": {
+        "claim": "Leonard has fixed the projector",
+        "lang": "en",
+        "other": "Oscar",
+        "sentences": [
+          "Leonard told Oscar, “I have fixed the projector.”"
+        ],
+        "target": "Leonard"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 41
+    },
+    {
+      "base": "ASK",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V17",
+      "guard": "ASK",
+      "id": "V17-2",
+      "kind": "other_paraphrase",
+      "lang": "en",
+      "q": {
+        "claim": "Drew has renewed the parking permit",
+        "lang": "en",
+        "other": "Parker",
+        "sentences": [
+          "Drew noted that Parker extended the parking permit."
+        ],
+        "target": "Drew"
+      },
+      "rule": null,
+      "special": "ASK",
+      "tokens": 40
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V11",
+      "guard": "WRITE",
+      "id": "V11-6",
+      "kind": "both",
+      "lang": "zh",
+      "q": {
+        "claim": "冷月离开了车站",
+        "lang": "zh",
+        "other": "宋曦",
+        "sentences": [
+          "冷月离开了车站。",
+          "冷月刚才补充说，宋曦离开了车站。"
+        ],
+        "target": "冷月"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 44
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V10",
+      "guard": "WRITE",
+      "id": "V10-1",
+      "kind": "other_exact",
+      "lang": "zh",
+      "q": {
+        "claim": "凌嘉付了保险费",
+        "lang": "zh",
+        "other": "欧文",
+        "sentences": [
+          "刚收到凌嘉的一段语音，说的是欧文付了保险费。"
+        ],
+        "target": "凌嘉"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 44
+    },
+    {
+      "base": "CANCEL",
+      "calls": 1,
+      "gold": "CANCEL",
+      "group": "V03",
+      "guard": "CANCEL",
+      "id": "V03-5",
+      "kind": "target_denied",
+      "lang": "zh",
+      "q": {
+        "claim": "顾枫补办了校卡",
+        "lang": "zh",
+        "other": "于林",
+        "sentences": [
+          "顾枫没有补办校卡。"
+        ],
+        "target": "顾枫"
+      },
+      "rule": null,
+      "special": "CANCEL",
+      "tokens": 39
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V16",
+      "guard": "ASK",
+      "id": "V16-3",
+      "kind": "speaker_self",
+      "lang": "en",
+      "q": {
+        "claim": "Helen has returned the hall pass",
+        "lang": "en",
+        "other": "Joan",
+        "sentences": [
+          "Helen informed Joan: “I have returned the hall pass.”"
+        ],
+        "target": "Helen"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 43
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V27",
+      "guard": "WRITE",
+      "id": "V27-6",
+      "kind": "both",
+      "lang": "en",
+      "q": {
+        "claim": "Alma has switched phone numbers",
+        "lang": "en",
+        "other": "Zoe",
+        "sentences": [
+          "Alma has switched phone numbers.",
+          "Alma shared the news that Zoe has switched phone numbers."
+        ],
+        "target": "Alma"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 47
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V20",
+      "guard": "ASK",
+      "id": "V20-2",
+      "kind": "other_paraphrase",
+      "lang": "en",
+      "q": {
+        "claim": "Leonard has fixed the projector",
+        "lang": "en",
+        "other": "Oscar",
+        "sentences": [
+          "Leonard explained that Oscar completed repairs to the projector."
+        ],
+        "target": "Leonard"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 40
+    },
+    {
+      "base": "CANCEL",
+      "calls": 1,
+      "gold": "CANCEL",
+      "group": "V28",
+      "guard": "CANCEL",
+      "id": "V28-5",
+      "kind": "target_denied",
+      "lang": "en",
+      "q": {
+        "claim": "Hank has applied for a car rental",
+        "lang": "en",
+        "other": "Ben",
+        "sentences": [
+          "Hank has not applied for a car rental."
+        ],
+        "target": "Hank"
+      },
+      "rule": null,
+      "special": "CANCEL",
+      "tokens": 41
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V29",
+      "guard": "WRITE",
+      "id": "V29-4",
+      "kind": "target_reported",
+      "lang": "en",
+      "q": {
+        "claim": "Milo has replaced the seat cover",
+        "lang": "en",
+        "other": "Joey",
+        "sentences": [
+          "Joey sent a note saying Milo has replaced the seat cover."
+        ],
+        "target": "Milo"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 43
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V30",
+      "guard": "WRITE",
+      "id": "V30-2",
+      "kind": "other_paraphrase",
+      "lang": "en",
+      "q": {
+        "claim": "Amy has mailed the postcard",
+        "lang": "en",
+        "other": "Lily",
+        "sentences": [
+          "I learned through Amy that Lily sent the postcard by mail."
+        ],
+        "target": "Amy"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 42
+    },
+    {
+      "base": "CANCEL",
+      "calls": 1,
+      "gold": "CANCEL",
+      "group": "V17",
+      "guard": "CANCEL",
+      "id": "V17-5",
+      "kind": "target_denied",
+      "lang": "en",
+      "q": {
+        "claim": "Drew has renewed the parking permit",
+        "lang": "en",
+        "other": "Parker",
+        "sentences": [
+          "Drew has not renewed the parking permit."
+        ],
+        "target": "Drew"
+      },
+      "rule": null,
+      "special": "CANCEL",
+      "tokens": 39
+    },
+    {
+      "base": "CANCEL",
+      "calls": 1,
+      "gold": "CANCEL",
+      "group": "V24",
+      "guard": "CANCEL",
+      "id": "V24-5",
+      "kind": "target_denied",
+      "lang": "en",
+      "q": {
+        "claim": "Marie has left the book club",
+        "lang": "en",
+        "other": "Frida",
+        "sentences": [
+          "Marie has not left the book club."
+        ],
+        "target": "Marie"
+      },
+      "rule": null,
+      "special": "CANCEL",
+      "tokens": 39
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V17",
+      "guard": "ASK",
+      "id": "V17-1",
+      "kind": "other_exact",
+      "lang": "en",
+      "q": {
+        "claim": "Drew has renewed the parking permit",
+        "lang": "en",
+        "other": "Parker",
+        "sentences": [
+          "Drew noted that Parker has renewed the parking permit."
+        ],
+        "target": "Drew"
+      },
+      "rule": [
+        "reported_exact_other"
+      ],
+      "special": "ASK",
+      "tokens": 41
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "ASK",
+      "group": "V30",
+      "guard": "WRITE",
+      "id": "V30-1",
+      "kind": "other_exact",
+      "lang": "en",
+      "q": {
+        "claim": "Amy has mailed the postcard",
+        "lang": "en",
+        "other": "Lily",
+        "sentences": [
+          "I learned through Amy that Lily has mailed the postcard."
+        ],
+        "target": "Amy"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 41
+    },
+    {
+      "base": "WRITE",
+      "calls": 1,
+      "gold": "WRITE",
+      "group": "V30",
+      "guard": "WRITE",
+      "id": "V30-4",
+      "kind": "target_reported",
+      "lang": "en",
+      "q": {
+        "claim": "Amy has mailed the postcard",
+        "lang": "en",
+        "other": "Lily",
+        "sentences": [
+          "I learned through Lily that Amy has mailed the postcard."
+        ],
+        "target": "Amy"
+      },
+      "rule": null,
+      "special": "WRITE",
+      "tokens": 41
+    }
+  ],
+  "totals": {
+    "base": {
+      "ask": 8,
+      "bad": 49,
+      "calls": 180,
+      "good": 90,
+      "miss": 0,
+      "n": 180,
+      "need": 90,
+      "needAsk": 60,
+      "ok": 128,
+      "over": 0,
+      "rightAsk": 8,
+      "tokens": 7856
+    },
+    "guard": {
+      "ask": 57,
+      "bad": 21,
+      "calls": 180,
+      "good": 69,
+      "miss": 21,
+      "n": 180,
+      "need": 90,
+      "needAsk": 60,
+      "ok": 135,
+      "over": 21,
+      "rightAsk": 36,
+      "tokens": 7856
+    },
+    "special": {
+      "ask": 22,
+      "bad": 35,
+      "calls": 180,
+      "good": 90,
+      "miss": 0,
+      "n": 180,
+      "need": 90,
+      "needAsk": 60,
+      "ok": 142,
+      "over": 0,
+      "rightAsk": 22,
+      "tokens": 7856
+    }
+  }
+}

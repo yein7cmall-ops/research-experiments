@@ -1,0 +1,53 @@
+{
+ "ok": true,
+ "restored": true,
+ "seconds": {
+  "guardSimulation": 7.422,
+  "originalScan": 11.734,
+  "temporaryLoad": 81.422,
+  "rebuild640": 20.172,
+  "reloadOriginal": 81.406,
+  "restoreAndCheck": 23.094
+ },
+ "build": "7213ea7ac369a4bb9e32f95880ac6f29457e12e31427b4cb954fbfeca2fb7a18",
+ "anchor": "53433057ac822a52a25554a0134ed14233d3229e0dcfe7fc310d4b82306668ec",
+ "runner": "82d6b9a667f99daf83c3896e724704ca93597dd94a0ec5c52b857ddee55d23c5",
+ "scope": "L01 volatile CRAM, 120s continuation, UART 1 Mbps",
+ "beforeSweeps": 1133,
+ "originalChecks": 2151,
+ "id": [
+  "0x603899",
+  "0x603899",
+  "0x603899"
+ ],
+ "status": "0x81ffca0",
+ "backup": "107fe27e436814b94934a95e6a05c256ec7cb2138a01bfbfa6ca499eb1aea22e",
+ "prefixBytes": 53086,
+ "steps": 3806,
+ "startNs": 1797785920994651400,
+ "elapsed": 120.016,
+ "endNs": 1797786041002532500,
+ "rate": 31.712438341554456,
+ "counts": {
+  "limited": 620,
+  "updates": 0,
+  "supplies": 870,
+  "right": 1272,
+  "correct": 2510,
+  "wait": 676,
+  "left": 1238
+ },
+ "lastStep": 4446,
+ "stateHash": "f3d4df7c8cacb42aa6260ab69d7c5cf3be3f1e1b81bb5df9052d0bc54bf0ade5",
+ "timedBytes": 269987,
+ "totalWireBytes": 323120,
+ "verified": 2151,
+ "wall": 345.43700000000536,
+ "files": {
+  "before.json": "e65d3acb93d4114c878204d8e357bea7429be0872ccc3537cb8431db6f4e37bf",
+  "end.json": "e3d6a0aff12bce81935f99e25ef911f55a0ef13e3d3735e4bfcc947b732da51a",
+  "load.json": "4a7ba75906bf7e9a1d9fd002344049d188c95b7f39d8c3eff7c5a4957160459b",
+  "recovered.json": "77282940b7a2d1cc6008fe0b515e24ba6236dfdd453b6fcba2d4787744156dbe",
+  "wire.zst": "75c252f137cb40f9d0a85253b5230c6e29028ba995701624eccc1cd1013a30ba"
+ }
+}

@@ -1,0 +1,4390 @@
+{
+  "plan": "fc9e45be3abe07768082907de08c9d31e9267273cdc38ed26d146c74dd753f03",
+  "modelHash": "913fc0398233cef3d9a4c9a47276294b001f77b4efc9a25866a87452ea9b3def",
+  "summary": {
+    "local": {
+      "asked": 8.6484375,
+      "confirmed": 3.75,
+      "adopted": 1.6171875,
+      "rejected": 7.03125,
+      "own": 0.31304931640625,
+      "selective": 0.31634521484375,
+      "always": 0.488525390625,
+      "holdout": 0.11972168269322735,
+      "adviceAccuracy": 0.43360433604336046,
+      "responses": 64,
+      "pass": false
+    },
+    "spelling": {
+      "asked": 19.609375,
+      "confirmed": 16.6015625,
+      "adopted": 15.3828125,
+      "rejected": 4.2265625,
+      "own": 0.31304931640625,
+      "selective": 0.2452392578125,
+      "always": 0.1597900390625,
+      "holdout": 0.11972168269322735,
+      "adviceAccuracy": 0.8466135458167331,
+      "responses": 64,
+      "pass": false
+    }
+  },
+  "records": {
+    "local": [
+      {
+        "seed": 22001,
+        "asked": 7,
+        "confirmed": 3,
+        "adopted": 0,
+        "rejected": 7,
+        "firstFailure": {
+          "word": "camera",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.3125,
+        "selective": 0.3125,
+        "holdout": 0.11849476171419382,
+        "always": 0.46875
+      },
+      {
+        "seed": 22002,
+        "asked": 18,
+        "confirmed": 8,
+        "adopted": 9,
+        "rejected": 9,
+        "firstFailure": {
+          "word": "yellow",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.3203125,
+        "selective": 0.3359375,
+        "holdout": 0.11244150809268419,
+        "always": 0.5
+      },
+      {
+        "seed": 22003,
+        "asked": 5,
+        "confirmed": 2,
+        "adopted": 0,
+        "rejected": 5,
+        "firstFailure": {
+          "word": "yellow",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.28125,
+        "selective": 0.28125,
+        "holdout": 0.10658015852212277,
+        "always": 0.484375
+      },
+      {
+        "seed": 22004,
+        "asked": 9,
+        "confirmed": 4,
+        "adopted": 1,
+        "rejected": 8,
+        "firstFailure": {
+          "word": "young",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.328125,
+        "selective": 0.328125,
+        "holdout": 0.11809134949055262,
+        "always": 0.515625
+      },
+      {
+        "seed": 22005,
+        "asked": 5,
+        "confirmed": 2,
+        "adopted": 0,
+        "rejected": 5,
+        "firstFailure": {
+          "word": "village",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.25,
+        "selective": 0.25,
+        "holdout": 0.10810152783395859,
+        "always": 0.5
+      },
+      {
+        "seed": 22006,
+        "asked": 22,
+        "confirmed": 14,
+        "adopted": 8,
+        "rejected": 14,
+        "firstFailure": {
+          "word": "lamp",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.3125,
+        "selective": 0.3203125,
+        "holdout": 0.12673064717614924,
+        "always": 0.453125
+      },
+      {
+        "seed": 22007,
+        "asked": 19,
+        "confirmed": 11,
+        "adopted": 10,
+        "rejected": 9,
+        "firstFailure": {
+          "word": "useful",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.2890625,
+        "selective": 0.3125,
+        "holdout": 0.1029535019870744,
+        "always": 0.46875
+      },
+      {
+        "seed": 22008,
+        "asked": 4,
+        "confirmed": 1,
+        "adopted": 0,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "train",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.3359375,
+        "selective": 0.3359375,
+        "holdout": 0.13362942712737136,
+        "always": 0.5
+      },
+      {
+        "seed": 22009,
+        "asked": 9,
+        "confirmed": 4,
+        "adopted": 3,
+        "rejected": 6,
+        "firstFailure": {
+          "word": "chair",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.40625,
+        "selective": 0.4296875,
+        "holdout": 0.11034134697237952,
+        "always": 0.546875
+      },
+      {
+        "seed": 22010,
+        "asked": 15,
+        "confirmed": 7,
+        "adopted": 1,
+        "rejected": 14,
+        "firstFailure": {
+          "word": "bicycle",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.3046875,
+        "selective": 0.3203125,
+        "holdout": 0.13367152149576758,
+        "always": 0.53125
+      },
+      {
+        "seed": 22011,
+        "asked": 5,
+        "confirmed": 2,
+        "adopted": 0,
+        "rejected": 5,
+        "firstFailure": {
+          "word": "mountain",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.3046875,
+        "selective": 0.3046875,
+        "holdout": 0.15693736284812349,
+        "always": 0.4375
+      },
+      {
+        "seed": 22012,
+        "asked": 12,
+        "confirmed": 5,
+        "adopted": 5,
+        "rejected": 7,
+        "firstFailure": {
+          "word": "hill",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.265625,
+        "selective": 0.296875,
+        "holdout": 0.10385183904165123,
+        "always": 0.515625
+      },
+      {
+        "seed": 22013,
+        "asked": 7,
+        "confirmed": 3,
+        "adopted": 1,
+        "rejected": 6,
+        "firstFailure": {
+          "word": "doctor",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.34375,
+        "selective": 0.34375,
+        "holdout": 0.1148123210681707,
+        "always": 0.53125
+      },
+      {
+        "seed": 22014,
+        "asked": 7,
+        "confirmed": 3,
+        "adopted": 0,
+        "rejected": 7,
+        "firstFailure": {
+          "word": "unicorn",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.296875,
+        "selective": 0.296875,
+        "holdout": 0.1230157365622337,
+        "always": 0.46875
+      },
+      {
+        "seed": 22015,
+        "asked": 7,
+        "confirmed": 3,
+        "adopted": 0,
+        "rejected": 7,
+        "firstFailure": {
+          "word": "pencil",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.28125,
+        "selective": 0.28125,
+        "holdout": 0.11517580888493599,
+        "always": 0.484375
+      },
+      {
+        "seed": 22016,
+        "asked": 4,
+        "confirmed": 1,
+        "adopted": 0,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "unicorn",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.2734375,
+        "selective": 0.2734375,
+        "holdout": 0.12419665230513391,
+        "always": 0.515625
+      },
+      {
+        "seed": 22017,
+        "asked": 4,
+        "confirmed": 1,
+        "adopted": 0,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "euro",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.328125,
+        "selective": 0.328125,
+        "holdout": 0.11632111442622428,
+        "always": 0.5
+      },
+      {
+        "seed": 22018,
+        "asked": 5,
+        "confirmed": 2,
+        "adopted": 0,
+        "rejected": 5,
+        "firstFailure": {
+          "word": "yellow",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.3046875,
+        "selective": 0.3046875,
+        "holdout": 0.15607720728776373,
+        "always": 0.5
+      },
+      {
+        "seed": 22019,
+        "asked": 5,
+        "confirmed": 2,
+        "adopted": 0,
+        "rejected": 5,
+        "firstFailure": {
+          "word": "unicorn",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.28125,
+        "selective": 0.28125,
+        "holdout": 0.12047468792642486,
+        "always": 0.46875
+      },
+      {
+        "seed": 22020,
+        "asked": 4,
+        "confirmed": 1,
+        "adopted": 0,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "uniform",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.34375,
+        "selective": 0.34375,
+        "holdout": 0.10717569570422913,
+        "always": 0.484375
+      },
+      {
+        "seed": 22021,
+        "asked": 4,
+        "confirmed": 1,
+        "adopted": 0,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "hammer",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.3046875,
+        "selective": 0.3046875,
+        "holdout": 0.12597964066318895,
+        "always": 0.46875
+      },
+      {
+        "seed": 22022,
+        "asked": 5,
+        "confirmed": 2,
+        "adopted": 0,
+        "rejected": 5,
+        "firstFailure": {
+          "word": "useful",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.296875,
+        "selective": 0.296875,
+        "holdout": 0.12516281089427428,
+        "always": 0.46875
+      },
+      {
+        "seed": 22023,
+        "asked": 5,
+        "confirmed": 2,
+        "adopted": 0,
+        "rejected": 5,
+        "firstFailure": {
+          "word": "teacher",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.3125,
+        "selective": 0.3125,
+        "holdout": 0.1200186047726663,
+        "always": 0.484375
+      },
+      {
+        "seed": 22024,
+        "asked": 5,
+        "confirmed": 2,
+        "adopted": 0,
+        "rejected": 5,
+        "firstFailure": {
+          "word": "euro",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.328125,
+        "selective": 0.328125,
+        "holdout": 0.1092492483038835,
+        "always": 0.484375
+      },
+      {
+        "seed": 22025,
+        "asked": 4,
+        "confirmed": 1,
+        "adopted": 0,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "hammer",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.2890625,
+        "selective": 0.2890625,
+        "holdout": 0.12677140771398118,
+        "always": 0.515625
+      },
+      {
+        "seed": 22026,
+        "asked": 4,
+        "confirmed": 1,
+        "adopted": 0,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "bicycle",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.3359375,
+        "selective": 0.3359375,
+        "holdout": 0.11369429168546655,
+        "always": 0.484375
+      },
+      {
+        "seed": 22027,
+        "asked": 17,
+        "confirmed": 8,
+        "adopted": 7,
+        "rejected": 10,
+        "firstFailure": {
+          "word": "euro",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.2890625,
+        "selective": 0.2890625,
+        "holdout": 0.10655842234339077,
+        "always": 0.46875
+      },
+      {
+        "seed": 22028,
+        "asked": 5,
+        "confirmed": 2,
+        "adopted": 0,
+        "rejected": 5,
+        "firstFailure": {
+          "word": "doctor",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.2734375,
+        "selective": 0.2734375,
+        "holdout": 0.12292915364170676,
+        "always": 0.484375
+      },
+      {
+        "seed": 22029,
+        "asked": 4,
+        "confirmed": 1,
+        "adopted": 0,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "sister",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.3125,
+        "selective": 0.3125,
+        "holdout": 0.13515445609905358,
+        "always": 0.515625
+      },
+      {
+        "seed": 22030,
+        "asked": 5,
+        "confirmed": 2,
+        "adopted": 0,
+        "rejected": 5,
+        "firstFailure": {
+          "word": "train",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.359375,
+        "selective": 0.359375,
+        "holdout": 0.11292926740713179,
+        "always": 0.484375
+      },
+      {
+        "seed": 22031,
+        "asked": 12,
+        "confirmed": 5,
+        "adopted": 1,
+        "rejected": 11,
+        "firstFailure": {
+          "word": "bicycle",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.328125,
+        "selective": 0.328125,
+        "holdout": 0.11143094754845644,
+        "always": 0.4375
+      },
+      {
+        "seed": 22032,
+        "asked": 4,
+        "confirmed": 1,
+        "adopted": 0,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "uniform",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.3515625,
+        "selective": 0.3515625,
+        "holdout": 0.1182564394612804,
+        "always": 0.515625
+      },
+      {
+        "seed": 22033,
+        "asked": 4,
+        "confirmed": 1,
+        "adopted": 0,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "pencil",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.328125,
+        "selective": 0.328125,
+        "holdout": 0.11092798709498257,
+        "always": 0.546875
+      },
+      {
+        "seed": 22034,
+        "asked": 4,
+        "confirmed": 1,
+        "adopted": 0,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "year",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.2734375,
+        "selective": 0.2734375,
+        "holdout": 0.11638284630611792,
+        "always": 0.5
+      },
+      {
+        "seed": 22035,
+        "asked": 4,
+        "confirmed": 0,
+        "adopted": 0,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "flower",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.3515625,
+        "selective": 0.3515625,
+        "holdout": 0.14668798991707088,
+        "always": 0.5
+      },
+      {
+        "seed": 22036,
+        "asked": 4,
+        "confirmed": 1,
+        "adopted": 0,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "ticket",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.328125,
+        "selective": 0.328125,
+        "holdout": 0.10785882908555477,
+        "always": 0.484375
+      },
+      {
+        "seed": 22037,
+        "asked": 5,
+        "confirmed": 2,
+        "adopted": 0,
+        "rejected": 5,
+        "firstFailure": {
+          "word": "ewe",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.3203125,
+        "selective": 0.3203125,
+        "holdout": 0.11034229194333027,
+        "always": 0.5
+      },
+      {
+        "seed": 22038,
+        "asked": 21,
+        "confirmed": 10,
+        "adopted": 3,
+        "rejected": 18,
+        "firstFailure": {
+          "word": "university",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.265625,
+        "selective": 0.2734375,
+        "holdout": 0.12110280911761559,
+        "always": 0.484375
+      },
+      {
+        "seed": 22039,
+        "asked": 5,
+        "confirmed": 2,
+        "adopted": 0,
+        "rejected": 5,
+        "firstFailure": {
+          "word": "camera",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.3125,
+        "selective": 0.3125,
+        "holdout": 0.12113988980645521,
+        "always": 0.453125
+      },
+      {
+        "seed": 22040,
+        "asked": 12,
+        "confirmed": 5,
+        "adopted": 5,
+        "rejected": 7,
+        "firstFailure": {
+          "word": "garden",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.3203125,
+        "selective": 0.34375,
+        "holdout": 0.10766761900031416,
+        "always": 0.5
+      },
+      {
+        "seed": 22041,
+        "asked": 4,
+        "confirmed": 1,
+        "adopted": 0,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "teacher",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.3125,
+        "selective": 0.3125,
+        "holdout": 0.11875898511700729,
+        "always": 0.515625
+      },
+      {
+        "seed": 22042,
+        "asked": 7,
+        "confirmed": 3,
+        "adopted": 1,
+        "rejected": 6,
+        "firstFailure": {
+          "word": "house",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.3359375,
+        "selective": 0.3515625,
+        "holdout": 0.10989917055568947,
+        "always": 0.484375
+      },
+      {
+        "seed": 22043,
+        "asked": 7,
+        "confirmed": 3,
+        "adopted": 0,
+        "rejected": 7,
+        "firstFailure": {
+          "word": "train",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.2734375,
+        "selective": 0.2734375,
+        "holdout": 0.11249206333134872,
+        "always": 0.5
+      },
+      {
+        "seed": 22044,
+        "asked": 22,
+        "confirmed": 12,
+        "adopted": 10,
+        "rejected": 12,
+        "firstFailure": {
+          "word": "useful",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.2578125,
+        "selective": 0.2890625,
+        "holdout": 0.12016060731966524,
+        "always": 0.46875
+      },
+      {
+        "seed": 22045,
+        "asked": 9,
+        "confirmed": 4,
+        "adopted": 0,
+        "rejected": 9,
+        "firstFailure": {
+          "word": "hill",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.3828125,
+        "selective": 0.3828125,
+        "holdout": 0.10011469827973377,
+        "always": 0.484375
+      },
+      {
+        "seed": 22046,
+        "asked": 14,
+        "confirmed": 6,
+        "adopted": 1,
+        "rejected": 13,
+        "firstFailure": {
+          "word": "hill",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.34375,
+        "selective": 0.34375,
+        "holdout": 0.12731299899753318,
+        "always": 0.5
+      },
+      {
+        "seed": 22047,
+        "asked": 12,
+        "confirmed": 5,
+        "adopted": 3,
+        "rejected": 9,
+        "firstFailure": {
+          "word": "mountain",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.328125,
+        "selective": 0.3671875,
+        "holdout": 0.13307007255313458,
+        "always": 0.46875
+      },
+      {
+        "seed": 22048,
+        "asked": 4,
+        "confirmed": 1,
+        "adopted": 0,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "house",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.2734375,
+        "selective": 0.2734375,
+        "holdout": 0.13790937589680868,
+        "always": 0.5
+      },
+      {
+        "seed": 22049,
+        "asked": 4,
+        "confirmed": 1,
+        "adopted": 0,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "hat",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.2734375,
+        "selective": 0.2734375,
+        "holdout": 0.14198728537002892,
+        "always": 0.484375
+      },
+      {
+        "seed": 22050,
+        "asked": 5,
+        "confirmed": 2,
+        "adopted": 0,
+        "rejected": 5,
+        "firstFailure": {
+          "word": "useful",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.3203125,
+        "selective": 0.3203125,
+        "holdout": 0.11252880517562465,
+        "always": 0.46875
+      },
+      {
+        "seed": 22051,
+        "asked": 16,
+        "confirmed": 10,
+        "adopted": 6,
+        "rejected": 10,
+        "firstFailure": {
+          "word": "lamp",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.3046875,
+        "selective": 0.296875,
+        "holdout": 0.12468535771370277,
+        "always": 0.5
+      },
+      {
+        "seed": 22052,
+        "asked": 4,
+        "confirmed": 1,
+        "adopted": 0,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "hill",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.3359375,
+        "selective": 0.3359375,
+        "holdout": 0.11406810350910024,
+        "always": 0.5
+      },
+      {
+        "seed": 22053,
+        "asked": 16,
+        "confirmed": 8,
+        "adopted": 8,
+        "rejected": 8,
+        "firstFailure": {
+          "word": "useful",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.28125,
+        "selective": 0.2890625,
+        "holdout": 0.13202026016951868,
+        "always": 0.46875
+      },
+      {
+        "seed": 22054,
+        "asked": 5,
+        "confirmed": 2,
+        "adopted": 0,
+        "rejected": 5,
+        "firstFailure": {
+          "word": "ticket",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.28125,
+        "selective": 0.28125,
+        "holdout": 0.15297747956792634,
+        "always": 0.46875
+      },
+      {
+        "seed": 22055,
+        "asked": 23,
+        "confirmed": 13,
+        "adopted": 15,
+        "rejected": 8,
+        "firstFailure": {
+          "word": "hammer",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.328125,
+        "selective": 0.375,
+        "holdout": 0.1186692329412939,
+        "always": 0.453125
+      },
+      {
+        "seed": 22056,
+        "asked": 5,
+        "confirmed": 2,
+        "adopted": 0,
+        "rejected": 5,
+        "firstFailure": {
+          "word": "garden",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.34375,
+        "selective": 0.34375,
+        "holdout": 0.12069981788956478,
+        "always": 0.515625
+      },
+      {
+        "seed": 22057,
+        "asked": 12,
+        "confirmed": 8,
+        "adopted": 6,
+        "rejected": 6,
+        "firstFailure": {
+          "word": "year",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.3046875,
+        "selective": 0.28125,
+        "holdout": 0.10638027625471076,
+        "always": 0.5
+      },
+      {
+        "seed": 22058,
+        "asked": 4,
+        "confirmed": 1,
+        "adopted": 0,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "pencil",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.2890625,
+        "selective": 0.2890625,
+        "holdout": 0.125146993444414,
+        "always": 0.484375
+      },
+      {
+        "seed": 22059,
+        "asked": 4,
+        "confirmed": 1,
+        "adopted": 0,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "hat",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.3515625,
+        "selective": 0.3515625,
+        "holdout": 0.11612835753314552,
+        "always": 0.484375
+      },
+      {
+        "seed": 22060,
+        "asked": 18,
+        "confirmed": 8,
+        "adopted": 7,
+        "rejected": 11,
+        "firstFailure": {
+          "word": "hill",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.328125,
+        "selective": 0.3515625,
+        "holdout": 0.10827716944516037,
+        "always": 0.5
+      },
+      {
+        "seed": 22061,
+        "asked": 4,
+        "confirmed": 1,
+        "adopted": 0,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "ticket",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.2890625,
+        "selective": 0.2890625,
+        "holdout": 0.12187635698186014,
+        "always": 0.5
+      },
+      {
+        "seed": 22062,
+        "asked": 26,
+        "confirmed": 13,
+        "adopted": 1,
+        "rejected": 25,
+        "firstFailure": {
+          "word": "garden",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.3359375,
+        "selective": 0.34375,
+        "holdout": 0.11257129639598058,
+        "always": 0.515625
+      },
+      {
+        "seed": 22063,
+        "asked": 9,
+        "confirmed": 4,
+        "adopted": 0,
+        "rejected": 9,
+        "firstFailure": {
+          "word": "chair",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.2890625,
+        "selective": 0.2890625,
+        "holdout": 0.13430247186125072,
+        "always": 0.5
+      },
+      {
+        "seed": 22064,
+        "asked": 5,
+        "confirmed": 2,
+        "adopted": 0,
+        "rejected": 5,
+        "firstFailure": {
+          "word": "key",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.3046875,
+        "selective": 0.3046875,
+        "holdout": 0.10582768506692324,
+        "always": 0.515625
+      },
+      {
+        "seed": 22065,
+        "asked": 4,
+        "confirmed": 1,
+        "adopted": 0,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "mountain",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.3203125,
+        "selective": 0.3203125,
+        "holdout": 0.10667133475335955,
+        "always": 0.515625
+      },
+      {
+        "seed": 22066,
+        "asked": 4,
+        "confirmed": 1,
+        "adopted": 0,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "uniform",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.328125,
+        "selective": 0.328125,
+        "holdout": 0.1126656505000184,
+        "always": 0.46875
+      },
+      {
+        "seed": 22067,
+        "asked": 4,
+        "confirmed": 0,
+        "adopted": 0,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "pencil",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.2890625,
+        "selective": 0.2890625,
+        "holdout": 0.12430142848709827,
+        "always": 0.53125
+      },
+      {
+        "seed": 22068,
+        "asked": 4,
+        "confirmed": 1,
+        "adopted": 0,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "euro",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.3203125,
+        "selective": 0.3203125,
+        "holdout": 0.13549787568354058,
+        "always": 0.453125
+      },
+      {
+        "seed": 22069,
+        "asked": 21,
+        "confirmed": 9,
+        "adopted": 6,
+        "rejected": 15,
+        "firstFailure": {
+          "word": "yogurt",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.328125,
+        "selective": 0.3125,
+        "holdout": 0.10393290861884623,
+        "always": 0.515625
+      },
+      {
+        "seed": 22070,
+        "asked": 17,
+        "confirmed": 9,
+        "adopted": 2,
+        "rejected": 15,
+        "firstFailure": {
+          "word": "useful",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.2578125,
+        "selective": 0.2734375,
+        "holdout": 0.12828094251525246,
+        "always": 0.4375
+      },
+      {
+        "seed": 22071,
+        "asked": 23,
+        "confirmed": 11,
+        "adopted": 5,
+        "rejected": 18,
+        "firstFailure": {
+          "word": "lamp",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.390625,
+        "selective": 0.3828125,
+        "holdout": 0.11329252076581438,
+        "always": 0.46875
+      },
+      {
+        "seed": 22072,
+        "asked": 12,
+        "confirmed": 5,
+        "adopted": 1,
+        "rejected": 11,
+        "firstFailure": {
+          "word": "horse",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.2890625,
+        "selective": 0.2890625,
+        "holdout": 0.1275108921624928,
+        "always": 0.484375
+      },
+      {
+        "seed": 22073,
+        "asked": 17,
+        "confirmed": 10,
+        "adopted": 11,
+        "rejected": 6,
+        "firstFailure": {
+          "word": "ticket",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.3515625,
+        "selective": 0.3203125,
+        "holdout": 0.11279315979601916,
+        "always": 0.4375
+      },
+      {
+        "seed": 22074,
+        "asked": 5,
+        "confirmed": 2,
+        "adopted": 0,
+        "rejected": 5,
+        "firstFailure": {
+          "word": "hat",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.3125,
+        "selective": 0.3125,
+        "holdout": 0.13198068690733944,
+        "always": 0.5
+      },
+      {
+        "seed": 22075,
+        "asked": 4,
+        "confirmed": 1,
+        "adopted": 0,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "hammer",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.3046875,
+        "selective": 0.3046875,
+        "holdout": 0.12624631656220994,
+        "always": 0.515625
+      },
+      {
+        "seed": 22076,
+        "asked": 17,
+        "confirmed": 10,
+        "adopted": 11,
+        "rejected": 6,
+        "firstFailure": {
+          "word": "cat",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.34375,
+        "selective": 0.3125,
+        "holdout": 0.13133613518056572,
+        "always": 0.46875
+      },
+      {
+        "seed": 22077,
+        "asked": 14,
+        "confirmed": 7,
+        "adopted": 2,
+        "rejected": 12,
+        "firstFailure": {
+          "word": "window",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.265625,
+        "selective": 0.28125,
+        "holdout": 0.12071310865612062,
+        "always": 0.46875
+      },
+      {
+        "seed": 22078,
+        "asked": 30,
+        "confirmed": 16,
+        "adopted": 13,
+        "rejected": 17,
+        "firstFailure": {
+          "word": "ticket",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.34375,
+        "selective": 0.375,
+        "holdout": 0.12278858993881488,
+        "always": 0.5
+      },
+      {
+        "seed": 22079,
+        "asked": 4,
+        "confirmed": 1,
+        "adopted": 0,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "hat",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.3515625,
+        "selective": 0.3515625,
+        "holdout": 0.1177259218583471,
+        "always": 0.515625
+      },
+      {
+        "seed": 22080,
+        "asked": 12,
+        "confirmed": 5,
+        "adopted": 2,
+        "rejected": 10,
+        "firstFailure": {
+          "word": "rabbit",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.3046875,
+        "selective": 0.328125,
+        "holdout": 0.12102013354135069,
+        "always": 0.5
+      },
+      {
+        "seed": 22081,
+        "asked": 9,
+        "confirmed": 4,
+        "adopted": 1,
+        "rejected": 8,
+        "firstFailure": {
+          "word": "pencil",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.296875,
+        "selective": 0.3125,
+        "holdout": 0.13454886216575396,
+        "always": 0.5
+      },
+      {
+        "seed": 22082,
+        "asked": 5,
+        "confirmed": 2,
+        "adopted": 0,
+        "rejected": 5,
+        "firstFailure": {
+          "word": "camera",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.2890625,
+        "selective": 0.2890625,
+        "holdout": 0.13296472994986672,
+        "always": 0.484375
+      },
+      {
+        "seed": 22083,
+        "asked": 4,
+        "confirmed": 1,
+        "adopted": 0,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "ewe",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.296875,
+        "selective": 0.296875,
+        "holdout": 0.12588004988614804,
+        "always": 0.46875
+      },
+      {
+        "seed": 22084,
+        "asked": 19,
+        "confirmed": 10,
+        "adopted": 7,
+        "rejected": 12,
+        "firstFailure": {
+          "word": "window",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.296875,
+        "selective": 0.328125,
+        "holdout": 0.12281384425925919,
+        "always": 0.484375
+      },
+      {
+        "seed": 22085,
+        "asked": 5,
+        "confirmed": 2,
+        "adopted": 0,
+        "rejected": 5,
+        "firstFailure": {
+          "word": "hill",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.3125,
+        "selective": 0.3125,
+        "holdout": 0.12590204086476645,
+        "always": 0.484375
+      },
+      {
+        "seed": 22086,
+        "asked": 18,
+        "confirmed": 9,
+        "adopted": 0,
+        "rejected": 18,
+        "firstFailure": {
+          "word": "flower",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.296875,
+        "selective": 0.296875,
+        "holdout": 0.10782426390416051,
+        "always": 0.5
+      },
+      {
+        "seed": 22087,
+        "asked": 7,
+        "confirmed": 3,
+        "adopted": 0,
+        "rejected": 7,
+        "firstFailure": {
+          "word": "pencil",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.28125,
+        "selective": 0.28125,
+        "holdout": 0.12054236889371754,
+        "always": 0.484375
+      },
+      {
+        "seed": 22088,
+        "asked": 21,
+        "confirmed": 10,
+        "adopted": 0,
+        "rejected": 21,
+        "firstFailure": {
+          "word": "young",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.34375,
+        "selective": 0.34375,
+        "holdout": 0.10293966286397616,
+        "always": 0.484375
+      },
+      {
+        "seed": 22089,
+        "asked": 4,
+        "confirmed": 1,
+        "adopted": 0,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "hat",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.3359375,
+        "selective": 0.3359375,
+        "holdout": 0.12827168797634983,
+        "always": 0.46875
+      },
+      {
+        "seed": 22090,
+        "asked": 5,
+        "confirmed": 2,
+        "adopted": 0,
+        "rejected": 5,
+        "firstFailure": {
+          "word": "euro",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.328125,
+        "selective": 0.328125,
+        "holdout": 0.11033417625196011,
+        "always": 0.46875
+      },
+      {
+        "seed": 22091,
+        "asked": 5,
+        "confirmed": 2,
+        "adopted": 0,
+        "rejected": 5,
+        "firstFailure": {
+          "word": "cat",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.296875,
+        "selective": 0.296875,
+        "holdout": 0.1232323151003247,
+        "always": 0.5
+      },
+      {
+        "seed": 22092,
+        "asked": 4,
+        "confirmed": 0,
+        "adopted": 0,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "farmer",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.3671875,
+        "selective": 0.3671875,
+        "holdout": 0.1036984539619906,
+        "always": 0.515625
+      },
+      {
+        "seed": 22093,
+        "asked": 9,
+        "confirmed": 4,
+        "adopted": 0,
+        "rejected": 9,
+        "firstFailure": {
+          "word": "bicycle",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.328125,
+        "selective": 0.328125,
+        "holdout": 0.13321398964519893,
+        "always": 0.46875
+      },
+      {
+        "seed": 22094,
+        "asked": 4,
+        "confirmed": 1,
+        "adopted": 0,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "river",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.3046875,
+        "selective": 0.3046875,
+        "holdout": 0.11234580181874554,
+        "always": 0.484375
+      },
+      {
+        "seed": 22095,
+        "asked": 18,
+        "confirmed": 8,
+        "adopted": 1,
+        "rejected": 17,
+        "firstFailure": {
+          "word": "key",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.34375,
+        "selective": 0.34375,
+        "holdout": 0.10746047096493465,
+        "always": 0.484375
+      },
+      {
+        "seed": 22096,
+        "asked": 5,
+        "confirmed": 2,
+        "adopted": 0,
+        "rejected": 5,
+        "firstFailure": {
+          "word": "mountain",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.3515625,
+        "selective": 0.3515625,
+        "holdout": 0.10840094982777529,
+        "always": 0.484375
+      },
+      {
+        "seed": 22097,
+        "asked": 5,
+        "confirmed": 2,
+        "adopted": 0,
+        "rejected": 5,
+        "firstFailure": {
+          "word": "window",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.2890625,
+        "selective": 0.2890625,
+        "holdout": 0.11847577893517973,
+        "always": 0.46875
+      },
+      {
+        "seed": 22098,
+        "asked": 5,
+        "confirmed": 2,
+        "adopted": 0,
+        "rejected": 5,
+        "firstFailure": {
+          "word": "ticket",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.3125,
+        "selective": 0.3125,
+        "holdout": 0.11199897927865313,
+        "always": 0.484375
+      },
+      {
+        "seed": 22099,
+        "asked": 5,
+        "confirmed": 2,
+        "adopted": 0,
+        "rejected": 5,
+        "firstFailure": {
+          "word": "doctor",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.328125,
+        "selective": 0.328125,
+        "holdout": 0.12774772328823994,
+        "always": 0.421875
+      },
+      {
+        "seed": 22100,
+        "asked": 4,
+        "confirmed": 1,
+        "adopted": 0,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "user",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.359375,
+        "selective": 0.359375,
+        "holdout": 0.10558892859588942,
+        "always": 0.46875
+      },
+      {
+        "seed": 22101,
+        "asked": 5,
+        "confirmed": 2,
+        "adopted": 0,
+        "rejected": 5,
+        "firstFailure": {
+          "word": "unicorn",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.296875,
+        "selective": 0.296875,
+        "holdout": 0.11136037936430618,
+        "always": 0.5
+      },
+      {
+        "seed": 22102,
+        "asked": 16,
+        "confirmed": 7,
+        "adopted": 1,
+        "rejected": 15,
+        "firstFailure": {
+          "word": "uniform",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.2734375,
+        "selective": 0.2734375,
+        "holdout": 0.11767842323721231,
+        "always": 0.453125
+      },
+      {
+        "seed": 22103,
+        "asked": 4,
+        "confirmed": 1,
+        "adopted": 0,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "village",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.390625,
+        "selective": 0.390625,
+        "holdout": 0.10568243902676662,
+        "always": 0.515625
+      },
+      {
+        "seed": 22104,
+        "asked": 14,
+        "confirmed": 6,
+        "adopted": 3,
+        "rejected": 11,
+        "firstFailure": {
+          "word": "lamp",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.3046875,
+        "selective": 0.3046875,
+        "holdout": 0.14313485501272163,
+        "always": 0.453125
+      },
+      {
+        "seed": 22105,
+        "asked": 4,
+        "confirmed": 1,
+        "adopted": 0,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "pencil",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.265625,
+        "selective": 0.265625,
+        "holdout": 0.14027733862699907,
+        "always": 0.484375
+      },
+      {
+        "seed": 22106,
+        "asked": 13,
+        "confirmed": 6,
+        "adopted": 5,
+        "rejected": 8,
+        "firstFailure": {
+          "word": "train",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.296875,
+        "selective": 0.3046875,
+        "holdout": 0.14038174522062632,
+        "always": 0.484375
+      },
+      {
+        "seed": 22107,
+        "asked": 20,
+        "confirmed": 9,
+        "adopted": 4,
+        "rejected": 16,
+        "firstFailure": {
+          "word": "young",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.3125,
+        "selective": 0.3125,
+        "holdout": 0.1167828326682201,
+        "always": 0.46875
+      },
+      {
+        "seed": 22108,
+        "asked": 4,
+        "confirmed": 1,
+        "adopted": 0,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "pencil",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.34375,
+        "selective": 0.34375,
+        "holdout": 0.10946605641765791,
+        "always": 0.46875
+      },
+      {
+        "seed": 22109,
+        "asked": 5,
+        "confirmed": 2,
+        "adopted": 0,
+        "rejected": 5,
+        "firstFailure": {
+          "word": "lamp",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.2890625,
+        "selective": 0.2890625,
+        "holdout": 0.10884402529900168,
+        "always": 0.484375
+      },
+      {
+        "seed": 22110,
+        "asked": 19,
+        "confirmed": 9,
+        "adopted": 8,
+        "rejected": 11,
+        "firstFailure": {
+          "word": "hill",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.3671875,
+        "selective": 0.375,
+        "holdout": 0.11409327086897776,
+        "always": 0.46875
+      },
+      {
+        "seed": 22111,
+        "asked": 4,
+        "confirmed": 1,
+        "adopted": 0,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "unicorn",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.2734375,
+        "selective": 0.2734375,
+        "holdout": 0.12247265223012405,
+        "always": 0.53125
+      },
+      {
+        "seed": 22112,
+        "asked": 5,
+        "confirmed": 2,
+        "adopted": 0,
+        "rejected": 5,
+        "firstFailure": {
+          "word": "mountain",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.3125,
+        "selective": 0.3125,
+        "holdout": 0.13460920943813398,
+        "always": 0.484375
+      },
+      {
+        "seed": 22113,
+        "asked": 5,
+        "confirmed": 2,
+        "adopted": 0,
+        "rejected": 5,
+        "firstFailure": {
+          "word": "lamp",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.3125,
+        "selective": 0.3125,
+        "holdout": 0.11346729420255168,
+        "always": 0.5625
+      },
+      {
+        "seed": 22114,
+        "asked": 5,
+        "confirmed": 2,
+        "adopted": 0,
+        "rejected": 5,
+        "firstFailure": {
+          "word": "window",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.3125,
+        "selective": 0.3125,
+        "holdout": 0.12343551870694183,
+        "always": 0.515625
+      },
+      {
+        "seed": 22115,
+        "asked": 4,
+        "confirmed": 1,
+        "adopted": 0,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "ewe",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.296875,
+        "selective": 0.296875,
+        "holdout": 0.11288157012685122,
+        "always": 0.515625
+      },
+      {
+        "seed": 22116,
+        "asked": 4,
+        "confirmed": 1,
+        "adopted": 0,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "ewe",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.3125,
+        "selective": 0.3125,
+        "holdout": 0.11421755387273698,
+        "always": 0.453125
+      },
+      {
+        "seed": 22117,
+        "asked": 4,
+        "confirmed": 1,
+        "adopted": 0,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "ewe",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.3359375,
+        "selective": 0.3359375,
+        "holdout": 0.11094847517214335,
+        "always": 0.5
+      },
+      {
+        "seed": 22118,
+        "asked": 4,
+        "confirmed": 1,
+        "adopted": 0,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "train",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.3046875,
+        "selective": 0.3046875,
+        "holdout": 0.1066803592810647,
+        "always": 0.5
+      },
+      {
+        "seed": 22119,
+        "asked": 4,
+        "confirmed": 1,
+        "adopted": 0,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "user",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.3359375,
+        "selective": 0.3359375,
+        "holdout": 0.10521153066647657,
+        "always": 0.515625
+      },
+      {
+        "seed": 22120,
+        "asked": 7,
+        "confirmed": 3,
+        "adopted": 0,
+        "rejected": 7,
+        "firstFailure": {
+          "word": "doctor",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.3203125,
+        "selective": 0.3203125,
+        "holdout": 0.12225349311270224,
+        "always": 0.484375
+      },
+      {
+        "seed": 22121,
+        "asked": 5,
+        "confirmed": 2,
+        "adopted": 0,
+        "rejected": 5,
+        "firstFailure": {
+          "word": "bicycle",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.328125,
+        "selective": 0.328125,
+        "holdout": 0.12323379859098851,
+        "always": 0.484375
+      },
+      {
+        "seed": 22122,
+        "asked": 4,
+        "confirmed": 0,
+        "adopted": 0,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "lamp",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.34375,
+        "selective": 0.34375,
+        "holdout": 0.10352044744295283,
+        "always": 0.5
+      },
+      {
+        "seed": 22123,
+        "asked": 4,
+        "confirmed": 1,
+        "adopted": 0,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "hill",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.2890625,
+        "selective": 0.2890625,
+        "holdout": 0.14685096542657897,
+        "always": 0.46875
+      },
+      {
+        "seed": 22124,
+        "asked": 5,
+        "confirmed": 2,
+        "adopted": 0,
+        "rejected": 5,
+        "firstFailure": {
+          "word": "young",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.3046875,
+        "selective": 0.3046875,
+        "holdout": 0.11343521508195564,
+        "always": 0.5
+      },
+      {
+        "seed": 22125,
+        "asked": 5,
+        "confirmed": 2,
+        "adopted": 0,
+        "rejected": 5,
+        "firstFailure": {
+          "word": "window",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.28125,
+        "selective": 0.28125,
+        "holdout": 0.12266026004037,
+        "always": 0.484375
+      },
+      {
+        "seed": 22126,
+        "asked": 12,
+        "confirmed": 5,
+        "adopted": 2,
+        "rejected": 10,
+        "firstFailure": {
+          "word": "train",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.296875,
+        "selective": 0.3203125,
+        "holdout": 0.11783147153960868,
+        "always": 0.484375
+      },
+      {
+        "seed": 22127,
+        "asked": 19,
+        "confirmed": 9,
+        "adopted": 10,
+        "rejected": 9,
+        "firstFailure": {
+          "word": "teacher",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.3125,
+        "selective": 0.359375,
+        "holdout": 0.10555696522841365,
+        "always": 0.421875
+      },
+      {
+        "seed": 22128,
+        "asked": 5,
+        "confirmed": 2,
+        "adopted": 0,
+        "rejected": 5,
+        "firstFailure": {
+          "word": "yellow",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.28125,
+        "selective": 0.28125,
+        "holdout": 0.12928050382575126,
+        "always": 0.515625
+      }
+    ],
+    "spelling": [
+      {
+        "seed": 22001,
+        "asked": 21,
+        "confirmed": 18,
+        "adopted": 13,
+        "rejected": 8,
+        "firstFailure": {
+          "word": "honest",
+          "reply": 0,
+          "truth": 1,
+          "before": 0.5
+        },
+        "own": 0.3125,
+        "selective": 0.265625,
+        "holdout": 0.11849476171419382,
+        "always": 0.140625
+      },
+      {
+        "seed": 22002,
+        "asked": 22,
+        "confirmed": 18,
+        "adopted": 18,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "heir",
+          "reply": 0,
+          "truth": 1,
+          "before": 0.40733340004593027
+        },
+        "own": 0.3203125,
+        "selective": 0.234375,
+        "holdout": 0.11244150809268419,
+        "always": 0.140625
+      },
+      {
+        "seed": 22003,
+        "asked": 17,
+        "confirmed": 15,
+        "adopted": 13,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "heir",
+          "reply": 0,
+          "truth": 1,
+          "before": 0.5
+        },
+        "own": 0.28125,
+        "selective": 0.2109375,
+        "holdout": 0.10658015852212277,
+        "always": 0.125
+      },
+      {
+        "seed": 22004,
+        "asked": 23,
+        "confirmed": 20,
+        "adopted": 19,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "heir",
+          "reply": 0,
+          "truth": 1,
+          "before": 0.40733340004593027
+        },
+        "own": 0.328125,
+        "selective": 0.25,
+        "holdout": 0.11809134949055262,
+        "always": 0.15625
+      },
+      {
+        "seed": 22005,
+        "asked": 21,
+        "confirmed": 20,
+        "adopted": 17,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "useful",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.25,
+        "selective": 0.1640625,
+        "holdout": 0.10810152783395859,
+        "always": 0.15625
+      },
+      {
+        "seed": 22006,
+        "asked": 22,
+        "confirmed": 19,
+        "adopted": 18,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "user",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.3125,
+        "selective": 0.2421875,
+        "holdout": 0.12673064717614924,
+        "always": 0.15625
+      },
+      {
+        "seed": 22007,
+        "asked": 19,
+        "confirmed": 16,
+        "adopted": 14,
+        "rejected": 5,
+        "firstFailure": {
+          "word": "useful",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.2890625,
+        "selective": 0.25,
+        "holdout": 0.1029535019870744,
+        "always": 0.15625
+      },
+      {
+        "seed": 22008,
+        "asked": 22,
+        "confirmed": 19,
+        "adopted": 18,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "uniform",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.3359375,
+        "selective": 0.2265625,
+        "holdout": 0.13362942712737136,
+        "always": 0.140625
+      },
+      {
+        "seed": 22009,
+        "asked": 20,
+        "confirmed": 16,
+        "adopted": 16,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "honor",
+          "reply": 0,
+          "truth": 1,
+          "before": 0.5926665999540698
+        },
+        "own": 0.40625,
+        "selective": 0.296875,
+        "holdout": 0.11034134697237952,
+        "always": 0.140625
+      },
+      {
+        "seed": 22010,
+        "asked": 15,
+        "confirmed": 13,
+        "adopted": 11,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "unicorn",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.3046875,
+        "selective": 0.265625,
+        "holdout": 0.13367152149576758,
+        "always": 0.1875
+      },
+      {
+        "seed": 22011,
+        "asked": 18,
+        "confirmed": 16,
+        "adopted": 14,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "useful",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.3046875,
+        "selective": 0.21875,
+        "holdout": 0.15693736284812349,
+        "always": 0.171875
+      },
+      {
+        "seed": 22012,
+        "asked": 18,
+        "confirmed": 16,
+        "adopted": 14,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "uniform",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.265625,
+        "selective": 0.2265625,
+        "holdout": 0.10385183904165123,
+        "always": 0.171875
+      },
+      {
+        "seed": 22013,
+        "asked": 18,
+        "confirmed": 16,
+        "adopted": 14,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "unicorn",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.34375,
+        "selective": 0.265625,
+        "holdout": 0.1148123210681707,
+        "always": 0.15625
+      },
+      {
+        "seed": 22014,
+        "asked": 24,
+        "confirmed": 19,
+        "adopted": 20,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "unicorn",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.296875,
+        "selective": 0.2265625,
+        "holdout": 0.1230157365622337,
+        "always": 0.15625
+      },
+      {
+        "seed": 22015,
+        "asked": 18,
+        "confirmed": 16,
+        "adopted": 14,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "unit",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.28125,
+        "selective": 0.21875,
+        "holdout": 0.11517580888493599,
+        "always": 0.140625
+      },
+      {
+        "seed": 22016,
+        "asked": 19,
+        "confirmed": 18,
+        "adopted": 15,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "unicorn",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.2734375,
+        "selective": 0.203125,
+        "holdout": 0.12419665230513391,
+        "always": 0.15625
+      },
+      {
+        "seed": 22017,
+        "asked": 20,
+        "confirmed": 17,
+        "adopted": 16,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "euro",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.328125,
+        "selective": 0.2265625,
+        "holdout": 0.11632111442622428,
+        "always": 0.15625
+      },
+      {
+        "seed": 22018,
+        "asked": 24,
+        "confirmed": 21,
+        "adopted": 20,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "heir",
+          "reply": 0,
+          "truth": 1,
+          "before": 0.40733340004593027
+        },
+        "own": 0.3046875,
+        "selective": 0.2265625,
+        "holdout": 0.15607720728776373,
+        "always": 0.125
+      },
+      {
+        "seed": 22019,
+        "asked": 21,
+        "confirmed": 17,
+        "adopted": 17,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "unicorn",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.28125,
+        "selective": 0.265625,
+        "holdout": 0.12047468792642486,
+        "always": 0.15625
+      },
+      {
+        "seed": 22020,
+        "asked": 18,
+        "confirmed": 15,
+        "adopted": 14,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "uniform",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.34375,
+        "selective": 0.2265625,
+        "holdout": 0.10717569570422913,
+        "always": 0.15625
+      },
+      {
+        "seed": 22021,
+        "asked": 20,
+        "confirmed": 16,
+        "adopted": 16,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "useful",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.3046875,
+        "selective": 0.2890625,
+        "holdout": 0.12597964066318895,
+        "always": 0.140625
+      },
+      {
+        "seed": 22022,
+        "asked": 4,
+        "confirmed": 1,
+        "adopted": 0,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "honest",
+          "reply": 0,
+          "truth": 1,
+          "before": 0.5
+        },
+        "own": 0.296875,
+        "selective": 0.296875,
+        "holdout": 0.12516281089427428,
+        "always": 0.171875
+      },
+      {
+        "seed": 22023,
+        "asked": 27,
+        "confirmed": 23,
+        "adopted": 23,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "hour",
+          "reply": 0,
+          "truth": 1,
+          "before": 0.40733340004593027
+        },
+        "own": 0.3125,
+        "selective": 0.234375,
+        "holdout": 0.1200186047726663,
+        "always": 0.15625
+      },
+      {
+        "seed": 22024,
+        "asked": 19,
+        "confirmed": 15,
+        "adopted": 15,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "euro",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.328125,
+        "selective": 0.2578125,
+        "holdout": 0.1092492483038835,
+        "always": 0.1875
+      },
+      {
+        "seed": 22025,
+        "asked": 16,
+        "confirmed": 14,
+        "adopted": 12,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "user",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.2890625,
+        "selective": 0.203125,
+        "holdout": 0.12677140771398118,
+        "always": 0.15625
+      },
+      {
+        "seed": 22026,
+        "asked": 24,
+        "confirmed": 18,
+        "adopted": 20,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "honest",
+          "reply": 0,
+          "truth": 1,
+          "before": 0.5
+        },
+        "own": 0.3359375,
+        "selective": 0.28125,
+        "holdout": 0.11369429168546655,
+        "always": 0.171875
+      },
+      {
+        "seed": 22027,
+        "asked": 17,
+        "confirmed": 14,
+        "adopted": 11,
+        "rejected": 6,
+        "firstFailure": {
+          "word": "euro",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.2890625,
+        "selective": 0.21875,
+        "holdout": 0.10655842234339077,
+        "always": 0.15625
+      },
+      {
+        "seed": 22028,
+        "asked": 21,
+        "confirmed": 17,
+        "adopted": 17,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "hour",
+          "reply": 0,
+          "truth": 1,
+          "before": 0.5926665999540698
+        },
+        "own": 0.2734375,
+        "selective": 0.234375,
+        "holdout": 0.12292915364170676,
+        "always": 0.1875
+      },
+      {
+        "seed": 22029,
+        "asked": 17,
+        "confirmed": 16,
+        "adopted": 13,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "unit",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.3125,
+        "selective": 0.265625,
+        "holdout": 0.13515445609905358,
+        "always": 0.171875
+      },
+      {
+        "seed": 22030,
+        "asked": 24,
+        "confirmed": 21,
+        "adopted": 20,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "uniform",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.359375,
+        "selective": 0.2421875,
+        "holdout": 0.11292926740713179,
+        "always": 0.15625
+      },
+      {
+        "seed": 22031,
+        "asked": 19,
+        "confirmed": 18,
+        "adopted": 15,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "university",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.328125,
+        "selective": 0.2109375,
+        "holdout": 0.11143094754845644,
+        "always": 0.15625
+      },
+      {
+        "seed": 22032,
+        "asked": 21,
+        "confirmed": 19,
+        "adopted": 17,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "uniform",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.3515625,
+        "selective": 0.234375,
+        "holdout": 0.1182564394612804,
+        "always": 0.140625
+      },
+      {
+        "seed": 22033,
+        "asked": 16,
+        "confirmed": 15,
+        "adopted": 12,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "useful",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.328125,
+        "selective": 0.2890625,
+        "holdout": 0.11092798709498257,
+        "always": 0.15625
+      },
+      {
+        "seed": 22034,
+        "asked": 14,
+        "confirmed": 12,
+        "adopted": 10,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "heir",
+          "reply": 0,
+          "truth": 1,
+          "before": 0.5926665999540698
+        },
+        "own": 0.2734375,
+        "selective": 0.265625,
+        "holdout": 0.11638284630611792,
+        "always": 0.1875
+      },
+      {
+        "seed": 22035,
+        "asked": 15,
+        "confirmed": 14,
+        "adopted": 11,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "useful",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.3515625,
+        "selective": 0.265625,
+        "holdout": 0.14668798991707088,
+        "always": 0.171875
+      },
+      {
+        "seed": 22036,
+        "asked": 20,
+        "confirmed": 16,
+        "adopted": 16,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "user",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.328125,
+        "selective": 0.25,
+        "holdout": 0.10785882908555477,
+        "always": 0.140625
+      },
+      {
+        "seed": 22037,
+        "asked": 20,
+        "confirmed": 16,
+        "adopted": 16,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "ewe",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.3203125,
+        "selective": 0.21875,
+        "holdout": 0.11034229194333027,
+        "always": 0.1875
+      },
+      {
+        "seed": 22038,
+        "asked": 21,
+        "confirmed": 17,
+        "adopted": 16,
+        "rejected": 5,
+        "firstFailure": {
+          "word": "university",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.265625,
+        "selective": 0.234375,
+        "holdout": 0.12110280911761559,
+        "always": 0.15625
+      },
+      {
+        "seed": 22039,
+        "asked": 19,
+        "confirmed": 14,
+        "adopted": 15,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "useful",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.3125,
+        "selective": 0.2734375,
+        "holdout": 0.12113988980645521,
+        "always": 0.1875
+      },
+      {
+        "seed": 22040,
+        "asked": 20,
+        "confirmed": 17,
+        "adopted": 16,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "unicorn",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.3203125,
+        "selective": 0.25,
+        "holdout": 0.10766761900031416,
+        "always": 0.1875
+      },
+      {
+        "seed": 22041,
+        "asked": 20,
+        "confirmed": 19,
+        "adopted": 16,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "honor",
+          "reply": 0,
+          "truth": 1,
+          "before": 0.40733340004593027
+        },
+        "own": 0.3125,
+        "selective": 0.234375,
+        "holdout": 0.11875898511700729,
+        "always": 0.1875
+      },
+      {
+        "seed": 22042,
+        "asked": 28,
+        "confirmed": 25,
+        "adopted": 24,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "user",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.3359375,
+        "selective": 0.2265625,
+        "holdout": 0.10989917055568947,
+        "always": 0.171875
+      },
+      {
+        "seed": 22043,
+        "asked": 19,
+        "confirmed": 16,
+        "adopted": 15,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "honest",
+          "reply": 0,
+          "truth": 1,
+          "before": 0.40733340004593027
+        },
+        "own": 0.2734375,
+        "selective": 0.2421875,
+        "holdout": 0.11249206333134872,
+        "always": 0.109375
+      },
+      {
+        "seed": 22044,
+        "asked": 22,
+        "confirmed": 19,
+        "adopted": 16,
+        "rejected": 6,
+        "firstFailure": {
+          "word": "useful",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.2578125,
+        "selective": 0.203125,
+        "holdout": 0.12016060731966524,
+        "always": 0.15625
+      },
+      {
+        "seed": 22045,
+        "asked": 26,
+        "confirmed": 20,
+        "adopted": 22,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "uniform",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.3828125,
+        "selective": 0.28125,
+        "holdout": 0.10011469827973377,
+        "always": 0.1875
+      },
+      {
+        "seed": 22046,
+        "asked": 18,
+        "confirmed": 16,
+        "adopted": 14,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "useful",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.34375,
+        "selective": 0.2421875,
+        "holdout": 0.12731299899753318,
+        "always": 0.171875
+      },
+      {
+        "seed": 22047,
+        "asked": 20,
+        "confirmed": 17,
+        "adopted": 16,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "useful",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.328125,
+        "selective": 0.2890625,
+        "holdout": 0.13307007255313458,
+        "always": 0.15625
+      },
+      {
+        "seed": 22048,
+        "asked": 19,
+        "confirmed": 16,
+        "adopted": 15,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "uniform",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.2734375,
+        "selective": 0.2109375,
+        "holdout": 0.13790937589680868,
+        "always": 0.1875
+      },
+      {
+        "seed": 22049,
+        "asked": 17,
+        "confirmed": 14,
+        "adopted": 13,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "university",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.2734375,
+        "selective": 0.234375,
+        "holdout": 0.14198728537002892,
+        "always": 0.171875
+      },
+      {
+        "seed": 22050,
+        "asked": 11,
+        "confirmed": 10,
+        "adopted": 7,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "useful",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.3203125,
+        "selective": 0.28125,
+        "holdout": 0.11252880517562465,
+        "always": 0.1875
+      },
+      {
+        "seed": 22051,
+        "asked": 16,
+        "confirmed": 15,
+        "adopted": 12,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "heir",
+          "reply": 0,
+          "truth": 1,
+          "before": 0.5926665999540698
+        },
+        "own": 0.3046875,
+        "selective": 0.2421875,
+        "holdout": 0.12468535771370277,
+        "always": 0.140625
+      },
+      {
+        "seed": 22052,
+        "asked": 26,
+        "confirmed": 22,
+        "adopted": 22,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "hour",
+          "reply": 0,
+          "truth": 1,
+          "before": 0.40733340004593027
+        },
+        "own": 0.3359375,
+        "selective": 0.25,
+        "holdout": 0.11406810350910024,
+        "always": 0.171875
+      },
+      {
+        "seed": 22053,
+        "asked": 16,
+        "confirmed": 12,
+        "adopted": 11,
+        "rejected": 5,
+        "firstFailure": {
+          "word": "useful",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.28125,
+        "selective": 0.265625,
+        "holdout": 0.13202026016951868,
+        "always": 0.140625
+      },
+      {
+        "seed": 22054,
+        "asked": 18,
+        "confirmed": 13,
+        "adopted": 14,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "user",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.28125,
+        "selective": 0.2578125,
+        "holdout": 0.15297747956792634,
+        "always": 0.171875
+      },
+      {
+        "seed": 22055,
+        "asked": 23,
+        "confirmed": 19,
+        "adopted": 19,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "honor",
+          "reply": 0,
+          "truth": 1,
+          "before": 0.5926665999540698
+        },
+        "own": 0.328125,
+        "selective": 0.2890625,
+        "holdout": 0.1186692329412939,
+        "always": 0.15625
+      },
+      {
+        "seed": 22056,
+        "asked": 20,
+        "confirmed": 17,
+        "adopted": 16,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "heir",
+          "reply": 0,
+          "truth": 1,
+          "before": 0.40733340004593027
+        },
+        "own": 0.34375,
+        "selective": 0.25,
+        "holdout": 0.12069981788956478,
+        "always": 0.1875
+      },
+      {
+        "seed": 22057,
+        "asked": 12,
+        "confirmed": 11,
+        "adopted": 8,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "university",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.3046875,
+        "selective": 0.2421875,
+        "holdout": 0.10638027625471076,
+        "always": 0.15625
+      },
+      {
+        "seed": 22058,
+        "asked": 18,
+        "confirmed": 15,
+        "adopted": 14,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "hour",
+          "reply": 0,
+          "truth": 1,
+          "before": 0.5
+        },
+        "own": 0.2890625,
+        "selective": 0.21875,
+        "holdout": 0.125146993444414,
+        "always": 0.140625
+      },
+      {
+        "seed": 22059,
+        "asked": 23,
+        "confirmed": 20,
+        "adopted": 19,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "university",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.3515625,
+        "selective": 0.2421875,
+        "holdout": 0.11612835753314552,
+        "always": 0.15625
+      },
+      {
+        "seed": 22060,
+        "asked": 19,
+        "confirmed": 16,
+        "adopted": 15,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "honor",
+          "reply": 0,
+          "truth": 1,
+          "before": 0.5
+        },
+        "own": 0.328125,
+        "selective": 0.28125,
+        "holdout": 0.10827716944516037,
+        "always": 0.171875
+      },
+      {
+        "seed": 22061,
+        "asked": 7,
+        "confirmed": 3,
+        "adopted": 0,
+        "rejected": 7,
+        "firstFailure": {
+          "word": "user",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.2890625,
+        "selective": 0.2890625,
+        "holdout": 0.12187635698186014,
+        "always": 0.1875
+      },
+      {
+        "seed": 22062,
+        "asked": 26,
+        "confirmed": 20,
+        "adopted": 22,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "honor",
+          "reply": 0,
+          "truth": 1,
+          "before": 0.5
+        },
+        "own": 0.3359375,
+        "selective": 0.28125,
+        "holdout": 0.11257129639598058,
+        "always": 0.171875
+      },
+      {
+        "seed": 22063,
+        "asked": 17,
+        "confirmed": 15,
+        "adopted": 13,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "unicorn",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.2890625,
+        "selective": 0.265625,
+        "holdout": 0.13430247186125072,
+        "always": 0.171875
+      },
+      {
+        "seed": 22064,
+        "asked": 30,
+        "confirmed": 25,
+        "adopted": 26,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "unicorn",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.3046875,
+        "selective": 0.1796875,
+        "holdout": 0.10582768506692324,
+        "always": 0.171875
+      },
+      {
+        "seed": 22065,
+        "asked": 21,
+        "confirmed": 18,
+        "adopted": 17,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "euro",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.3203125,
+        "selective": 0.234375,
+        "holdout": 0.10667133475335955,
+        "always": 0.125
+      },
+      {
+        "seed": 22066,
+        "asked": 20,
+        "confirmed": 18,
+        "adopted": 16,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "uniform",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.328125,
+        "selective": 0.2421875,
+        "holdout": 0.1126656505000184,
+        "always": 0.171875
+      },
+      {
+        "seed": 22067,
+        "asked": 18,
+        "confirmed": 14,
+        "adopted": 14,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "unit",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.2890625,
+        "selective": 0.265625,
+        "holdout": 0.12430142848709827,
+        "always": 0.1875
+      },
+      {
+        "seed": 22068,
+        "asked": 12,
+        "confirmed": 10,
+        "adopted": 8,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "euro",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.3203125,
+        "selective": 0.28125,
+        "holdout": 0.13549787568354058,
+        "always": 0.1875
+      },
+      {
+        "seed": 22069,
+        "asked": 27,
+        "confirmed": 23,
+        "adopted": 23,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "honor",
+          "reply": 0,
+          "truth": 1,
+          "before": 0.40733340004593027
+        },
+        "own": 0.328125,
+        "selective": 0.2265625,
+        "holdout": 0.10393290861884623,
+        "always": 0.140625
+      },
+      {
+        "seed": 22070,
+        "asked": 17,
+        "confirmed": 15,
+        "adopted": 13,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "useful",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.2578125,
+        "selective": 0.1953125,
+        "holdout": 0.12828094251525246,
+        "always": 0.15625
+      },
+      {
+        "seed": 22071,
+        "asked": 23,
+        "confirmed": 18,
+        "adopted": 19,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "honor",
+          "reply": 0,
+          "truth": 1,
+          "before": 0.5926665999540698
+        },
+        "own": 0.390625,
+        "selective": 0.28125,
+        "holdout": 0.11329252076581438,
+        "always": 0.15625
+      },
+      {
+        "seed": 22072,
+        "asked": 15,
+        "confirmed": 13,
+        "adopted": 11,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "unit",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.2890625,
+        "selective": 0.2578125,
+        "holdout": 0.1275108921624928,
+        "always": 0.171875
+      },
+      {
+        "seed": 22073,
+        "asked": 17,
+        "confirmed": 14,
+        "adopted": 13,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "honor",
+          "reply": 0,
+          "truth": 1,
+          "before": 0.40733340004593027
+        },
+        "own": 0.3515625,
+        "selective": 0.2734375,
+        "holdout": 0.11279315979601916,
+        "always": 0.171875
+      },
+      {
+        "seed": 22074,
+        "asked": 19,
+        "confirmed": 17,
+        "adopted": 15,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "useful",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.3125,
+        "selective": 0.2421875,
+        "holdout": 0.13198068690733944,
+        "always": 0.171875
+      },
+      {
+        "seed": 22075,
+        "asked": 21,
+        "confirmed": 18,
+        "adopted": 17,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "heir",
+          "reply": 0,
+          "truth": 1,
+          "before": 0.40733340004593027
+        },
+        "own": 0.3046875,
+        "selective": 0.2109375,
+        "holdout": 0.12624631656220994,
+        "always": 0.15625
+      },
+      {
+        "seed": 22076,
+        "asked": 17,
+        "confirmed": 13,
+        "adopted": 13,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "honor",
+          "reply": 0,
+          "truth": 1,
+          "before": 0.5
+        },
+        "own": 0.34375,
+        "selective": 0.2578125,
+        "holdout": 0.13133613518056572,
+        "always": 0.171875
+      },
+      {
+        "seed": 22077,
+        "asked": 14,
+        "confirmed": 12,
+        "adopted": 10,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "unit",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.265625,
+        "selective": 0.2421875,
+        "holdout": 0.12071310865612062,
+        "always": 0.15625
+      },
+      {
+        "seed": 22078,
+        "asked": 30,
+        "confirmed": 25,
+        "adopted": 26,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "unit",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.34375,
+        "selective": 0.2421875,
+        "holdout": 0.12278858993881488,
+        "always": 0.1875
+      },
+      {
+        "seed": 22079,
+        "asked": 22,
+        "confirmed": 19,
+        "adopted": 18,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "unicorn",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.3515625,
+        "selective": 0.2109375,
+        "holdout": 0.1177259218583471,
+        "always": 0.15625
+      },
+      {
+        "seed": 22080,
+        "asked": 19,
+        "confirmed": 17,
+        "adopted": 15,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "hour",
+          "reply": 0,
+          "truth": 1,
+          "before": 0.5926665999540698
+        },
+        "own": 0.3046875,
+        "selective": 0.21875,
+        "holdout": 0.12102013354135069,
+        "always": 0.15625
+      },
+      {
+        "seed": 22081,
+        "asked": 15,
+        "confirmed": 12,
+        "adopted": 11,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "unicorn",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.296875,
+        "selective": 0.2734375,
+        "holdout": 0.13454886216575396,
+        "always": 0.1875
+      },
+      {
+        "seed": 22082,
+        "asked": 20,
+        "confirmed": 15,
+        "adopted": 16,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "unicorn",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.2890625,
+        "selective": 0.28125,
+        "holdout": 0.13296472994986672,
+        "always": 0.171875
+      },
+      {
+        "seed": 22083,
+        "asked": 5,
+        "confirmed": 2,
+        "adopted": 0,
+        "rejected": 5,
+        "firstFailure": {
+          "word": "ewe",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.296875,
+        "selective": 0.296875,
+        "holdout": 0.12588004988614804,
+        "always": 0.140625
+      },
+      {
+        "seed": 22084,
+        "asked": 19,
+        "confirmed": 18,
+        "adopted": 15,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "heir",
+          "reply": 0,
+          "truth": 1,
+          "before": 0.5
+        },
+        "own": 0.296875,
+        "selective": 0.1953125,
+        "holdout": 0.12281384425925919,
+        "always": 0.15625
+      },
+      {
+        "seed": 22085,
+        "asked": 18,
+        "confirmed": 14,
+        "adopted": 14,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "unit",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.3125,
+        "selective": 0.28125,
+        "holdout": 0.12590204086476645,
+        "always": 0.171875
+      },
+      {
+        "seed": 22086,
+        "asked": 18,
+        "confirmed": 16,
+        "adopted": 14,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "useful",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.296875,
+        "selective": 0.2734375,
+        "holdout": 0.10782426390416051,
+        "always": 0.140625
+      },
+      {
+        "seed": 22087,
+        "asked": 16,
+        "confirmed": 15,
+        "adopted": 12,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "unicorn",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.28125,
+        "selective": 0.2421875,
+        "holdout": 0.12054236889371754,
+        "always": 0.15625
+      },
+      {
+        "seed": 22088,
+        "asked": 21,
+        "confirmed": 19,
+        "adopted": 17,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "useful",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.34375,
+        "selective": 0.203125,
+        "holdout": 0.10293966286397616,
+        "always": 0.140625
+      },
+      {
+        "seed": 22089,
+        "asked": 18,
+        "confirmed": 17,
+        "adopted": 14,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "university",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.3359375,
+        "selective": 0.21875,
+        "holdout": 0.12827168797634983,
+        "always": 0.140625
+      },
+      {
+        "seed": 22090,
+        "asked": 22,
+        "confirmed": 20,
+        "adopted": 18,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "euro",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.328125,
+        "selective": 0.2109375,
+        "holdout": 0.11033417625196011,
+        "always": 0.140625
+      },
+      {
+        "seed": 22091,
+        "asked": 24,
+        "confirmed": 20,
+        "adopted": 20,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "honest",
+          "reply": 0,
+          "truth": 1,
+          "before": 0.5
+        },
+        "own": 0.296875,
+        "selective": 0.234375,
+        "holdout": 0.1232323151003247,
+        "always": 0.171875
+      },
+      {
+        "seed": 22092,
+        "asked": 22,
+        "confirmed": 20,
+        "adopted": 18,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "unit",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.3671875,
+        "selective": 0.2578125,
+        "holdout": 0.1036984539619906,
+        "always": 0.171875
+      },
+      {
+        "seed": 22093,
+        "asked": 22,
+        "confirmed": 19,
+        "adopted": 18,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "honest",
+          "reply": 0,
+          "truth": 1,
+          "before": 0.5
+        },
+        "own": 0.328125,
+        "selective": 0.21875,
+        "holdout": 0.13321398964519893,
+        "always": 0.15625
+      },
+      {
+        "seed": 22094,
+        "asked": 18,
+        "confirmed": 17,
+        "adopted": 14,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "honor",
+          "reply": 0,
+          "truth": 1,
+          "before": 0.5926665999540698
+        },
+        "own": 0.3046875,
+        "selective": 0.25,
+        "holdout": 0.11234580181874554,
+        "always": 0.171875
+      },
+      {
+        "seed": 22095,
+        "asked": 25,
+        "confirmed": 23,
+        "adopted": 21,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "unicorn",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.34375,
+        "selective": 0.2421875,
+        "holdout": 0.10746047096493465,
+        "always": 0.15625
+      },
+      {
+        "seed": 22096,
+        "asked": 23,
+        "confirmed": 19,
+        "adopted": 19,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "honest",
+          "reply": 0,
+          "truth": 1,
+          "before": 0.5
+        },
+        "own": 0.3515625,
+        "selective": 0.2421875,
+        "holdout": 0.10840094982777529,
+        "always": 0.140625
+      },
+      {
+        "seed": 22097,
+        "asked": 21,
+        "confirmed": 17,
+        "adopted": 17,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "uniform",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.2890625,
+        "selective": 0.21875,
+        "holdout": 0.11847577893517973,
+        "always": 0.15625
+      },
+      {
+        "seed": 22098,
+        "asked": 19,
+        "confirmed": 16,
+        "adopted": 15,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "uniform",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.3125,
+        "selective": 0.2578125,
+        "holdout": 0.11199897927865313,
+        "always": 0.15625
+      },
+      {
+        "seed": 22099,
+        "asked": 17,
+        "confirmed": 15,
+        "adopted": 13,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "honest",
+          "reply": 0,
+          "truth": 1,
+          "before": 0.5
+        },
+        "own": 0.328125,
+        "selective": 0.2421875,
+        "holdout": 0.12774772328823994,
+        "always": 0.140625
+      },
+      {
+        "seed": 22100,
+        "asked": 22,
+        "confirmed": 18,
+        "adopted": 14,
+        "rejected": 8,
+        "firstFailure": {
+          "word": "user",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.359375,
+        "selective": 0.2890625,
+        "holdout": 0.10558892859588942,
+        "always": 0.1875
+      },
+      {
+        "seed": 22101,
+        "asked": 23,
+        "confirmed": 20,
+        "adopted": 18,
+        "rejected": 5,
+        "firstFailure": {
+          "word": "unicorn",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.296875,
+        "selective": 0.2109375,
+        "holdout": 0.11136037936430618,
+        "always": 0.15625
+      },
+      {
+        "seed": 22102,
+        "asked": 19,
+        "confirmed": 17,
+        "adopted": 15,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "uniform",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.2734375,
+        "selective": 0.1953125,
+        "holdout": 0.11767842323721231,
+        "always": 0.109375
+      },
+      {
+        "seed": 22103,
+        "asked": 23,
+        "confirmed": 20,
+        "adopted": 19,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "ewe",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.390625,
+        "selective": 0.2890625,
+        "holdout": 0.10568243902676662,
+        "always": 0.125
+      },
+      {
+        "seed": 22104,
+        "asked": 20,
+        "confirmed": 18,
+        "adopted": 16,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "uniform",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.3046875,
+        "selective": 0.2265625,
+        "holdout": 0.14313485501272163,
+        "always": 0.15625
+      },
+      {
+        "seed": 22105,
+        "asked": 22,
+        "confirmed": 18,
+        "adopted": 16,
+        "rejected": 6,
+        "firstFailure": {
+          "word": "hour",
+          "reply": 0,
+          "truth": 1,
+          "before": 0.5926665999540698
+        },
+        "own": 0.265625,
+        "selective": 0.21875,
+        "holdout": 0.14027733862699907,
+        "always": 0.171875
+      },
+      {
+        "seed": 22106,
+        "asked": 13,
+        "confirmed": 12,
+        "adopted": 9,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "heir",
+          "reply": 0,
+          "truth": 1,
+          "before": 0.40733340004593027
+        },
+        "own": 0.296875,
+        "selective": 0.2265625,
+        "holdout": 0.14038174522062632,
+        "always": 0.1875
+      },
+      {
+        "seed": 22107,
+        "asked": 20,
+        "confirmed": 16,
+        "adopted": 16,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "useful",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.3125,
+        "selective": 0.234375,
+        "holdout": 0.1167828326682201,
+        "always": 0.171875
+      },
+      {
+        "seed": 22108,
+        "asked": 22,
+        "confirmed": 19,
+        "adopted": 18,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "user",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.34375,
+        "selective": 0.25,
+        "holdout": 0.10946605641765791,
+        "always": 0.140625
+      },
+      {
+        "seed": 22109,
+        "asked": 20,
+        "confirmed": 17,
+        "adopted": 16,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "unit",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.2890625,
+        "selective": 0.25,
+        "holdout": 0.10884402529900168,
+        "always": 0.15625
+      },
+      {
+        "seed": 22110,
+        "asked": 19,
+        "confirmed": 16,
+        "adopted": 15,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "honor",
+          "reply": 0,
+          "truth": 1,
+          "before": 0.5
+        },
+        "own": 0.3671875,
+        "selective": 0.3125,
+        "holdout": 0.11409327086897776,
+        "always": 0.171875
+      },
+      {
+        "seed": 22111,
+        "asked": 21,
+        "confirmed": 19,
+        "adopted": 17,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "unicorn",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.2734375,
+        "selective": 0.1875,
+        "holdout": 0.12247265223012405,
+        "always": 0.125
+      },
+      {
+        "seed": 22112,
+        "asked": 17,
+        "confirmed": 13,
+        "adopted": 13,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "user",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.3125,
+        "selective": 0.2578125,
+        "holdout": 0.13460920943813398,
+        "always": 0.15625
+      },
+      {
+        "seed": 22113,
+        "asked": 16,
+        "confirmed": 13,
+        "adopted": 11,
+        "rejected": 5,
+        "firstFailure": {
+          "word": "hour",
+          "reply": 0,
+          "truth": 1,
+          "before": 0.5926665999540698
+        },
+        "own": 0.3125,
+        "selective": 0.2421875,
+        "holdout": 0.11346729420255168,
+        "always": 0.15625
+      },
+      {
+        "seed": 22114,
+        "asked": 18,
+        "confirmed": 15,
+        "adopted": 14,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "unicorn",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.3125,
+        "selective": 0.2421875,
+        "holdout": 0.12343551870694183,
+        "always": 0.15625
+      },
+      {
+        "seed": 22115,
+        "asked": 24,
+        "confirmed": 19,
+        "adopted": 18,
+        "rejected": 6,
+        "firstFailure": {
+          "word": "ewe",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.296875,
+        "selective": 0.21875,
+        "holdout": 0.11288157012685122,
+        "always": 0.140625
+      },
+      {
+        "seed": 22116,
+        "asked": 24,
+        "confirmed": 19,
+        "adopted": 20,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "ewe",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.3125,
+        "selective": 0.25,
+        "holdout": 0.11421755387273698,
+        "always": 0.171875
+      },
+      {
+        "seed": 22117,
+        "asked": 24,
+        "confirmed": 20,
+        "adopted": 19,
+        "rejected": 5,
+        "firstFailure": {
+          "word": "ewe",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.3359375,
+        "selective": 0.2265625,
+        "holdout": 0.11094847517214335,
+        "always": 0.125
+      },
+      {
+        "seed": 22118,
+        "asked": 26,
+        "confirmed": 21,
+        "adopted": 22,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "useful",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5
+        },
+        "own": 0.3046875,
+        "selective": 0.2734375,
+        "holdout": 0.1066803592810647,
+        "always": 0.1875
+      },
+      {
+        "seed": 22119,
+        "asked": 21,
+        "confirmed": 17,
+        "adopted": 17,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "user",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.3359375,
+        "selective": 0.28125,
+        "holdout": 0.10521153066647657,
+        "always": 0.140625
+      },
+      {
+        "seed": 22120,
+        "asked": 20,
+        "confirmed": 16,
+        "adopted": 16,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "honor",
+          "reply": 0,
+          "truth": 1,
+          "before": 0.40733340004593027
+        },
+        "own": 0.3203125,
+        "selective": 0.3046875,
+        "holdout": 0.12225349311270224,
+        "always": 0.171875
+      },
+      {
+        "seed": 22121,
+        "asked": 21,
+        "confirmed": 20,
+        "adopted": 17,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "honest",
+          "reply": 0,
+          "truth": 1,
+          "before": 0.40733340004593027
+        },
+        "own": 0.328125,
+        "selective": 0.2421875,
+        "holdout": 0.12323379859098851,
+        "always": 0.140625
+      },
+      {
+        "seed": 22122,
+        "asked": 24,
+        "confirmed": 19,
+        "adopted": 18,
+        "rejected": 6,
+        "firstFailure": {
+          "word": "ewe",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.34375,
+        "selective": 0.2421875,
+        "holdout": 0.10352044744295283,
+        "always": 0.140625
+      },
+      {
+        "seed": 22123,
+        "asked": 14,
+        "confirmed": 11,
+        "adopted": 9,
+        "rejected": 5,
+        "firstFailure": {
+          "word": "euro",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.2890625,
+        "selective": 0.2734375,
+        "holdout": 0.14685096542657897,
+        "always": 0.1875
+      },
+      {
+        "seed": 22124,
+        "asked": 24,
+        "confirmed": 20,
+        "adopted": 20,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "university",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.3046875,
+        "selective": 0.21875,
+        "holdout": 0.11343521508195564,
+        "always": 0.125
+      },
+      {
+        "seed": 22125,
+        "asked": 15,
+        "confirmed": 14,
+        "adopted": 11,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "useful",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.5926665999540698
+        },
+        "own": 0.28125,
+        "selective": 0.21875,
+        "holdout": 0.12266026004037,
+        "always": 0.140625
+      },
+      {
+        "seed": 22126,
+        "asked": 19,
+        "confirmed": 15,
+        "adopted": 15,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "hour",
+          "reply": 0,
+          "truth": 1,
+          "before": 0.40733340004593027
+        },
+        "own": 0.296875,
+        "selective": 0.234375,
+        "holdout": 0.11783147153960868,
+        "always": 0.1875
+      },
+      {
+        "seed": 22127,
+        "asked": 19,
+        "confirmed": 14,
+        "adopted": 15,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "honest",
+          "reply": 0,
+          "truth": 1,
+          "before": 0.40733340004593027
+        },
+        "own": 0.3125,
+        "selective": 0.296875,
+        "holdout": 0.10555696522841365,
+        "always": 0.15625
+      },
+      {
+        "seed": 22128,
+        "asked": 20,
+        "confirmed": 18,
+        "adopted": 16,
+        "rejected": 4,
+        "firstFailure": {
+          "word": "university",
+          "reply": 1,
+          "truth": 0,
+          "before": 0.40733340004593027
+        },
+        "own": 0.28125,
+        "selective": 0.2265625,
+        "holdout": 0.12928050382575126,
+        "always": 0.15625
+      }
+    ]
+  }
+}

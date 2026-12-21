@@ -1,0 +1,470 @@
+{"qid": "6a1eabeb", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [2, 1, 3, 4, 5]}}
+{"qid": "6aeb4375", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 4, 3, 5], "question_answer": [1, 2, 4, 3, 5]}}
+{"qid": "830ce83f", "category": "knowledge-update", "total": 2, "gold": [1, 3], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 3, 2, 4, 5], "question_answer": [1, 3, 2, 5, 4]}}
+{"qid": "852ce960", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 5, 4]}}
+{"qid": "945e3d21", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [2, 1, 3, 5, 4], "question_answer": [2, 1, 3, 5, 4]}}
+{"qid": "d7c942c3", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 5, 4]}}
+{"qid": "71315a70", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "89941a93", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "ce6d2d27", "category": "knowledge-update", "total": 2, "gold": [1, 3], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 3, 2, 4, 5], "question_answer": [1, 3, 2, 4, 5]}}
+{"qid": "9ea5eabc", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 4, 3, 5], "question_answer": [2, 1, 4, 3, 5]}}
+{"qid": "07741c44", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [2, 1, 4, 3, 5]}}
+{"qid": "a1eacc2a", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "184da446", "category": "knowledge-update", "total": 2, "gold": [2, 3], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [2, 3, 1, 4, 5]}}
+{"qid": "031748ae", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [2, 1, 3, 5, 4], "question_answer": [2, 1, 3, 5, 4]}}
+{"qid": "4d6b87c8", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "0f05491a", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [2, 1, 3, 4, 5]}}
+{"qid": "08e075c7", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "f9e8c073", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [2, 1, 3, 4, 5], "question_answer": [2, 1, 4, 3, 5]}}
+{"qid": "41698283", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 3, 2, 5, 4]}}
+{"qid": "2698e78f", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [2, 1, 3, 4, 5], "question_answer": [2, 1, 3, 5, 4]}}
+{"qid": "b6019101", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [2, 1, 3, 4, 5], "question_answer": [2, 1, 3, 4, 5]}}
+{"qid": "45dc21b6", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 4, 3, 5], "question_answer": [1, 2, 4, 3, 5]}}
+{"qid": "5a4f22c0", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 4, 3, 5], "question_answer": [1, 2, 4, 3, 5]}}
+{"qid": "6071bd76", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [2, 1, 3, 4, 5]}}
+{"qid": "e493bb7c", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 5, 4]}}
+{"qid": "618f13b2", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "72e3ee87", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [2, 1, 3, 4, 5], "question_answer": [2, 1, 4, 3, 5]}}
+{"qid": "c4ea545c", "category": "knowledge-update", "total": 2, "gold": [1, 3], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 3, 4, 2, 5], "question_answer": [1, 3, 4, 2, 5]}}
+{"qid": "01493427", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "6a27ffc2", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "2133c1b5", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 5, 4]}}
+{"qid": "18bc8abd", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "db467c8c", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "7a87bd0c", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 5, 4]}}
+{"qid": "e61a7584", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 4, 3, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "1cea1afa", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "ed4ddc30", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 4, 3, 5], "question_answer": [1, 2, 4, 3, 5]}}
+{"qid": "8fb83627", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 5, 4]}}
+{"qid": "b01defab", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "22d2cb42", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [2, 1, 3, 4, 5], "question_answer": [2, 1, 3, 4, 5]}}
+{"qid": "0e4e4c46", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "4b24c848", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [2, 1, 3, 4, 5]}}
+{"qid": "7e974930", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [2, 1, 3, 4, 5]}}
+{"qid": "603deb26", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "59524333", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 5, 4], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "5831f84d", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [2, 1, 4, 3, 5]}}
+{"qid": "eace081b", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 4, 5, 3], "question_answer": [1, 2, 4, 5, 3]}}
+{"qid": "affe2881", "category": "knowledge-update", "total": 2, "gold": [1, 3], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 3, 2, 5, 4], "question_answer": [1, 3, 2, 5, 4]}}
+{"qid": "50635ada", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "e66b632c", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "0ddfec37", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "f685340e", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 5, 3, 4], "question_answer": [2, 1, 5, 3, 4]}}
+{"qid": "cc5ded98", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 5, 4]}}
+{"qid": "dfde3500", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "69fee5aa", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [2, 1, 3, 4, 5], "question_answer": [1, 2, 4, 3, 5]}}
+{"qid": "7401057b", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 5, 4]}}
+{"qid": "cf22b7bf", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 5, 4], "question_answer": [1, 2, 5, 4, 3]}}
+{"qid": "a2f3aa27", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "c7dc5443", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [2, 1, 3, 4, 5], "question_answer": [2, 1, 3, 5, 4]}}
+{"qid": "06db6396", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 5, 3, 4]}}
+{"qid": "3ba21379", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [2, 1, 3, 4, 5]}}
+{"qid": "9bbe84a2", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "10e09553", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "dad224aa", "category": "knowledge-update", "total": 2, "gold": [2, 3], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "ba61f0b9", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "42ec0761", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 4, 3, 5], "question_answer": [1, 2, 4, 5, 3]}}
+{"qid": "5c40ec5b", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [2, 1, 3, 5, 4], "question_answer": [2, 1, 3, 5, 4]}}
+{"qid": "c6853660", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 4, 3, 5]}}
+{"qid": "26bdc477", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 4, 3, 5]}}
+{"qid": "0977f2af", "category": "knowledge-update", "total": 2, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [2, 1, 3, 4, 5]}}
+{"qid": "89941a94", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [2, 1, 3, 4, 5], "question_answer": [2, 1, 3, 5, 4]}}
+{"qid": "07741c45", "category": "knowledge-update", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [2, 1, 3, 4, 5]}}
+{"qid": "0a995998", "category": "multi-session", "total": 3, "gold": [1, 2, 3], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 3, 2, 4, 5]}}
+{"qid": "6d550036", "category": "multi-session", "total": 4, "gold": [3], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 5, 4], "question_answer": [1, 2, 3, 5, 4]}}
+{"qid": "gpt4_59c863d7", "category": "multi-session", "total": 4, "gold": [1, 2, 3, 4], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [2, 1, 3, 4, 5]}}
+{"qid": "b5ef892d", "category": "multi-session", "total": 3, "gold": [1, 2, 3], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 3, 2, 4, 5], "question_answer": [3, 1, 2, 4, 5]}}
+{"qid": "e831120c", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "3a704032", "category": "multi-session", "total": 3, "gold": [1, 2, 3], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [2, 1, 3, 4, 5]}}
+{"qid": "gpt4_d84a3211", "category": "multi-session", "total": 4, "gold": [1, 2, 3, 4], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 3, 4, 2, 5], "question_answer": [4, 1, 3, 2, 5]}}
+{"qid": "aae3761f", "category": "multi-session", "total": 3, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [2, 1, 5, 3, 4]}}
+{"qid": "gpt4_f2262a51", "category": "multi-session", "total": 3, "gold": [4], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 4, 3, 5], "question_answer": [4, 1, 2, 3, 5]}}
+{"qid": "dd2973ad", "category": "multi-session", "total": 2, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 4, 2, 3, 5], "question_answer": [1, 4, 2, 3, 5]}}
+{"qid": "c4a1ceb8", "category": "multi-session", "total": 4, "gold": [1, 2, 3, 4], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 3, 2, 4, 5], "question_answer": [1, 3, 2, 4, 5]}}
+{"qid": "gpt4_a56e767c", "category": "multi-session", "total": 3, "gold": [1, 3, 5], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 5, 3, 2, 4], "question_answer": [1, 3, 5, 2, 4]}}
+{"qid": "6cb6f249", "category": "multi-session", "total": 2, "gold": [1, 3], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 3, 2, 4, 5], "question_answer": [1, 3, 2, 5, 4]}}
+{"qid": "46a3abf7", "category": "multi-session", "total": 3, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 5, 4], "question_answer": [2, 1, 3, 5, 4]}}
+{"qid": "36b9f61e", "category": "multi-session", "total": 3, "gold": [1, 2, 3], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 3, 2, 4, 5], "question_answer": [1, 3, 2, 4, 5]}}
+{"qid": "28dc39ac", "category": "multi-session", "total": 5, "gold": [1, 2, 3, 4, 5], "order": {"fusion": [1, 2, 3, 4, 5], "question": [2, 1, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "gpt4_2f8be40d", "category": "multi-session", "total": 3, "gold": [1, 2, 3], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 5, 4], "question_answer": [2, 1, 3, 5, 4]}}
+{"qid": "2e6d26dc", "category": "multi-session", "total": 4, "gold": [1, 2, 3, 4], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "gpt4_15e38248", "category": "multi-session", "total": 4, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 4, 3, 5], "question_answer": [1, 2, 4, 3, 5]}}
+{"qid": "88432d0a", "category": "multi-session", "total": 4, "gold": [1, 3], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [3, 1, 2, 4, 5]}}
+{"qid": "80ec1f4f", "category": "multi-session", "total": 3, "gold": [1, 2, 3], "order": {"fusion": [1, 2, 3, 4, 5], "question": [2, 1, 3, 4, 5], "question_answer": [1, 2, 4, 3, 5]}}
+{"qid": "d23cf73b", "category": "multi-session", "total": 4, "gold": [1, 3, 4, 5], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 3, 4, 5, 2], "question_answer": [1, 5, 3, 4, 2]}}
+{"qid": "gpt4_7fce9456", "category": "multi-session", "total": 5, "gold": [1, 2, 3, 4], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "d682f1a2", "category": "multi-session", "total": 3, "gold": [1, 3, 5], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 3, 2, 5, 4], "question_answer": [1, 3, 2, 5, 4]}}
+{"qid": "7024f17c", "category": "multi-session", "total": 3, "gold": [1, 2, 3], "order": {"fusion": [1, 2, 3, 4, 5], "question": [2, 1, 3, 4, 5], "question_answer": [2, 1, 3, 4, 5]}}
+{"qid": "gpt4_5501fe77", "category": "multi-session", "total": 3, "gold": [1, 2, 3], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 5, 4], "question_answer": [1, 2, 3, 5, 4]}}
+{"qid": "gpt4_2ba83207", "category": "multi-session", "total": 4, "gold": [1, 2, 3, 4], "order": {"fusion": [1, 2, 3, 4, 5], "question": [2, 1, 3, 4, 5], "question_answer": [2, 1, 4, 3, 5]}}
+{"qid": "2318644b", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 5, 4]}}
+{"qid": "2ce6a0f2", "category": "multi-session", "total": 4, "gold": [1, 2, 3, 4], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "gpt4_d12ceb0e", "category": "multi-session", "total": 3, "gold": [1, 3, 4], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 3, 2, 4, 5], "question_answer": [1, 3, 4, 2, 5]}}
+{"qid": "00ca467f", "category": "multi-session", "total": 3, "gold": [1, 2, 3], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [2, 1, 3, 5, 4]}}
+{"qid": "b3c15d39", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "gpt4_31ff4165", "category": "multi-session", "total": 5, "gold": [1, 2, 3, 4], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 4, 3, 5], "question_answer": [2, 1, 4, 3, 5]}}
+{"qid": "eeda8a6d", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [2, 1, 3, 4, 5]}}
+{"qid": "2788b940", "category": "multi-session", "total": 4, "gold": [2, 3, 4, 5], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [2, 4, 3, 1, 5]}}
+{"qid": "60bf93ed", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 4, 3, 5], "question_answer": [2, 1, 3, 4, 5]}}
+{"qid": "9d25d4e0", "category": "multi-session", "total": 3, "gold": [1, 2, 3], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 3, 2, 4, 5], "question_answer": [2, 3, 1, 4, 5]}}
+{"qid": "129d1232", "category": "multi-session", "total": 3, "gold": [1, 3], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 3, 2, 4, 5], "question_answer": [1, 3, 4, 2, 5]}}
+{"qid": "60472f9c", "category": "multi-session", "total": 3, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "gpt4_194be4b3", "category": "multi-session", "total": 5, "gold": [1, 2, 3], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 3, 2, 4, 5], "question_answer": [3, 2, 1, 4, 5]}}
+{"qid": "a9f6b44c", "category": "multi-session", "total": 3, "gold": [1, 3], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 3, 2, 4, 5], "question_answer": [1, 3, 2, 4, 5]}}
+{"qid": "d851d5ba", "category": "multi-session", "total": 4, "gold": [1, 2, 3, 4], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "5a7937c8", "category": "multi-session", "total": 3, "gold": [1, 2, 3], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [2, 1, 3, 4, 5]}}
+{"qid": "gpt4_ab202e7f", "category": "multi-session", "total": 5, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 4, 3, 5], "question_answer": [1, 2, 4, 3, 5]}}
+{"qid": "gpt4_e05b82a6", "category": "multi-session", "total": 4, "gold": [1, 2, 3, 4], "order": {"fusion": [1, 2, 3, 4, 5], "question": [2, 1, 4, 3, 5], "question_answer": [2, 4, 1, 3, 5]}}
+{"qid": "gpt4_731e37d7", "category": "multi-session", "total": 4, "gold": [1, 2, 3], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 3, 2, 4, 5], "question_answer": [1, 2, 3, 5, 4]}}
+{"qid": "edced276", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 5, 3, 4], "question_answer": [1, 2, 5, 4, 3]}}
+{"qid": "10d9b85a", "category": "multi-session", "total": 2, "gold": [3], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 3, 2, 4, 5], "question_answer": [3, 1, 2, 4, 5]}}
+{"qid": "e3038f8c", "category": "multi-session", "total": 4, "gold": [2, 3, 4], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 4, 3, 5], "question_answer": [2, 1, 4, 3, 5]}}
+{"qid": "2b8f3739", "category": "multi-session", "total": 3, "gold": [1, 3], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 3, 2, 4, 5], "question_answer": [1, 3, 2, 4, 5]}}
+{"qid": "1a8a66a6", "category": "multi-session", "total": 4, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "c2ac3c61", "category": "multi-session", "total": 2, "gold": [1, 3], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 3, 2, 4, 5], "question_answer": [1, 3, 2, 5, 4]}}
+{"qid": "bf659f65", "category": "multi-session", "total": 3, "gold": [1, 2, 4], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 4, 3, 5], "question_answer": [2, 1, 4, 3, 5]}}
+{"qid": "gpt4_372c3eed", "category": "multi-session", "total": 3, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [2, 1, 3, 5, 4], "question_answer": [2, 1, 3, 5, 4]}}
+{"qid": "gpt4_2f91af09", "category": "multi-session", "total": 3, "gold": [1, 2, 3], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [2, 1, 3, 4, 5]}}
+{"qid": "81507db6", "category": "multi-session", "total": 5, "gold": [1, 2, 3], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [2, 1, 3, 4, 5]}}
+{"qid": "d3ab962e", "category": "multi-session", "total": 2, "gold": [2, 3], "order": {"fusion": [1, 2, 3, 4, 5], "question": [2, 1, 3, 4, 5], "question_answer": [2, 3, 1, 4, 5]}}
+{"qid": "2311e44b", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "cc06de0d", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [2, 1, 3, 4, 5]}}
+{"qid": "a11281a2", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "4f54b7c9", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [2, 1, 3, 4, 5]}}
+{"qid": "85fa3a3f", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [2, 1, 4, 3, 5]}}
+{"qid": "9aaed6a3", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [2, 1, 3, 4, 5]}}
+{"qid": "1f2b8d4f", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 4, 3, 5]}}
+{"qid": "e6041065", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 5, 4], "question_answer": [1, 2, 5, 3, 4]}}
+{"qid": "51c32626", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "d905b33f", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 4, 3, 5]}}
+{"qid": "7405e8b1", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [2, 1, 3, 4, 5], "question_answer": [2, 1, 4, 3, 5]}}
+{"qid": "f35224e0", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 4, 5, 3], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "6456829e", "category": "multi-session", "total": 2, "gold": [2, 3], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 3, 2, 5, 4], "question_answer": [1, 3, 2, 5, 4]}}
+{"qid": "a4996e51", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 4, 3, 5]}}
+{"qid": "3c1045c8", "category": "multi-session", "total": 2, "gold": [1, 5], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 5, 2, 3, 4], "question_answer": [1, 5, 4, 2, 3]}}
+{"qid": "60036106", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 5, 4]}}
+{"qid": "681a1674", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "e25c3b8d", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 5, 4], "question_answer": [1, 2, 3, 5, 4]}}
+{"qid": "4adc0475", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 5, 4]}}
+{"qid": "4bc144e2", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 4, 5, 3]}}
+{"qid": "ef66a6e5", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [2, 1, 3, 4, 5]}}
+{"qid": "5025383b", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "a1cc6108", "category": "multi-session", "total": 2, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 4, 5, 3]}}
+{"qid": "9ee3ecd6", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "3fdac837", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [2, 1, 3, 4, 5]}}
+{"qid": "91b15a6e", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [2, 1, 3, 5, 4]}}
+{"qid": "27016adc", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "720133ac", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "77eafa52", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "8979f9ec", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [2, 1, 3, 4, 5], "question_answer": [2, 1, 3, 4, 5]}}
+{"qid": "0100672e", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "a96c20ee", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "92a0aa75", "category": "multi-session", "total": 2, "gold": [3, 5], "order": {"fusion": [1, 2, 3, 4, 5], "question": [2, 1, 5, 3, 4], "question_answer": [5, 3, 2, 1, 4]}}
+{"qid": "3fe836c9", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 4, 3, 5]}}
+{"qid": "1c549ce4", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [2, 1, 3, 4, 5], "question_answer": [2, 1, 3, 4, 5]}}
+{"qid": "6c49646a", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 4, 3, 5], "question_answer": [1, 2, 4, 3, 5]}}
+{"qid": "1192316e", "category": "multi-session", "total": 2, "gold": [1, 3], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 3, 5, 2, 4], "question_answer": [3, 1, 5, 2, 4]}}
+{"qid": "0ea62687", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 4, 3, 5]}}
+{"qid": "67e0d0f2", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 4, 3, 5], "question_answer": [1, 2, 4, 3, 5]}}
+{"qid": "bb7c3b45", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "ba358f49", "category": "multi-session", "total": 2, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "61f8c8f8", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "60159905", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 4, 5, 3], "question_answer": [1, 2, 4, 5, 3]}}
+{"qid": "ef9cf60a", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [2, 1, 3, 5, 4]}}
+{"qid": "73d42213", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [2, 1, 3, 4, 5]}}
+{"qid": "bc149d6b", "category": "multi-session", "total": 2, "gold": [1, 3], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 5, 4], "question_answer": [1, 3, 2, 5, 4]}}
+{"qid": "099778bb", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 5, 4, 3]}}
+{"qid": "09ba9854", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "d6062bb9", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "157a136e", "category": "multi-session", "total": 2, "gold": [1, 4], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 4, 2, 3, 5], "question_answer": [1, 4, 2, 3, 5]}}
+{"qid": "c18a7dc8", "category": "multi-session", "total": 2, "gold": [3], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "a3332713", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "55241a1f", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "a08a253f", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "f0e564bc", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 4, 3, 5], "question_answer": [1, 2, 4, 5, 3]}}
+{"qid": "078150f1", "category": "multi-session", "total": 2, "gold": [1, 3], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 3, 4, 2, 5], "question_answer": [3, 1, 4, 5, 2]}}
+{"qid": "8cf4d046", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 5, 4]}}
+{"qid": "a346bb18", "category": "multi-session", "total": 2, "gold": [2, 3], "order": {"fusion": [1, 2, 3, 4, 5], "question": [2, 1, 3, 4, 5], "question_answer": [2, 3, 1, 5, 4]}}
+{"qid": "37f165cf", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [2, 1, 3, 4, 5]}}
+{"qid": "8e91e7d9", "category": "multi-session", "total": 2, "gold": [5], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 5, 2, 3, 4], "question_answer": [1, 5, 2, 3, 4]}}
+{"qid": "87f22b4a", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 5, 4], "question_answer": [1, 2, 5, 3, 4]}}
+{"qid": "e56a43b9", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "efc3f7c2", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [2, 1, 3, 4, 5]}}
+{"qid": "21d02d0d", "category": "multi-session", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [2, 1, 3, 4, 5]}}
+{"qid": "7161e7e2", "category": "single-session-assistant", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 5, 4]}}
+{"qid": "c4f10528", "category": "single-session-assistant", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 3, 2, 5, 4], "question_answer": [1, 2, 3, 5, 4]}}
+{"qid": "89527b6b", "category": "single-session-assistant", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "e9327a54", "category": "single-session-assistant", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 3, 2, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "4c36ccef", "category": "single-session-assistant", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 4, 3, 5]}}
+{"qid": "6ae235be", "category": "single-session-assistant", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 5, 4]}}
+{"qid": "7e00a6cb", "category": "single-session-assistant", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 4, 3, 5]}}
+{"qid": "1903aded", "category": "single-session-assistant", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 5, 4]}}
+{"qid": "ceb54acb", "category": "single-session-assistant", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 4, 3, 5], "question_answer": [1, 2, 4, 3, 5]}}
+{"qid": "f523d9fe", "category": "single-session-assistant", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 5, 3, 4], "question_answer": [1, 5, 2, 3, 4]}}
+{"qid": "0e5e2d1a", "category": "single-session-assistant", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "fea54f57", "category": "single-session-assistant", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "cc539528", "category": "single-session-assistant", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 5, 3, 4], "question_answer": [1, 2, 5, 3, 4]}}
+{"qid": "dc439ea3", "category": "single-session-assistant", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 5, 3, 4]}}
+{"qid": "18dcd5a5", "category": "single-session-assistant", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 5, 3, 4]}}
+{"qid": "488d3006", "category": "single-session-assistant", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 5, 4, 3], "question_answer": [1, 2, 5, 3, 4]}}
+{"qid": "58470ed2", "category": "single-session-assistant", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 5, 3, 4], "question_answer": [1, 2, 5, 4, 3]}}
+{"qid": "8cf51dda", "category": "single-session-assistant", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 5, 3, 4, 2]}}
+{"qid": "1d4da289", "category": "single-session-assistant", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 4, 3, 2, 5], "question_answer": [1, 4, 2, 3, 5]}}
+{"qid": "8464fc84", "category": "single-session-assistant", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 3, 2, 5, 4], "question_answer": [1, 2, 3, 5, 4]}}
+{"qid": "8aef76bc", "category": "single-session-assistant", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 4, 3, 5], "question_answer": [1, 2, 4, 5, 3]}}
+{"qid": "71a3fd6b", "category": "single-session-assistant", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 4, 3, 2, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "2bf43736", "category": "single-session-assistant", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 5, 4]}}
+{"qid": "70b3e69b", "category": "single-session-assistant", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "8752c811", "category": "single-session-assistant", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 4, 3, 5], "question_answer": [1, 2, 4, 3, 5]}}
+{"qid": "3249768e", "category": "single-session-assistant", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 5, 4], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "1b9b7252", "category": "single-session-assistant", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 4, 5, 3, 2], "question_answer": [1, 4, 5, 2, 3]}}
+{"qid": "1568498a", "category": "single-session-assistant", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 5, 4], "question_answer": [1, 3, 2, 5, 4]}}
+{"qid": "6222b6eb", "category": "single-session-assistant", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 4, 3, 5], "question_answer": [1, 2, 4, 3, 5]}}
+{"qid": "e8a79c70", "category": "single-session-assistant", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 5, 4], "question_answer": [1, 2, 3, 5, 4]}}
+{"qid": "d596882b", "category": "single-session-assistant", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 3, 4, 2, 5], "question_answer": [1, 3, 4, 2, 5]}}
+{"qid": "e3fc4d6e", "category": "single-session-assistant", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "51b23612", "category": "single-session-assistant", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 4, 5, 3], "question_answer": [1, 2, 5, 4, 3]}}
+{"qid": "3e321797", "category": "single-session-assistant", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 3, 2, 4, 5]}}
+{"qid": "e982271f", "category": "single-session-assistant", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 5, 3, 4], "question_answer": [1, 2, 5, 3, 4]}}
+{"qid": "352ab8bd", "category": "single-session-assistant", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 4, 3, 5]}}
+{"qid": "fca762bc", "category": "single-session-assistant", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 4, 3, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "7a8d0b71", "category": "single-session-assistant", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 5, 3, 4], "question_answer": [1, 2, 5, 4, 3]}}
+{"qid": "a40e080f", "category": "single-session-assistant", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 5, 4], "question_answer": [1, 2, 5, 3, 4]}}
+{"qid": "8b9d4367", "category": "single-session-assistant", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 4, 3, 5], "question_answer": [1, 5, 2, 4, 3]}}
+{"qid": "5809eb10", "category": "single-session-assistant", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "41275add", "category": "single-session-assistant", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 4, 3, 5], "question_answer": [1, 2, 4, 3, 5]}}
+{"qid": "4388e9dd", "category": "single-session-assistant", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 5, 4, 3], "question_answer": [1, 2, 5, 4, 3]}}
+{"qid": "4baee567", "category": "single-session-assistant", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 5, 3, 4]}}
+{"qid": "561fabcd", "category": "single-session-assistant", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 4, 3, 5], "question_answer": [1, 2, 4, 3, 5]}}
+{"qid": "b759caee", "category": "single-session-assistant", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 5, 4], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "ac031881", "category": "single-session-assistant", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 5, 4], "question_answer": [1, 2, 3, 5, 4]}}
+{"qid": "28bcfaac", "category": "single-session-assistant", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 4, 3, 2, 5], "question_answer": [1, 3, 2, 4, 5]}}
+{"qid": "16c90bf4", "category": "single-session-assistant", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 3, 2, 4, 5], "question_answer": [1, 3, 2, 4, 5]}}
+{"qid": "c8f1aeed", "category": "single-session-assistant", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 3, 2, 4, 5], "question_answer": [1, 3, 4, 2, 5]}}
+{"qid": "eaca4986", "category": "single-session-assistant", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 4, 2, 3, 5], "question_answer": [1, 4, 2, 3, 5]}}
+{"qid": "c7cf7dfd", "category": "single-session-assistant", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "e48988bc", "category": "single-session-assistant", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 5, 4], "question_answer": [1, 3, 2, 5, 4]}}
+{"qid": "1de5cff2", "category": "single-session-assistant", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "65240037", "category": "single-session-assistant", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "778164c6", "category": "single-session-assistant", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "8a2466db", "category": "single-session-preference", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 5, 4], "question_answer": [1, 2, 5, 3, 4]}}
+{"qid": "06878be2", "category": "single-session-preference", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [2, 1, 3, 4, 5], "question_answer": [1, 2, 4, 3, 5]}}
+{"qid": "75832dbd", "category": "single-session-preference", "total": 1, "gold": [], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 4, 2, 3, 5], "question_answer": [5, 1, 4, 2, 3]}}
+{"qid": "0edc2aef", "category": "single-session-preference", "total": 1, "gold": [2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [2, 1, 5, 4, 3], "question_answer": [2, 1, 3, 5, 4]}}
+{"qid": "35a27287", "category": "single-session-preference", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 3, 4, 2, 5], "question_answer": [1, 3, 4, 2, 5]}}
+{"qid": "32260d93", "category": "single-session-preference", "total": 1, "gold": [2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [2, 1, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "195a1a1b", "category": "single-session-preference", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 5, 4, 3], "question_answer": [1, 2, 5, 4, 3]}}
+{"qid": "afdc33df", "category": "single-session-preference", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 5, 4], "question_answer": [1, 3, 2, 5, 4]}}
+{"qid": "caf03d32", "category": "single-session-preference", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 4, 3, 2, 5], "question_answer": [1, 4, 2, 3, 5]}}
+{"qid": "54026fce", "category": "single-session-preference", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 3, 5, 2, 4], "question_answer": [1, 3, 5, 2, 4]}}
+{"qid": "06f04340", "category": "single-session-preference", "total": 1, "gold": [5], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 5, 3, 4]}}
+{"qid": "6b7dfb22", "category": "single-session-preference", "total": 1, "gold": [2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 5, 2, 3, 4], "question_answer": [1, 5, 2, 4, 3]}}
+{"qid": "1a1907b4", "category": "single-session-preference", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "09d032c9", "category": "single-session-preference", "total": 1, "gold": [5], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 3, 4, 5, 2], "question_answer": [1, 2, 5, 3, 4]}}
+{"qid": "38146c39", "category": "single-session-preference", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 4, 3, 5], "question_answer": [1, 4, 2, 3, 5]}}
+{"qid": "d24813b1", "category": "single-session-preference", "total": 1, "gold": [3], "order": {"fusion": [1, 2, 3, 4, 5], "question": [3, 1, 2, 4, 5], "question_answer": [3, 1, 2, 4, 5]}}
+{"qid": "57f827a0", "category": "single-session-preference", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [3, 1, 2, 4, 5], "question_answer": [3, 2, 1, 4, 5]}}
+{"qid": "95228167", "category": "single-session-preference", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 4, 3, 5]}}
+{"qid": "505af2f5", "category": "single-session-preference", "total": 1, "gold": [2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 5, 3, 4], "question_answer": [2, 1, 5, 3, 4]}}
+{"qid": "75f70248", "category": "single-session-preference", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "d6233ab6", "category": "single-session-preference", "total": 1, "gold": [], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 3, 5, 4, 2], "question_answer": [1, 3, 4, 5, 2]}}
+{"qid": "1da05512", "category": "single-session-preference", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 4, 3, 5], "question_answer": [1, 2, 5, 3, 4]}}
+{"qid": "fca70973", "category": "single-session-preference", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "b6025781", "category": "single-session-preference", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 5, 4], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "a89d7624", "category": "single-session-preference", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "b0479f84", "category": "single-session-preference", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 5, 4, 3], "question_answer": [1, 5, 2, 3, 4]}}
+{"qid": "1d4e3b97", "category": "single-session-preference", "total": 1, "gold": [2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [2, 1, 3, 4, 5], "question_answer": [2, 1, 3, 4, 5]}}
+{"qid": "07b6f563", "category": "single-session-preference", "total": 1, "gold": [2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 5, 3, 4], "question_answer": [2, 1, 4, 5, 3]}}
+{"qid": "1c0ddc50", "category": "single-session-preference", "total": 1, "gold": [4], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 3, 4, 5, 2], "question_answer": [3, 4, 1, 5, 2]}}
+{"qid": "0a34ad58", "category": "single-session-preference", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 4, 5, 3], "question_answer": [1, 2, 4, 5, 3]}}
+{"qid": "e47becba", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "118b2229", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "51a45a95", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 4, 3, 5]}}
+{"qid": "58bf7951", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 5, 4]}}
+{"qid": "1e043500", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 4, 3, 5], "question_answer": [1, 4, 2, 3, 5]}}
+{"qid": "c5e8278d", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 5, 4], "question_answer": [1, 2, 3, 5, 4]}}
+{"qid": "6ade9755", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 3, 2, 5, 4]}}
+{"qid": "6f9b354f", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 5, 4], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "58ef2f1c", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "f8c5f88b", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 3, 5, 4, 2]}}
+{"qid": "5d3d2817", "category": "single-session-user", "total": 1, "gold": [], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 4, 3, 5], "question_answer": [1, 4, 2, 3, 5]}}
+{"qid": "7527f7e2", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 4, 3, 5]}}
+{"qid": "c960da58", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "3b6f954b", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 4, 3, 5], "question_answer": [1, 2, 4, 5, 3]}}
+{"qid": "726462e0", "category": "single-session-user", "total": 1, "gold": [3], "order": {"fusion": [1, 2, 3, 4, 5], "question": [3, 1, 2, 4, 5], "question_answer": [3, 1, 2, 4, 5]}}
+{"qid": "94f70d80", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "66f24dbb", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "ad7109d1", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 3, 2, 4, 5], "question_answer": [1, 2, 4, 3, 5]}}
+{"qid": "af8d2e46", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "dccbc061", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "c8c3f81d", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 3, 2, 5, 4], "question_answer": [1, 3, 2, 5, 4]}}
+{"qid": "8ebdbe50", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 5, 4, 3], "question_answer": [1, 2, 5, 4, 3]}}
+{"qid": "6b168ec8", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 5, 3, 4]}}
+{"qid": "75499fd8", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 5, 4], "question_answer": [1, 2, 3, 5, 4]}}
+{"qid": "21436231", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 3, 2, 4, 5]}}
+{"qid": "95bcc1c8", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "0862e8bf", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 4, 5, 3]}}
+{"qid": "853b0a1d", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 5, 4], "question_answer": [1, 2, 3, 5, 4]}}
+{"qid": "a06e4cfe", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 5, 4]}}
+{"qid": "37d43f65", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "b86304ba", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "d52b4f67", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "25e5aa4f", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 4, 3, 5]}}
+{"qid": "caf9ead2", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 5, 4], "question_answer": [1, 2, 3, 5, 4]}}
+{"qid": "8550ddae", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "60d45044", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "3f1e9474", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 5, 4]}}
+{"qid": "86b68151", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 3, 2, 4, 5], "question_answer": [1, 3, 2, 5, 4]}}
+{"qid": "577d4d32", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 5, 4], "question_answer": [1, 2, 3, 5, 4]}}
+{"qid": "ec81a493", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 5, 4]}}
+{"qid": "15745da0", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 5, 4]}}
+{"qid": "e01b8e2f", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 3, 5, 2, 4], "question_answer": [1, 3, 4, 5, 2]}}
+{"qid": "bc8a6e93", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "ccb36322", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 5, 4, 3], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "001be529", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 3, 2, 4, 5], "question_answer": [1, 3, 2, 4, 5]}}
+{"qid": "b320f3f8", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 5, 4, 3]}}
+{"qid": "19b5f2b3", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 3, 2, 4, 5], "question_answer": [1, 3, 2, 4, 5]}}
+{"qid": "4fd1909e", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "545bd2b5", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "8a137a7f", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "76d63226", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 4, 5, 3]}}
+{"qid": "86f00804", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 4, 5, 3], "question_answer": [1, 2, 5, 3, 4]}}
+{"qid": "8e9d538c", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 5, 4]}}
+{"qid": "311778f1", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 5, 4]}}
+{"qid": "c19f7a0b", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 3, 4, 2, 5], "question_answer": [1, 3, 2, 4, 5]}}
+{"qid": "4100d0a0", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "29f2956b", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 5, 4]}}
+{"qid": "1faac195", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 5, 4], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "faba32e5", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 4, 3, 5], "question_answer": [1, 2, 4, 3, 5]}}
+{"qid": "f4f1d8a4", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 5, 3, 4]}}
+{"qid": "c14c00dd", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "36580ce8", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "3d86fd0a", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 4, 3, 5]}}
+{"qid": "a82c026e", "category": "single-session-user", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 5, 3, 4], "question_answer": [1, 2, 5, 3, 4]}}
+{"qid": "gpt4_59149c77", "category": "temporal-reasoning", "total": 2, "gold": [1, 3], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "gpt4_f49edff3", "category": "temporal-reasoning", "total": 3, "gold": [1, 2, 3], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 3, 2, 4, 5], "question_answer": [1, 3, 2, 4, 5]}}
+{"qid": "71017276", "category": "temporal-reasoning", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 4, 3, 5]}}
+{"qid": "b46e15ed", "category": "temporal-reasoning", "total": 4, "gold": [1, 3], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 3, 2, 4, 5], "question_answer": [1, 3, 2, 4, 5]}}
+{"qid": "gpt4_fa19884c", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [2, 1, 3, 4, 5]}}
+{"qid": "0bc8ad92", "category": "temporal-reasoning", "total": 3, "gold": [1, 3], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 4, 2, 3, 5], "question_answer": [1, 4, 2, 3, 5]}}
+{"qid": "af082822", "category": "temporal-reasoning", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 3, 2, 4, 5]}}
+{"qid": "gpt4_4929293a", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "gpt4_b5700ca9", "category": "temporal-reasoning", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 4, 3, 5], "question_answer": [1, 4, 2, 3, 5]}}
+{"qid": "9a707b81", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 4, 3, 5], "question_answer": [1, 2, 3, 5, 4]}}
+{"qid": "gpt4_1d4ab0c9", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 5, 4], "question_answer": [1, 2, 5, 3, 4]}}
+{"qid": "gpt4_e072b769", "category": "temporal-reasoning", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 4, 5, 3]}}
+{"qid": "0db4c65d", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [2, 1, 3, 4, 5]}}
+{"qid": "gpt4_1d80365e", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "gpt4_7f6b06db", "category": "temporal-reasoning", "total": 3, "gold": [2, 4], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [4, 2, 1, 3, 5]}}
+{"qid": "gpt4_6dc9b45b", "category": "temporal-reasoning", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "gpt4_8279ba02", "category": "temporal-reasoning", "total": 1, "gold": [2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "gpt4_18c2b244", "category": "temporal-reasoning", "total": 3, "gold": [1, 2, 3], "order": {"fusion": [1, 2, 3, 4, 5], "question": [3, 1, 2, 4, 5], "question_answer": [3, 2, 1, 4, 5]}}
+{"qid": "gpt4_a1b77f9c", "category": "temporal-reasoning", "total": 6, "gold": [1, 2, 3, 4, 5], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 4, 3, 2, 5], "question_answer": [1, 4, 3, 2, 5]}}
+{"qid": "gpt4_1916e0ea", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 4, 3, 5]}}
+{"qid": "gpt4_7a0daae1", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "gpt4_468eb063", "category": "temporal-reasoning", "total": 1, "gold": [4], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 4, 2, 3, 5], "question_answer": [4, 1, 2, 3, 5]}}
+{"qid": "gpt4_7abb270c", "category": "temporal-reasoning", "total": 6, "gold": [1, 2, 3, 4], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 4, 3, 5], "question_answer": [1, 2, 4, 3, 5]}}
+{"qid": "gpt4_1e4a8aeb", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 4, 3, 5]}}
+{"qid": "gpt4_4fc4f797", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "4dfccbf7", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 4, 3, 5]}}
+{"qid": "gpt4_61e13b3c", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 4, 3, 5]}}
+{"qid": "gpt4_45189cb4", "category": "temporal-reasoning", "total": 3, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 5, 4], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "2ebe6c90", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "gpt4_e061b84f", "category": "temporal-reasoning", "total": 3, "gold": [2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [2, 1, 4, 5, 3]}}
+{"qid": "370a8ff4", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 4, 3, 5]}}
+{"qid": "gpt4_d6585ce8", "category": "temporal-reasoning", "total": 5, "gold": [1, 2, 3, 4], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "gpt4_4ef30696", "category": "temporal-reasoning", "total": 2, "gold": [1, 3], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 3, 2, 4, 5], "question_answer": [1, 3, 2, 4, 5]}}
+{"qid": "gpt4_ec93e27f", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [2, 1, 3, 4, 5]}}
+{"qid": "6e984301", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 4, 3, 5], "question_answer": [1, 2, 5, 4, 3]}}
+{"qid": "8077ef71", "category": "temporal-reasoning", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 4, 3, 5]}}
+{"qid": "gpt4_f420262c", "category": "temporal-reasoning", "total": 5, "gold": [1, 2, 3, 4, 5], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 3, 2, 4, 5], "question_answer": [1, 3, 2, 4, 5]}}
+{"qid": "gpt4_8e165409", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "gpt4_74aed68e", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 5, 4]}}
+{"qid": "bcbe585f", "category": "temporal-reasoning", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 5, 4], "question_answer": [1, 2, 3, 5, 4]}}
+{"qid": "gpt4_21adecb5", "category": "temporal-reasoning", "total": 2, "gold": [3, 4], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 4, 2, 3, 5], "question_answer": [1, 4, 2, 3, 5]}}
+{"qid": "5e1b23de", "category": "temporal-reasoning", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 4, 2, 5, 3], "question_answer": [1, 4, 2, 5, 3]}}
+{"qid": "gpt4_98f46fc6", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "gpt4_af6db32f", "category": "temporal-reasoning", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 5, 4]}}
+{"qid": "eac54adc", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 5, 4]}}
+{"qid": "gpt4_7ddcf75f", "category": "temporal-reasoning", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 5, 3, 4]}}
+{"qid": "gpt4_a2d1d1f6", "category": "temporal-reasoning", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "gpt4_85da3956", "category": "temporal-reasoning", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 4, 3, 5]}}
+{"qid": "gpt4_b0863698", "category": "temporal-reasoning", "total": 1, "gold": [2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 3, 2, 4, 5], "question_answer": [3, 1, 2, 4, 5]}}
+{"qid": "gpt4_68e94287", "category": "temporal-reasoning", "total": 2, "gold": [1, 5], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 5, 2, 3, 4], "question_answer": [1, 5, 2, 4, 3]}}
+{"qid": "gpt4_e414231e", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 5, 4], "question_answer": [1, 2, 5, 3, 4]}}
+{"qid": "gpt4_7ca326fa", "category": "temporal-reasoning", "total": 3, "gold": [1, 2, 3], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 3, 2, 4, 5]}}
+{"qid": "gpt4_7bc6cf22", "category": "temporal-reasoning", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 5, 4]}}
+{"qid": "2ebe6c92", "category": "temporal-reasoning", "total": 2, "gold": [1, 5], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 5, 2, 4, 3], "question_answer": [1, 5, 4, 2, 3]}}
+{"qid": "gpt4_e061b84g", "category": "temporal-reasoning", "total": 3, "gold": [5], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 5, 4], "question_answer": [5, 1, 2, 3, 4]}}
+{"qid": "71017277", "category": "temporal-reasoning", "total": 1, "gold": [1], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "b46e15ee", "category": "temporal-reasoning", "total": 4, "gold": [1, 2, 5], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 5, 2, 3, 4], "question_answer": [1, 2, 5, 3, 4]}}
+{"qid": "gpt4_d6585ce9", "category": "temporal-reasoning", "total": 5, "gold": [1, 2, 3, 4], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 5, 3, 4], "question_answer": [4, 1, 2, 3, 5]}}
+{"qid": "gpt4_1e4a8aec", "category": "temporal-reasoning", "total": 2, "gold": [1, 3], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 5, 4], "question_answer": [1, 2, 3, 5, 4]}}
+{"qid": "gpt4_f420262d", "category": "temporal-reasoning", "total": 5, "gold": [1, 2, 3, 4, 5], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 4, 5, 3], "question_answer": [2, 1, 4, 5, 3]}}
+{"qid": "gpt4_59149c78", "category": "temporal-reasoning", "total": 2, "gold": [2, 4], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 4, 2, 5, 3]}}
+{"qid": "gpt4_e414231f", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "gpt4_4929293b", "category": "temporal-reasoning", "total": 2, "gold": [], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [5, 1, 2, 3, 4]}}
+{"qid": "gpt4_468eb064", "category": "temporal-reasoning", "total": 1, "gold": [], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 5, 4], "question_answer": [1, 4, 2, 3, 5]}}
+{"qid": "gpt4_fa19884d", "category": "temporal-reasoning", "total": 2, "gold": [1, 4], "order": {"fusion": [1, 2, 3, 4, 5], "question": [2, 1, 4, 3, 5], "question_answer": [1, 2, 4, 3, 5]}}
+{"qid": "9a707b82", "category": "temporal-reasoning", "total": 2, "gold": [3, 4], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 5, 4], "question_answer": [2, 1, 5, 3, 4]}}
+{"qid": "eac54add", "category": "temporal-reasoning", "total": 2, "gold": [], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 5, 3, 4], "question_answer": [3, 1, 2, 5, 4]}}
+{"qid": "4dfccbf8", "category": "temporal-reasoning", "total": 2, "gold": [], "order": {"fusion": [1, 2, 3, 4, 5], "question": [2, 1, 3, 4, 5], "question_answer": [2, 1, 3, 4, 5]}}
+{"qid": "0bc8ad93", "category": "temporal-reasoning", "total": 3, "gold": [2, 3], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [2, 1, 3, 4, 5]}}
+{"qid": "6e984302", "category": "temporal-reasoning", "total": 2, "gold": [], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 4, 3, 5]}}
+{"qid": "gpt4_8279ba03", "category": "temporal-reasoning", "total": 1, "gold": [], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 4, 3, 5], "question_answer": [1, 2, 4, 3, 5]}}
+{"qid": "gpt4_b5700ca0", "category": "temporal-reasoning", "total": 1, "gold": [3], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 3, 2, 4, 5], "question_answer": [1, 3, 2, 4, 5]}}
+{"qid": "gpt4_68e94288", "category": "temporal-reasoning", "total": 2, "gold": [3], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 3, 2, 4, 5], "question_answer": [3, 1, 2, 4, 5]}}
+{"qid": "gpt4_2655b836", "category": "temporal-reasoning", "total": 3, "gold": [1, 2, 3], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "gpt4_2487a7cb", "category": "temporal-reasoning", "total": 2, "gold": [1, 3], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 4, 3, 5]}}
+{"qid": "gpt4_76048e76", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [2, 1, 3, 4, 5]}}
+{"qid": "gpt4_2312f94c", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 5, 4]}}
+{"qid": "0bb5a684", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "08f4fc43", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "2c63a862", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 4, 3, 5], "question_answer": [1, 2, 4, 3, 5]}}
+{"qid": "gpt4_385a5000", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "2a1811e2", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "bbf86515", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 5, 4]}}
+{"qid": "gpt4_5dcc0aab", "category": "temporal-reasoning", "total": 5, "gold": [1, 2, 3, 4, 5], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 5, 3, 4], "question_answer": [1, 2, 5, 3, 4]}}
+{"qid": "gpt4_0b2f1d21", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [2, 1, 3, 4, 5]}}
+{"qid": "f0853d11", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "gpt4_6ed717ea", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "gpt4_70e84552", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 4, 5, 3]}}
+{"qid": "a3838d2b", "category": "temporal-reasoning", "total": 6, "gold": [1, 2, 3, 4, 5], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "gpt4_93159ced", "category": "temporal-reasoning", "total": 2, "gold": [1, 4], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 4, 2, 3, 5], "question_answer": [1, 4, 2, 3, 5]}}
+{"qid": "gpt4_2d58bcd6", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "gpt4_65aabe59", "category": "temporal-reasoning", "total": 2, "gold": [2, 3], "order": {"fusion": [1, 2, 3, 4, 5], "question": [3, 1, 2, 4, 5], "question_answer": [2, 3, 1, 5, 4]}}
+{"qid": "982b5123", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 4, 3, 5], "question_answer": [1, 2, 4, 3, 5]}}
+{"qid": "b9cfe692", "category": "temporal-reasoning", "total": 3, "gold": [1, 2, 3], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 3, 2, 4, 5], "question_answer": [1, 3, 2, 4, 5]}}
+{"qid": "gpt4_4edbafa2", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 5, 3, 4]}}
+{"qid": "c8090214", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "gpt4_483dd43c", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [2, 1, 4, 3, 5]}}
+{"qid": "e4e14d04", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "c9f37c46", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 4, 3, 5], "question_answer": [1, 2, 4, 3, 5]}}
+{"qid": "gpt4_2c50253f", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 5, 4], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "dcfa8644", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [2, 1, 3, 4, 5], "question_answer": [2, 1, 3, 4, 5]}}
+{"qid": "gpt4_b4a80587", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [2, 1, 3, 4, 5]}}
+{"qid": "gpt4_9a159967", "category": "temporal-reasoning", "total": 3, "gold": [1, 2, 5], "order": {"fusion": [1, 2, 3, 4, 5], "question": [2, 1, 5, 4, 3], "question_answer": [5, 2, 1, 4, 3]}}
+{"qid": "cc6d1ec1", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "gpt4_8c8961ae", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "gpt4_d9af6064", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "gpt4_7de946e7", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [2, 1, 3, 4, 5]}}
+{"qid": "d01c6aa8", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [2, 1, 3, 4, 5]}}
+{"qid": "993da5e2", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 5, 3, 4]}}
+{"qid": "a3045048", "category": "temporal-reasoning", "total": 2, "gold": [2, 3], "order": {"fusion": [1, 2, 3, 4, 5], "question": [2, 1, 3, 5, 4], "question_answer": [2, 3, 1, 5, 4]}}
+{"qid": "gpt4_d31cdae3", "category": "temporal-reasoning", "total": 2, "gold": [1, 3], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 3, 2, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "gpt4_cd90e484", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "gpt4_88806d6e", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [2, 1, 4, 3, 5]}}
+{"qid": "gpt4_4cd9eba1", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "gpt4_93f6379c", "category": "temporal-reasoning", "total": 3, "gold": [1, 2, 5], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 5, 4], "question_answer": [1, 2, 5, 3, 4]}}
+{"qid": "b29f3365", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 4, 3, 5]}}
+{"qid": "gpt4_2f56ae70", "category": "temporal-reasoning", "total": 3, "gold": [1, 3, 5], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 3, 2, 5, 4], "question_answer": [1, 3, 2, 5, 4]}}
+{"qid": "6613b389", "category": "temporal-reasoning", "total": 3, "gold": [1, 2, 5], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 4, 3, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "gpt4_78cf46a3", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 5, 3, 4]}}
+{"qid": "gpt4_0a05b494", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 5, 4], "question_answer": [1, 2, 3, 5, 4]}}
+{"qid": "gpt4_1a1dc16d", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 4, 5, 3]}}
+{"qid": "gpt4_2f584639", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 5, 4, 3]}}
+{"qid": "gpt4_213fd887", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 3, 4, 5]}}
+{"qid": "gpt4_5438fa52", "category": "temporal-reasoning", "total": 2, "gold": [2, 4], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 4, 2, 3, 5], "question_answer": [4, 2, 1, 3, 5]}}
+{"qid": "gpt4_c27434e8", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 4, 3, 5]}}
+{"qid": "gpt4_fe651585", "category": "temporal-reasoning", "total": 2, "gold": [1, 2], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 2, 5, 4, 3]}}
+{"qid": "8c18457d", "category": "temporal-reasoning", "total": 2, "gold": [1, 3], "order": {"fusion": [1, 2, 3, 4, 5], "question": [1, 2, 3, 4, 5], "question_answer": [1, 3, 2, 4, 5]}}

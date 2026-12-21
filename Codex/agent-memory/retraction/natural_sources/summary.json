@@ -1,0 +1,770 @@
+{
+  "folds": {
+    "knowledge-update": {
+      "train": 398,
+      "test": 72,
+      "excluded": 0,
+      "weights": {
+        "question": [
+          1.6214775443291003,
+          2.763321142315067,
+          3.654202192215372,
+          1.488961579996938,
+          1.1310462513433597
+        ],
+        "question_answer": [
+          2.56807298908858,
+          2.104106083176709,
+          1.4465122569248217,
+          1.5958756488637995,
+          0.5561862553059161,
+          3.5937107253001326,
+          0.4312735444346593,
+          2.3351802531168278
+        ]
+      }
+    },
+    "multi-session": {
+      "train": 349,
+      "test": 121,
+      "excluded": 0,
+      "weights": {
+        "question": [
+          0.40754154012705895,
+          3.169753838415048,
+          2.8163170959195947,
+          1.6493930794436091,
+          1.1554142046675042
+        ],
+        "question_answer": [
+          1.737693694991065,
+          2.510833251928737,
+          0.9402498375470172,
+          1.590214270448771,
+          0.7578807231269296,
+          3.0805421182552717,
+          0.5980356323105116,
+          1.098909474492592
+        ]
+      }
+    },
+    "single-session-assistant": {
+      "train": 414,
+      "test": 56,
+      "excluded": 0,
+      "weights": {
+        "question": [
+          2.015526796190218,
+          2.7348288378278234,
+          3.7225686389896824,
+          1.465523588684021,
+          0.6076779224967347
+        ],
+        "question_answer": [
+          2.7829604258711047,
+          2.198039556618866,
+          1.537416446919332,
+          1.345361329939663,
+          0.3744833919334548,
+          3.417573466441938,
+          0.6062519591106279,
+          1.579005982192155
+        ]
+      }
+    },
+    "single-session-preference": {
+      "train": 440,
+      "test": 30,
+      "excluded": 0,
+      "weights": {
+        "question": [
+          1.550617114700662,
+          2.8760665483309924,
+          4.082732334125562,
+          1.5482883059179546,
+          2.3066012464763785
+        ],
+        "question_answer": [
+          2.7944944396646685,
+          2.264586881107078,
+          1.9446296182492888,
+          1.396104387978692,
+          1.7388989142670295,
+          3.2896307684111363,
+          0.7689710593543766,
+          1.091183726832706
+        ]
+      }
+    },
+    "single-session-user": {
+      "train": 406,
+      "test": 64,
+      "excluded": 0,
+      "weights": {
+        "question": [
+          1.5002772884848898,
+          2.847623984625625,
+          3.505381742172792,
+          1.4799529534248574,
+          1.1579866532414682
+        ],
+        "question_answer": [
+          2.225508388660203,
+          2.286535994642863,
+          1.3977101133184229,
+          1.4937398139662477,
+          0.5779879463637656,
+          3.320278373616359,
+          0.3715070719895797,
+          2.019723855415685
+        ]
+      }
+    },
+    "temporal-reasoning": {
+      "train": 343,
+      "test": 127,
+      "excluded": 0,
+      "weights": {
+        "question": [
+          0.6586428245258558,
+          3.4552183526163516,
+          3.6102199454823354,
+          1.1289896504237882,
+          0.7991016898557199
+        ],
+        "question_answer": [
+          1.5488926480474596,
+          2.845476983535335,
+          1.3105268069641456,
+          0.7282918237219438,
+          0.40538717872671187,
+          3.871472702182222,
+          0.8672813816927928,
+          2.0662753894185353
+        ]
+      }
+    }
+  },
+  "encoder": {
+    "pairs": 10000,
+    "calls": 157,
+    "tokens": 1921225,
+    "ms": 5146.056
+  },
+  "all": {
+    "n": 470,
+    "references": 890,
+    "read_references": 823,
+    "fusion": {
+      "1": {
+        "selected": 470,
+        "hits": 422,
+        "complete": 150
+      },
+      "2": {
+        "selected": 940,
+        "hits": 680,
+        "complete": 342
+      },
+      "3": {
+        "selected": 1410,
+        "hits": 765,
+        "complete": 384
+      },
+      "4": {
+        "selected": 1880,
+        "hits": 800,
+        "complete": 403
+      },
+      "5": {
+        "selected": 2350,
+        "hits": 823,
+        "complete": 421
+      }
+    },
+    "question": {
+      "1": {
+        "selected": 470,
+        "hits": 428,
+        "complete": 153
+      },
+      "2": {
+        "selected": 940,
+        "hits": 710,
+        "complete": 359
+      },
+      "3": {
+        "selected": 1410,
+        "hits": 779,
+        "complete": 396
+      },
+      "4": {
+        "selected": 1880,
+        "hits": 812,
+        "complete": 413
+      },
+      "5": {
+        "selected": 2350,
+        "hits": 823,
+        "complete": 421
+      }
+    },
+    "question_answer": {
+      "1": {
+        "selected": 470,
+        "hits": 443,
+        "complete": 156
+      },
+      "2": {
+        "selected": 940,
+        "hits": 723,
+        "complete": 366
+      },
+      "3": {
+        "selected": 1410,
+        "hits": 786,
+        "complete": 400
+      },
+      "4": {
+        "selected": 1880,
+        "hits": 814,
+        "complete": 414
+      },
+      "5": {
+        "selected": 2350,
+        "hits": 823,
+        "complete": 421
+      }
+    },
+    "delta_hits_per_question_at_2": {
+      "mean": 0.09148936170212765,
+      "ci95": [
+        0.0617,
+        0.12128
+      ]
+    }
+  },
+  "knowledge-update": {
+    "n": 72,
+    "references": 144,
+    "read_references": 143,
+    "fusion": {
+      "1": {
+        "selected": 72,
+        "hits": 70,
+        "complete": 0
+      },
+      "2": {
+        "selected": 144,
+        "hits": 137,
+        "complete": 65
+      },
+      "3": {
+        "selected": 216,
+        "hits": 143,
+        "complete": 71
+      },
+      "4": {
+        "selected": 288,
+        "hits": 143,
+        "complete": 71
+      },
+      "5": {
+        "selected": 360,
+        "hits": 143,
+        "complete": 71
+      }
+    },
+    "question": {
+      "1": {
+        "selected": 72,
+        "hits": 70,
+        "complete": 0
+      },
+      "2": {
+        "selected": 144,
+        "hits": 141,
+        "complete": 69
+      },
+      "3": {
+        "selected": 216,
+        "hits": 143,
+        "complete": 71
+      },
+      "4": {
+        "selected": 288,
+        "hits": 143,
+        "complete": 71
+      },
+      "5": {
+        "selected": 360,
+        "hits": 143,
+        "complete": 71
+      }
+    },
+    "question_answer": {
+      "1": {
+        "selected": 72,
+        "hits": 70,
+        "complete": 0
+      },
+      "2": {
+        "selected": 144,
+        "hits": 141,
+        "complete": 69
+      },
+      "3": {
+        "selected": 216,
+        "hits": 143,
+        "complete": 71
+      },
+      "4": {
+        "selected": 288,
+        "hits": 143,
+        "complete": 71
+      },
+      "5": {
+        "selected": 360,
+        "hits": 143,
+        "complete": 71
+      }
+    },
+    "delta_hits_per_question_at_2": {
+      "mean": 0.05555555555555555,
+      "ci95": [
+        0.0,
+        0.125
+      ]
+    }
+  },
+  "multi-session": {
+    "n": 121,
+    "references": 316,
+    "read_references": 281,
+    "fusion": {
+      "1": {
+        "selected": 121,
+        "hits": 110,
+        "complete": 0
+      },
+      "2": {
+        "selected": 242,
+        "hits": 207,
+        "complete": 58
+      },
+      "3": {
+        "selected": 363,
+        "hits": 255,
+        "complete": 78
+      },
+      "4": {
+        "selected": 484,
+        "hits": 273,
+        "complete": 89
+      },
+      "5": {
+        "selected": 605,
+        "hits": 281,
+        "complete": 96
+      }
+    },
+    "question": {
+      "1": {
+        "selected": 121,
+        "hits": 112,
+        "complete": 0
+      },
+      "2": {
+        "selected": 242,
+        "hits": 222,
+        "complete": 64
+      },
+      "3": {
+        "selected": 363,
+        "hits": 262,
+        "complete": 82
+      },
+      "4": {
+        "selected": 484,
+        "hits": 279,
+        "complete": 94
+      },
+      "5": {
+        "selected": 605,
+        "hits": 281,
+        "complete": 96
+      }
+    },
+    "question_answer": {
+      "1": {
+        "selected": 121,
+        "hits": 117,
+        "complete": 0
+      },
+      "2": {
+        "selected": 242,
+        "hits": 230,
+        "complete": 68
+      },
+      "3": {
+        "selected": 363,
+        "hits": 264,
+        "complete": 83
+      },
+      "4": {
+        "selected": 484,
+        "hits": 279,
+        "complete": 94
+      },
+      "5": {
+        "selected": 605,
+        "hits": 281,
+        "complete": 96
+      }
+    }
+  },
+  "single-session-assistant": {
+    "n": 56,
+    "references": 56,
+    "read_references": 56,
+    "fusion": {
+      "1": {
+        "selected": 56,
+        "hits": 56,
+        "complete": 56
+      },
+      "2": {
+        "selected": 112,
+        "hits": 56,
+        "complete": 56
+      },
+      "3": {
+        "selected": 168,
+        "hits": 56,
+        "complete": 56
+      },
+      "4": {
+        "selected": 224,
+        "hits": 56,
+        "complete": 56
+      },
+      "5": {
+        "selected": 280,
+        "hits": 56,
+        "complete": 56
+      }
+    },
+    "question": {
+      "1": {
+        "selected": 56,
+        "hits": 56,
+        "complete": 56
+      },
+      "2": {
+        "selected": 112,
+        "hits": 56,
+        "complete": 56
+      },
+      "3": {
+        "selected": 168,
+        "hits": 56,
+        "complete": 56
+      },
+      "4": {
+        "selected": 224,
+        "hits": 56,
+        "complete": 56
+      },
+      "5": {
+        "selected": 280,
+        "hits": 56,
+        "complete": 56
+      }
+    },
+    "question_answer": {
+      "1": {
+        "selected": 56,
+        "hits": 56,
+        "complete": 56
+      },
+      "2": {
+        "selected": 112,
+        "hits": 56,
+        "complete": 56
+      },
+      "3": {
+        "selected": 168,
+        "hits": 56,
+        "complete": 56
+      },
+      "4": {
+        "selected": 224,
+        "hits": 56,
+        "complete": 56
+      },
+      "5": {
+        "selected": 280,
+        "hits": 56,
+        "complete": 56
+      }
+    }
+  },
+  "single-session-preference": {
+    "n": 30,
+    "references": 30,
+    "read_references": 28,
+    "fusion": {
+      "1": {
+        "selected": 30,
+        "hits": 18,
+        "complete": 18
+      },
+      "2": {
+        "selected": 60,
+        "hits": 24,
+        "complete": 24
+      },
+      "3": {
+        "selected": 90,
+        "hits": 25,
+        "complete": 25
+      },
+      "4": {
+        "selected": 120,
+        "hits": 26,
+        "complete": 26
+      },
+      "5": {
+        "selected": 150,
+        "hits": 28,
+        "complete": 28
+      }
+    },
+    "question": {
+      "1": {
+        "selected": 30,
+        "hits": 20,
+        "complete": 20
+      },
+      "2": {
+        "selected": 60,
+        "hits": 24,
+        "complete": 24
+      },
+      "3": {
+        "selected": 90,
+        "hits": 26,
+        "complete": 26
+      },
+      "4": {
+        "selected": 120,
+        "hits": 27,
+        "complete": 27
+      },
+      "5": {
+        "selected": 150,
+        "hits": 28,
+        "complete": 28
+      }
+    },
+    "question_answer": {
+      "1": {
+        "selected": 30,
+        "hits": 22,
+        "complete": 22
+      },
+      "2": {
+        "selected": 60,
+        "hits": 24,
+        "complete": 24
+      },
+      "3": {
+        "selected": 90,
+        "hits": 28,
+        "complete": 28
+      },
+      "4": {
+        "selected": 120,
+        "hits": 28,
+        "complete": 28
+      },
+      "5": {
+        "selected": 150,
+        "hits": 28,
+        "complete": 28
+      }
+    }
+  },
+  "single-session-user": {
+    "n": 64,
+    "references": 64,
+    "read_references": 63,
+    "fusion": {
+      "1": {
+        "selected": 64,
+        "hits": 62,
+        "complete": 62
+      },
+      "2": {
+        "selected": 128,
+        "hits": 62,
+        "complete": 62
+      },
+      "3": {
+        "selected": 192,
+        "hits": 63,
+        "complete": 63
+      },
+      "4": {
+        "selected": 256,
+        "hits": 63,
+        "complete": 63
+      },
+      "5": {
+        "selected": 320,
+        "hits": 63,
+        "complete": 63
+      }
+    },
+    "question": {
+      "1": {
+        "selected": 64,
+        "hits": 63,
+        "complete": 63
+      },
+      "2": {
+        "selected": 128,
+        "hits": 63,
+        "complete": 63
+      },
+      "3": {
+        "selected": 192,
+        "hits": 63,
+        "complete": 63
+      },
+      "4": {
+        "selected": 256,
+        "hits": 63,
+        "complete": 63
+      },
+      "5": {
+        "selected": 320,
+        "hits": 63,
+        "complete": 63
+      }
+    },
+    "question_answer": {
+      "1": {
+        "selected": 64,
+        "hits": 63,
+        "complete": 63
+      },
+      "2": {
+        "selected": 128,
+        "hits": 63,
+        "complete": 63
+      },
+      "3": {
+        "selected": 192,
+        "hits": 63,
+        "complete": 63
+      },
+      "4": {
+        "selected": 256,
+        "hits": 63,
+        "complete": 63
+      },
+      "5": {
+        "selected": 320,
+        "hits": 63,
+        "complete": 63
+      }
+    }
+  },
+  "temporal-reasoning": {
+    "n": 127,
+    "references": 280,
+    "read_references": 252,
+    "fusion": {
+      "1": {
+        "selected": 127,
+        "hits": 106,
+        "complete": 14
+      },
+      "2": {
+        "selected": 254,
+        "hits": 194,
+        "complete": 77
+      },
+      "3": {
+        "selected": 381,
+        "hits": 223,
+        "complete": 91
+      },
+      "4": {
+        "selected": 508,
+        "hits": 239,
+        "complete": 98
+      },
+      "5": {
+        "selected": 635,
+        "hits": 252,
+        "complete": 107
+      }
+    },
+    "question": {
+      "1": {
+        "selected": 127,
+        "hits": 107,
+        "complete": 14
+      },
+      "2": {
+        "selected": 254,
+        "hits": 204,
+        "complete": 83
+      },
+      "3": {
+        "selected": 381,
+        "hits": 229,
+        "complete": 98
+      },
+      "4": {
+        "selected": 508,
+        "hits": 244,
+        "complete": 102
+      },
+      "5": {
+        "selected": 635,
+        "hits": 252,
+        "complete": 107
+      }
+    },
+    "question_answer": {
+      "1": {
+        "selected": 127,
+        "hits": 115,
+        "complete": 15
+      },
+      "2": {
+        "selected": 254,
+        "hits": 209,
+        "complete": 86
+      },
+      "3": {
+        "selected": 381,
+        "hits": 232,
+        "complete": 99
+      },
+      "4": {
+        "selected": 508,
+        "hits": 245,
+        "complete": 102
+      },
+      "5": {
+        "selected": 635,
+        "hits": 252,
+        "complete": 107
+      }
+    }
+  }
+}

@@ -1,0 +1,322 @@
+{
+ "pages": 13424,
+ "feedback": 3072,
+ "withoutFeedback": 3600,
+ "source": "S03 FPGA; controls in offlineOnly are software only",
+ "restored": 2151,
+ "sweeps": [
+  960,
+  972
+ ],
+ "seconds": 416.422,
+ "wireSHA": "110920e42c55a91697fca92dfc6e1b8df4ba02440d830169b0a5b1fee715c942",
+ "exploreSeeds": [
+  7101,
+  7106
+ ],
+ "errorsOutsideExploration": 0,
+ "examples": [
+  {
+   "history": 0,
+   "firstWeightUpdates": [
+    [
+     0,
+     0,
+     0,
+     0,
+     -1
+    ],
+    [
+     1,
+     0,
+     0,
+     -1,
+     2
+    ],
+    [
+     2,
+     0,
+     1,
+     2,
+     15
+    ],
+    [
+     3,
+     0,
+     1,
+     15,
+     12
+    ]
+   ],
+   "cases": [
+    {
+     "question": {
+      "x": [
+       8416,
+       32852,
+       24586,
+       33928
+      ],
+      "d": 0,
+      "side": 0,
+      "polarity": 1,
+      "g": 0,
+      "c": 0,
+      "b": 0,
+      "z": 0
+     },
+     "absolutePage": 2000,
+     "page": 322,
+     "motor": 1,
+     "scores": [
+      349696,
+      -289280
+     ],
+     "explore": 0,
+     "choice": 1,
+     "prediction": 1,
+     "both": 1,
+     "unknown": 0
+    },
+    {
+     "question": {
+      "x": [
+       8416,
+       32852,
+       1824,
+       33928
+      ],
+      "d": 0,
+      "side": 0,
+      "polarity": 1,
+      "g": 0,
+      "c": 0,
+      "b": 0,
+      "z": 1
+     },
+     "absolutePage": 2002,
+     "page": 324,
+     "motor": 1,
+     "scores": [
+      296448,
+      -244224
+     ],
+     "explore": 0,
+     "choice": 1,
+     "prediction": 1,
+     "both": 1,
+     "unknown": 0
+    },
+    {
+     "question": {
+      "x": [
+       8416,
+       6273,
+       24586,
+       33928
+      ],
+      "d": 0,
+      "side": 0,
+      "polarity": 0,
+      "g": 0,
+      "c": 0,
+      "b": 1,
+      "z": 0
+     },
+     "absolutePage": 2004,
+     "page": 326,
+     "motor": 0,
+     "scores": [
+      -289280,
+      251392
+     ],
+     "explore": 0,
+     "choice": 1,
+     "prediction": 1,
+     "both": 1,
+     "unknown": 0
+    },
+    {
+     "question": {
+      "x": [
+       8416,
+       6273,
+       1824,
+       33928
+      ],
+      "d": 0,
+      "side": 0,
+      "polarity": 0,
+      "g": 0,
+      "c": 0,
+      "b": 1,
+      "z": 1
+     },
+     "absolutePage": 2006,
+     "page": 328,
+     "motor": 0,
+     "scores": [
+      -375296,
+      263680
+     ],
+     "explore": 0,
+     "choice": 1,
+     "prediction": 1,
+     "both": 1,
+     "unknown": 0
+    }
+   ]
+  },
+  {
+   "history": 1,
+   "firstWeightUpdates": [
+    [
+     0,
+     0,
+     0,
+     0,
+     -1
+    ],
+    [
+     1,
+     0,
+     1,
+     -1,
+     -4
+    ],
+    [
+     2,
+     1,
+     0,
+     -4,
+     31
+    ],
+    [
+     3,
+     0,
+     0,
+     31,
+     34
+    ]
+   ],
+   "cases": [
+    {
+     "question": {
+      "x": [
+       8416,
+       32852,
+       24586,
+       33928
+      ],
+      "d": 0,
+      "side": 0,
+      "polarity": 1,
+      "g": 1,
+      "c": 0,
+      "b": 0,
+      "z": 0
+     },
+     "absolutePage": 2839,
+     "page": 322,
+     "motor": 1,
+     "scores": [
+      517376,
+      -416512
+     ],
+     "explore": 0,
+     "choice": 1,
+     "prediction": 1,
+     "both": 1,
+     "unknown": 0
+    },
+    {
+     "question": {
+      "x": [
+       8416,
+       32852,
+       1824,
+       33928
+      ],
+      "d": 0,
+      "side": 0,
+      "polarity": 0,
+      "g": 1,
+      "c": 0,
+      "b": 0,
+      "z": 1
+     },
+     "absolutePage": 2841,
+     "page": 324,
+     "motor": 0,
+     "scores": [
+      -216832,
+      323840
+     ],
+     "explore": 0,
+     "choice": 1,
+     "prediction": 1,
+     "both": 1,
+     "unknown": 0
+    },
+    {
+     "question": {
+      "x": [
+       8416,
+       6273,
+       24586,
+       33928
+      ],
+      "d": 0,
+      "side": 0,
+      "polarity": 1,
+      "g": 1,
+      "c": 0,
+      "b": 1,
+      "z": 0
+     },
+     "absolutePage": 2843,
+     "page": 326,
+     "motor": 1,
+     "scores": [
+      312576,
+      -228096
+     ],
+     "explore": 0,
+     "choice": 1,
+     "prediction": 1,
+     "both": 1,
+     "unknown": 0
+    },
+    {
+     "question": {
+      "x": [
+       8416,
+       6273,
+       1824,
+       33928
+      ],
+      "d": 0,
+      "side": 0,
+      "polarity": 0,
+      "g": 1,
+      "c": 0,
+      "b": 1,
+      "z": 1
+     },
+     "absolutePage": 2845,
+     "page": 328,
+     "motor": 0,
+     "scores": [
+      -438016,
+      495872
+     ],
+     "explore": 0,
+     "choice": 1,
+     "prediction": 1,
+     "both": 1,
+     "unknown": 0
+    }
+   ]
+  }
+ ]
+}

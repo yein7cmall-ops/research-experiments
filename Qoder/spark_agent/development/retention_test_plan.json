@@ -1,0 +1,29 @@
+{
+  "seeds": [
+    37001,
+    37128
+  ],
+  "histories": [
+    "predictive",
+    "irrelevant"
+  ],
+  "arms": [
+    "learned",
+    "always",
+    "never",
+    "swapped",
+    "prior"
+  ],
+  "design": "New seeds after failed value_test. Preserve paired 64 training and 32 held-out episodes per seed, identical 32-unit budget, first four A=B probes and price 3, same context probabilities. Replace high-decay immediate estimates with equal counts of 12 late prediction errors and cumulative synaptic updates to measure return. Remove exploratory drive only during test, as a separate sensitivity control test also with drive present. Price signal remains .02 per measurement unit. No direct cue preference. No test scores flow into either learning path.",
+  "gate": "Same as value_test: mean cost beats always, never and swapped by >.005 each, more than 64 winning seeds on each; >70% buys when helpful, <30% on noise; no-signal opening gap <.05. Report original cost, not just the neural criterion, and degradation under uninformative cues. No proof of inferring usefulness with literally no information.",
+  "pins": {
+    "retention_test.cjs": "3250cb38bd38dd893766bd57c71f1d7b7156bd778ab035cd3391e15ab15172b4",
+    "retention.js": "f154a154dde9aea1db2721171de3e0df1285031c857da8bc8b175d71916671da",
+    "value_of_information.js": "11c8cc111d1964f86c575614d46440d55a38c5d78642a5b6a3d8633b1dc2980d",
+    "scientist.js": "3030aeb49f1a5ed244a2ee7f972afccf610785161083024f6f683fb7f76ad828",
+    "check_inquiry.js": "132239300e95c2918820751f8ebefe3ad2a720dbf0947b4dc1b17077188a13ca",
+    "inquiry_world.js": "a0c4fd253923ef78890313662da7b29f7c415d47dd6f223a2200fa356258f667",
+    "../neuro/circuit.js": "efe10f442771173594a117e6ec53ce84328a48a84e0f528c65d87bf38c76c79d",
+    "archive.cjs": "c0fb6a5fffe4f1e8e43044e7cc69bb5ee6f2b464ee7179cf97a4d650aac35c39"
+  }
+}

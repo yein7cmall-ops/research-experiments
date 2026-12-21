@@ -1,0 +1,199 @@
+{
+  "metrics_sha": "ee67d87985b30e44fdc94529abb819e7512889f26aa1df32d7bb08706914896b",
+  "raw_sha": "d1eeafc632a583128c41bac4f74d470a33dd4430c5c2457c87dd0212e554da9e",
+  "results": {
+    "far": {
+      "above_nearest": 15,
+      "below_nearest": 0,
+      "exploratory_bigram_strata": {
+        "any_history": {
+          "contrast": 320,
+          "flip_latest": 200,
+          "latest": 200,
+          "lexical": 332,
+          "n": 400,
+          "nearest": 296,
+          "ridge": 200
+        },
+        "corresponding_pair": {
+          "contrast": 272,
+          "flip_latest": 176,
+          "latest": 176,
+          "lexical": 328,
+          "n": 352,
+          "nearest": 254,
+          "ridge": 176
+        },
+        "no_corresponding_pair": {
+          "contrast": 296,
+          "flip_latest": 208,
+          "latest": 208,
+          "lexical": 220,
+          "n": 416,
+          "nearest": 270,
+          "ridge": 208
+        },
+        "no_history_overlap": {
+          "contrast": 248,
+          "flip_latest": 184,
+          "latest": 184,
+          "lexical": 216,
+          "n": 368,
+          "nearest": 228,
+          "ridge": 184
+        }
+      },
+      "full_tables_per_material": {
+        "0": 7,
+        "4": 11,
+        "8": 6
+      },
+      "recomputed_counts": {
+        "contrast": {
+          "action": 568,
+          "anchor": 284,
+          "complete": 92,
+          "example": 142,
+          "novel": 142
+        },
+        "flip_latest": {
+          "action": 384,
+          "anchor": 192,
+          "complete": 0,
+          "example": 0,
+          "novel": 192
+        },
+        "latest": {
+          "action": 384,
+          "anchor": 192,
+          "complete": 0,
+          "example": 192,
+          "novel": 0
+        },
+        "lexical": {
+          "action": 548,
+          "anchor": 276,
+          "complete": 100,
+          "example": 136,
+          "novel": 136
+        },
+        "nearest": {
+          "action": 524,
+          "anchor": 286,
+          "complete": 50,
+          "example": 148,
+          "novel": 90
+        },
+        "ridge": {
+          "action": 384,
+          "anchor": 192,
+          "complete": 0,
+          "example": 192,
+          "novel": 0
+        }
+      },
+      "same_nearest": 9,
+      "unrestricted_unseen": {
+        "answered": 88,
+        "deferred": 104
+      }
+    },
+    "near": {
+      "above_nearest": 8,
+      "below_nearest": 1,
+      "exploratory_bigram_strata": {
+        "any_history": {
+          "contrast": 272,
+          "flip_latest": 208,
+          "latest": 208,
+          "lexical": 216,
+          "n": 416,
+          "nearest": 260,
+          "ridge": 208
+        },
+        "corresponding_pair": {
+          "contrast": 192,
+          "flip_latest": 148,
+          "latest": 148,
+          "lexical": 200,
+          "n": 296,
+          "nearest": 190,
+          "ridge": 148
+        },
+        "no_corresponding_pair": {
+          "contrast": 296,
+          "flip_latest": 236,
+          "latest": 236,
+          "lexical": 220,
+          "n": 472,
+          "nearest": 282,
+          "ridge": 236
+        },
+        "no_history_overlap": {
+          "contrast": 216,
+          "flip_latest": 176,
+          "latest": 176,
+          "lexical": 204,
+          "n": 352,
+          "nearest": 212,
+          "ridge": 176
+        }
+      },
+      "full_tables_per_material": {
+        "0": 10,
+        "4": 12,
+        "8": 2
+      },
+      "recomputed_counts": {
+        "contrast": {
+          "action": 488,
+          "anchor": 244,
+          "complete": 64,
+          "example": 122,
+          "novel": 122
+        },
+        "flip_latest": {
+          "action": 384,
+          "anchor": 192,
+          "complete": 0,
+          "example": 0,
+          "novel": 192
+        },
+        "latest": {
+          "action": 384,
+          "anchor": 192,
+          "complete": 0,
+          "example": 192,
+          "novel": 0
+        },
+        "lexical": {
+          "action": 420,
+          "anchor": 212,
+          "complete": 52,
+          "example": 104,
+          "novel": 104
+        },
+        "nearest": {
+          "action": 472,
+          "anchor": 258,
+          "complete": 44,
+          "example": 130,
+          "novel": 84
+        },
+        "ridge": {
+          "action": 384,
+          "anchor": 192,
+          "complete": 0,
+          "example": 192,
+          "novel": 0
+        }
+      },
+      "same_nearest": 15,
+      "unrestricted_unseen": {
+        "answered": 124,
+        "deferred": 68
+      }
+    }
+  },
+  "scope": "Post-hoc diagnostic, dependent counterbalances; overlap based on true relevant phrase vs history. No new GPU calls."
+}

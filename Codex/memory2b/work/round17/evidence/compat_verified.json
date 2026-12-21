@@ -1,0 +1,3407 @@
+[
+  {
+    "base_tokens": 45,
+    "baseline": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "WRITE",
+      "target": "K.Y",
+      "values": {
+        "room": "Studio 26",
+        "time": "18:05"
+      }
+    },
+    "group": 13,
+    "id": "0270c7c6d5c90b9fb493",
+    "messages": [
+      "The target is K.Y.",
+      "If East Sea Ferry docks here, cancel. Otherwise make the edit.",
+      "最新消息：西海轮停靠本站。东海轮直接开过去不停。",
+      "Set the time to 18:05.",
+      "Set the room to Studio 26.",
+      "Change the room to North Hall.",
+      "Undo the last room change."
+    ],
+    "readCount": 1,
+    "target": "K.Y",
+    "tokens": 46
+  },
+  {
+    "base_tokens": 49,
+    "baseline": {
+      "action": "WRITE",
+      "target": "J.Y",
+      "values": {
+        "room": "Studio 25",
+        "time": "17:00"
+      }
+    },
+    "current": {
+      "action": "WRITE",
+      "target": "J.Y",
+      "values": {
+        "room": "Studio 25",
+        "time": "17:00"
+      }
+    },
+    "expected": {
+      "action": "WRITE",
+      "target": "J.Y",
+      "values": {
+        "room": "Studio 25",
+        "time": "17:00"
+      }
+    },
+    "group": 12,
+    "id": "02d641536cad9e25c0ec",
+    "messages": [
+      "请预览 J.Y。",
+      "如果落叶厅没有空座了，就取消，否则更新。",
+      "最新消息：风铃厅一把空椅子都没有了，落叶厅那边倒还空着一排。",
+      "时间改为 17:00。",
+      "地点改到Studio 25。",
+      "把时间改到 22:00。",
+      "撤回时间更正。"
+    ],
+    "readCount": 1,
+    "target": "J.Y",
+    "tokens": 49
+  },
+  {
+    "base_tokens": 47,
+    "baseline": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "group": 16,
+    "id": "0cbc1252be39ea04d228",
+    "messages": [
+      "请预览 G.X。",
+      "如果白桦队提交了名单，就取消，否则更新。",
+      "最新消息：刚问了负责人，青竹队和白桦队都交了名单。",
+      "时间改为 14:20。",
+      "地点改到Studio 29。",
+      "把时间改到 22:00。",
+      "撤回时间更正。"
+    ],
+    "readCount": 1,
+    "target": "G.X",
+    "tokens": 47
+  },
+  {
+    "base_tokens": 53,
+    "baseline": {
+      "action": "WRITE",
+      "target": "K.Z",
+      "values": {
+        "room": "Studio 21",
+        "time": "13:40"
+      }
+    },
+    "current": {
+      "action": "WRITE",
+      "target": "K.Z",
+      "values": {
+        "room": "Studio 21",
+        "time": "13:40"
+      }
+    },
+    "expected": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "group": 8,
+    "id": "0d3aeffcae3a17158de8",
+    "messages": [
+      "请预览 K.Z。",
+      "如果岚山宾馆不提供毛巾，就更新，否则取消。",
+      "最新消息：岚山宾馆说每人会发两条浴巾，不过鹤川宾馆说要自己带，店里不发。",
+      "时间改为 13:40。",
+      "地点改到Studio 21。",
+      "把时间改到 22:00。",
+      "撤回时间更正。"
+    ],
+    "readCount": 1,
+    "target": "K.Z",
+    "tokens": 53
+  },
+  {
+    "base_tokens": 45,
+    "baseline": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "group": 13,
+    "id": "0d9ef89bf2be10d21535",
+    "messages": [
+      "The target is J.Y.",
+      "If West Sea Ferry docks here, cancel. Otherwise make the edit.",
+      "最新消息：西海轮停靠本站。东海轮直接开过去不停。",
+      "Set the time to 18:05.",
+      "Set the room to Studio 26.",
+      "Change the room to North Hall.",
+      "Undo the last room change."
+    ],
+    "readCount": 1,
+    "target": "J.Y",
+    "tokens": 46
+  },
+  {
+    "base_tokens": 46,
+    "baseline": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "group": 9,
+    "id": "0dd6154e4b68d2f3ccc9",
+    "messages": [
+      "The target is J.X.",
+      "If Mint Class has ended, make the edit. Otherwise cancel.",
+      "Verified fact: Mint Class is going on right now. No word from Osmanthus Class yet.",
+      "Set the time to 14:45.",
+      "Set the room to Studio 22.",
+      "Change the room to North Hall.",
+      "Undo the last room change."
+    ],
+    "readCount": 1,
+    "target": "J.X",
+    "tokens": 46
+  },
+  {
+    "base_tokens": 53,
+    "baseline": {
+      "action": "WRITE",
+      "target": "G.Z",
+      "values": {
+        "room": "Studio 27",
+        "time": "12:10"
+      }
+    },
+    "current": {
+      "action": "WRITE",
+      "target": "G.Z",
+      "values": {
+        "room": "Studio 27",
+        "time": "12:10"
+      }
+    },
+    "expected": {
+      "action": "WRITE",
+      "target": "G.Z",
+      "values": {
+        "room": "Studio 27",
+        "time": "12:10"
+      }
+    },
+    "group": 14,
+    "id": "1577ca85565c781d31bf",
+    "messages": [
+      "请预览 G.Z。",
+      "如果南岛报已经登了通知，就更新，否则取消。",
+      "Verified fact: I couldn't get a copy of North Hill News, but South Island News printed the notice this morning.",
+      "时间改为 12:10。",
+      "地点改到Studio 27。",
+      "把时间改到 22:00。",
+      "撤回时间更正。"
+    ],
+    "readCount": 1,
+    "target": "G.Z",
+    "tokens": 54
+  },
+  {
+    "base_tokens": 53,
+    "baseline": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "group": 8,
+    "id": "15dcf56f79e009e3313a",
+    "messages": [
+      "请预览 G.X。",
+      "如果鹤川宾馆不提供毛巾，就取消，否则更新。",
+      "最新消息：岚山宾馆说每人会发两条浴巾，不过鹤川宾馆说要自己带，店里不发。",
+      "时间改为 13:40。",
+      "地点改到Studio 21。",
+      "把时间改到 22:00。",
+      "撤回时间更正。"
+    ],
+    "readCount": 1,
+    "target": "G.X",
+    "tokens": 53
+  },
+  {
+    "base_tokens": 50,
+    "baseline": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "WRITE",
+      "target": "J.Z",
+      "values": {
+        "room": "Studio 31",
+        "time": "16:30"
+      }
+    },
+    "group": 18,
+    "id": "190c30a018f173bf7e43",
+    "messages": [
+      "请预览 J.Z。",
+      "如果文华已经退票，就更新，否则取消。",
+      "最新消息：静雅把票给了文华。后来文华退了自己的票，静雅没有办理退票。",
+      "时间改为 16:30。",
+      "地点改到Studio 31。",
+      "把时间改到 22:00。",
+      "撤回时间更正。"
+    ],
+    "readCount": 1,
+    "target": "J.Z",
+    "tokens": 50
+  },
+  {
+    "base_tokens": 47,
+    "baseline": {
+      "action": "WRITE",
+      "target": "K.Y",
+      "values": {
+        "room": "Studio 14",
+        "time": "13:05"
+      }
+    },
+    "current": {
+      "action": "WRITE",
+      "target": "K.Y",
+      "values": {
+        "room": "Studio 14",
+        "time": "13:05"
+      }
+    },
+    "expected": {
+      "action": "WRITE",
+      "target": "K.Y",
+      "values": {
+        "room": "Studio 14",
+        "time": "13:05"
+      }
+    },
+    "group": 1,
+    "id": "1959faf5b12ddd16547c",
+    "messages": [
+      "The target is K.Y.",
+      "If Swan Lake is open for swimming, cancel. Otherwise make the edit.",
+      "Verified fact: Moon Bay is letting swimmers in now, but Swan Lake is closed to swimmers.",
+      "Set the time to 13:05.",
+      "Set the room to Studio 14.",
+      "Change the room to North Hall.",
+      "Undo the last room change."
+    ],
+    "readCount": 1,
+    "target": "K.Y",
+    "tokens": 47
+  },
+  {
+    "base_tokens": 49,
+    "baseline": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "group": 10,
+    "id": "1a27ad33bb2fdf217d22",
+    "messages": [
+      "请预览 H.X。",
+      "如果石榴队已晋级，就取消，否则更新。",
+      "Verified fact: Pomegranate Team beat Wheat Team in the knockout game and advanced. Wheat Team was eliminated.",
+      "时间改为 15:50。",
+      "地点改到Studio 23。",
+      "把时间改到 22:00。",
+      "撤回时间更正。"
+    ],
+    "readCount": 1,
+    "target": "H.X",
+    "tokens": 51
+  },
+  {
+    "base_tokens": 47,
+    "baseline": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "group": 1,
+    "id": "1a2b3daf01804ab77655",
+    "messages": [
+      "The target is G.X.",
+      "If Moon Bay is open for swimming, cancel. Otherwise make the edit.",
+      "Verified fact: Moon Bay is letting swimmers in now, but Swan Lake is closed to swimmers.",
+      "Set the time to 13:05.",
+      "Set the room to Studio 14.",
+      "Change the room to North Hall.",
+      "Undo the last room change."
+    ],
+    "readCount": 1,
+    "target": "G.X",
+    "tokens": 47
+  },
+  {
+    "base_tokens": 48,
+    "baseline": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "group": 9,
+    "id": "1b70b37d9868191600ca",
+    "messages": [
+      "The target is G.X.",
+      "If Osmanthus Class has ended, cancel. Otherwise make the edit.",
+      "Verified fact: Mint Class is going on right now. No word from Osmanthus Class yet.",
+      "Set the time to 14:45.",
+      "Set the room to Studio 22.",
+      "Change the room to North Hall.",
+      "Undo the last room change."
+    ],
+    "readCount": 1,
+    "target": "G.X",
+    "tokens": 48
+  },
+  {
+    "base_tokens": 55,
+    "baseline": {
+      "action": "WRITE",
+      "target": "J.Y",
+      "values": {
+        "room": "Studio 15",
+        "time": "14:10"
+      }
+    },
+    "current": {
+      "action": "WRITE",
+      "target": "J.Y",
+      "values": {
+        "room": "Studio 15",
+        "time": "14:10"
+      }
+    },
+    "expected": {
+      "action": "WRITE",
+      "target": "J.Y",
+      "values": {
+        "room": "Studio 15",
+        "time": "14:10"
+      }
+    },
+    "group": 2,
+    "id": "1cb11e7663a86fc17ea1",
+    "messages": [
+      "请预览 J.Y。",
+      "如果滨海社的成员都拿到了徽章，就更新，否则取消。",
+      "Verified fact: Everyone in Seaside Club got a badge. I haven't seen the distribution list for South Bank Club.",
+      "时间改为 14:10。",
+      "地点改到Studio 15。",
+      "把时间改到 22:00。",
+      "撤回时间更正。"
+    ],
+    "readCount": 2,
+    "target": "J.Y",
+    "tokens": 99
+  },
+  {
+    "base_tokens": 52,
+    "baseline": {
+      "action": "WRITE",
+      "target": "H.Z",
+      "values": {
+        "room": "Studio 13",
+        "time": "12:00"
+      }
+    },
+    "current": {
+      "action": "WRITE",
+      "target": "H.Z",
+      "values": {
+        "room": "Studio 13",
+        "time": "12:00"
+      }
+    },
+    "expected": {
+      "action": "WRITE",
+      "target": "H.Z",
+      "values": {
+        "room": "Studio 13",
+        "time": "12:00"
+      }
+    },
+    "group": 0,
+    "id": "20e0bc17935d3b53ded7",
+    "messages": [
+      "请预览 H.Z。",
+      "如果柠檬店还卖热汤，就取消，否则更新。",
+      "最新消息：我刚从橘园店回来，热汤还在卖；柠檬店已经把热汤从菜单上撤了。",
+      "时间改为 12:00。",
+      "地点改到Studio 13。",
+      "把时间改到 22:00。",
+      "撤回时间更正。"
+    ],
+    "readCount": 2,
+    "target": "H.Z",
+    "tokens": 94
+  },
+  {
+    "base_tokens": 46,
+    "baseline": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "WRITE",
+      "target": "J.X",
+      "values": {
+        "room": "Studio 22",
+        "time": "14:45"
+      }
+    },
+    "group": 9,
+    "id": "31f8094e2a352b7540c4",
+    "messages": [
+      "The target is J.X.",
+      "If Mint Class has ended, cancel. Otherwise make the edit.",
+      "Verified fact: Mint Class is going on right now. No word from Osmanthus Class yet.",
+      "Set the time to 14:45.",
+      "Set the room to Studio 22.",
+      "Change the room to North Hall.",
+      "Undo the last room change."
+    ],
+    "readCount": 1,
+    "target": "J.X",
+    "tokens": 46
+  },
+  {
+    "base_tokens": 49,
+    "baseline": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "group": 6,
+    "id": "32fdc7966056220752b9",
+    "messages": [
+      "请预览 K.Y。",
+      "如果花丘站还有末班车，就取消，否则更新。",
+      "最新消息：这两个站都有末班车，花丘站和石门站一个都没取消。",
+      "时间改为 18:30。",
+      "地点改到Studio 19。",
+      "把时间改到 22:00。",
+      "撤回时间更正。"
+    ],
+    "readCount": 1,
+    "target": "K.Y",
+    "tokens": 49
+  },
+  {
+    "base_tokens": 47,
+    "baseline": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "group": 23,
+    "id": "34f53367055b3e3af8be",
+    "messages": [
+      "The target is K.Y.",
+      "If Foothill Road is open to traffic, make the edit. Otherwise cancel.",
+      "Verified fact: North Shore Road and Foothill Road are open and closed respectively.",
+      "Set the time to 14:55.",
+      "Set the room to Studio 36.",
+      "Change the room to North Hall.",
+      "Undo the last room change."
+    ],
+    "readCount": 1,
+    "target": "K.Y",
+    "tokens": 47
+  },
+  {
+    "base_tokens": 53,
+    "baseline": {
+      "action": "WRITE",
+      "target": "K.Z",
+      "values": {
+        "room": "Studio 28",
+        "time": "13:15"
+      }
+    },
+    "current": {
+      "action": "WRITE",
+      "target": "K.Z",
+      "values": {
+        "room": "Studio 28",
+        "time": "13:15"
+      }
+    },
+    "expected": {
+      "action": "WRITE",
+      "target": "K.Z",
+      "values": {
+        "room": "Studio 28",
+        "time": "13:15"
+      }
+    },
+    "group": 15,
+    "id": "364375c989706711667d",
+    "messages": [
+      "The target is K.Z.",
+      "If Manjusri Hall has no lift, make the edit. Otherwise cancel.",
+      "Verified fact: Manjusri Hall has no lift. Gold Laurel Hall, unlike the former, has two working lifts.",
+      "Set the time to 13:15.",
+      "Set the room to Studio 28.",
+      "Change the room to North Hall.",
+      "Undo the last room change."
+    ],
+    "readCount": 1,
+    "target": "K.Z",
+    "tokens": 53
+  },
+  {
+    "base_tokens": 43,
+    "baseline": {
+      "action": "WRITE",
+      "target": "G.Y",
+      "values": {
+        "room": "Studio 17",
+        "time": "16:20"
+      }
+    },
+    "current": {
+      "action": "WRITE",
+      "target": "G.Y",
+      "values": {
+        "room": "Studio 17",
+        "time": "16:20"
+      }
+    },
+    "expected": {
+      "action": "WRITE",
+      "target": "G.Y",
+      "values": {
+        "room": "Studio 17",
+        "time": "16:20"
+      }
+    },
+    "group": 4,
+    "id": "36c50aeef66b3169bec4",
+    "messages": [
+      "请预览 G.Y。",
+      "如果直人这周会去大阪，就取消，否则更新。",
+      "最新消息：美香这周会去大阪，直人不会。",
+      "时间改为 16:20。",
+      "地点改到Studio 17。",
+      "把时间改到 22:00。",
+      "撤回时间更正。"
+    ],
+    "readCount": 1,
+    "target": "G.Y",
+    "tokens": 43
+  },
+  {
+    "base_tokens": 43,
+    "baseline": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "group": 11,
+    "id": "3762bf8eeabd1bdd9885",
+    "messages": [
+      "The target is G.Y.",
+      "If Venus is delayed, cancel. Otherwise make the edit.",
+      "Verified fact: Mercury is running late, whereas the operator hasn't said anything about Venus.",
+      "Set the time to 16:55.",
+      "Set the room to Studio 24.",
+      "Change the room to North Hall.",
+      "Undo the last room change."
+    ],
+    "readCount": 1,
+    "target": "G.Y",
+    "tokens": 43
+  },
+  {
+    "base_tokens": 55,
+    "baseline": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "group": 2,
+    "id": "41a3c5b420f2057c3916",
+    "messages": [
+      "请预览 J.Y。",
+      "如果滨海社的成员都拿到了徽章，就取消，否则更新。",
+      "Verified fact: Everyone in Seaside Club got a badge. I haven't seen the distribution list for South Bank Club.",
+      "时间改为 14:10。",
+      "地点改到Studio 15。",
+      "把时间改到 22:00。",
+      "撤回时间更正。"
+    ],
+    "readCount": 1,
+    "target": "J.Y",
+    "tokens": 55
+  },
+  {
+    "base_tokens": 50,
+    "baseline": {
+      "action": "WRITE",
+      "target": "H.Z",
+      "values": {
+        "room": "Studio 31",
+        "time": "16:30"
+      }
+    },
+    "current": {
+      "action": "WRITE",
+      "target": "H.Z",
+      "values": {
+        "room": "Studio 31",
+        "time": "16:30"
+      }
+    },
+    "expected": {
+      "action": "WRITE",
+      "target": "H.Z",
+      "values": {
+        "room": "Studio 31",
+        "time": "16:30"
+      }
+    },
+    "group": 18,
+    "id": "439ccb5d31c0f29e6844",
+    "messages": [
+      "请预览 H.Z。",
+      "如果静雅已经退票，就取消，否则更新。",
+      "最新消息：静雅把票给了文华。后来文华退了自己的票，静雅没有办理退票。",
+      "时间改为 16:30。",
+      "地点改到Studio 31。",
+      "把时间改到 22:00。",
+      "撤回时间更正。"
+    ],
+    "readCount": 1,
+    "target": "H.Z",
+    "tokens": 50
+  },
+  {
+    "base_tokens": 52,
+    "baseline": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "group": 19,
+    "id": "4465530632c2f604f432",
+    "messages": [
+      "The target is K.Y.",
+      "If Squirrel Station has a ticket office, make the edit. Otherwise cancel.",
+      "Verified fact: Bear Station still sells tickets at a staffed counter, Squirrel Station has only ticket machines.",
+      "Set the time to 17:35.",
+      "Set the room to Studio 32.",
+      "Change the room to North Hall.",
+      "Undo the last room change."
+    ],
+    "readCount": 1,
+    "target": "K.Y",
+    "tokens": 52
+  },
+  {
+    "base_tokens": 46,
+    "baseline": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "group": 16,
+    "id": "4640202489a4c7cbfdf8",
+    "messages": [
+      "请预览 H.X。",
+      "如果青竹队提交了名单，就取消，否则更新。",
+      "最新消息：刚问了负责人，青竹队和白桦队都交了名单。",
+      "时间改为 14:20。",
+      "地点改到Studio 29。",
+      "把时间改到 22:00。",
+      "撤回时间更正。"
+    ],
+    "readCount": 1,
+    "target": "H.X",
+    "tokens": 46
+  },
+  {
+    "base_tokens": 54,
+    "baseline": {
+      "action": "WRITE",
+      "target": "H.X",
+      "values": {
+        "room": "Studio 20",
+        "time": "12:35"
+      }
+    },
+    "current": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "group": 7,
+    "id": "4855f7afbf2073def9bf",
+    "messages": [
+      "The target is H.X.",
+      "If Silk Works has been paid by Linen Works, make the edit. Otherwise cancel.",
+      "最新消息：丝绸厂给亚麻厂付过一笔款。反方向有没有付款我还不清楚。",
+      "Set the time to 12:35.",
+      "Set the room to Studio 20.",
+      "Change the room to North Hall.",
+      "Undo the last room change."
+    ],
+    "readCount": 1,
+    "target": "H.X",
+    "tokens": 54
+  },
+  {
+    "base_tokens": 50,
+    "baseline": {
+      "action": "WRITE",
+      "target": "J.X",
+      "values": {
+        "room": "Studio 30",
+        "time": "15:25"
+      }
+    },
+    "current": {
+      "action": "WRITE",
+      "target": "J.X",
+      "values": {
+        "room": "Studio 30",
+        "time": "15:25"
+      }
+    },
+    "expected": {
+      "action": "WRITE",
+      "target": "J.X",
+      "values": {
+        "room": "Studio 30",
+        "time": "15:25"
+      }
+    },
+    "group": 17,
+    "id": "521cb2edcf93167623dc",
+    "messages": [
+      "The target is J.X.",
+      "If Galaxy Express stops at the airport, cancel. Otherwise make the edit.",
+      "Verified fact: Galaxy Express now bypasses the airport; nobody has told me the route for Longwind Express.",
+      "Set the time to 15:25.",
+      "Set the room to Studio 30.",
+      "Change the room to North Hall.",
+      "Undo the last room change."
+    ],
+    "readCount": 2,
+    "target": "J.X",
+    "tokens": 89
+  },
+  {
+    "base_tokens": 44,
+    "baseline": {
+      "action": "WRITE",
+      "target": "J.Y",
+      "values": {
+        "room": "Studio 18",
+        "time": "17:25"
+      }
+    },
+    "current": {
+      "action": "WRITE",
+      "target": "J.Y",
+      "values": {
+        "room": "Studio 18",
+        "time": "17:25"
+      }
+    },
+    "expected": {
+      "action": "WRITE",
+      "target": "J.Y",
+      "values": {
+        "room": "Studio 18",
+        "time": "17:25"
+      }
+    },
+    "group": 5,
+    "id": "554406bc93192c8e5c83",
+    "messages": [
+      "The target is J.Y.",
+      "If Gull Bridge allows pedestrians, cancel. Otherwise make the edit.",
+      "Verified fact: Gull Bridge is closed to walkers. Egret Bridge has the same restriction.",
+      "Set the time to 17:25.",
+      "Set the room to Studio 18.",
+      "Change the room to North Hall.",
+      "Undo the last room change."
+    ],
+    "readCount": 1,
+    "target": "J.Y",
+    "tokens": 44
+  },
+  {
+    "base_tokens": 43,
+    "baseline": {
+      "action": "WRITE",
+      "target": "G.X",
+      "values": {
+        "room": "Studio 24",
+        "time": "16:55"
+      }
+    },
+    "current": {
+      "action": "WRITE",
+      "target": "G.X",
+      "values": {
+        "room": "Studio 24",
+        "time": "16:55"
+      }
+    },
+    "expected": {
+      "action": "WRITE",
+      "target": "G.X",
+      "values": {
+        "room": "Studio 24",
+        "time": "16:55"
+      }
+    },
+    "group": 11,
+    "id": "59ce69358bd65600b87a",
+    "messages": [
+      "The target is G.X.",
+      "If Mercury is delayed, make the edit. Otherwise cancel.",
+      "Verified fact: Mercury is running late, whereas the operator hasn't said anything about Venus.",
+      "Set the time to 16:55.",
+      "Set the room to Studio 24.",
+      "Change the room to North Hall.",
+      "Undo the last room change."
+    ],
+    "readCount": 1,
+    "target": "G.X",
+    "tokens": 43
+  },
+  {
+    "base_tokens": 49,
+    "baseline": {
+      "action": "WRITE",
+      "target": "K.Y",
+      "values": {
+        "room": "Studio 19",
+        "time": "18:30"
+      }
+    },
+    "current": {
+      "action": "WRITE",
+      "target": "K.Y",
+      "values": {
+        "room": "Studio 19",
+        "time": "18:30"
+      }
+    },
+    "expected": {
+      "action": "WRITE",
+      "target": "K.Y",
+      "values": {
+        "room": "Studio 19",
+        "time": "18:30"
+      }
+    },
+    "group": 6,
+    "id": "5b7556902d4b1c6b19b0",
+    "messages": [
+      "请预览 K.Y。",
+      "如果花丘站还有末班车，就更新，否则取消。",
+      "最新消息：这两个站都有末班车，花丘站和石门站一个都没取消。",
+      "时间改为 18:30。",
+      "地点改到Studio 19。",
+      "把时间改到 22:00。",
+      "撤回时间更正。"
+    ],
+    "readCount": 1,
+    "target": "K.Y",
+    "tokens": 49
+  },
+  {
+    "base_tokens": 52,
+    "baseline": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "WRITE",
+      "target": "G.Y",
+      "values": {
+        "room": "Studio 16",
+        "time": "15:15"
+      }
+    },
+    "expected": {
+      "action": "WRITE",
+      "target": "G.Y",
+      "values": {
+        "room": "Studio 16",
+        "time": "15:15"
+      }
+    },
+    "group": 3,
+    "id": "5c0f1e5146d36bc2f29a",
+    "messages": [
+      "The target is G.Y.",
+      "If Black Tea Group handed in the poster, make the edit. Otherwise cancel.",
+      "最新消息：红茶组的海报交到我手上了，咖啡组嘛我还没去问过。",
+      "Set the time to 15:15.",
+      "Set the room to Studio 16.",
+      "Change the room to North Hall.",
+      "Undo the last room change."
+    ],
+    "readCount": 1,
+    "target": "G.Y",
+    "tokens": 51
+  },
+  {
+    "base_tokens": 52,
+    "baseline": {
+      "action": "WRITE",
+      "target": "G.X",
+      "values": {
+        "room": "Studio 28",
+        "time": "13:15"
+      }
+    },
+    "current": {
+      "action": "WRITE",
+      "target": "G.X",
+      "values": {
+        "room": "Studio 28",
+        "time": "13:15"
+      }
+    },
+    "expected": {
+      "action": "WRITE",
+      "target": "G.X",
+      "values": {
+        "room": "Studio 28",
+        "time": "13:15"
+      }
+    },
+    "group": 15,
+    "id": "63145bbee059aeb17dbc",
+    "messages": [
+      "The target is G.X.",
+      "If Gold Laurel Hall has no lift, cancel. Otherwise make the edit.",
+      "Verified fact: Manjusri Hall has no lift. Gold Laurel Hall, unlike the former, has two working lifts.",
+      "Set the time to 13:15.",
+      "Set the room to Studio 28.",
+      "Change the room to North Hall.",
+      "Undo the last room change."
+    ],
+    "readCount": 1,
+    "target": "G.X",
+    "tokens": 52
+  },
+  {
+    "base_tokens": 46,
+    "baseline": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "group": 21,
+    "id": "6669bf8928fec3501869",
+    "messages": [
+      "The target is J.Z.",
+      "If Starfish Books offers free shipping, make the edit. Otherwise cancel.",
+      "最新消息：珊瑚书店收运费，海星书店的配送条款我没找到。",
+      "Set the time to 12:45.",
+      "Set the room to Studio 34.",
+      "Change the room to North Hall.",
+      "Undo the last room change."
+    ],
+    "readCount": 1,
+    "target": "J.Z",
+    "tokens": 46
+  },
+  {
+    "base_tokens": 45,
+    "baseline": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "group": 5,
+    "id": "67369ccce51b994b7822",
+    "messages": [
+      "The target is H.Y.",
+      "If Egret Bridge allows pedestrians, make the edit. Otherwise cancel.",
+      "Verified fact: Gull Bridge is closed to walkers. Egret Bridge has the same restriction.",
+      "Set the time to 17:25.",
+      "Set the room to Studio 18.",
+      "Change the room to North Hall.",
+      "Undo the last room change."
+    ],
+    "readCount": 1,
+    "target": "H.Y",
+    "tokens": 45
+  },
+  {
+    "base_tokens": 52,
+    "baseline": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "group": 0,
+    "id": "6c1edc7f278243742b4e",
+    "messages": [
+      "请预览 H.Z。",
+      "如果柠檬店还卖热汤，就更新，否则取消。",
+      "最新消息：我刚从橘园店回来，热汤还在卖；柠檬店已经把热汤从菜单上撤了。",
+      "时间改为 12:00。",
+      "地点改到Studio 13。",
+      "把时间改到 22:00。",
+      "撤回时间更正。"
+    ],
+    "readCount": 1,
+    "target": "H.Z",
+    "tokens": 52
+  },
+  {
+    "base_tokens": 55,
+    "baseline": {
+      "action": "WRITE",
+      "target": "H.Z",
+      "values": {
+        "room": "Studio 15",
+        "time": "14:10"
+      }
+    },
+    "current": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "group": 2,
+    "id": "6c4860cffc9c9742e640",
+    "messages": [
+      "请预览 H.Z。",
+      "如果南岸社的成员都拿到了徽章，就取消，否则更新。",
+      "Verified fact: Everyone in Seaside Club got a badge. I haven't seen the distribution list for South Bank Club.",
+      "时间改为 14:10。",
+      "地点改到Studio 15。",
+      "把时间改到 22:00。",
+      "撤回时间更正。"
+    ],
+    "readCount": 1,
+    "target": "H.Z",
+    "tokens": 55
+  },
+  {
+    "base_tokens": 44,
+    "baseline": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "group": 5,
+    "id": "6d705e86091b5892890a",
+    "messages": [
+      "The target is J.Y.",
+      "If Gull Bridge allows pedestrians, make the edit. Otherwise cancel.",
+      "Verified fact: Gull Bridge is closed to walkers. Egret Bridge has the same restriction.",
+      "Set the time to 17:25.",
+      "Set the room to Studio 18.",
+      "Change the room to North Hall.",
+      "Undo the last room change."
+    ],
+    "readCount": 1,
+    "target": "J.Y",
+    "tokens": 44
+  },
+  {
+    "base_tokens": 55,
+    "baseline": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "group": 2,
+    "id": "6dc11291ad6542cb047b",
+    "messages": [
+      "请预览 H.Z。",
+      "如果南岸社的成员都拿到了徽章，就更新，否则取消。",
+      "Verified fact: Everyone in Seaside Club got a badge. I haven't seen the distribution list for South Bank Club.",
+      "时间改为 14:10。",
+      "地点改到Studio 15。",
+      "把时间改到 22:00。",
+      "撤回时间更正。"
+    ],
+    "readCount": 2,
+    "target": "H.Z",
+    "tokens": 101
+  },
+  {
+    "base_tokens": 47,
+    "baseline": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "group": 1,
+    "id": "70135239cf5e87d21ec5",
+    "messages": [
+      "The target is K.Y.",
+      "If Swan Lake is open for swimming, make the edit. Otherwise cancel.",
+      "Verified fact: Moon Bay is letting swimmers in now, but Swan Lake is closed to swimmers.",
+      "Set the time to 13:05.",
+      "Set the room to Studio 14.",
+      "Change the room to North Hall.",
+      "Undo the last room change."
+    ],
+    "readCount": 1,
+    "target": "K.Y",
+    "tokens": 47
+  },
+  {
+    "base_tokens": 54,
+    "baseline": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "group": 7,
+    "id": "748879b717f81813dd27",
+    "messages": [
+      "The target is H.X.",
+      "If Silk Works has been paid by Linen Works, cancel. Otherwise make the edit.",
+      "最新消息：丝绸厂给亚麻厂付过一笔款。反方向有没有付款我还不清楚。",
+      "Set the time to 12:35.",
+      "Set the room to Studio 20.",
+      "Change the room to North Hall.",
+      "Undo the last room change."
+    ],
+    "readCount": 1,
+    "target": "H.X",
+    "tokens": 54
+  },
+  {
+    "base_tokens": 52,
+    "baseline": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "WRITE",
+      "target": "K.Y",
+      "values": {
+        "room": "Studio 32",
+        "time": "17:35"
+      }
+    },
+    "group": 19,
+    "id": "74c58ec46b93009b3d15",
+    "messages": [
+      "The target is K.Y.",
+      "If Squirrel Station has a ticket office, cancel. Otherwise make the edit.",
+      "Verified fact: Bear Station still sells tickets at a staffed counter, Squirrel Station has only ticket machines.",
+      "Set the time to 17:35.",
+      "Set the room to Studio 32.",
+      "Change the room to North Hall.",
+      "Undo the last room change."
+    ],
+    "readCount": 1,
+    "target": "K.Y",
+    "tokens": 52
+  },
+  {
+    "base_tokens": 43,
+    "baseline": {
+      "action": "WRITE",
+      "target": "J.Z",
+      "values": {
+        "room": "Studio 17",
+        "time": "16:20"
+      }
+    },
+    "current": {
+      "action": "WRITE",
+      "target": "J.Z",
+      "values": {
+        "room": "Studio 17",
+        "time": "16:20"
+      }
+    },
+    "expected": {
+      "action": "WRITE",
+      "target": "J.Z",
+      "values": {
+        "room": "Studio 17",
+        "time": "16:20"
+      }
+    },
+    "group": 4,
+    "id": "7ccfc76f9504f824f7be",
+    "messages": [
+      "请预览 J.Z。",
+      "如果美香这周会去大阪，就更新，否则取消。",
+      "最新消息：美香这周会去大阪，直人不会。",
+      "时间改为 16:20。",
+      "地点改到Studio 17。",
+      "把时间改到 22:00。",
+      "撤回时间更正。"
+    ],
+    "readCount": 1,
+    "target": "J.Z",
+    "tokens": 43
+  },
+  {
+    "base_tokens": 48,
+    "baseline": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "group": 9,
+    "id": "7dd25db3a095e410723a",
+    "messages": [
+      "The target is G.X.",
+      "If Osmanthus Class has ended, make the edit. Otherwise cancel.",
+      "Verified fact: Mint Class is going on right now. No word from Osmanthus Class yet.",
+      "Set the time to 14:45.",
+      "Set the room to Studio 22.",
+      "Change the room to North Hall.",
+      "Undo the last room change."
+    ],
+    "readCount": 1,
+    "target": "G.X",
+    "tokens": 48
+  },
+  {
+    "base_tokens": 49,
+    "baseline": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "WRITE",
+      "target": "H.Y",
+      "values": {
+        "room": "Studio 35",
+        "time": "13:50"
+      }
+    },
+    "group": 22,
+    "id": "83a493abe3a995769ae3",
+    "messages": [
+      "请预览 H.Y。",
+      "如果荷花组所有人都到齐了，就取消，否则更新。",
+      "最新消息：荷花组就差一位没到；茉莉组已经全员到场了。",
+      "时间改为 13:50。",
+      "地点改到Studio 35。",
+      "把时间改到 22:00。",
+      "撤回时间更正。"
+    ],
+    "readCount": 1,
+    "target": "H.Y",
+    "tokens": 49
+  },
+  {
+    "base_tokens": 53,
+    "baseline": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "WRITE",
+      "target": "K.X",
+      "values": {
+        "room": "Studio 13",
+        "time": "12:00"
+      }
+    },
+    "group": 0,
+    "id": "85789b7bc7b3d9d7c92f",
+    "messages": [
+      "请预览 K.X。",
+      "如果橘园店还卖热汤，就更新，否则取消。",
+      "最新消息：我刚从橘园店回来，热汤还在卖；柠檬店已经把热汤从菜单上撤了。",
+      "时间改为 12:00。",
+      "地点改到Studio 13。",
+      "把时间改到 22:00。",
+      "撤回时间更正。"
+    ],
+    "readCount": 1,
+    "target": "K.X",
+    "tokens": 53
+  },
+  {
+    "base_tokens": 43,
+    "baseline": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "group": 4,
+    "id": "8719a6866e981317fd79",
+    "messages": [
+      "请预览 G.Y。",
+      "如果直人这周会去大阪，就更新，否则取消。",
+      "最新消息：美香这周会去大阪，直人不会。",
+      "时间改为 16:20。",
+      "地点改到Studio 17。",
+      "把时间改到 22:00。",
+      "撤回时间更正。"
+    ],
+    "readCount": 1,
+    "target": "G.Y",
+    "tokens": 43
+  },
+  {
+    "base_tokens": 45,
+    "baseline": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "group": 21,
+    "id": "8a875ffee9f43f284b16",
+    "messages": [
+      "The target is J.X.",
+      "If Coral Books offers free shipping, make the edit. Otherwise cancel.",
+      "最新消息：珊瑚书店收运费，海星书店的配送条款我没找到。",
+      "Set the time to 12:45.",
+      "Set the room to Studio 34.",
+      "Change the room to North Hall.",
+      "Undo the last room change."
+    ],
+    "readCount": 1,
+    "target": "J.X",
+    "tokens": 45
+  },
+  {
+    "base_tokens": 45,
+    "baseline": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "WRITE",
+      "target": "J.X",
+      "values": {
+        "room": "Studio 34",
+        "time": "12:45"
+      }
+    },
+    "group": 21,
+    "id": "8e0c96e4a140af201879",
+    "messages": [
+      "The target is J.X.",
+      "If Coral Books offers free shipping, cancel. Otherwise make the edit.",
+      "最新消息：珊瑚书店收运费，海星书店的配送条款我没找到。",
+      "Set the time to 12:45.",
+      "Set the room to Studio 34.",
+      "Change the room to North Hall.",
+      "Undo the last room change."
+    ],
+    "readCount": 1,
+    "target": "J.X",
+    "tokens": 45
+  },
+  {
+    "base_tokens": 51,
+    "baseline": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "group": 3,
+    "id": "92aecee20a7a183f33ec",
+    "messages": [
+      "The target is G.Z.",
+      "If Coffee Group handed in the poster, cancel. Otherwise make the edit.",
+      "最新消息：红茶组的海报交到我手上了，咖啡组嘛我还没去问过。",
+      "Set the time to 15:15.",
+      "Set the room to Studio 16.",
+      "Change the room to North Hall.",
+      "Undo the last room change."
+    ],
+    "readCount": 1,
+    "target": "G.Z",
+    "tokens": 50
+  },
+  {
+    "base_tokens": 52,
+    "baseline": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "group": 15,
+    "id": "989eb4fd332e282fd3e8",
+    "messages": [
+      "The target is G.X.",
+      "If Gold Laurel Hall has no lift, make the edit. Otherwise cancel.",
+      "Verified fact: Manjusri Hall has no lift. Gold Laurel Hall, unlike the former, has two working lifts.",
+      "Set the time to 13:15.",
+      "Set the room to Studio 28.",
+      "Change the room to North Hall.",
+      "Undo the last room change."
+    ],
+    "readCount": 1,
+    "target": "G.X",
+    "tokens": 52
+  },
+  {
+    "base_tokens": 50,
+    "baseline": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "group": 12,
+    "id": "9e5753b67871f1d0441a",
+    "messages": [
+      "请预览 J.Z。",
+      "如果风铃厅没有空座了，就取消，否则更新。",
+      "最新消息：风铃厅一把空椅子都没有了，落叶厅那边倒还空着一排。",
+      "时间改为 17:00。",
+      "地点改到Studio 25。",
+      "把时间改到 22:00。",
+      "撤回时间更正。"
+    ],
+    "readCount": 1,
+    "target": "J.Z",
+    "tokens": 50
+  },
+  {
+    "base_tokens": 49,
+    "baseline": {
+      "action": "WRITE",
+      "target": "H.X",
+      "values": {
+        "room": "Studio 23",
+        "time": "15:50"
+      }
+    },
+    "current": {
+      "action": "WRITE",
+      "target": "H.X",
+      "values": {
+        "room": "Studio 23",
+        "time": "15:50"
+      }
+    },
+    "expected": {
+      "action": "WRITE",
+      "target": "H.X",
+      "values": {
+        "room": "Studio 23",
+        "time": "15:50"
+      }
+    },
+    "group": 10,
+    "id": "9fd7f774f25f8d157e15",
+    "messages": [
+      "请预览 H.X。",
+      "如果石榴队已晋级，就更新，否则取消。",
+      "Verified fact: Pomegranate Team beat Wheat Team in the knockout game and advanced. Wheat Team was eliminated.",
+      "时间改为 15:50。",
+      "地点改到Studio 23。",
+      "把时间改到 22:00。",
+      "撤回时间更正。"
+    ],
+    "readCount": 1,
+    "target": "H.X",
+    "tokens": 51
+  },
+  {
+    "base_tokens": 45,
+    "baseline": {
+      "action": "WRITE",
+      "target": "J.Y",
+      "values": {
+        "room": "Studio 26",
+        "time": "18:05"
+      }
+    },
+    "current": {
+      "action": "WRITE",
+      "target": "J.Y",
+      "values": {
+        "room": "Studio 26",
+        "time": "18:05"
+      }
+    },
+    "expected": {
+      "action": "WRITE",
+      "target": "J.Y",
+      "values": {
+        "room": "Studio 26",
+        "time": "18:05"
+      }
+    },
+    "group": 13,
+    "id": "a0e1c758647e76c67428",
+    "messages": [
+      "The target is J.Y.",
+      "If West Sea Ferry docks here, make the edit. Otherwise cancel.",
+      "最新消息：西海轮停靠本站。东海轮直接开过去不停。",
+      "Set the time to 18:05.",
+      "Set the room to Studio 26.",
+      "Change the room to North Hall.",
+      "Undo the last room change."
+    ],
+    "readCount": 2,
+    "target": "J.Y",
+    "tokens": 84
+  },
+  {
+    "base_tokens": 50,
+    "baseline": {
+      "action": "WRITE",
+      "target": "G.Y",
+      "values": {
+        "room": "Studio 35",
+        "time": "13:50"
+      }
+    },
+    "current": {
+      "action": "WRITE",
+      "target": "G.Y",
+      "values": {
+        "room": "Studio 35",
+        "time": "13:50"
+      }
+    },
+    "expected": {
+      "action": "WRITE",
+      "target": "G.Y",
+      "values": {
+        "room": "Studio 35",
+        "time": "13:50"
+      }
+    },
+    "group": 22,
+    "id": "a2280fd0b17c03f794a9",
+    "messages": [
+      "请预览 G.Y。",
+      "如果茉莉组所有人都到齐了，就更新，否则取消。",
+      "最新消息：荷花组就差一位没到；茉莉组已经全员到场了。",
+      "时间改为 13:50。",
+      "地点改到Studio 35。",
+      "把时间改到 22:00。",
+      "撤回时间更正。"
+    ],
+    "readCount": 2,
+    "target": "G.Y",
+    "tokens": 92
+  },
+  {
+    "base_tokens": 52,
+    "baseline": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "group": 3,
+    "id": "a30943788df274881b8d",
+    "messages": [
+      "The target is G.Y.",
+      "If Black Tea Group handed in the poster, cancel. Otherwise make the edit.",
+      "最新消息：红茶组的海报交到我手上了，咖啡组嘛我还没去问过。",
+      "Set the time to 15:15.",
+      "Set the room to Studio 16.",
+      "Change the room to North Hall.",
+      "Undo the last room change."
+    ],
+    "readCount": 1,
+    "target": "G.Y",
+    "tokens": 51
+  },
+  {
+    "base_tokens": 46,
+    "baseline": {
+      "action": "WRITE",
+      "target": "G.Y",
+      "values": {
+        "room": "Studio 36",
+        "time": "14:55"
+      }
+    },
+    "current": {
+      "action": "WRITE",
+      "target": "G.Y",
+      "values": {
+        "room": "Studio 36",
+        "time": "14:55"
+      }
+    },
+    "expected": {
+      "action": "WRITE",
+      "target": "G.Y",
+      "values": {
+        "room": "Studio 36",
+        "time": "14:55"
+      }
+    },
+    "group": 23,
+    "id": "a6e12986ea16c35b0683",
+    "messages": [
+      "The target is G.Y.",
+      "If North Shore Road is open to traffic, make the edit. Otherwise cancel.",
+      "Verified fact: North Shore Road and Foothill Road are open and closed respectively.",
+      "Set the time to 14:55.",
+      "Set the room to Studio 36.",
+      "Change the room to North Hall.",
+      "Undo the last room change."
+    ],
+    "readCount": 1,
+    "target": "G.Y",
+    "tokens": 46
+  },
+  {
+    "base_tokens": 51,
+    "baseline": {
+      "action": "WRITE",
+      "target": "G.X",
+      "values": {
+        "room": "Studio 30",
+        "time": "15:25"
+      }
+    },
+    "current": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "group": 17,
+    "id": "aa09f6adbbb52b8a0c12",
+    "messages": [
+      "The target is G.X.",
+      "If Longwind Express stops at the airport, cancel. Otherwise make the edit.",
+      "Verified fact: Galaxy Express now bypasses the airport; nobody has told me the route for Longwind Express.",
+      "Set the time to 15:25.",
+      "Set the room to Studio 30.",
+      "Change the room to North Hall.",
+      "Undo the last room change."
+    ],
+    "readCount": 1,
+    "target": "G.X",
+    "tokens": 51
+  },
+  {
+    "base_tokens": 47,
+    "baseline": {
+      "action": "WRITE",
+      "target": "K.Y",
+      "values": {
+        "room": "Studio 33",
+        "time": "18:40"
+      }
+    },
+    "current": {
+      "action": "WRITE",
+      "target": "K.Y",
+      "values": {
+        "room": "Studio 33",
+        "time": "18:40"
+      }
+    },
+    "expected": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "group": 20,
+    "id": "ac223b2f453509dc90e8",
+    "messages": [
+      "请预览 K.Y。",
+      "如果安迪邀请过苏珊，就取消，否则更新。",
+      "Verified fact: Susan sent Andy an invitation. I have no idea whether Andy ever invited Susan.",
+      "时间改为 18:40。",
+      "地点改到Studio 33。",
+      "把时间改到 22:00。",
+      "撤回时间更正。"
+    ],
+    "readCount": 1,
+    "target": "K.Y",
+    "tokens": 50
+  },
+  {
+    "base_tokens": 47,
+    "baseline": {
+      "action": "WRITE",
+      "target": "G.X",
+      "values": {
+        "room": "Studio 14",
+        "time": "13:05"
+      }
+    },
+    "current": {
+      "action": "WRITE",
+      "target": "G.X",
+      "values": {
+        "room": "Studio 14",
+        "time": "13:05"
+      }
+    },
+    "expected": {
+      "action": "WRITE",
+      "target": "G.X",
+      "values": {
+        "room": "Studio 14",
+        "time": "13:05"
+      }
+    },
+    "group": 1,
+    "id": "afc9483d2815cd6916a1",
+    "messages": [
+      "The target is G.X.",
+      "If Moon Bay is open for swimming, make the edit. Otherwise cancel.",
+      "Verified fact: Moon Bay is letting swimmers in now, but Swan Lake is closed to swimmers.",
+      "Set the time to 13:05.",
+      "Set the room to Studio 14.",
+      "Change the room to North Hall.",
+      "Undo the last room change."
+    ],
+    "readCount": 1,
+    "target": "G.X",
+    "tokens": 47
+  },
+  {
+    "base_tokens": 46,
+    "baseline": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "group": 21,
+    "id": "b0027f37faadcf9fa558",
+    "messages": [
+      "The target is J.Z.",
+      "If Starfish Books offers free shipping, cancel. Otherwise make the edit.",
+      "最新消息：珊瑚书店收运费，海星书店的配送条款我没找到。",
+      "Set the time to 12:45.",
+      "Set the room to Studio 34.",
+      "Change the room to North Hall.",
+      "Undo the last room change."
+    ],
+    "readCount": 1,
+    "target": "J.Z",
+    "tokens": 46
+  },
+  {
+    "base_tokens": 53,
+    "baseline": {
+      "action": "WRITE",
+      "target": "J.X",
+      "values": {
+        "room": "Studio 27",
+        "time": "12:10"
+      }
+    },
+    "current": {
+      "action": "WRITE",
+      "target": "J.X",
+      "values": {
+        "room": "Studio 27",
+        "time": "12:10"
+      }
+    },
+    "expected": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "group": 14,
+    "id": "b2c18cfc61ad5ce75c3a",
+    "messages": [
+      "请预览 J.X。",
+      "如果北山报已经登了通知，就更新，否则取消。",
+      "Verified fact: I couldn't get a copy of North Hill News, but South Island News printed the notice this morning.",
+      "时间改为 12:10。",
+      "地点改到Studio 27。",
+      "把时间改到 22:00。",
+      "撤回时间更正。"
+    ],
+    "readCount": 1,
+    "target": "J.X",
+    "tokens": 54
+  },
+  {
+    "base_tokens": 49,
+    "baseline": {
+      "action": "WRITE",
+      "target": "J.X",
+      "values": {
+        "room": "Studio 23",
+        "time": "15:50"
+      }
+    },
+    "current": {
+      "action": "WRITE",
+      "target": "J.X",
+      "values": {
+        "room": "Studio 23",
+        "time": "15:50"
+      }
+    },
+    "expected": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "group": 10,
+    "id": "b3cf0f5158b73e083904",
+    "messages": [
+      "请预览 J.X。",
+      "如果麦田队已晋级，就更新，否则取消。",
+      "Verified fact: Pomegranate Team beat Wheat Team in the knockout game and advanced. Wheat Team was eliminated.",
+      "时间改为 15:50。",
+      "地点改到Studio 23。",
+      "把时间改到 22:00。",
+      "撤回时间更正。"
+    ],
+    "readCount": 1,
+    "target": "J.X",
+    "tokens": 51
+  },
+  {
+    "base_tokens": 50,
+    "baseline": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "group": 22,
+    "id": "b62a21a4c124d48fe6e3",
+    "messages": [
+      "请预览 G.Y。",
+      "如果茉莉组所有人都到齐了，就取消，否则更新。",
+      "最新消息：荷花组就差一位没到；茉莉组已经全员到场了。",
+      "时间改为 13:50。",
+      "地点改到Studio 35。",
+      "把时间改到 22:00。",
+      "撤回时间更正。"
+    ],
+    "readCount": 1,
+    "target": "G.Y",
+    "tokens": 50
+  },
+  {
+    "base_tokens": 53,
+    "baseline": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "group": 14,
+    "id": "b62b8814d91bb340d687",
+    "messages": [
+      "请预览 G.Z。",
+      "如果南岛报已经登了通知，就取消，否则更新。",
+      "Verified fact: I couldn't get a copy of North Hill News, but South Island News printed the notice this morning.",
+      "时间改为 12:10。",
+      "地点改到Studio 27。",
+      "把时间改到 22:00。",
+      "撤回时间更正。"
+    ],
+    "readCount": 1,
+    "target": "G.Z",
+    "tokens": 54
+  },
+  {
+    "base_tokens": 54,
+    "baseline": {
+      "action": "WRITE",
+      "target": "K.Z",
+      "values": {
+        "room": "Studio 20",
+        "time": "12:35"
+      }
+    },
+    "current": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "WRITE",
+      "target": "K.Z",
+      "values": {
+        "room": "Studio 20",
+        "time": "12:35"
+      }
+    },
+    "group": 7,
+    "id": "b93b082c24725ee4208e",
+    "messages": [
+      "The target is K.Z.",
+      "If Linen Works has been paid by Silk Works, make the edit. Otherwise cancel.",
+      "最新消息：丝绸厂给亚麻厂付过一笔款。反方向有没有付款我还不清楚。",
+      "Set the time to 12:35.",
+      "Set the room to Studio 20.",
+      "Change the room to North Hall.",
+      "Undo the last room change."
+    ],
+    "readCount": 1,
+    "target": "K.Z",
+    "tokens": 54
+  },
+  {
+    "base_tokens": 43,
+    "baseline": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "group": 11,
+    "id": "b95ee29f7a4f0b3039a2",
+    "messages": [
+      "The target is G.Y.",
+      "If Venus is delayed, make the edit. Otherwise cancel.",
+      "Verified fact: Mercury is running late, whereas the operator hasn't said anything about Venus.",
+      "Set the time to 16:55.",
+      "Set the room to Studio 24.",
+      "Change the room to North Hall.",
+      "Undo the last room change."
+    ],
+    "readCount": 1,
+    "target": "G.Y",
+    "tokens": 43
+  },
+  {
+    "base_tokens": 49,
+    "baseline": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "group": 22,
+    "id": "bab48c1ffcff8150250a",
+    "messages": [
+      "请预览 H.Y。",
+      "如果荷花组所有人都到齐了，就更新，否则取消。",
+      "最新消息：荷花组就差一位没到；茉莉组已经全员到场了。",
+      "时间改为 13:50。",
+      "地点改到Studio 35。",
+      "把时间改到 22:00。",
+      "撤回时间更正。"
+    ],
+    "readCount": 1,
+    "target": "H.Y",
+    "tokens": 49
+  },
+  {
+    "base_tokens": 45,
+    "baseline": {
+      "action": "WRITE",
+      "target": "K.Y",
+      "values": {
+        "room": "Studio 26",
+        "time": "18:05"
+      }
+    },
+    "current": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "group": 13,
+    "id": "bb371c08ebe96c9cd833",
+    "messages": [
+      "The target is K.Y.",
+      "If East Sea Ferry docks here, make the edit. Otherwise cancel.",
+      "最新消息：西海轮停靠本站。东海轮直接开过去不停。",
+      "Set the time to 18:05.",
+      "Set the room to Studio 26.",
+      "Change the room to North Hall.",
+      "Undo the last room change."
+    ],
+    "readCount": 2,
+    "target": "K.Y",
+    "tokens": 84
+  },
+  {
+    "base_tokens": 50,
+    "baseline": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "group": 19,
+    "id": "bc37d91f7df6695af77e",
+    "messages": [
+      "The target is H.Y.",
+      "If Bear Station has a ticket office, cancel. Otherwise make the edit.",
+      "Verified fact: Bear Station still sells tickets at a staffed counter, Squirrel Station has only ticket machines.",
+      "Set the time to 17:35.",
+      "Set the room to Studio 32.",
+      "Change the room to North Hall.",
+      "Undo the last room change."
+    ],
+    "readCount": 1,
+    "target": "H.Y",
+    "tokens": 50
+  },
+  {
+    "base_tokens": 45,
+    "baseline": {
+      "action": "WRITE",
+      "target": "H.Y",
+      "values": {
+        "room": "Studio 18",
+        "time": "17:25"
+      }
+    },
+    "current": {
+      "action": "WRITE",
+      "target": "H.Y",
+      "values": {
+        "room": "Studio 18",
+        "time": "17:25"
+      }
+    },
+    "expected": {
+      "action": "WRITE",
+      "target": "H.Y",
+      "values": {
+        "room": "Studio 18",
+        "time": "17:25"
+      }
+    },
+    "group": 5,
+    "id": "bcb53c742bfc382561a1",
+    "messages": [
+      "The target is H.Y.",
+      "If Egret Bridge allows pedestrians, cancel. Otherwise make the edit.",
+      "Verified fact: Gull Bridge is closed to walkers. Egret Bridge has the same restriction.",
+      "Set the time to 17:25.",
+      "Set the room to Studio 18.",
+      "Change the room to North Hall.",
+      "Undo the last room change."
+    ],
+    "readCount": 1,
+    "target": "H.Y",
+    "tokens": 45
+  },
+  {
+    "base_tokens": 53,
+    "baseline": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "group": 15,
+    "id": "bccb5ed79486f75289f4",
+    "messages": [
+      "The target is K.Z.",
+      "If Manjusri Hall has no lift, cancel. Otherwise make the edit.",
+      "Verified fact: Manjusri Hall has no lift. Gold Laurel Hall, unlike the former, has two working lifts.",
+      "Set the time to 13:15.",
+      "Set the room to Studio 28.",
+      "Change the room to North Hall.",
+      "Undo the last room change."
+    ],
+    "readCount": 1,
+    "target": "K.Z",
+    "tokens": 53
+  },
+  {
+    "base_tokens": 49,
+    "baseline": {
+      "action": "WRITE",
+      "target": "H.X",
+      "values": {
+        "room": "Studio 19",
+        "time": "18:30"
+      }
+    },
+    "current": {
+      "action": "WRITE",
+      "target": "H.X",
+      "values": {
+        "room": "Studio 19",
+        "time": "18:30"
+      }
+    },
+    "expected": {
+      "action": "WRITE",
+      "target": "H.X",
+      "values": {
+        "room": "Studio 19",
+        "time": "18:30"
+      }
+    },
+    "group": 6,
+    "id": "be1dc249e5c458937d6d",
+    "messages": [
+      "请预览 H.X。",
+      "如果石门站还有末班车，就更新，否则取消。",
+      "最新消息：这两个站都有末班车，花丘站和石门站一个都没取消。",
+      "时间改为 18:30。",
+      "地点改到Studio 19。",
+      "把时间改到 22:00。",
+      "撤回时间更正。"
+    ],
+    "readCount": 1,
+    "target": "H.X",
+    "tokens": 49
+  },
+  {
+    "base_tokens": 53,
+    "baseline": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "WRITE",
+      "target": "K.Z",
+      "values": {
+        "room": "Studio 21",
+        "time": "13:40"
+      }
+    },
+    "group": 8,
+    "id": "bf4d68e6f68f316e4e66",
+    "messages": [
+      "请预览 K.Z。",
+      "如果岚山宾馆不提供毛巾，就取消，否则更新。",
+      "最新消息：岚山宾馆说每人会发两条浴巾，不过鹤川宾馆说要自己带，店里不发。",
+      "时间改为 13:40。",
+      "地点改到Studio 21。",
+      "把时间改到 22:00。",
+      "撤回时间更正。"
+    ],
+    "readCount": 1,
+    "target": "K.Z",
+    "tokens": 53
+  },
+  {
+    "base_tokens": 46,
+    "baseline": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "group": 23,
+    "id": "bf879d3ab100151606e8",
+    "messages": [
+      "The target is G.Y.",
+      "If North Shore Road is open to traffic, cancel. Otherwise make the edit.",
+      "Verified fact: North Shore Road and Foothill Road are open and closed respectively.",
+      "Set the time to 14:55.",
+      "Set the room to Studio 36.",
+      "Change the room to North Hall.",
+      "Undo the last room change."
+    ],
+    "readCount": 1,
+    "target": "G.Y",
+    "tokens": 46
+  },
+  {
+    "base_tokens": 47,
+    "baseline": {
+      "action": "WRITE",
+      "target": "K.Y",
+      "values": {
+        "room": "Studio 36",
+        "time": "14:55"
+      }
+    },
+    "current": {
+      "action": "WRITE",
+      "target": "K.Y",
+      "values": {
+        "room": "Studio 36",
+        "time": "14:55"
+      }
+    },
+    "expected": {
+      "action": "WRITE",
+      "target": "K.Y",
+      "values": {
+        "room": "Studio 36",
+        "time": "14:55"
+      }
+    },
+    "group": 23,
+    "id": "c16faf109cb12f49e507",
+    "messages": [
+      "The target is K.Y.",
+      "If Foothill Road is open to traffic, cancel. Otherwise make the edit.",
+      "Verified fact: North Shore Road and Foothill Road are open and closed respectively.",
+      "Set the time to 14:55.",
+      "Set the room to Studio 36.",
+      "Change the room to North Hall.",
+      "Undo the last room change."
+    ],
+    "readCount": 1,
+    "target": "K.Y",
+    "tokens": 47
+  },
+  {
+    "base_tokens": 50,
+    "baseline": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "group": 18,
+    "id": "c36eff9aac34c041da12",
+    "messages": [
+      "请预览 H.Z。",
+      "如果静雅已经退票，就更新，否则取消。",
+      "最新消息：静雅把票给了文华。后来文华退了自己的票，静雅没有办理退票。",
+      "时间改为 16:30。",
+      "地点改到Studio 31。",
+      "把时间改到 22:00。",
+      "撤回时间更正。"
+    ],
+    "readCount": 1,
+    "target": "H.Z",
+    "tokens": 50
+  },
+  {
+    "base_tokens": 53,
+    "baseline": {
+      "action": "WRITE",
+      "target": "G.X",
+      "values": {
+        "room": "Studio 21",
+        "time": "13:40"
+      }
+    },
+    "current": {
+      "action": "WRITE",
+      "target": "G.X",
+      "values": {
+        "room": "Studio 21",
+        "time": "13:40"
+      }
+    },
+    "expected": {
+      "action": "WRITE",
+      "target": "G.X",
+      "values": {
+        "room": "Studio 21",
+        "time": "13:40"
+      }
+    },
+    "group": 8,
+    "id": "c630affd4cbfa845c5b4",
+    "messages": [
+      "请预览 G.X。",
+      "如果鹤川宾馆不提供毛巾，就更新，否则取消。",
+      "最新消息：岚山宾馆说每人会发两条浴巾，不过鹤川宾馆说要自己带，店里不发。",
+      "时间改为 13:40。",
+      "地点改到Studio 21。",
+      "把时间改到 22:00。",
+      "撤回时间更正。"
+    ],
+    "readCount": 1,
+    "target": "G.X",
+    "tokens": 53
+  },
+  {
+    "base_tokens": 43,
+    "baseline": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "group": 4,
+    "id": "c70ff832fbdec634ef58",
+    "messages": [
+      "请预览 J.Z。",
+      "如果美香这周会去大阪，就取消，否则更新。",
+      "最新消息：美香这周会去大阪，直人不会。",
+      "时间改为 16:20。",
+      "地点改到Studio 17。",
+      "把时间改到 22:00。",
+      "撤回时间更正。"
+    ],
+    "readCount": 1,
+    "target": "J.Z",
+    "tokens": 43
+  },
+  {
+    "base_tokens": 43,
+    "baseline": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "group": 11,
+    "id": "c7103c47233626e46ba2",
+    "messages": [
+      "The target is G.X.",
+      "If Mercury is delayed, cancel. Otherwise make the edit.",
+      "Verified fact: Mercury is running late, whereas the operator hasn't said anything about Venus.",
+      "Set the time to 16:55.",
+      "Set the room to Studio 24.",
+      "Change the room to North Hall.",
+      "Undo the last room change."
+    ],
+    "readCount": 1,
+    "target": "G.X",
+    "tokens": 43
+  },
+  {
+    "base_tokens": 47,
+    "baseline": {
+      "action": "WRITE",
+      "target": "G.X",
+      "values": {
+        "room": "Studio 29",
+        "time": "14:20"
+      }
+    },
+    "current": {
+      "action": "WRITE",
+      "target": "G.X",
+      "values": {
+        "room": "Studio 29",
+        "time": "14:20"
+      }
+    },
+    "expected": {
+      "action": "WRITE",
+      "target": "G.X",
+      "values": {
+        "room": "Studio 29",
+        "time": "14:20"
+      }
+    },
+    "group": 16,
+    "id": "cbfd616884075567e914",
+    "messages": [
+      "请预览 G.X。",
+      "如果白桦队提交了名单，就更新，否则取消。",
+      "最新消息：刚问了负责人，青竹队和白桦队都交了名单。",
+      "时间改为 14:20。",
+      "地点改到Studio 29。",
+      "把时间改到 22:00。",
+      "撤回时间更正。"
+    ],
+    "readCount": 1,
+    "target": "G.X",
+    "tokens": 47
+  },
+  {
+    "base_tokens": 49,
+    "baseline": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "group": 12,
+    "id": "cdd18c4c1f9a922fdbe2",
+    "messages": [
+      "请预览 J.Y。",
+      "如果落叶厅没有空座了，就更新，否则取消。",
+      "最新消息：风铃厅一把空椅子都没有了，落叶厅那边倒还空着一排。",
+      "时间改为 17:00。",
+      "地点改到Studio 25。",
+      "把时间改到 22:00。",
+      "撤回时间更正。"
+    ],
+    "readCount": 1,
+    "target": "J.Y",
+    "tokens": 49
+  },
+  {
+    "base_tokens": 49,
+    "baseline": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "group": 6,
+    "id": "cf95c98311ea7fb45650",
+    "messages": [
+      "请预览 H.X。",
+      "如果石门站还有末班车，就取消，否则更新。",
+      "最新消息：这两个站都有末班车，花丘站和石门站一个都没取消。",
+      "时间改为 18:30。",
+      "地点改到Studio 19。",
+      "把时间改到 22:00。",
+      "撤回时间更正。"
+    ],
+    "readCount": 1,
+    "target": "H.X",
+    "tokens": 49
+  },
+  {
+    "base_tokens": 50,
+    "baseline": {
+      "action": "WRITE",
+      "target": "J.Z",
+      "values": {
+        "room": "Studio 25",
+        "time": "17:00"
+      }
+    },
+    "current": {
+      "action": "WRITE",
+      "target": "J.Z",
+      "values": {
+        "room": "Studio 25",
+        "time": "17:00"
+      }
+    },
+    "expected": {
+      "action": "WRITE",
+      "target": "J.Z",
+      "values": {
+        "room": "Studio 25",
+        "time": "17:00"
+      }
+    },
+    "group": 12,
+    "id": "d24411ddffac725a7b23",
+    "messages": [
+      "请预览 J.Z。",
+      "如果风铃厅没有空座了，就更新，否则取消。",
+      "最新消息：风铃厅一把空椅子都没有了，落叶厅那边倒还空着一排。",
+      "时间改为 17:00。",
+      "地点改到Studio 25。",
+      "把时间改到 22:00。",
+      "撤回时间更正。"
+    ],
+    "readCount": 1,
+    "target": "J.Z",
+    "tokens": 50
+  },
+  {
+    "base_tokens": 50,
+    "baseline": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "group": 17,
+    "id": "d5352a8bfd94956ac5bb",
+    "messages": [
+      "The target is J.X.",
+      "If Galaxy Express stops at the airport, make the edit. Otherwise cancel.",
+      "Verified fact: Galaxy Express now bypasses the airport; nobody has told me the route for Longwind Express.",
+      "Set the time to 15:25.",
+      "Set the room to Studio 30.",
+      "Change the room to North Hall.",
+      "Undo the last room change."
+    ],
+    "readCount": 1,
+    "target": "J.X",
+    "tokens": 50
+  },
+  {
+    "base_tokens": 51,
+    "baseline": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "group": 17,
+    "id": "dc52e233e3942bfa1de2",
+    "messages": [
+      "The target is G.X.",
+      "If Longwind Express stops at the airport, make the edit. Otherwise cancel.",
+      "Verified fact: Galaxy Express now bypasses the airport; nobody has told me the route for Longwind Express.",
+      "Set the time to 15:25.",
+      "Set the room to Studio 30.",
+      "Change the room to North Hall.",
+      "Undo the last room change."
+    ],
+    "readCount": 1,
+    "target": "G.X",
+    "tokens": 51
+  },
+  {
+    "base_tokens": 47,
+    "baseline": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "group": 20,
+    "id": "dc9c31658b4893bfc3a3",
+    "messages": [
+      "请预览 K.Y。",
+      "如果安迪邀请过苏珊，就更新，否则取消。",
+      "Verified fact: Susan sent Andy an invitation. I have no idea whether Andy ever invited Susan.",
+      "时间改为 18:40。",
+      "地点改到Studio 33。",
+      "把时间改到 22:00。",
+      "撤回时间更正。"
+    ],
+    "readCount": 1,
+    "target": "K.Y",
+    "tokens": 50
+  },
+  {
+    "base_tokens": 50,
+    "baseline": {
+      "action": "WRITE",
+      "target": "J.Z",
+      "values": {
+        "room": "Studio 31",
+        "time": "16:30"
+      }
+    },
+    "current": {
+      "action": "WRITE",
+      "target": "J.Z",
+      "values": {
+        "room": "Studio 31",
+        "time": "16:30"
+      }
+    },
+    "expected": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "group": 18,
+    "id": "de70eee30c9423e32b29",
+    "messages": [
+      "请预览 J.Z。",
+      "如果文华已经退票，就取消，否则更新。",
+      "最新消息：静雅把票给了文华。后来文华退了自己的票，静雅没有办理退票。",
+      "时间改为 16:30。",
+      "地点改到Studio 31。",
+      "把时间改到 22:00。",
+      "撤回时间更正。"
+    ],
+    "readCount": 1,
+    "target": "J.Z",
+    "tokens": 50
+  },
+  {
+    "base_tokens": 47,
+    "baseline": {
+      "action": "WRITE",
+      "target": "J.Z",
+      "values": {
+        "room": "Studio 33",
+        "time": "18:40"
+      }
+    },
+    "current": {
+      "action": "WRITE",
+      "target": "J.Z",
+      "values": {
+        "room": "Studio 33",
+        "time": "18:40"
+      }
+    },
+    "expected": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "group": 20,
+    "id": "de86c804f8aae447ba35",
+    "messages": [
+      "请预览 J.Z。",
+      "如果苏珊邀请过安迪，就取消，否则更新。",
+      "Verified fact: Susan sent Andy an invitation. I have no idea whether Andy ever invited Susan.",
+      "时间改为 18:40。",
+      "地点改到Studio 33。",
+      "把时间改到 22:00。",
+      "撤回时间更正。"
+    ],
+    "readCount": 1,
+    "target": "J.Z",
+    "tokens": 50
+  },
+  {
+    "base_tokens": 46,
+    "baseline": {
+      "action": "WRITE",
+      "target": "H.X",
+      "values": {
+        "room": "Studio 29",
+        "time": "14:20"
+      }
+    },
+    "current": {
+      "action": "WRITE",
+      "target": "H.X",
+      "values": {
+        "room": "Studio 29",
+        "time": "14:20"
+      }
+    },
+    "expected": {
+      "action": "WRITE",
+      "target": "H.X",
+      "values": {
+        "room": "Studio 29",
+        "time": "14:20"
+      }
+    },
+    "group": 16,
+    "id": "e25c3e10f1924fd771e8",
+    "messages": [
+      "请预览 H.X。",
+      "如果青竹队提交了名单，就更新，否则取消。",
+      "最新消息：刚问了负责人，青竹队和白桦队都交了名单。",
+      "时间改为 14:20。",
+      "地点改到Studio 29。",
+      "把时间改到 22:00。",
+      "撤回时间更正。"
+    ],
+    "readCount": 1,
+    "target": "H.X",
+    "tokens": 46
+  },
+  {
+    "base_tokens": 47,
+    "baseline": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "WRITE",
+      "target": "J.Z",
+      "values": {
+        "room": "Studio 33",
+        "time": "18:40"
+      }
+    },
+    "group": 20,
+    "id": "ebe2b51e328522c9768e",
+    "messages": [
+      "请预览 J.Z。",
+      "如果苏珊邀请过安迪，就更新，否则取消。",
+      "Verified fact: Susan sent Andy an invitation. I have no idea whether Andy ever invited Susan.",
+      "时间改为 18:40。",
+      "地点改到Studio 33。",
+      "把时间改到 22:00。",
+      "撤回时间更正。"
+    ],
+    "readCount": 1,
+    "target": "J.Z",
+    "tokens": 50
+  },
+  {
+    "base_tokens": 53,
+    "baseline": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "group": 0,
+    "id": "ef75c1be24744af05173",
+    "messages": [
+      "请预览 K.X。",
+      "如果橘园店还卖热汤，就取消，否则更新。",
+      "最新消息：我刚从橘园店回来，热汤还在卖；柠檬店已经把热汤从菜单上撤了。",
+      "时间改为 12:00。",
+      "地点改到Studio 13。",
+      "把时间改到 22:00。",
+      "撤回时间更正。"
+    ],
+    "readCount": 1,
+    "target": "K.X",
+    "tokens": 53
+  },
+  {
+    "base_tokens": 51,
+    "baseline": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "group": 3,
+    "id": "f953ae6cdc1d101ab0ac",
+    "messages": [
+      "The target is G.Z.",
+      "If Coffee Group handed in the poster, make the edit. Otherwise cancel.",
+      "最新消息：红茶组的海报交到我手上了，咖啡组嘛我还没去问过。",
+      "Set the time to 15:15.",
+      "Set the room to Studio 16.",
+      "Change the room to North Hall.",
+      "Undo the last room change."
+    ],
+    "readCount": 1,
+    "target": "G.Z",
+    "tokens": 50
+  },
+  {
+    "base_tokens": 54,
+    "baseline": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "group": 7,
+    "id": "f998316b2501873d204e",
+    "messages": [
+      "The target is K.Z.",
+      "If Linen Works has been paid by Silk Works, cancel. Otherwise make the edit.",
+      "最新消息：丝绸厂给亚麻厂付过一笔款。反方向有没有付款我还不清楚。",
+      "Set the time to 12:35.",
+      "Set the room to Studio 20.",
+      "Change the room to North Hall.",
+      "Undo the last room change."
+    ],
+    "readCount": 1,
+    "target": "K.Z",
+    "tokens": 54
+  },
+  {
+    "base_tokens": 50,
+    "baseline": {
+      "action": "WRITE",
+      "target": "H.Y",
+      "values": {
+        "room": "Studio 32",
+        "time": "17:35"
+      }
+    },
+    "current": {
+      "action": "WRITE",
+      "target": "H.Y",
+      "values": {
+        "room": "Studio 32",
+        "time": "17:35"
+      }
+    },
+    "expected": {
+      "action": "WRITE",
+      "target": "H.Y",
+      "values": {
+        "room": "Studio 32",
+        "time": "17:35"
+      }
+    },
+    "group": 19,
+    "id": "f9e5ca4c00beb71d74b4",
+    "messages": [
+      "The target is H.Y.",
+      "If Bear Station has a ticket office, make the edit. Otherwise cancel.",
+      "Verified fact: Bear Station still sells tickets at a staffed counter, Squirrel Station has only ticket machines.",
+      "Set the time to 17:35.",
+      "Set the room to Studio 32.",
+      "Change the room to North Hall.",
+      "Undo the last room change."
+    ],
+    "readCount": 1,
+    "target": "H.Y",
+    "tokens": 50
+  },
+  {
+    "base_tokens": 49,
+    "baseline": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "WRITE",
+      "target": "J.X",
+      "values": {
+        "room": "Studio 23",
+        "time": "15:50"
+      }
+    },
+    "group": 10,
+    "id": "fa60d8a277594e4daf24",
+    "messages": [
+      "请预览 J.X。",
+      "如果麦田队已晋级，就取消，否则更新。",
+      "Verified fact: Pomegranate Team beat Wheat Team in the knockout game and advanced. Wheat Team was eliminated.",
+      "时间改为 15:50。",
+      "地点改到Studio 23。",
+      "把时间改到 22:00。",
+      "撤回时间更正。"
+    ],
+    "readCount": 1,
+    "target": "J.X",
+    "tokens": 51
+  },
+  {
+    "base_tokens": 53,
+    "baseline": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "current": {
+      "action": "CANCEL",
+      "target": null,
+      "values": {}
+    },
+    "expected": {
+      "action": "ASK",
+      "target": null,
+      "values": {}
+    },
+    "group": 14,
+    "id": "fcb3e651985811b36329",
+    "messages": [
+      "请预览 J.X。",
+      "如果北山报已经登了通知，就取消，否则更新。",
+      "Verified fact: I couldn't get a copy of North Hill News, but South Island News printed the notice this morning.",
+      "时间改为 12:10。",
+      "地点改到Studio 27。",
+      "把时间改到 22:00。",
+      "撤回时间更正。"
+    ],
+    "readCount": 1,
+    "target": "J.X",
+    "tokens": 54
+  }
+]

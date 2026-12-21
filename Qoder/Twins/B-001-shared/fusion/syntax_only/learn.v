@@ -1,0 +1,93 @@
+`timescale 1ns/1ps
+`default_nettype none
+module learn(input wire clk,rst,start,input wire [7:0] flags,input wire [255:0] world,
+ input wire [31:0] randoms,input wire flicker,input wire [6:0] index,
+ output reg done,output reg [47:0] result);
+ localparam IDLE=0,INIT=1,EDGE=2,MUL=3,ACC=4,DRIVE=5,PICK=6,CHANGE=7,COPY=8,REPLY=9;
+ reg [3:0] st;reg [7:0] op,addr;
+ reg signed [15:0] w[0:255],saved[0:255];
+ reg [15:0] rng,age,srng,sage;
+ reg live,pending,valid,demand,side,linear,motor,y,frozen;
+ reg [63:0] samples;reg [47:0] head;
+ reg signed [31:0] p0,p1;
+ reg signed [8:0] f,b;reg signed [15:0] weight;
+ reg signed [24:0] mul0,mul1;
+ wire [3:0] i=addr[7:4],j=addr[3:0];
+ wire [3:0] a={samples[48+i],samples[32+i],samples[16+i],samples[i]};
+ wire [3:0] z={samples[48+j],samples[32+j],samples[16+j],samples[j]};
+ wire signed [8:0] forward,reverse;
+ eligibility normal(z,a,linear,forward);eligibility backward(a,z,linear,reverse);
+ wire signed [8:0] used=(motor^side)?b:f;
+ wire signed [16:0] delta={{8{used[8]}},used};
+ wire signed [16:0] wide={weight[15],weight};
+ wire signed [16:0] nextw=y?wide+delta:wide-delta;
+ wire signed [31:0] s0=side?p1:p0,s1=side?p0:p1;
+ function [5:0] current;
+  input signed [31:0] val;input d;integer r,t;
+  begin r=d?val:-val;if(r<0)t=-(((-r)+8191)>>13);else t=(r+8191)>>13;
+   if(t>18)current=38;else if(t< -16)current=4;else current=20+t;end
+ endfunction
+ reg [5:0] d0,d1;wire [7:0] l0,l1;
+ hh_latency lane0(.drive(d0),.latency(l0));hh_latency lane1(.drive(d1),.latency(l1));
+ wire explore=rng[9:7]==0;
+ wire choice=(explore||l0==l1)?rng[6]:(l1<l0);
+ wire [7:0] base=(index-5)*3;
+ always @(posedge clk)begin
+  done<=0;
+  if(rst)begin st<=IDLE;pending<=0;live<=0;valid<=0;result<=0;end
+  else case(st)
+   IDLE:if(start)begin
+    if(index!=0)begin
+     done<=1;result<=0;
+     if(index==1)result<={8'h52,op,age,rng};
+     else if(index==2&&op==8'hd1)result<={16'b0,s0};
+     else if(index==3&&op==8'hd1)result<={16'b0,s1};
+     else if(index==4&&op==8'hd1)result<={20'b0,l1,l0,d1,d0};
+     else if(index>=5&&index<90)result<={w[base+8'd2],w[base+8'd1],w[base]};
+     else if(index==90)result<={32'd0,w[255]};
+    end else begin
+     addr<=0;op<=flags;st<=REPLY;head<=48'hbad0bad0bad0;
+     case(flags)
+      8'hd0:if(world[255:16]==0&&world[15:0]!=0)begin
+       st<=INIT;live<=1;valid<=0;pending<=0;age<=0;rng<=world[15:0];head<=48'h5300000000d0;end
+      8'hd1:if(live&&!pending&&world[255:83]==0&&world[79:64]==0)begin
+       samples<=world[63:0];demand<=world[80];side<=world[81];linear<=world[82];p0<=0;p1<=0;st<=EDGE;end
+      8'hd2:if(pending&&world[255:2]==0&&!linear)begin y<=world[0];frozen<=world[1];st<=EDGE;end
+      8'hd3:if(pending&&world==0)begin pending<=0;head<=48'h5300000000d3;end
+      8'hd4,8'hd5:if(live&&!pending&&world==0&&(flags==8'hd4||valid))begin st<=COPY;head<={8'h53,32'b0,flags};end
+      8'hd7:if(live&&!pending&&world==0&&valid)begin st<=INIT;age<=0;rng<=1;head<=48'h5300000000d7;end
+     endcase
+    end
+   end
+   INIT:begin w[addr]<=0;addr<=addr+1'b1;if(addr==255)st<=REPLY;end
+   COPY:begin
+    if(op==8'hd4)begin saved[addr]<=w[addr];srng<=rng;sage<=age;valid<=1;end
+    else begin w[addr]<=saved[addr];rng<=srng;age<=sage;end
+    addr<=addr+1'b1;if(addr==255)st<=REPLY;
+   end
+   EDGE:begin f<=forward;b<=reverse;weight<=w[addr];st<=op==8'hd1?MUL:CHANGE;end
+   MUL:begin mul0<=weight*f;mul1<=weight*b;st<=ACC;end
+   ACC:begin
+    p0<=p0+{{7{mul0[24]}},mul0};p1<=p1+{{7{mul1[24]}},mul1};
+    addr<=addr+1'b1;st<=addr==255?DRIVE:EDGE;
+   end
+   DRIVE:begin d0<=current(s0,demand);d1<=current(s1,demand);st<=PICK;end
+   PICK:begin motor<=choice;pending<=1;head<={8'h53,36'b0,explore,side,demand,choice};st<=REPLY;end
+   CHANGE:begin
+    if(!frozen)begin
+     if(nextw>17'sd32767)w[addr]<=16'h7fff;
+     else if(nextw< -17'sd32767)w[addr]<=16'h8001;
+     else w[addr]<=nextw[15:0];
+    end
+    addr<=addr+1'b1;st<=EDGE;
+    if(addr==255)begin
+     age<=age+1'b1;rng<={rng[14:0],rng[15]^rng[13]^rng[12]^rng[10]};pending<=0;
+     head<={8'h53,37'b0,frozen,y,motor};st<=REPLY;
+    end
+   end
+   REPLY:begin result<=head;done<=1;st<=IDLE;end
+   default:st<=IDLE;
+  endcase
+ end
+endmodule
+`default_nettype wire

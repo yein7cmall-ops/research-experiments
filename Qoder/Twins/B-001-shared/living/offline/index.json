@@ -1,0 +1,39 @@
+{
+ "id": "L01-8101",
+ "source": "offline",
+ "derivedFrom": [
+  "life3 map",
+  "S03 architecture"
+ ],
+ "inheritsState": false,
+ "files": {
+  "frozen-384.json": "4495d9f85d62b3625984bfd840dfbcebc299262d450ed1af4439706e9b8a4ea7",
+  "frozen-448.json": "2b7ccb6c91e7ec81df17fa28844bf046d021f22384bea72c017789b0c96b33fd",
+  "frozen-512.json": "cdd0d5e7c3cc4d3837a7724369b1f869f8ff3092d566514251aa410e8f49d929",
+  "frozen-576.json": "2bf1944e94d0d84c73d5f39ffdd3c63088aa296da9c2f81d35721ee83960b270",
+  "frozen-640.json": "dbddde9722fff45d8ce681f11bff851abfd3b5e5f91230b92317258b429b2a5d",
+  "frozen.jsonl": "cebb1c719c87b59f9c14bfcfeb79d1873f023e9d7dd7aea994e5e386f8316d5d",
+  "main-0.json": "b4c42b91616bb4c884f2495b59394d32539c29d6e6a0dba94e1749b83f69c426",
+  "main-128.json": "4f5e5088779ec92b757d32487be33855d1301c18ee92fc476695085bc9e8427d",
+  "main-192.json": "a77ddeaad9dcf38a7fd2650dfb15ff82f63b5147574393015c1f4b8f9d2dbda1",
+  "main-256.json": "f8d6d66e6d0c1e5bef7187ac74ffa2bfbe41178353d7d32b3bf4c4e4a7edb002",
+  "main-320.json": "8b388d2cf5a3f85e0fb5ddabbc7ed86fad594a3e8ab8b05aa52745191dd120cb",
+  "main-384.json": "59a3a7660f9334913b3bbeb5717f0bae7d17bdcb268c5724a65c642592ca500b",
+  "main-448.json": "7e4fc730c0a793c97c69c3de5946b396c3c2d19189c22bf6cb629fd384daf2a7",
+  "main-512.json": "e912af4d3a68c196d4135fd8329abb753b926a4f6ee7d456f2c492e48f943660",
+  "main-576.json": "4f81e66d4fa82a7c33c0cd27ab10ef8ba93c7ea2cfa51f864c91b34e0bc87e0c",
+  "main-64.json": "66f6be50398fc7ae521248a9f741150c691ae38ac6a180d051e18ee1bd5752fe",
+  "main-640.json": "53433057ac822a52a25554a0134ed14233d3229e0dcfe7fc310d4b82306668ec",
+  "main.jsonl": "d377214bfc6e98c0f2be143b4efa1922e77d9c34ade3129b38aac63634dd1f75",
+  "restore-352.json": "e5cf54879383003b0567211bed05ade63bae4f6aefc3a2513854b0ee1d6ba19f",
+  "restore.jsonl": "5956cf99ed6f0bcf9bb9c2a119bc27310a0ccbd3f50a801367c8ae24ae88eedc",
+  "snapshots.json": "bd4461373c14f24b89f6aef76c0c52f1234aa03150c4dd5274f23bed778a6ae5",
+  "stable-384.json": "f2d27e1fce5e5605bb649baca61c3ace8b69f1d4d1afb3bfb73d9816357760fd",
+  "stable-448.json": "778795743edd2a4ac3728a50e6c5555cb50507038fd891df685bc7afa456546f",
+  "stable-512.json": "9ba222b452bec8b186b6e2a90f4808130bb5fc9b3ddec38c2614d1178b069a7c",
+  "stable-576.json": "2a82a7f39f704a165780ef5632688def1a09395185cd5505d1f28fda3f1ec165",
+  "stable-640.json": "e5740c0234e051f10bd0af63c03f495dff48e2133732ba5f7648c51fae29de18",
+  "stable.jsonl": "99033a65a934b341912b48e9d1db4d584df7b44c50bc4555bcfb46d1b665c04b",
+  "summary.json": "924f2b30126752a2a02e165bac5d7dd30810b98612b35aa111ebf020c6665d2f"
+ }
+}

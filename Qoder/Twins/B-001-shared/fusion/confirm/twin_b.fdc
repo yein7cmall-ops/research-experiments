@@ -1,0 +1,21 @@
+# Da Vinci Pro Logos2 H200 h200_PIN.fdc lines 2,6-15,130-142.
+create_clock -name {sys_clk} [get_ports {clk}] -period {20.000} -waveform {0.000 5.000}
+define_attribute {p:clk} {PAP_IO_DIRECTION} {INPUT}
+define_attribute {p:clk} {PAP_IO_LOC} {R4}
+define_attribute {p:clk} {PAP_IO_VCCIO} {1.5}
+define_attribute {p:clk} {PAP_IO_STANDARD} {LVCMOS15}
+define_attribute {p:reset_n} {PAP_IO_DIRECTION} {INPUT}
+define_attribute {p:reset_n} {PAP_IO_LOC} {U7}
+define_attribute {p:reset_n} {PAP_IO_VCCIO} {1.5}
+define_attribute {p:reset_n} {PAP_IO_STANDARD} {LVCMOS15}
+define_attribute {p:uart_tx} {PAP_IO_DIRECTION} {OUTPUT}
+define_attribute {p:uart_tx} {PAP_IO_LOC} {D17}
+define_attribute {p:uart_tx} {PAP_IO_VCCIO} {3.3}
+define_attribute {p:uart_tx} {PAP_IO_STANDARD} {LVCMOS33}
+define_attribute {p:uart_tx} {PAP_IO_DRIVE} {4}
+define_attribute {p:uart_tx} {PAP_IO_SLEW} {FAST}
+define_attribute {p:uart_rx} {PAP_IO_DIRECTION} {INPUT}
+define_attribute {p:uart_rx} {PAP_IO_LOC} {E14}
+define_attribute {p:uart_rx} {PAP_IO_VCCIO} {3.3}
+define_attribute {p:uart_rx} {PAP_IO_STANDARD} {LVCMOS33}
+define_attribute {p:uart_rx} {PAP_IO_NONE} {TRUE}

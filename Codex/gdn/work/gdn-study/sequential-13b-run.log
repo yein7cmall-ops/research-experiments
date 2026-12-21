@@ -1,0 +1,105 @@
+Astra High preflight complete; lock SHA-256: c756525d6d4a112d8e54434a699c4af9d8bd105d6dbb455258a037742f98cbcd
+test context 40: 164.2s
+test context 41: 59.5s
+test context 42: 69.0s
+test context 43: 110.8s
+test context 44: 80.5s
+test context 45: 121.3s
+test context 46: 95.6s
+test context 47: 100.7s
+test context 48: 68.8s
+test context 49: 56.6s
+test context 50: 59.0s
+test context 51: 59.9s
+test context 52: 57.3s
+test context 53: 57.7s
+test context 54: 57.8s
+test context 55: 54.1s
+test context 56: 53.8s
+test context 57: 58.5s
+test context 58: 57.4s
+test context 59: 56.8s
+test context 60: 56.3s
+test context 61: 58.4s
+test context 62: 61.6s
+test context 63: 57.7s
+test context 64: 56.3s
+test context 65: 57.0s
+test context 66: 57.3s
+test context 67: 54.1s
+test context 68: 56.0s
+test context 69: 56.5s
+test context 70: 58.2s
+test context 71: 58.8s
+test context 72: 59.5s
+test context 73: 55.6s
+test context 74: 54.6s
+test context 75: 55.0s
+test context 76: 57.0s
+test context 77: 56.1s
+test context 78: 55.0s
+test context 79: 56.5s
+{
+  "stage4": {
+    "rank32_every64": {
+      "signed_residual_pct": 1.8397682060230625,
+      "signed_residual_ci95": [
+        1.5546338876094583,
+        2.182482250324008
+      ],
+      "difference_vs_baseline_pp": 0.0,
+      "paired_difference_ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "absolute_target_error_pct": 1.8446887436514958,
+      "retained_answer_nll": 0.36225892752408984,
+      "retained_answer_nll_diff": 0.0,
+      "retained_answer_nll_diff_ci95": [
+        0.0,
+        0.0
+      ],
+      "other_four_retained_nll_diff": 0.0,
+      "other_four_retained_nll_diff_ci95": [
+        0.0,
+        0.0
+      ],
+      "retained_answer_absolute_nll_gap_to_replay": 0.023795058205723762
+    },
+    "rebased_0.060": {
+      "signed_residual_pct": 1.2206775075888607,
+      "signed_residual_ci95": [
+        0.96425622636821,
+        1.5269609299923301
+      ],
+      "difference_vs_baseline_pp": -0.6190906984342017,
+      "paired_difference_ci95_pp": [
+        -0.6741845390475073,
+        -0.5713869664762847
+      ],
+      "absolute_target_error_pct": 1.2869618566913437,
+      "retained_answer_nll": 0.3613735806196928,
+      "retained_answer_nll_diff": -0.0008853469043970108,
+      "retained_answer_nll_diff_ci95": [
+        -0.0011689807754009963,
+        -0.0006358602503314618
+      ],
+      "other_four_retained_nll_diff": -0.0005169837502762675,
+      "other_four_retained_nll_diff_ci95": [
+        -0.0006334441021317616,
+        -0.00040388159279245887
+      ],
+      "retained_answer_absolute_nll_gap_to_replay": 0.02467162683606148
+    }
+  },
+  "rules": {
+    "local_baseline_reproduced": true,
+    "point_between_zero_and_published_unwrite": true,
+    "paired_residual_improves": true,
+    "unsigned_error_does_not_increase": true,
+    "original_retained_probe_noninferior": true,
+    "extra_retained_probes_noninferior": true,
+    "matched_tracking_budget": true
+  },
+  "passed": true
+}

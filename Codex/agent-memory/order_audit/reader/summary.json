@@ -1,0 +1,458 @@
+{
+  "post": {
+    "passage": {
+      "n": 72,
+      "changed": 18,
+      "membership_changed": 0,
+      "historical_em": 39,
+      "recorded_em": 39,
+      "strict_em": 38,
+      "ordering_answer_changed": 2,
+      "generation_drift": 0,
+      "order_effect": {
+        "gain": 0,
+        "loss": 1,
+        "exploratory_two_sided_p": 1.0
+      }
+    },
+    "mem0": {
+      "n": 72,
+      "changed": 19,
+      "membership_changed": 0,
+      "historical_em": 36,
+      "recorded_em": 36,
+      "strict_em": 35,
+      "ordering_answer_changed": 2,
+      "generation_drift": 0,
+      "order_effect": {
+        "gain": 0,
+        "loss": 1,
+        "exploratory_two_sided_p": 1.0
+      }
+    },
+    "graphiti": {
+      "n": 72,
+      "changed": 16,
+      "membership_changed": 0,
+      "historical_em": 43,
+      "recorded_em": 43,
+      "strict_em": 43,
+      "ordering_answer_changed": 1,
+      "generation_drift": 1,
+      "order_effect": {
+        "gain": 0,
+        "loss": 0,
+        "exploratory_two_sided_p": 1.0
+      }
+    },
+    "shared": {
+      "n": 72,
+      "changed": 21,
+      "membership_changed": 0,
+      "historical_em": 40,
+      "recorded_em": 40,
+      "strict_em": 39,
+      "ordering_answer_changed": 2,
+      "generation_drift": 0,
+      "order_effect": {
+        "gain": 0,
+        "loss": 1,
+        "exploratory_two_sided_p": 1.0
+      }
+    },
+    "letta": {
+      "n": 72,
+      "changed": 44,
+      "membership_changed": 0,
+      "historical_em": 18,
+      "recorded_em": 18,
+      "strict_em": 17,
+      "ordering_answer_changed": 2,
+      "generation_drift": 0,
+      "order_effect": {
+        "gain": 0,
+        "loss": 1,
+        "exploratory_two_sided_p": 1.0
+      }
+    },
+    "letta_latest": {
+      "n": 72,
+      "changed": 53,
+      "membership_changed": 28,
+      "historical_em": 18,
+      "recorded_em": 18,
+      "strict_em": 14,
+      "ordering_answer_changed": 9,
+      "generation_drift": 0,
+      "order_effect": {
+        "gain": 1,
+        "loss": 5,
+        "exploratory_two_sided_p": 0.21875
+      }
+    }
+  },
+  "restore": {
+    "passage": {
+      "n": 72,
+      "missed": 6,
+      "historical": {
+        "direct_em": 34,
+        "view_em": 39,
+        "agreement": 66,
+        "gain": 5,
+        "loss": 0,
+        "exploratory_two_sided_p": 0.0625
+      },
+      "recorded": {
+        "direct_em": 34,
+        "view_em": 39,
+        "agreement": 66,
+        "gain": 5,
+        "loss": 0,
+        "exploratory_two_sided_p": 0.0625
+      },
+      "strict": {
+        "direct_em": 33,
+        "view_em": 38,
+        "agreement": 66,
+        "gain": 5,
+        "loss": 0,
+        "exploratory_two_sided_p": 0.0625
+      }
+    },
+    "mem0": {
+      "n": 72,
+      "missed": 3,
+      "historical": {
+        "direct_em": 34,
+        "view_em": 36,
+        "agreement": 70,
+        "gain": 2,
+        "loss": 0,
+        "exploratory_two_sided_p": 0.5
+      },
+      "recorded": {
+        "direct_em": 34,
+        "view_em": 36,
+        "agreement": 70,
+        "gain": 2,
+        "loss": 0,
+        "exploratory_two_sided_p": 0.5
+      },
+      "strict": {
+        "direct_em": 33,
+        "view_em": 35,
+        "agreement": 70,
+        "gain": 2,
+        "loss": 0,
+        "exploratory_two_sided_p": 0.5
+      }
+    },
+    "graphiti": {
+      "n": 72,
+      "missed": 13,
+      "historical": {
+        "direct_em": 33,
+        "view_em": 43,
+        "agreement": 60,
+        "gain": 10,
+        "loss": 0,
+        "exploratory_two_sided_p": 0.001953125
+      },
+      "recorded": {
+        "direct_em": 33,
+        "view_em": 43,
+        "agreement": 60,
+        "gain": 10,
+        "loss": 0,
+        "exploratory_two_sided_p": 0.001953125
+      },
+      "strict": {
+        "direct_em": 33,
+        "view_em": 43,
+        "agreement": 59,
+        "gain": 10,
+        "loss": 0,
+        "exploratory_two_sided_p": 0.001953125
+      }
+    },
+    "shared": {
+      "n": 72,
+      "missed": 5,
+      "historical": {
+        "direct_em": 36,
+        "view_em": 40,
+        "agreement": 68,
+        "gain": 4,
+        "loss": 0,
+        "exploratory_two_sided_p": 0.125
+      },
+      "recorded": {
+        "direct_em": 36,
+        "view_em": 40,
+        "agreement": 68,
+        "gain": 4,
+        "loss": 0,
+        "exploratory_two_sided_p": 0.125
+      },
+      "strict": {
+        "direct_em": 37,
+        "view_em": 39,
+        "agreement": 68,
+        "gain": 3,
+        "loss": 1,
+        "exploratory_two_sided_p": 0.625
+      }
+    },
+    "letta": {
+      "n": 72,
+      "missed": 0,
+      "historical": {
+        "direct_em": 18,
+        "view_em": 18,
+        "agreement": 72,
+        "gain": 0,
+        "loss": 0,
+        "exploratory_two_sided_p": 1.0
+      },
+      "recorded": {
+        "direct_em": 18,
+        "view_em": 18,
+        "agreement": 72,
+        "gain": 0,
+        "loss": 0,
+        "exploratory_two_sided_p": 1.0
+      },
+      "strict": {
+        "direct_em": 17,
+        "view_em": 17,
+        "agreement": 72,
+        "gain": 0,
+        "loss": 0,
+        "exploratory_two_sided_p": 1.0
+      }
+    },
+    "letta_latest": {
+      "n": 72,
+      "missed": 0,
+      "historical": {
+        "direct_em": 18,
+        "view_em": 18,
+        "agreement": 72,
+        "gain": 0,
+        "loss": 0,
+        "exploratory_two_sided_p": 1.0
+      },
+      "recorded": {
+        "direct_em": 18,
+        "view_em": 18,
+        "agreement": 72,
+        "gain": 0,
+        "loss": 0,
+        "exploratory_two_sided_p": 1.0
+      },
+      "strict": {
+        "direct_em": 14,
+        "view_em": 14,
+        "agreement": 72,
+        "gain": 0,
+        "loss": 0,
+        "exploratory_two_sided_p": 1.0
+      }
+    }
+  },
+  "correct": {
+    "passage": {
+      "n": 68,
+      "missed": 0,
+      "historical": {
+        "direct_em": 37,
+        "view_em": 37,
+        "agreement": 68,
+        "gain": 0,
+        "loss": 0,
+        "exploratory_two_sided_p": 1.0
+      },
+      "recorded": {
+        "direct_em": 37,
+        "view_em": 37,
+        "agreement": 68,
+        "gain": 0,
+        "loss": 0,
+        "exploratory_two_sided_p": 1.0
+      },
+      "strict": {
+        "direct_em": 36,
+        "view_em": 36,
+        "agreement": 68,
+        "gain": 0,
+        "loss": 0,
+        "exploratory_two_sided_p": 1.0
+      }
+    },
+    "mem0": {
+      "n": 68,
+      "missed": 0,
+      "historical": {
+        "direct_em": 35,
+        "view_em": 35,
+        "agreement": 68,
+        "gain": 0,
+        "loss": 0,
+        "exploratory_two_sided_p": 1.0
+      },
+      "recorded": {
+        "direct_em": 35,
+        "view_em": 35,
+        "agreement": 68,
+        "gain": 0,
+        "loss": 0,
+        "exploratory_two_sided_p": 1.0
+      },
+      "strict": {
+        "direct_em": 34,
+        "view_em": 34,
+        "agreement": 68,
+        "gain": 0,
+        "loss": 0,
+        "exploratory_two_sided_p": 1.0
+      }
+    },
+    "graphiti": {
+      "n": 68,
+      "missed": 2,
+      "historical": {
+        "direct_em": 41,
+        "view_em": 42,
+        "agreement": 67,
+        "gain": 1,
+        "loss": 0,
+        "exploratory_two_sided_p": 1.0
+      },
+      "recorded": {
+        "direct_em": 41,
+        "view_em": 42,
+        "agreement": 67,
+        "gain": 1,
+        "loss": 0,
+        "exploratory_two_sided_p": 1.0
+      },
+      "strict": {
+        "direct_em": 41,
+        "view_em": 42,
+        "agreement": 66,
+        "gain": 1,
+        "loss": 0,
+        "exploratory_two_sided_p": 1.0
+      }
+    },
+    "shared": {
+      "n": 68,
+      "missed": 1,
+      "historical": {
+        "direct_em": 38,
+        "view_em": 39,
+        "agreement": 67,
+        "gain": 1,
+        "loss": 0,
+        "exploratory_two_sided_p": 1.0
+      },
+      "recorded": {
+        "direct_em": 38,
+        "view_em": 39,
+        "agreement": 67,
+        "gain": 1,
+        "loss": 0,
+        "exploratory_two_sided_p": 1.0
+      },
+      "strict": {
+        "direct_em": 39,
+        "view_em": 38,
+        "agreement": 67,
+        "gain": 0,
+        "loss": 1,
+        "exploratory_two_sided_p": 1.0
+      }
+    },
+    "letta": {
+      "n": 68,
+      "missed": 0,
+      "historical": {
+        "direct_em": 18,
+        "view_em": 18,
+        "agreement": 68,
+        "gain": 0,
+        "loss": 0,
+        "exploratory_two_sided_p": 1.0
+      },
+      "recorded": {
+        "direct_em": 18,
+        "view_em": 18,
+        "agreement": 68,
+        "gain": 0,
+        "loss": 0,
+        "exploratory_two_sided_p": 1.0
+      },
+      "strict": {
+        "direct_em": 17,
+        "view_em": 17,
+        "agreement": 68,
+        "gain": 0,
+        "loss": 0,
+        "exploratory_two_sided_p": 1.0
+      }
+    },
+    "letta_latest": {
+      "n": 68,
+      "missed": 0,
+      "historical": {
+        "direct_em": 18,
+        "view_em": 18,
+        "agreement": 68,
+        "gain": 0,
+        "loss": 0,
+        "exploratory_two_sided_p": 1.0
+      },
+      "recorded": {
+        "direct_em": 18,
+        "view_em": 18,
+        "agreement": 68,
+        "gain": 0,
+        "loss": 0,
+        "exploratory_two_sided_p": 1.0
+      },
+      "strict": {
+        "direct_em": 14,
+        "view_em": 14,
+        "agreement": 68,
+        "gain": 0,
+        "loss": 0,
+        "exploratory_two_sided_p": 1.0
+      }
+    }
+  },
+  "repeatability": {
+    "unique_recorded_prompts": 120,
+    "exact": 119,
+    "differing_hashes": [
+      "e0cc5facdae57b1463c7be5840e3fbab2ff412bcb2a1db008447f81e0d60f583"
+    ]
+  },
+  "usage": {
+    "calls": 259,
+    "prompt_tokens": 338345,
+    "completion_tokens": 759
+  },
+  "model": {
+    "model": "Qwen2.5-7B-Instruct",
+    "torch": "2.12.0.dev20260408+cu128",
+    "transformers": "5.6.2",
+    "bitsandbytes": "0.49.2",
+    "quantization": "NF4",
+    "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+    "decoding": "greedy",
+    "tokenizer": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "config": "7463bb0ea78315365e6c6b74de4e73bbcc8359dfb0c5a737584e077d42c0b03c"
+  },
+  "official_judge": null
+}

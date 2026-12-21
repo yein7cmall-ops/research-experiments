@@ -1,0 +1,153 @@
+{
+  "planned": [
+    "correct-06",
+    "forget-06",
+    "correct-07",
+    "forget-07"
+  ],
+  "completed": [
+    "correct-06",
+    "forget-06",
+    "correct-07",
+    "forget-07"
+  ],
+  "missing": [],
+  "trials": 4,
+  "create_failures": 15,
+  "resume_failures": 2,
+  "runs": [
+    {
+      "folder": "window_cube",
+      "completed": [],
+      "create_failures": 1,
+      "resume_failures": 0,
+      "sha256": "c79ab02716e601c8184e4d6430e03bfcadc3a26f492350f864bc61ac3a95405c"
+    },
+    {
+      "folder": "window_cube_retry",
+      "completed": [],
+      "create_failures": 1,
+      "resume_failures": 0,
+      "sha256": "7d0adb7afaca97b53f4714278b321fddd91c691afa2b48195f1470a04bf207ca"
+    },
+    {
+      "folder": "window_cube_verified",
+      "completed": [],
+      "create_failures": 1,
+      "resume_failures": 0,
+      "sha256": "57eb0b44c7448a17666f3122d527066e3c57e9c8ecd74a2f88b59609e250daf0"
+    },
+    {
+      "folder": "window_cube_final",
+      "completed": [
+        "correct-06",
+        "forget-06"
+      ],
+      "create_failures": 1,
+      "resume_failures": 0,
+      "sha256": "5004ffb41b54839c9cf587a9e6281c4e653cda0443d3300d7b7a935856fb2369"
+    },
+    {
+      "folder": "window_cube_14",
+      "completed": [],
+      "create_failures": 1,
+      "resume_failures": 0,
+      "sha256": "0c51c007da53cdbeccb8cc524795556fd87f63caaf57991affa37d2455c16d72"
+    },
+    {
+      "folder": "window_cube_pair_07",
+      "completed": [],
+      "create_failures": 1,
+      "resume_failures": 0,
+      "sha256": "113d5075e90a1bcea846416ce7068908d1cd27a9d13418bcf8ab449459aab3f8"
+    },
+    {
+      "folder": "window_cube_observed_07",
+      "completed": [],
+      "create_failures": 1,
+      "resume_failures": 0,
+      "sha256": "d3ac840cc26378f37c1e83c56eb22e114444ac1a9f706e20a5fe533d06d5cb38"
+    },
+    {
+      "folder": "window_cube_8cpu",
+      "completed": [],
+      "create_failures": 1,
+      "resume_failures": 0,
+      "sha256": "8f02c12e2b598a2905a6ca0d9a65fcb2699c7a362cd43c5f87b54bda17a3e466"
+    },
+    {
+      "folder": "window_cube_ready",
+      "completed": [],
+      "create_failures": 1,
+      "resume_failures": 0,
+      "sha256": "d50eadffb27a2fade211cc78982abf5e258e0c90b60379a4de5b11d5c666b0d8"
+    },
+    {
+      "folder": "window_cube_offline",
+      "completed": [
+        "correct-07"
+      ],
+      "create_failures": 1,
+      "resume_failures": 0,
+      "sha256": "b5972eec1f011646d51819720e1f58c5a8d6722599b825506072fab44dae3553"
+    },
+    {
+      "folder": "window_cube_last",
+      "completed": [],
+      "create_failures": 1,
+      "resume_failures": 0,
+      "sha256": "baaaa264e9921dc98fb1e2c99f1ea0bbe8374d57767f21901b8943a487222ae3"
+    },
+    {
+      "folder": "window_cube_settle_1",
+      "completed": [],
+      "create_failures": 1,
+      "resume_failures": 0,
+      "sha256": "c23309a8be6a89ab10c7a2d86f5116d7f201bde00ed154307832a709b5334f25"
+    },
+    {
+      "folder": "window_cube_settle_2",
+      "completed": [],
+      "create_failures": 0,
+      "resume_failures": 1,
+      "sha256": "f18d15da97a56d620f466466ea129615f3c964ce07dfa0b2dcfffe4ae88770bd"
+    },
+    {
+      "folder": "window_cube_confirm",
+      "completed": [],
+      "create_failures": 0,
+      "resume_failures": 1,
+      "sha256": "e9c7d62685ed2570ed44e42214671340b73b5ebe5671aa067e523d8ae89fc9f6"
+    },
+    {
+      "folder": "window_cube_recheck",
+      "completed": [],
+      "create_failures": 1,
+      "resume_failures": 0,
+      "sha256": "34956fdb8d2962ef95cb81841963952ccfa1a24dd5df367947a64533cf147228"
+    },
+    {
+      "folder": "window_cube_reconnect",
+      "completed": [],
+      "create_failures": 1,
+      "resume_failures": 0,
+      "sha256": "decf272395be29a25d6f42775b798fe2e84e406086f3e73a0ba6c77e7a5356aa"
+    },
+    {
+      "folder": "window_cube_default",
+      "completed": [],
+      "create_failures": 1,
+      "resume_failures": 0,
+      "sha256": "c3ee630c8fecf3a62a23a167a7d44e9455d9285330f37906553b065771f4ec2e"
+    },
+    {
+      "folder": "window_cube_followup01",
+      "completed": [
+        "forget-07"
+      ],
+      "create_failures": 0,
+      "resume_failures": 0,
+      "sha256": "3f83c5ffbaa88849726e8ef5faf09c20286b05f2c3eecef8d1a68dcabfa1df0f"
+    }
+  ]
+}

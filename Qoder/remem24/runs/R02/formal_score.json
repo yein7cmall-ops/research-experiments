@@ -1,0 +1,156 @@
+{
+  "ok": true,
+  "errors": [],
+  "splits": [
+    "explicit_single",
+    "implicit_single"
+  ],
+  "bootstrap": {
+    "unit": "cluster",
+    "repetitions": 2000,
+    "seed": 42
+  },
+  "overall": {
+    "questions": 300,
+    "total": 300,
+    "correct": 111,
+    "invalid": 0,
+    "invalid_questions": 0,
+    "accuracy": 0.37,
+    "confusion": {
+      "A": {
+        "A": 66,
+        "B": 32,
+        "C": 2,
+        "?": 0
+      },
+      "B": {
+        "A": 63,
+        "B": 34,
+        "C": 3,
+        "?": 0
+      },
+      "C": {
+        "A": 73,
+        "B": 16,
+        "C": 11,
+        "?": 0
+      }
+    },
+    "recall": {
+      "A": 0.66,
+      "B": 0.34,
+      "C": 0.11
+    },
+    "macro_f1": 0.33345587958513284,
+    "multi_questions": 0,
+    "multi_correct": 0,
+    "multi_exact_match": null,
+    "accuracy_ci95": [
+      0.31,
+      0.4281050857843137
+    ],
+    "macro_f1_ci95": [
+      0.277620393893943,
+      0.3866834342119013
+    ],
+    "multi_exact_match_ci95": null,
+    "clusters": 143
+  },
+  "by_split": {
+    "explicit_single": {
+      "questions": 150,
+      "total": 150,
+      "correct": 56,
+      "invalid": 0,
+      "invalid_questions": 0,
+      "accuracy": 0.37333333333333335,
+      "confusion": {
+        "A": {
+          "A": 18,
+          "B": 31,
+          "C": 1,
+          "?": 0
+        },
+        "B": {
+          "A": 16,
+          "B": 32,
+          "C": 2,
+          "?": 0
+        },
+        "C": {
+          "A": 30,
+          "B": 14,
+          "C": 6,
+          "?": 0
+        }
+      },
+      "recall": {
+        "A": 0.36,
+        "B": 0.64,
+        "C": 0.12
+      },
+      "macro_f1": 0.34103877068890026,
+      "multi_questions": 0,
+      "multi_correct": 0,
+      "multi_exact_match": null,
+      "accuracy_ci95": [
+        0.2952724042637189,
+        0.4520709922251018
+      ],
+      "macro_f1_ci95": [
+        0.26457079670397193,
+        0.4160472645392378
+      ],
+      "multi_exact_match_ci95": null,
+      "clusters": 143
+    },
+    "implicit_single": {
+      "questions": 150,
+      "total": 150,
+      "correct": 55,
+      "invalid": 0,
+      "invalid_questions": 0,
+      "accuracy": 0.36666666666666664,
+      "confusion": {
+        "A": {
+          "A": 48,
+          "B": 1,
+          "C": 1,
+          "?": 0
+        },
+        "B": {
+          "A": 47,
+          "B": 2,
+          "C": 1,
+          "?": 0
+        },
+        "C": {
+          "A": 43,
+          "B": 2,
+          "C": 5,
+          "?": 0
+        }
+      },
+      "recall": {
+        "A": 0.96,
+        "B": 0.04,
+        "C": 0.1
+      },
+      "macro_f1": 0.25293472236361375,
+      "multi_questions": 0,
+      "multi_correct": 0,
+      "multi_exact_match": null,
+      "accuracy_ci95": [
+        0.2847682119205298,
+        0.4487244897959184
+      ],
+      "macro_f1_ci95": [
+        0.18771114030085806,
+        0.3218155472728136
+      ],
+      "multi_exact_match_ci95": null,
+      "clusters": 143
+    }
+  }
+}

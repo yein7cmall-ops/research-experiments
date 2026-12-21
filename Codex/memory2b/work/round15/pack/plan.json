@@ -1,0 +1,14 @@
+{
+  "config": {
+    "adapter": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514",
+    "code": "eec0d3c51f2a0389e1f227fe2c2c333cda0e459a5dc195bcb6d26c52198f79d2",
+    "handoff": "052bccdd1e8bac39607025aeae8955ad8ec9c3bd1224cd6ea3af79ae324e18b1",
+    "model": "14fb8e7f0a18d53d1f239773758bf581cee7e456a4523a54622c3a245b64402c",
+    "old": "4d939e3b77a449f72dbc6e6927808684997a243307c35452eb5db76d69b46e8a",
+    "readout": "2x2. Native explicit labels with original LM head, compact with trained head. Routed parser and 0.10 probability gap for writes in both. Extra sensitivity: native raw logit gap 1.0. NLI argmax without calculator. Natural handoff uses original LM readout and exact saved choices, all tasks fixed.",
+    "requests": "62304f5e6dfdae56b606ae44e091aa26599a40f6e3be0e5edda4182e3750c583",
+    "runner": "47944bde7dc711b2e96ac23806b606a63c496502da7e3f5690a55a37eeae86e8",
+    "source": "420a029dc1eb291aa153d7cb9851adc40b1af961c1b5d8c00ae11497ddc23b28"
+  },
+  "when": "2026-12-15T13:53:26+09:00"
+}

@@ -1,0 +1,15 @@
+{
+  "design": "Locked before execution of online held-out cases 0–17; adaptation and exploratory screen are reported separately. This is an internal lock, not a public preregistration.",
+  "source": "gdn_sketch_online.py",
+  "units": "18 synthetic contexts crossing 3 template families, 3 overlap patterns and 2 suffix lengths; 4 requests per context, 2 triples and 2 quintuples",
+  "baselines": ["independent singleton", "four recent pairs", "four random predecessor pairs", "exact segmented checkpoint replay"],
+  "primary": "Mean L2 recurrent state error normalized to factual distance, same request and exact segmented replay target for all estimates.",
+  "pass_rules": [
+    "At least 5% relative reduction versus four recent pairs and upper bound of paired two-sided 95% episode bootstrap CI for sketch-minus-recency below zero.",
+    "Equal logical permanent state bytes to four recent pairs and no lower observed retained forced-choice accuracy than four recent pairs. Accuracy check is descriptive, not a statistical noninferiority claim."
+  ],
+  "bootstrap": "20000 resamples, using NumPy default_rng(91321), uniformly resampling episodes as clusters; percentile 2.5 and 97.5.",
+  "secondary": ["strata by deletion size", "replay-to-alternative next-token KL", "answer log probability and retained forced choice", "write token-rows, write time, edit time, logical cache bytes"],
+  "timing": "exclude first episode; include synchronization; sketch edit does not include tiny CPU solve; checkpoint falls back to the validated segmented implementation if fast replay misses 0.005 normalized consistency",
+  "validation": "Exercise disjoint index -9 without revealing metrics; replay-check all online rows in episodes 0 and 9."
+}

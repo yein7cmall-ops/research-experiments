@@ -1,0 +1,175 @@
+{
+  "questions": 72,
+  "interventions": 360,
+  "duplicates_equal": 72,
+  "interrupted_batches": 1,
+  "prefix_batches": 52,
+  "prior_equal": 69,
+  "replay_verified": 360,
+  "usage": {
+    "prompt_tokens": 816832,
+    "completion_tokens": 12701
+  },
+  "subset_all": {
+    "n": 360,
+    "changed": 221,
+    "numbers_changed": 97,
+    "low_overlap": 160,
+    "mean_f1": 0.780448
+  },
+  "subset_annotated": {
+    "n": 143,
+    "changed": 111,
+    "numbers_changed": 57,
+    "low_overlap": 87,
+    "mean_f1": 0.68255
+  },
+  "subset_unannotated": {
+    "n": 217,
+    "changed": 110,
+    "numbers_changed": 40,
+    "low_overlap": 73,
+    "mean_f1": 0.844962
+  },
+  "subset_prior_equal": {
+    "n": 345,
+    "changed": 206,
+    "numbers_changed": 91,
+    "low_overlap": 145,
+    "mean_f1": 0.787638
+  },
+  "fusion": {
+    "1": {
+      "skipped": 288,
+      "annotated": 73,
+      "changed": 167,
+      "numbers_changed": 69,
+      "low_overlap": 119
+    },
+    "2": {
+      "skipped": 216,
+      "annotated": 6,
+      "changed": 112,
+      "numbers_changed": 41,
+      "low_overlap": 74
+    },
+    "3": {
+      "skipped": 144,
+      "annotated": 0,
+      "changed": 73,
+      "numbers_changed": 29,
+      "low_overlap": 50
+    },
+    "4": {
+      "skipped": 72,
+      "annotated": 0,
+      "changed": 36,
+      "numbers_changed": 11,
+      "low_overlap": 25
+    },
+    "5": {
+      "skipped": 0,
+      "annotated": 0,
+      "changed": 0,
+      "numbers_changed": 0,
+      "low_overlap": 0
+    }
+  },
+  "question": {
+    "1": {
+      "skipped": 288,
+      "annotated": 73,
+      "changed": 166,
+      "numbers_changed": 69,
+      "low_overlap": 116
+    },
+    "2": {
+      "skipped": 216,
+      "annotated": 2,
+      "changed": 111,
+      "numbers_changed": 40,
+      "low_overlap": 73
+    },
+    "3": {
+      "skipped": 144,
+      "annotated": 0,
+      "changed": 73,
+      "numbers_changed": 28,
+      "low_overlap": 48
+    },
+    "4": {
+      "skipped": 72,
+      "annotated": 0,
+      "changed": 34,
+      "numbers_changed": 11,
+      "low_overlap": 24
+    },
+    "5": {
+      "skipped": 0,
+      "annotated": 0,
+      "changed": 0,
+      "numbers_changed": 0,
+      "low_overlap": 0
+    }
+  },
+  "question_answer": {
+    "1": {
+      "skipped": 288,
+      "annotated": 73,
+      "changed": 157,
+      "numbers_changed": 62,
+      "low_overlap": 108
+    },
+    "2": {
+      "skipped": 216,
+      "annotated": 2,
+      "changed": 110,
+      "numbers_changed": 39,
+      "low_overlap": 73
+    },
+    "3": {
+      "skipped": 144,
+      "annotated": 0,
+      "changed": 76,
+      "numbers_changed": 29,
+      "low_overlap": 49
+    },
+    "4": {
+      "skipped": 72,
+      "annotated": 0,
+      "changed": 37,
+      "numbers_changed": 15,
+      "low_overlap": 26
+    },
+    "5": {
+      "skipped": 0,
+      "annotated": 0,
+      "changed": 0,
+      "numbers_changed": 0,
+      "low_overlap": 0
+    }
+  },
+  "annotated_minus_other": {
+    "changed": {
+      "difference": 0.26931133382746286,
+      "ci95": [
+        0.19129257838935254,
+        0.3472222222222222
+      ]
+    },
+    "numbers_changed": {
+      "difference": 0.21426960136637554,
+      "ci95": [
+        0.13194444444444445,
+        0.2956398440269408
+      ]
+    },
+    "low_overlap": {
+      "difference": 0.2719860784376914,
+      "ci95": [
+        0.1998320196407804,
+        0.341110502400825
+      ]
+    }
+  }
+}

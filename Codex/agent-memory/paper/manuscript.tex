@@ -1,0 +1,151 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,top=0.92in,bottom=0.93in,left=1.03in,right=1.03in,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb,graphicx,booktabs,xcolor,microtype}
+\usepackage[colorlinks=true]{hyperref}
+\definecolor{ink}{HTML}{142C43}
+\definecolor{accent}{HTML}{006D68}
+\hypersetup{linkcolor=accent,citecolor=accent,urlcolor=accent,pdftitle={Agent Memory Consistency Under Semantic Retraction},pdfauthor={Research draft}}
+\setlength{\parindent}{1.15em}
+\setlength{\parskip}{2.5pt plus .6pt minus .6pt}
+\setlength{\textfloatsep}{12pt plus 4pt minus 3pt}
+\setlength{\intextsep}{12pt plus 2pt minus 2pt}
+\setlength{\emergencystretch}{1.6em}
+\makeatletter
+\renewcommand\section{\@startsection{section}{1}{0mm}{-2.2ex plus -0.5ex minus -0.2ex}{1ex}{\large\bfseries\color{ink}}}
+\renewcommand\subsection{\@startsection{subsection}{2}{0mm}{-1.6ex plus -0.2ex minus -0.2ex}{.6ex}{\normalsize\bfseries\color{ink}}}
+\renewcommand\paragraph{\@startsection{paragraph}{4}{0mm}{1.1ex plus .3ex minus .2ex}{-0.75em}{\normalsize\bfseries\color{ink}}}
+\def\ps@draft{\let\@oddfoot\@empty\let\@evenfoot\@empty\def\@oddhead{\small\sffamily\color{ink}AGENT MEMORY\hfill RESEARCH DRAFT\quad / \quad\thepage}\let\@evenhead\@oddhead}
+\makeatother
+\pagestyle{draft}
+\raggedbottom
+\newcommand{\view}{\mathcal V}
+\newcommand{\M}{\mathcal M}
+\newcommand{\ind}{\mathbf{1}}
+\begin{document}
+\thispagestyle{empty}
+\noindent{\small\sffamily\bfseries\color{accent}SYSTEMS RESEARCH\hfill WORKING PAPER\quad / \quad 13 DECEMBER 2026}
+\par\vspace{7pt}\noindent{\color{accent}\rule{\linewidth}{1pt}}
+\par\vspace{9pt}
+{\raggedright\color{ink}\LARGE\bfseries Agent Memory Consistency Under\\[2pt] Semantic Retraction\par}
+\vspace{6pt}
+\noindent\textbf{Abstract.}
+A personal assistant may have to revise a draft after a user removes a conversation the assistant never read.
+We study when a cached answer loses its evidential basis after a correction or withdrawal.
+Our system checks the evidence selected from the edited collection, invalidates dependent outputs, and checks input versions again before publication.
+On 470 LongMemEval-S histories, deleting a session outside the previous top five caused 895 of 3,245 changes under BM25 and 374 of 2,724 under a hybrid retriever.
+Fixed independent dense scores gave zero such misses for deletions.
+An incremental method using bounds on lexical scores matched exhaustive hybrid selection on 43,395 deletion probes, with a 2.52-fold speedup in median reranking time for whole-session withdrawals.
+Across 538 constructed edits, exchange-level caching reduced encoder inputs by 83.26\% against session-level caching with the same reconstructed reader input.
+On 72 restorations, exact prefix reuse reduced positions processed by the decoder by 65.23\% versus whole-answer caching but only 1.39\% versus 16-token blocks. Both prefix policies matched every fresh output sequence.
+On a separate forgetting task, two policies broke all 249 annotated targets' support paths yet lost 32 and 17 unrelated facts respectively.
+We distinguish reconstruction fidelity, selective forgetting and answer quality, and report a local rollback experiment in which an older sandbox image exposed state that a host-side check refused to publish.
+
+\section{When is a stored answer still valid?}
+Suppose a team changes a delivery date. A stored deadline, its reminder and a draft email all require an update. Contact details gathered in the meantime should survive. An explicit dependency graph can express these obligations. The harder case arises when an assistant queries a changing collection. Even the absence of a record from its old prompt tells us little about whether the new prompt will stay the same.
+
+Consider question \texttt{51a45a95} in LongMemEval-S \cite{wu2025longmemeval}. Our BM25 reader selected sessions $\{10,18,36,42,48\}$ in zero-based dataset order. Withdrawing session 5 changed the set to $\{18,26,36,42,48\}$. Every previously selected record was still present and unchanged. An agent checking only those records would reuse its old answer without ever considering session 26. The converse also occurs. Deleting the final exchange of a selected session can leave the displayed excerpt identical.
+
+These observations motivate three questions. \textbf{Q1} How often does tracking only previously read records miss a change, and can we recover the same evidence as a rebuild? \textbf{Q2} Given explicit support links, how much unrelated information must disappear to withdraw a target? \textbf{Q3} Once inputs agree, which savings survive meaningful cache controls? We study the questions separately because different policies can produce identical answers for different reasons. We also test whether delayed workers can reintroduce an old result during recovery.
+
+\section{Contract and repair procedure}
+\label{sec:contract}
+\paragraph{State.}
+Let $D_b$ be the active sources of branch $b$. A correction changes the visible version of one source. A withdrawal removes it and records a tombstone. A derived artifact stores its parent identifiers, the versions it consumed, and either a deterministic rendering rule or an opaque generated value. We assume acyclic dependencies, a fixed reader configuration $\theta$, and a trusted coordinator for each write scope. We do not assume that a language model can infer all relevant dependencies from text.
+
+For query $q$, rank the active sessions, select the top $k$ using original position to break ties, choose the best exchange per selected session, and render the ordered evidence. Define
+\[
+ \view_\theta(q,D_b) = \big((i,p_i)_{i\in I_k},\ H(\mathrm{render}_\theta(q,I_k,D_b))\big).
+\]
+Here $i$ is a stable session position, $p_i$ the exchange position, $I_k$ the selected positions in presentation order, and $H$ a digest of the serialized messages. For deletion probes we compare ordered tuples of dates, user excerpts and selected exchange excerpts. For correction probes we also compare reconstructed reader messages. A change of evidence identity may force revalidation even if the rendered text remains identical. Reuse of a generated answer by exact message content is a separate decision.
+
+\paragraph{Invariants.}
+After a completed edit, active deterministic values must match the values obtained by rerunning their rules over the same active sources. A missing required parent makes its descendants unavailable. An affected opaque answer is hidden until a worker regenerates it. Unaffected values keep their prior contents. A published answer must refer to the same scope and current input versions that the worker captured. Restoring a previous value after an intervening change cannot revive an old publication capability. These invariants concern current visibility through the coordinator. Snapshots and historical logs may retain withdrawn text.
+
+\paragraph{Repair.}
+Stage the source edit, update the ranking statistics for each tracked query and compare its new view with the previous view. Treat a changed view as an edited graph input. Follow reverse edges from each dirty input and process the reachable subgraph in topological order. Remove values with missing parents, render declared rules using updated parents, and invalidate affected opaque values. Publish the staged branch only after successful validation. Before a worker commits, check the scoped capture again. The implementation separates the in-memory branch transaction from a journaled adapter for backends that expose individual record writes.
+
+\paragraph{Why the deterministic part agrees.}
+Assume the view procedure returns the result of an exhaustive rebuild and every required dependency is represented. An unchanged source has its prior value. Induct in topological order. A node outside the reachable set has unchanged parents, so reusing its value is valid. A reachable node sees exactly the rebuilt parent values or the same missing parent, so its declared rule produces the rebuilt value or the same absence. The claim is about visible content. Internal version numbers can differ between policies. A stochastic generator, an omitted edge or a read bypassing the coordinator lies outside this argument.
+
+\section{Maintaining the selected evidence}
+\label{sec:bounds}
+\paragraph{Fixed dense scores.}
+For a fixed query and immutable exchange embeddings, a session's score is the maximum surviving cosine. Removing a session or its last exchange never increases its score. Scores of other sessions stay fixed. With deterministic ties, if the edited session was outside the old top $k$, these deletions leave the selected set and its displayed exchanges unchanged. Deleting a selected session can promote the previous rank $k+1$. A replacement can improve a session's score. A retrained encoder, content-dependent chunk boundaries and approximate search require separate analysis.
+
+\paragraph{Lexical bounds.}
+Use each distinct query term once and the following nonnegative BM25 variant \cite{bm25}. For document length $\ell$, count $f_t$, corpus size $N$, mean length $a$ floored at one, and document frequency $d_t$, define
+\[
+ S(x)=\sum_{t:f_t>0} w_t\,\frac{2.5 f_t}{f_t+1.5(0.25+0.75\ell/a)},
+ \qquad w_t=\log\frac{N+1}{d_t+0.5}.
+\]
+After updating $N$, total length and frequencies, let $r_-$ and $r_+$ be the smallest and largest $w'_t/w_t$ among query terms still present, both set to one if none remain. For every unchanged document,
+\[
+ r_-\min(1,a'/a)\,S(x)\ \leq\ S'(x)\ \leq\ r_+\max(1,a'/a)\,S(x).
+\]
+For a positive term count, the ratio of saturation factors is $(A+B/a)/(A+B/a')$, where $A=f_t+0.375>0$ and $B=1.125\ell\geq 0$. It lies between one and $a'/a$. Multiplication by the weight ratio and summation of nonnegative terms give the bounds. An unchanged document cannot contain a term absent from the new collection. Changed documents are scored explicitly. Ties remain eligible.
+
+\paragraph{Hybrid scores.}
+We combine dense session maxima, within-session maximum exchange BM25, and whole-session BM25 with weights $0.55$, $0.25$ and $0.20$. For each channel we subtract its current minimum and divide by the larger of its range and $10^{-8}$. Exchange and session BM25 use separate corpora. Maxima preserve componentwise interval bounds. For each lexical channel, visit candidates in increasing lower-bound order until none can lower the known minimum. Apply the symmetric test to the maximum. With those extrema fixed, normalization is monotone and the weights are positive, so a weighted sum of normalized upper bounds bounds the combined score. Stop once the remaining upper bounds fall strictly below the worst of $k$ exact winners. The implementation uses an additional $10^{-10}$ margin, with conservative treatment of ties. The argument assumes real arithmetic. Floating-point agreement is an empirical check.
+
+\paragraph{Cost.}
+For $n$ sessions, the hybrid implementation builds candidate bounds and sorts lists of up to $n$ elements per tracked query. It may still rescore every exchange. Index construction, per-query statistics and retained vectors consume resources. The in-memory graph uses a shallow branch copy even when few vertices change. The benefit measured below is fewer exact score evaluations and fewer changed outputs under these assumptions. We make no sublinear end-to-end guarantee.
+
+\section{Experimental design}
+\label{sec:design}
+We use the 470 non-abstention histories from the cleaned LongMemEval-S release. There are 22,419 sessions and 116,728 exchanges. Each probe starts from its own unedited history. We remove each session once, then separately remove the final exchange whenever the session would remain nonempty (20,976 probes). We also run ten sequential edits per question. Additional datasets test transfer under different assumptions. Our interventions on existing data are custom tests. Original answer keys only score instances for which they remain applicable.
+
+\paragraph{What counts as a miss.}
+Let $C_j$ indicate a changed rendered input under exhaustive recomputation and $U_j$ indicate that the edited session was outside the previous selection. The conditional miss rate is $\sum_j C_j U_j/\sum_j C_j$. We also report total probes and affected questions. In a separate budget sweep we use top-$k$ membership as the endpoint. For whole-session withdrawals at $k=5$ both endpoints have the same counts. For partial deletions they can differ sharply. Our 95\% descriptive intervals resample whole question histories with all their edits 3,000 times and recompute the ratio. Histories need not be independent draws from a population of users.
+
+\paragraph{Reader and controls.}
+We use BGE-small-en-v1.5 \cite{bge} and greedy Qwen2.5-7B-Instruct with NF4 weights on an RTX 5070 Ti Laptop GPU \cite{qwen}. BGE uses a 256-token cap and normalized CLS vectors. BM25 tokenizes lowercase runs of ASCII letters and digits. All three policies, including BM25, use BGE cosine to choose the displayed exchange within each selected session. Matched deletion prompts display dates, up to 950 user characters and 550 characters of the selected exchange per session. Short-answer correction prompts use up to 1,200 user characters per session. Presentation follows dataset position. Dates are nondecreasing, but 199 of 470 histories have at least one within-day timestamp inversion. The reference recomputes lexical statistics and selection over all surviving texts independently of the pruning implementation. Timing uses a separate exhaustive control with the same cached vectors, pre-tokenized data and updated frequencies.
+
+\section{Results}
+\subsection{Indirect changes and their recovery}
+\begin{table}[ht]
+\centering\small
+\caption{Missed changes divided by all changed reader inputs at $k=5$. The last column counts edits to previously selected sessions that left the displayed prompt unchanged.}
+\label{tab:changes}
+\smallskip
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Retriever & Remove session & Remove final exchange & Read, prompt unchanged\\
+\midrule
+BM25 & 895/3,245 (27.58\%) & 263/1,364 (19.28\%) & 1,200\\
+Fixed dense & 0/2,350 & 0/1,025 & 1,288\\
+Hybrid & 374/2,724 (13.73\%) & 98/1,109 (8.84\%) & 1,306\\
+\bottomrule
+\end{tabular*}
+\end{table}
+Table~\ref{tab:changes} shows both failure directions. A direct-read policy misses hybrid changes on 88 of 470 histories for session withdrawal. Those 374 misses are 1.67\% of all 22,419 withdrawals. The conditional rate is 13.73\% (95\% interval 10.58--17.20\%). BM25 misses affect 137 histories, with a conditional rate of 27.58\% (23.20--31.73\%). Simply caching six results, filtering the withdrawn session and taking the first five gives the wrong set in 610 hybrid and 1,159 BM25 probes. This control also counts errors on deletions inside the read set.
+
+\begin{figure}[ht]
+\centering\includegraphics[width=\linewidth]{retrieval.pdf}
+\caption{Left, indirect changes as a share of changed sets after whole-session withdrawals, by reading budget. Intervals resample histories. Right, elapsed time for CPU reranking at $k=5$ for all probes of each type. Each bar is the median of three interleaved sweeps.}
+\label{fig:retrieval}
+\end{figure}
+
+\paragraph{What changes the hybrid selection?}
+For the 374 indirect changes, we try two restricted recomputations. Refreshing lexical scores with old normalization endpoints alone matches the new set in 296 cases where the other control fails. Keeping old scores and refreshing extrema on survivors alone succeeds exclusively in 25 cases. Both succeed in four cases and neither succeeds in 49. This breakdown conditions on missed changes. It cannot assign independent causal shares to the channels.
+
+\paragraph{Reconstruction and timing.}
+For both dense and hybrid retrieval the selected sessions and exchange positions matched the independent rebuild on all 43,395 probes. For hybrid session withdrawals, lexical score evaluations fell from 6,521,052 to 897,225. For final-exchange deletions they fell from 6,210,819 to 904,574. The corresponding median elapsed times fell from 7.766 to 3.088 seconds and from 7.551 to 3.171 seconds (Figure~\ref{fig:retrieval}). Timing excludes initial indexing, encoding, persistence, generation and running the independent reference. In 4,700 sequential steps the view changed 3,013 times. All 940 stale publication attempts after reversal of a change were rejected. This stream used input digests as outputs.
+
+\paragraph{Transfer to another collection.}
+We independently withdrew each of 995 statements for each of 468 StaleBench anchor-free test queries \cite{murshed2026stalebench}. Incremental BM25 and a separate full-scoring implementation agreed on all 465,660 top-five sets. Of 2,689 changes, 349 (12.98\%) came from unread statements. Only 18 queries exhibited these changes, and two accounted for 218 of the 349. The shared collection and this concentration limit inference across queries. There is no post-withdrawal QA ground truth for these probes.
+
+\paragraph{Current evidence and conflicting evidence.}
+On the original StaleBench task we froze 24 rankings across six overlapping conditions before applying the released scorer \cite{stalescorer}. In the 995-statement anchor-free condition, ordering the first two results by time improved current-at-one from 52 to 345 of 468 for MiniLM and from 29 to 342 for BM25. The top five still contained current and stale evidence together for 413 and 419 queries, respectively. In the 7,078-statement version, the same counts were 359 and 386. A swap inside the selected set can improve the first result without removing contradictory evidence. These are retrieval metrics on the released histories.
+
+\input{editing.tex}
+\input{systems.tex}
+\input{related_work.tex}
+\input{discussion.tex}
+\input{withdrawal_appendix.tex}
+\input{replacement.tex}
+\clearpage
+\begingroup\small
+\bibliographystyle{unsrt}
+\bibliography{references,models}
+\endgroup
+\end{document}

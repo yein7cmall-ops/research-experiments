@@ -1,0 +1,41 @@
+{
+  "episodes": 18,
+  "requests": 72,
+  "state": {
+    "overall": {
+      "sketch": 0.1921473318297002,
+      "independent": 0.22776150848302576,
+      "recency": 0.20661395539840063,
+      "random": 0.20603755173376864
+    },
+    "by_omission_count": {
+      "3": {
+        "sketch": 0.16463042816354168,
+        "independent": 0.18024376821186808,
+        "recency": 0.16143138955036798,
+        "random": 0.15811991474280754
+      },
+      "5": {
+        "sketch": 0.21966423549585873,
+        "independent": 0.27527924875418347,
+        "recency": 0.25179652124643326,
+        "random": 0.2539551887247298
+      }
+    }
+  },
+  "absolute_mean_answer_nll_gap_to_replay": {
+    "retained": {
+      "sketch": 0.027248349454667833,
+      "independent": 0.017369680106639862,
+      "recency": 0.013740701807869805,
+      "random": 0.015596437785360549
+    },
+    "withdrawn": {
+      "sketch": 0.018185044328371685,
+      "independent": 0.028077552715937298,
+      "recency": 0.022264851464165583,
+      "random": 0.024441407786475286
+    }
+  },
+  "note": "Descriptive adapted TOFU distribution shift; not a reproduction of the sequential Unwrite table."
+}

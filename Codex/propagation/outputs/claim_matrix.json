@@ -1,0 +1,28 @@
+{
+  "objective": "surpass arXiv:2609.06872 v3 with no side effects",
+  "verified_scope": {
+    "model": "Qwen3.5-4B-Base",
+    "records": 32,
+    "suffix_evaluations": 64,
+    "exact_arrays_or_outputs": 65,
+    "exact_flags": 82,
+    "max_abs_error": 0.0,
+    "checkpoint_storage_reduction_pct": [22.27733836454504, 22.349862491383277],
+    "maintenance_tapes": 4,
+    "maintenance_orders": 2
+  },
+  "evidence": {
+    "full_cohort": "qwen_v3_gpu_lossless_full.json",
+    "summary": "qwen_v3_gpu_summary.json",
+    "maintenance": "qwen_v3_gpu_maintenance.json",
+    "lineage_guard": "../work/astra_lineage_cuda.json",
+    "release_verifier": "../work/v3_artifact_verification.log"
+  },
+  "pending_scope": [
+    "Kimi Linear 48B MLX replay on the original M3 Ultra environment",
+    "80-context Kimi cohort rerun",
+    "end-to-end replay latency independent of Windows scheduling noise",
+    "external tool actions and already emitted logs"
+  ],
+  "claim": "Qwen v3 exactness and checkpoint storage/restore Pareto improvement are verified. A universal industry-wide SOTA claim is not established by this workspace."
+}

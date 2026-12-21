@@ -1,0 +1,129 @@
+{
+  "R11": {
+    "equal_to_rerun": true,
+    "export_unique_ids": 1,
+    "recovered_sha256": "2a0fa33357c2c3c2653818ab2af487c8bc980c564fc979572f21539907d8d8fb",
+    "rerun_loop_seconds": 10.75,
+    "rerun_samples": 216,
+    "timing_source": "recorded R11dev2 completion output",
+    "unique_cached": 216
+  },
+  "audit_script": "4bb53028d6be301b02bc3be9ed99be4a15ee794492cb85a0de7ef331763fbb35",
+  "dev_crosscheck": {
+    "R02": {
+      "dev_explicit": 50,
+      "dev_implicit": 38
+    },
+    "R04": {
+      "dev_explicit": 48,
+      "dev_implicit": 47
+    },
+    "R11": {
+      "dev_explicit": 36,
+      "dev_implicit": 36
+    },
+    "R11gen": {
+      "dev_explicit": 36,
+      "dev_implicit": 38
+    },
+    "R12b": {
+      "dev_explicit": 51,
+      "dev_implicit": 52
+    },
+    "end216": {
+      "dev_explicit": 58,
+      "dev_implicit": 58
+    }
+  },
+  "exclusions": [
+    "No cloud time or monetary estimates. No charge inferred from inactive gaps.",
+    "No mixed-batch time attributed to one arm. Seconds are recorded loop/batch durations, not a counterfactual saving.",
+    "R02/R04 early formal evaluations (600 records), failed runs, R11gen/R12b and other mechanism experiments not added to duplicate totals.",
+    "No count of measurements, raw agent tokens or overlapping task durations as extra model examples."
+  ],
+  "historical_arms": {
+    "FormalBase": {
+      "arms": {
+        "cf": 900,
+        "direct": 300,
+        "scope": 900
+      },
+      "direct_recovered": true,
+      "extra_over_one_direct": 1800,
+      "manifest": "799404f30756f825a1dc8f4e63b7d801529372d29c07bc7a9108415684dc44c4",
+      "needed_for_direct": 300,
+      "time_bins": {
+        "mixed": {
+          "blocks": 62,
+          "input_tokens": 171973,
+          "requests": 437,
+          "seconds": 39.363
+        },
+        "only_direct": {
+          "blocks": 13,
+          "input_tokens": 30656,
+          "requests": 178,
+          "seconds": 3.844
+        },
+        "only_unneeded": {
+          "blocks": 162,
+          "input_tokens": 454589,
+          "requests": 1485,
+          "seconds": 82.627
+        }
+      },
+      "total": 2100
+    },
+    "localDev": {
+      "arms": {
+        "cf": 648,
+        "direct": 216,
+        "scope": 648
+      },
+      "direct_recovered": true,
+      "extra_over_one_direct": 1296,
+      "manifest": "779e26545635d69a25fa35571e6191cb16b797d89ea507197eb88fe5b3d95cd2",
+      "needed_for_direct": 216,
+      "time_bins": {
+        "mixed": {
+          "blocks": 1,
+          "input_tokens": 2410,
+          "requests": 12,
+          "seconds": 0.297
+        },
+        "only_direct": {
+          "blocks": 14,
+          "input_tokens": 34772,
+          "requests": 210,
+          "seconds": 4.781
+        },
+        "only_unneeded": {
+          "blocks": 123,
+          "input_tokens": 303048,
+          "requests": 1290,
+          "seconds": 42.503
+        }
+      },
+      "total": 1512
+    }
+  },
+  "snapshot_correction": {
+    "R04": "adapter dev 48/47; official 72/53",
+    "end216": "R01 dev 58/58; no verified official score for this head",
+    "end516": "R03 dev 50/53; official 73/86",
+    "note": "Use these corrected associations, not the historical final_snapshot model labels.",
+    "previous_names": [
+      "R03_end216",
+      "R04_end516",
+      "R07_matched_intervention",
+      "R10_blocked_attention_readout"
+    ]
+  },
+  "totals": {
+    "after_explicit_correction": 2016,
+    "measured_after_correction_seconds_excluding_mixed": 93.377,
+    "measured_total_seconds_excluding_mixed": 135.88,
+    "prior_development_extra_vs_direct": 1296,
+    "total_if_single_direct_from_start": 3312
+  }
+}

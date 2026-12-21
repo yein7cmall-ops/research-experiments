@@ -1,0 +1,36 @@
+{
+  "elapsed": 105.06,
+  "backend": "Icarus RTL only",
+  "hardware_frames": 0,
+  "results": {
+    "original": {
+      "planned": 16,
+      "valid": 16,
+      "strict": 14,
+      "raw": 14,
+      "reverse": 14,
+      "both": 14,
+      "masked_equal": 16,
+      "sources": {
+        "latency/latency": 14,
+        "explore/explore": 2
+      }
+    },
+    "permuted": {
+      "planned": 16,
+      "valid": 16,
+      "strict": 11,
+      "raw": 12,
+      "reverse": 11,
+      "both": 11,
+      "masked_equal": 16,
+      "sources": {
+        "explore/explore": 2,
+        "latency/tie_rng": 2,
+        "latency/latency": 12
+      }
+    }
+  },
+  "design": "670e0d3940dc9386fe71e0c0f491ebc44f2fa645b1afc3c08374201e9ef48060",
+  "records": "0efd667c7d11fd762f8ad16d1813a96778ec89a1e4a529c95272e27f452aa18c"
+}

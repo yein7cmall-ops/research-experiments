@@ -1,0 +1,32 @@
+{
+  "best": false,
+  "cfg": {
+    "extra": "mix",
+    "gate": 0.0,
+    "gate_action": 0.0,
+    "strength": 5.0,
+    "style": "scope",
+    "threshold": 0.5,
+    "weight": "balanced"
+  },
+  "key": "4ffb750c6c1c",
+  "metrics": {
+    "exact": 6,
+    "extra_cells": 168,
+    "good_write": 4,
+    "min_coverage": 1,
+    "missed": 8,
+    "n": 92,
+    "need": 74,
+    "omitted_cells": 67,
+    "unexpected": 11,
+    "unresolved": 4,
+    "utility": -223.0,
+    "write": 77,
+    "wrong_scope": 62,
+    "wrong_write": 73
+  },
+  "number": 3,
+  "reason": "基线或结构对照",
+  "seconds": 21.703
+}

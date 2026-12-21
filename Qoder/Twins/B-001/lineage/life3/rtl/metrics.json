@@ -1,0 +1,8000 @@
+{
+ "old": [
+  {
+   "id": 1001,
+   "comparison": {
+    "executed": {
+     "count": 3,
+     "first": 128,
+     "last": 137,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 138
+    },
+    "proposed": {
+     "count": 2,
+     "first": 129,
+     "last": 137,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 138
+    },
+    "arrival": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "cue": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "need": {
+     "count": 3,
+     "first": 129,
+     "last": 138,
+     "firstEqualAfter": 131,
+     "equalThroughEndFrom": 139
+    },
+    "returned": {
+     "count": 3,
+     "first": 128,
+     "last": 137,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 138
+    },
+    "writtenAddress": {
+     "count": 3,
+     "first": 128,
+     "last": 137,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 138
+    },
+    "weights": {
+     "count": 15,
+     "first": 128,
+     "last": 142,
+     "firstEqualAfter": 143,
+     "equalThroughEndFrom": 143
+    },
+    "state": {
+     "count": 15,
+     "first": 128,
+     "last": 142,
+     "firstEqualAfter": 143,
+     "equalThroughEndFrom": 143
+    },
+    "agent": {
+     "count": 15,
+     "first": 128,
+     "last": 142,
+     "firstEqualAfter": 143,
+     "equalThroughEndFrom": 143
+    },
+    "unforced": {
+     "count": 2,
+     "first": 129,
+     "last": 137,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 138
+    },
+    "maxChangedWeights": 2,
+    "sameActionDifferentState": 12,
+    "exposureCounts": [
+     [
+      48,
+      26,
+      26,
+      28,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      48,
+      26,
+      26,
+      28,
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    "observedObjects": [
+     [
+      0,
+      1,
+      2,
+      3
+     ],
+     [
+      0,
+      1,
+      2,
+      3
+     ]
+    ],
+    "met": [
+     102,
+     102
+    ]
+   }
+  },
+  {
+   "id": 1002,
+   "comparison": {
+    "executed": {
+     "count": 11,
+     "first": 128,
+     "last": 140,
+     "firstEqualAfter": 135,
+     "equalThroughEndFrom": 141
+    },
+    "proposed": {
+     "count": 10,
+     "first": 129,
+     "last": 140,
+     "firstEqualAfter": 135,
+     "equalThroughEndFrom": 141
+    },
+    "arrival": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "cue": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "need": {
+     "count": 11,
+     "first": 129,
+     "last": 141,
+     "firstEqualAfter": 136,
+     "equalThroughEndFrom": 142
+    },
+    "returned": {
+     "count": 11,
+     "first": 128,
+     "last": 140,
+     "firstEqualAfter": 135,
+     "equalThroughEndFrom": 141
+    },
+    "writtenAddress": {
+     "count": 11,
+     "first": 128,
+     "last": 140,
+     "firstEqualAfter": 135,
+     "equalThroughEndFrom": 141
+    },
+    "weights": {
+     "count": 53,
+     "first": 128,
+     "last": 180,
+     "firstEqualAfter": 181,
+     "equalThroughEndFrom": 181
+    },
+    "state": {
+     "count": 53,
+     "first": 128,
+     "last": 180,
+     "firstEqualAfter": 181,
+     "equalThroughEndFrom": 181
+    },
+    "agent": {
+     "count": 53,
+     "first": 128,
+     "last": 180,
+     "firstEqualAfter": 181,
+     "equalThroughEndFrom": 181
+    },
+    "unforced": {
+     "count": 10,
+     "first": 129,
+     "last": 140,
+     "firstEqualAfter": 135,
+     "equalThroughEndFrom": 141
+    },
+    "maxChangedWeights": 4,
+    "sameActionDifferentState": 42,
+    "exposureCounts": [
+     [
+      34,
+      34,
+      34,
+      26,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      34,
+      34,
+      34,
+      26,
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    "observedObjects": [
+     [
+      0,
+      1,
+      2,
+      3
+     ],
+     [
+      0,
+      1,
+      2,
+      3
+     ]
+    ],
+    "met": [
+     111,
+     113
+    ]
+   }
+  },
+  {
+   "id": 1003,
+   "comparison": {
+    "executed": {
+     "count": 29,
+     "first": 128,
+     "last": 178,
+     "firstEqualAfter": 140,
+     "equalThroughEndFrom": 179
+    },
+    "proposed": {
+     "count": 28,
+     "first": 129,
+     "last": 178,
+     "firstEqualAfter": 140,
+     "equalThroughEndFrom": 179
+    },
+    "arrival": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "cue": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "need": {
+     "count": 29,
+     "first": 129,
+     "last": 179,
+     "firstEqualAfter": 141,
+     "equalThroughEndFrom": 180
+    },
+    "returned": {
+     "count": 29,
+     "first": 128,
+     "last": 178,
+     "firstEqualAfter": 140,
+     "equalThroughEndFrom": 179
+    },
+    "writtenAddress": {
+     "count": 29,
+     "first": 128,
+     "last": 178,
+     "firstEqualAfter": 140,
+     "equalThroughEndFrom": 179
+    },
+    "weights": {
+     "count": 65,
+     "first": 132,
+     "last": 196,
+     "firstEqualAfter": 197,
+     "equalThroughEndFrom": 197
+    },
+    "state": {
+     "count": 69,
+     "first": 128,
+     "last": 196,
+     "firstEqualAfter": 197,
+     "equalThroughEndFrom": 197
+    },
+    "agent": {
+     "count": 69,
+     "first": 128,
+     "last": 196,
+     "firstEqualAfter": 197,
+     "equalThroughEndFrom": 197
+    },
+    "unforced": {
+     "count": 28,
+     "first": 129,
+     "last": 178,
+     "firstEqualAfter": 140,
+     "equalThroughEndFrom": 179
+    },
+    "maxChangedWeights": 4,
+    "sameActionDifferentState": 40,
+    "exposureCounts": [
+     [
+      18,
+      31,
+      31,
+      48,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      18,
+      31,
+      31,
+      48,
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    "observedObjects": [
+     [
+      0,
+      1,
+      2,
+      3
+     ],
+     [
+      0,
+      1,
+      2,
+      3
+     ]
+    ],
+    "met": [
+     119,
+     115
+    ]
+   }
+  },
+  {
+   "id": 1004,
+   "comparison": {
+    "executed": {
+     "count": 19,
+     "first": 128,
+     "last": 148,
+     "firstEqualAfter": 143,
+     "equalThroughEndFrom": 149
+    },
+    "proposed": {
+     "count": 18,
+     "first": 129,
+     "last": 148,
+     "firstEqualAfter": 143,
+     "equalThroughEndFrom": 149
+    },
+    "arrival": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "cue": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "need": {
+     "count": 19,
+     "first": 129,
+     "last": 149,
+     "firstEqualAfter": 144,
+     "equalThroughEndFrom": 150
+    },
+    "returned": {
+     "count": 19,
+     "first": 128,
+     "last": 148,
+     "firstEqualAfter": 143,
+     "equalThroughEndFrom": 149
+    },
+    "writtenAddress": {
+     "count": 19,
+     "first": 128,
+     "last": 148,
+     "firstEqualAfter": 143,
+     "equalThroughEndFrom": 149
+    },
+    "weights": {
+     "count": 44,
+     "first": 128,
+     "last": 171,
+     "firstEqualAfter": 172,
+     "equalThroughEndFrom": 172
+    },
+    "state": {
+     "count": 44,
+     "first": 128,
+     "last": 171,
+     "firstEqualAfter": 172,
+     "equalThroughEndFrom": 172
+    },
+    "agent": {
+     "count": 44,
+     "first": 128,
+     "last": 171,
+     "firstEqualAfter": 172,
+     "equalThroughEndFrom": 172
+    },
+    "unforced": {
+     "count": 18,
+     "first": 129,
+     "last": 148,
+     "firstEqualAfter": 143,
+     "equalThroughEndFrom": 149
+    },
+    "maxChangedWeights": 4,
+    "sameActionDifferentState": 25,
+    "exposureCounts": [
+     [
+      28,
+      35,
+      34,
+      31,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      28,
+      35,
+      34,
+      31,
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    "observedObjects": [
+     [
+      0,
+      1,
+      2,
+      3
+     ],
+     [
+      0,
+      1,
+      2,
+      3
+     ]
+    ],
+    "met": [
+     111,
+     111
+    ]
+   }
+  }
+ ],
+ "cases": [
+  {
+   "id": 1001,
+   "environment": "stable",
+   "total": {
+    "executed": {
+     "count": 46,
+     "first": 128,
+     "last": 239,
+     "firstEqualAfter": 129,
+     "equalThroughEndFrom": 240
+    },
+    "proposed": {
+     "count": 45,
+     "first": 135,
+     "last": 239,
+     "firstEqualAfter": 136,
+     "equalThroughEndFrom": 240
+    },
+    "arrival": {
+     "count": 80,
+     "first": 128,
+     "last": 238,
+     "firstEqualAfter": 148,
+     "equalThroughEndFrom": 239
+    },
+    "cue": {
+     "count": 80,
+     "first": 129,
+     "last": 239,
+     "firstEqualAfter": 149,
+     "equalThroughEndFrom": 240
+    },
+    "need": {
+     "count": 74,
+     "first": 129,
+     "last": 230,
+     "firstEqualAfter": 135,
+     "equalThroughEndFrom": 231
+    },
+    "returned": {
+     "count": 74,
+     "first": 128,
+     "last": 229,
+     "firstEqualAfter": 134,
+     "equalThroughEndFrom": 230
+    },
+    "writtenAddress": {
+     "count": 95,
+     "first": 128,
+     "last": 239,
+     "firstEqualAfter": 149,
+     "equalThroughEndFrom": 240
+    },
+    "weights": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "state": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "agent": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "unforced": {
+     "count": 45,
+     "first": 135,
+     "last": 239,
+     "firstEqualAfter": 136,
+     "equalThroughEndFrom": 240
+    },
+    "maxChangedWeights": 8,
+    "sameActionDifferentState": 82,
+    "exposureCounts": [
+     [
+      20,
+      15,
+      15,
+      11,
+      25,
+      15,
+      12,
+      15
+     ],
+     [
+      7,
+      30,
+      14,
+      9,
+      21,
+      34,
+      3,
+      10
+     ]
+    ],
+    "observedObjects": [
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    ],
+    "met": [
+     91,
+     97
+    ],
+    "probe144": {
+     "weightPairsDifferent": 8,
+     "decisionsDifferent": 8,
+     "first": [
+      {
+       "position": 2,
+       "need": 0,
+       "cue": 0,
+       "rng": 28672,
+       "weather": 34117,
+       "weights": [
+        -3,
+        3
+       ],
+       "action": 0,
+       "drives": [
+        20,
+        14
+       ]
+      },
+      {
+       "position": 2,
+       "need": 0,
+       "cue": 0,
+       "rng": 28672,
+       "weather": 34117,
+       "weights": [
+        6,
+        -6
+       ],
+       "action": 1,
+       "drives": [
+        11,
+        23
+       ]
+      }
+     ]
+    },
+    "probe256": {
+     "weightPairsDifferent": 2,
+     "decisionsDifferent": 0,
+     "first": null
+    }
+   },
+   "movementOnly": {
+    "executed": {
+     "count": 26,
+     "first": 129,
+     "last": 226,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 227
+    },
+    "proposed": {
+     "count": 26,
+     "first": 129,
+     "last": 226,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 227
+    },
+    "arrival": {
+     "count": 30,
+     "first": 128,
+     "last": 225,
+     "firstEqualAfter": 129,
+     "equalThroughEndFrom": 226
+    },
+    "cue": {
+     "count": 30,
+     "first": 129,
+     "last": 226,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 227
+    },
+    "need": {
+     "count": 37,
+     "first": 134,
+     "last": 227,
+     "firstEqualAfter": 135,
+     "equalThroughEndFrom": 228
+    },
+    "returned": {
+     "count": 37,
+     "first": 133,
+     "last": 226,
+     "firstEqualAfter": 134,
+     "equalThroughEndFrom": 227
+    },
+    "writtenAddress": {
+     "count": 39,
+     "first": 129,
+     "last": 226,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 227
+    },
+    "weights": {
+     "count": 127,
+     "first": 129,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "state": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "agent": {
+     "count": 127,
+     "first": 129,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "unforced": {
+     "count": 26,
+     "first": 129,
+     "last": 226,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 227
+    },
+    "maxChangedWeights": 4,
+    "sameActionDifferentState": 102,
+    "exposureCounts": [
+     [
+      8,
+      24,
+      16,
+      9,
+      28,
+      30,
+      6,
+      7
+     ],
+     [
+      7,
+      30,
+      14,
+      9,
+      21,
+      34,
+      3,
+      10
+     ]
+    ],
+    "observedObjects": [
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    ],
+    "met": [
+     97,
+     97
+    ],
+    "probe144": {
+     "weightPairsDifferent": 6,
+     "decisionsDifferent": 1,
+     "first": [
+      {
+       "position": 4,
+       "need": 0,
+       "cue": 2,
+       "rng": 28672,
+       "weather": 34117,
+       "weights": [
+        -6,
+        -6
+       ],
+       "action": 0,
+       "drives": [
+        23,
+        23
+       ]
+      },
+      {
+       "position": 4,
+       "need": 0,
+       "cue": 2,
+       "rng": 28672,
+       "weather": 34117,
+       "weights": [
+        0,
+        -6
+       ],
+       "action": 1,
+       "drives": [
+        17,
+        23
+       ]
+      }
+     ]
+    },
+    "probe256": {
+     "weightPairsDifferent": 4,
+     "decisionsDifferent": 0,
+     "first": null
+    }
+   },
+   "outcomeOnly": {
+    "executed": {
+     "count": 34,
+     "first": 128,
+     "last": 239,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 240
+    },
+    "proposed": {
+     "count": 33,
+     "first": 129,
+     "last": 239,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 240
+    },
+    "arrival": {
+     "count": 62,
+     "first": 129,
+     "last": 238,
+     "firstEqualAfter": 148,
+     "equalThroughEndFrom": 239
+    },
+    "cue": {
+     "count": 62,
+     "first": 130,
+     "last": 239,
+     "firstEqualAfter": 149,
+     "equalThroughEndFrom": 240
+    },
+    "need": {
+     "count": 49,
+     "first": 129,
+     "last": 230,
+     "firstEqualAfter": 134,
+     "equalThroughEndFrom": 231
+    },
+    "returned": {
+     "count": 49,
+     "first": 128,
+     "last": 229,
+     "firstEqualAfter": 133,
+     "equalThroughEndFrom": 230
+    },
+    "writtenAddress": {
+     "count": 73,
+     "first": 128,
+     "last": 239,
+     "firstEqualAfter": 149,
+     "equalThroughEndFrom": 240
+    },
+    "weights": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "state": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "agent": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "unforced": {
+     "count": 33,
+     "first": 129,
+     "last": 239,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 240
+    },
+    "maxChangedWeights": 8,
+    "sameActionDifferentState": 94,
+    "exposureCounts": [
+     [
+      20,
+      15,
+      15,
+      11,
+      25,
+      15,
+      12,
+      15
+     ],
+     [
+      8,
+      24,
+      16,
+      9,
+      28,
+      30,
+      6,
+      7
+     ]
+    ],
+    "observedObjects": [
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    ],
+    "met": [
+     91,
+     97
+    ],
+    "probe144": {
+     "weightPairsDifferent": 8,
+     "decisionsDifferent": 7,
+     "first": [
+      {
+       "position": 2,
+       "need": 0,
+       "cue": 0,
+       "rng": 28672,
+       "weather": 34117,
+       "weights": [
+        -3,
+        3
+       ],
+       "action": 0,
+       "drives": [
+        20,
+        14
+       ]
+      },
+      {
+       "position": 2,
+       "need": 0,
+       "cue": 0,
+       "rng": 28672,
+       "weather": 34117,
+       "weights": [
+        6,
+        -3
+       ],
+       "action": 1,
+       "drives": [
+        11,
+        20
+       ]
+      }
+     ]
+    },
+    "probe256": {
+     "weightPairsDifferent": 2,
+     "decisionsDifferent": 0,
+     "first": null
+    }
+   }
+  },
+  {
+   "id": 1001,
+   "environment": "volatile",
+   "total": {
+    "executed": {
+     "count": 37,
+     "first": 128,
+     "last": 234,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 235
+    },
+    "proposed": {
+     "count": 36,
+     "first": 129,
+     "last": 234,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 235
+    },
+    "arrival": {
+     "count": 41,
+     "first": 128,
+     "last": 233,
+     "firstEqualAfter": 129,
+     "equalThroughEndFrom": 234
+    },
+    "cue": {
+     "count": 41,
+     "first": 129,
+     "last": 234,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 235
+    },
+    "need": {
+     "count": 49,
+     "first": 129,
+     "last": 235,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 236
+    },
+    "returned": {
+     "count": 49,
+     "first": 128,
+     "last": 234,
+     "firstEqualAfter": 129,
+     "equalThroughEndFrom": 235
+    },
+    "writtenAddress": {
+     "count": 56,
+     "first": 128,
+     "last": 234,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 235
+    },
+    "weights": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "state": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "agent": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "unforced": {
+     "count": 36,
+     "first": 129,
+     "last": 234,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 235
+    },
+    "maxChangedWeights": 6,
+    "sameActionDifferentState": 91,
+    "exposureCounts": [
+     [
+      9,
+      30,
+      11,
+      14,
+      21,
+      31,
+      2,
+      10
+     ],
+     [
+      10,
+      22,
+      15,
+      11,
+      28,
+      27,
+      6,
+      9
+     ]
+    ],
+    "observedObjects": [
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    ],
+    "met": [
+     94,
+     100
+    ],
+    "probe144": {
+     "weightPairsDifferent": 8,
+     "decisionsDifferent": 1,
+     "first": [
+      {
+       "position": 2,
+       "need": 1,
+       "cue": 0,
+       "rng": 28672,
+       "weather": 34117,
+       "weights": [
+        -6,
+        -6
+       ],
+       "action": 0,
+       "drives": [
+        11,
+        11
+       ]
+      },
+      {
+       "position": 2,
+       "need": 1,
+       "cue": 0,
+       "rng": 28672,
+       "weather": 34117,
+       "weights": [
+        -6,
+        -3
+       ],
+       "action": 1,
+       "drives": [
+        11,
+        14
+       ]
+      }
+     ]
+    },
+    "probe256": {
+     "weightPairsDifferent": 4,
+     "decisionsDifferent": 0,
+     "first": null
+    }
+   },
+   "movementOnly": {
+    "executed": {
+     "count": 43,
+     "first": 131,
+     "last": 234,
+     "firstEqualAfter": 132,
+     "equalThroughEndFrom": 235
+    },
+    "proposed": {
+     "count": 43,
+     "first": 131,
+     "last": 234,
+     "firstEqualAfter": 132,
+     "equalThroughEndFrom": 235
+    },
+    "arrival": {
+     "count": 73,
+     "first": 128,
+     "last": 233,
+     "firstEqualAfter": 131,
+     "equalThroughEndFrom": 234
+    },
+    "cue": {
+     "count": 73,
+     "first": 129,
+     "last": 234,
+     "firstEqualAfter": 132,
+     "equalThroughEndFrom": 235
+    },
+    "need": {
+     "count": 66,
+     "first": 130,
+     "last": 235,
+     "firstEqualAfter": 132,
+     "equalThroughEndFrom": 236
+    },
+    "returned": {
+     "count": 66,
+     "first": 129,
+     "last": 234,
+     "firstEqualAfter": 131,
+     "equalThroughEndFrom": 235
+    },
+    "writtenAddress": {
+     "count": 87,
+     "first": 129,
+     "last": 234,
+     "firstEqualAfter": 132,
+     "equalThroughEndFrom": 235
+    },
+    "weights": {
+     "count": 127,
+     "first": 129,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "state": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "agent": {
+     "count": 127,
+     "first": 129,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "unforced": {
+     "count": 43,
+     "first": 131,
+     "last": 234,
+     "firstEqualAfter": 132,
+     "equalThroughEndFrom": 235
+    },
+    "maxChangedWeights": 9,
+    "sameActionDifferentState": 85,
+    "exposureCounts": [
+     [
+      7,
+      28,
+      15,
+      13,
+      24,
+      26,
+      3,
+      12
+     ],
+     [
+      10,
+      22,
+      15,
+      11,
+      28,
+      27,
+      6,
+      9
+     ]
+    ],
+    "observedObjects": [
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    ],
+    "met": [
+     96,
+     100
+    ],
+    "probe144": {
+     "weightPairsDifferent": 10,
+     "decisionsDifferent": 3,
+     "first": [
+      {
+       "position": 2,
+       "need": 1,
+       "cue": 0,
+       "rng": 28672,
+       "weather": 34117,
+       "weights": [
+        -6,
+        -6
+       ],
+       "action": 0,
+       "drives": [
+        11,
+        11
+       ]
+      },
+      {
+       "position": 2,
+       "need": 1,
+       "cue": 0,
+       "rng": 28672,
+       "weather": 34117,
+       "weights": [
+        -6,
+        -3
+       ],
+       "action": 1,
+       "drives": [
+        11,
+        14
+       ]
+      }
+     ]
+    },
+    "probe256": {
+     "weightPairsDifferent": 4,
+     "decisionsDifferent": 0,
+     "first": null
+    }
+   },
+   "outcomeOnly": {
+    "executed": {
+     "count": 16,
+     "first": 128,
+     "last": 186,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 187
+    },
+    "proposed": {
+     "count": 15,
+     "first": 129,
+     "last": 186,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 187
+    },
+    "arrival": {
+     "count": 34,
+     "first": 129,
+     "last": 185,
+     "firstEqualAfter": 131,
+     "equalThroughEndFrom": 186
+    },
+    "cue": {
+     "count": 34,
+     "first": 130,
+     "last": 186,
+     "firstEqualAfter": 132,
+     "equalThroughEndFrom": 187
+    },
+    "need": {
+     "count": 21,
+     "first": 129,
+     "last": 182,
+     "firstEqualAfter": 132,
+     "equalThroughEndFrom": 183
+    },
+    "returned": {
+     "count": 21,
+     "first": 128,
+     "last": 181,
+     "firstEqualAfter": 131,
+     "equalThroughEndFrom": 182
+    },
+    "writtenAddress": {
+     "count": 39,
+     "first": 128,
+     "last": 186,
+     "firstEqualAfter": 132,
+     "equalThroughEndFrom": 187
+    },
+    "weights": {
+     "count": 127,
+     "first": 128,
+     "last": 254,
+     "firstEqualAfter": 255,
+     "equalThroughEndFrom": 255
+    },
+    "state": {
+     "count": 127,
+     "first": 128,
+     "last": 254,
+     "firstEqualAfter": 255,
+     "equalThroughEndFrom": 255
+    },
+    "agent": {
+     "count": 127,
+     "first": 128,
+     "last": 254,
+     "firstEqualAfter": 255,
+     "equalThroughEndFrom": 255
+    },
+    "unforced": {
+     "count": 15,
+     "first": 129,
+     "last": 186,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 187
+    },
+    "maxChangedWeights": 8,
+    "sameActionDifferentState": 111,
+    "exposureCounts": [
+     [
+      9,
+      30,
+      11,
+      14,
+      21,
+      31,
+      2,
+      10
+     ],
+     [
+      7,
+      28,
+      15,
+      13,
+      24,
+      26,
+      3,
+      12
+     ]
+    ],
+    "observedObjects": [
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    ],
+    "met": [
+     94,
+     96
+    ],
+    "probe144": {
+     "weightPairsDifferent": 10,
+     "decisionsDifferent": 2,
+     "first": [
+      {
+       "position": 7,
+       "need": 0,
+       "cue": 5,
+       "rng": 28672,
+       "weather": 34117,
+       "weights": [
+        -3,
+        -6
+       ],
+       "action": 1,
+       "drives": [
+        20,
+        23
+       ]
+      },
+      {
+       "position": 7,
+       "need": 0,
+       "cue": 5,
+       "rng": 28672,
+       "weather": 34117,
+       "weights": [
+        -6,
+        -3
+       ],
+       "action": 0,
+       "drives": [
+        23,
+        20
+       ]
+      }
+     ]
+    },
+    "probe256": {
+     "weightPairsDifferent": 0,
+     "decisionsDifferent": 0,
+     "first": null
+    }
+   }
+  },
+  {
+   "id": 1001,
+   "environment": "rich",
+   "total": {
+    "executed": {
+     "count": 44,
+     "first": 128,
+     "last": 239,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 240
+    },
+    "proposed": {
+     "count": 43,
+     "first": 129,
+     "last": 239,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 240
+    },
+    "arrival": {
+     "count": 77,
+     "first": 128,
+     "last": 238,
+     "firstEqualAfter": 129,
+     "equalThroughEndFrom": 239
+    },
+    "cue": {
+     "count": 77,
+     "first": 129,
+     "last": 239,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 240
+    },
+    "need": {
+     "count": 63,
+     "first": 129,
+     "last": 230,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 231
+    },
+    "returned": {
+     "count": 63,
+     "first": 128,
+     "last": 229,
+     "firstEqualAfter": 129,
+     "equalThroughEndFrom": 230
+    },
+    "writtenAddress": {
+     "count": 89,
+     "first": 128,
+     "last": 239,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 240
+    },
+    "weights": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "state": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "agent": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "unforced": {
+     "count": 43,
+     "first": 129,
+     "last": 239,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 240
+    },
+    "maxChangedWeights": 6,
+    "sameActionDifferentState": 84,
+    "exposureCounts": [
+     [
+      10,
+      30,
+      11,
+      10,
+      22,
+      34,
+      3,
+      8
+     ],
+     [
+      11,
+      20,
+      22,
+      12,
+      29,
+      15,
+      7,
+      12
+     ]
+    ],
+    "observedObjects": [
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    ],
+    "met": [
+     100,
+     98
+    ],
+    "probe144": {
+     "weightPairsDifferent": 6,
+     "decisionsDifferent": 4,
+     "first": [
+      {
+       "position": 3,
+       "need": 1,
+       "cue": 7,
+       "rng": 28672,
+       "weather": 34117,
+       "weights": [
+        -6,
+        -6
+       ],
+       "action": 0,
+       "drives": [
+        11,
+        11
+       ]
+      },
+      {
+       "position": 3,
+       "need": 1,
+       "cue": 7,
+       "rng": 28672,
+       "weather": 34117,
+       "weights": [
+        -6,
+        0
+       ],
+       "action": 1,
+       "drives": [
+        11,
+        17
+       ]
+      }
+     ]
+    },
+    "probe256": {
+     "weightPairsDifferent": 6,
+     "decisionsDifferent": 0,
+     "first": null
+    }
+   },
+   "movementOnly": {
+    "executed": {
+     "count": 43,
+     "first": 129,
+     "last": 239,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 240
+    },
+    "proposed": {
+     "count": 43,
+     "first": 129,
+     "last": 239,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 240
+    },
+    "arrival": {
+     "count": 77,
+     "first": 128,
+     "last": 238,
+     "firstEqualAfter": 129,
+     "equalThroughEndFrom": 239
+    },
+    "cue": {
+     "count": 77,
+     "first": 129,
+     "last": 239,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 240
+    },
+    "need": {
+     "count": 62,
+     "first": 134,
+     "last": 230,
+     "firstEqualAfter": 138,
+     "equalThroughEndFrom": 231
+    },
+    "returned": {
+     "count": 62,
+     "first": 133,
+     "last": 229,
+     "firstEqualAfter": 137,
+     "equalThroughEndFrom": 230
+    },
+    "writtenAddress": {
+     "count": 88,
+     "first": 129,
+     "last": 239,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 240
+    },
+    "weights": {
+     "count": 127,
+     "first": 129,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "state": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "agent": {
+     "count": 127,
+     "first": 129,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "unforced": {
+     "count": 43,
+     "first": 129,
+     "last": 239,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 240
+    },
+    "maxChangedWeights": 6,
+    "sameActionDifferentState": 85,
+    "exposureCounts": [
+     [
+      10,
+      30,
+      11,
+      10,
+      22,
+      34,
+      3,
+      8
+     ],
+     [
+      11,
+      20,
+      22,
+      12,
+      29,
+      15,
+      7,
+      12
+     ]
+    ],
+    "observedObjects": [
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    ],
+    "met": [
+     98,
+     98
+    ],
+    "probe144": {
+     "weightPairsDifferent": 6,
+     "decisionsDifferent": 3,
+     "first": [
+      {
+       "position": 4,
+       "need": 0,
+       "cue": 2,
+       "rng": 28672,
+       "weather": 34117,
+       "weights": [
+        -6,
+        -6
+       ],
+       "action": 0,
+       "drives": [
+        23,
+        23
+       ]
+      },
+      {
+       "position": 4,
+       "need": 0,
+       "cue": 2,
+       "rng": 28672,
+       "weather": 34117,
+       "weights": [
+        0,
+        -6
+       ],
+       "action": 1,
+       "drives": [
+        17,
+        23
+       ]
+      }
+     ]
+    },
+    "probe256": {
+     "weightPairsDifferent": 6,
+     "decisionsDifferent": 0,
+     "first": null
+    }
+   },
+   "outcomeOnly": {
+    "executed": {
+     "count": 1,
+     "first": 128,
+     "last": 128,
+     "firstEqualAfter": 129,
+     "equalThroughEndFrom": 129
+    },
+    "proposed": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "arrival": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "cue": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "need": {
+     "count": 1,
+     "first": 129,
+     "last": 129,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 130
+    },
+    "returned": {
+     "count": 1,
+     "first": 128,
+     "last": 128,
+     "firstEqualAfter": 129,
+     "equalThroughEndFrom": 129
+    },
+    "writtenAddress": {
+     "count": 1,
+     "first": 128,
+     "last": 128,
+     "firstEqualAfter": 129,
+     "equalThroughEndFrom": 129
+    },
+    "weights": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "state": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "agent": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "unforced": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "maxChangedWeights": 1,
+    "sameActionDifferentState": 127,
+    "exposureCounts": [
+     [
+      10,
+      30,
+      11,
+      10,
+      22,
+      34,
+      3,
+      8
+     ],
+     [
+      10,
+      30,
+      11,
+      10,
+      22,
+      34,
+      3,
+      8
+     ]
+    ],
+    "observedObjects": [
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    ],
+    "met": [
+     100,
+     98
+    ],
+    "probe144": {
+     "weightPairsDifferent": 2,
+     "decisionsDifferent": 1,
+     "first": [
+      {
+       "position": 3,
+       "need": 1,
+       "cue": 7,
+       "rng": 28672,
+       "weather": 34117,
+       "weights": [
+        -6,
+        -6
+       ],
+       "action": 0,
+       "drives": [
+        11,
+        11
+       ]
+      },
+      {
+       "position": 3,
+       "need": 1,
+       "cue": 7,
+       "rng": 28672,
+       "weather": 34117,
+       "weights": [
+        -6,
+        -3
+       ],
+       "action": 1,
+       "drives": [
+        11,
+        14
+       ]
+      }
+     ]
+    },
+    "probe256": {
+     "weightPairsDifferent": 2,
+     "decisionsDifferent": 0,
+     "first": null
+    }
+   }
+  },
+  {
+   "id": 1002,
+   "environment": "stable",
+   "total": {
+    "executed": {
+     "count": 5,
+     "first": 128,
+     "last": 133,
+     "firstEqualAfter": 129,
+     "equalThroughEndFrom": 134
+    },
+    "proposed": {
+     "count": 4,
+     "first": 130,
+     "last": 133,
+     "firstEqualAfter": 134,
+     "equalThroughEndFrom": 134
+    },
+    "arrival": {
+     "count": 5,
+     "first": 128,
+     "last": 132,
+     "firstEqualAfter": 133,
+     "equalThroughEndFrom": 133
+    },
+    "cue": {
+     "count": 5,
+     "first": 129,
+     "last": 133,
+     "firstEqualAfter": 134,
+     "equalThroughEndFrom": 134
+    },
+    "need": {
+     "count": 4,
+     "first": 129,
+     "last": 134,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 135
+    },
+    "returned": {
+     "count": 4,
+     "first": 128,
+     "last": 133,
+     "firstEqualAfter": 129,
+     "equalThroughEndFrom": 134
+    },
+    "writtenAddress": {
+     "count": 6,
+     "first": 128,
+     "last": 133,
+     "firstEqualAfter": 134,
+     "equalThroughEndFrom": 134
+    },
+    "weights": {
+     "count": 30,
+     "first": 128,
+     "last": 157,
+     "firstEqualAfter": 158,
+     "equalThroughEndFrom": 158
+    },
+    "state": {
+     "count": 30,
+     "first": 128,
+     "last": 157,
+     "firstEqualAfter": 158,
+     "equalThroughEndFrom": 158
+    },
+    "agent": {
+     "count": 30,
+     "first": 128,
+     "last": 157,
+     "firstEqualAfter": 158,
+     "equalThroughEndFrom": 158
+    },
+    "unforced": {
+     "count": 4,
+     "first": 130,
+     "last": 133,
+     "firstEqualAfter": 134,
+     "equalThroughEndFrom": 134
+    },
+    "maxChangedWeights": 3,
+    "sameActionDifferentState": 25,
+    "exposureCounts": [
+     [
+      29,
+      10,
+      11,
+      21,
+      5,
+      4,
+      17,
+      31
+     ],
+     [
+      29,
+      10,
+      10,
+      23,
+      5,
+      4,
+      20,
+      27
+     ]
+    ],
+    "observedObjects": [
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    ],
+    "met": [
+     101,
+     105
+    ],
+    "probe144": {
+     "weightPairsDifferent": 4,
+     "decisionsDifferent": 2,
+     "first": [
+      {
+       "position": 3,
+       "need": 0,
+       "cue": 7,
+       "rng": 24674,
+       "weather": 8711,
+       "weights": [
+        -3,
+        -6
+       ],
+       "action": 1,
+       "drives": [
+        20,
+        25
+       ]
+      },
+      {
+       "position": 3,
+       "need": 0,
+       "cue": 7,
+       "rng": 24674,
+       "weather": 8711,
+       "weights": [
+        -3,
+        0
+       ],
+       "action": 0,
+       "drives": [
+        20,
+        19
+       ]
+      }
+     ]
+    },
+    "probe256": {
+     "weightPairsDifferent": 0,
+     "decisionsDifferent": 0,
+     "first": null
+    }
+   },
+   "movementOnly": {
+    "executed": {
+     "count": 60,
+     "first": 129,
+     "last": 228,
+     "firstEqualAfter": 131,
+     "equalThroughEndFrom": 229
+    },
+    "proposed": {
+     "count": 60,
+     "first": 129,
+     "last": 228,
+     "firstEqualAfter": 131,
+     "equalThroughEndFrom": 229
+    },
+    "arrival": {
+     "count": 84,
+     "first": 128,
+     "last": 228,
+     "firstEqualAfter": 129,
+     "equalThroughEndFrom": 229
+    },
+    "cue": {
+     "count": 84,
+     "first": 129,
+     "last": 229,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 230
+    },
+    "need": {
+     "count": 81,
+     "first": 130,
+     "last": 230,
+     "firstEqualAfter": 136,
+     "equalThroughEndFrom": 231
+    },
+    "returned": {
+     "count": 81,
+     "first": 129,
+     "last": 229,
+     "firstEqualAfter": 135,
+     "equalThroughEndFrom": 230
+    },
+    "writtenAddress": {
+     "count": 95,
+     "first": 129,
+     "last": 229,
+     "firstEqualAfter": 151,
+     "equalThroughEndFrom": 230
+    },
+    "weights": {
+     "count": 127,
+     "first": 129,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "state": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "agent": {
+     "count": 127,
+     "first": 129,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "unforced": {
+     "count": 60,
+     "first": 129,
+     "last": 228,
+     "firstEqualAfter": 131,
+     "equalThroughEndFrom": 229
+    },
+    "maxChangedWeights": 6,
+    "sameActionDifferentState": 68,
+    "exposureCounts": [
+     [
+      34,
+      5,
+      12,
+      20,
+      7,
+      2,
+      25,
+      23
+     ],
+     [
+      29,
+      10,
+      10,
+      23,
+      5,
+      4,
+      20,
+      27
+     ]
+    ],
+    "observedObjects": [
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    ],
+    "met": [
+     107,
+     105
+    ],
+    "probe144": {
+     "weightPairsDifferent": 8,
+     "decisionsDifferent": 1,
+     "first": [
+      {
+       "position": 3,
+       "need": 0,
+       "cue": 7,
+       "rng": 24674,
+       "weather": 8711,
+       "weights": [
+        6,
+        3
+       ],
+       "action": 1,
+       "drives": [
+        11,
+        16
+       ]
+      },
+      {
+       "position": 3,
+       "need": 0,
+       "cue": 7,
+       "rng": 24674,
+       "weather": 8711,
+       "weights": [
+        -3,
+        0
+       ],
+       "action": 0,
+       "drives": [
+        20,
+        19
+       ]
+      }
+     ]
+    },
+    "probe256": {
+     "weightPairsDifferent": 6,
+     "decisionsDifferent": 1,
+     "first": [
+      {
+       "position": 7,
+       "need": 0,
+       "cue": 5,
+       "rng": 48773,
+       "weather": 38991,
+       "weights": [
+        0,
+        -6
+       ],
+       "action": 1,
+       "drives": [
+        18,
+        23
+       ]
+      },
+      {
+       "position": 7,
+       "need": 0,
+       "cue": 5,
+       "rng": 48773,
+       "weather": 38991,
+       "weights": [
+        -6,
+        -6
+       ],
+       "action": 0,
+       "drives": [
+        24,
+        23
+       ]
+      }
+     ]
+    }
+   },
+   "outcomeOnly": {
+    "executed": {
+     "count": 61,
+     "first": 128,
+     "last": 228,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 229
+    },
+    "proposed": {
+     "count": 60,
+     "first": 129,
+     "last": 228,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 229
+    },
+    "arrival": {
+     "count": 85,
+     "first": 129,
+     "last": 228,
+     "firstEqualAfter": 150,
+     "equalThroughEndFrom": 229
+    },
+    "cue": {
+     "count": 85,
+     "first": 130,
+     "last": 229,
+     "firstEqualAfter": 151,
+     "equalThroughEndFrom": 230
+    },
+    "need": {
+     "count": 79,
+     "first": 129,
+     "last": 230,
+     "firstEqualAfter": 131,
+     "equalThroughEndFrom": 231
+    },
+    "returned": {
+     "count": 79,
+     "first": 128,
+     "last": 229,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 230
+    },
+    "writtenAddress": {
+     "count": 96,
+     "first": 128,
+     "last": 229,
+     "firstEqualAfter": 151,
+     "equalThroughEndFrom": 230
+    },
+    "weights": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "state": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "agent": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "unforced": {
+     "count": 60,
+     "first": 129,
+     "last": 228,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 229
+    },
+    "maxChangedWeights": 6,
+    "sameActionDifferentState": 67,
+    "exposureCounts": [
+     [
+      29,
+      10,
+      11,
+      21,
+      5,
+      4,
+      17,
+      31
+     ],
+     [
+      34,
+      5,
+      12,
+      20,
+      7,
+      2,
+      25,
+      23
+     ]
+    ],
+    "observedObjects": [
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    ],
+    "met": [
+     101,
+     107
+    ],
+    "probe144": {
+     "weightPairsDifferent": 6,
+     "decisionsDifferent": 1,
+     "first": [
+      {
+       "position": 3,
+       "need": 1,
+       "cue": 7,
+       "rng": 24674,
+       "weather": 8711,
+       "weights": [
+        -3,
+        -6
+       ],
+       "action": 0,
+       "drives": [
+        14,
+        13
+       ]
+      },
+      {
+       "position": 3,
+       "need": 1,
+       "cue": 7,
+       "rng": 24674,
+       "weather": 8711,
+       "weights": [
+        6,
+        3
+       ],
+       "action": 1,
+       "drives": [
+        23,
+        22
+       ]
+      }
+     ]
+    },
+    "probe256": {
+     "weightPairsDifferent": 6,
+     "decisionsDifferent": 1,
+     "first": [
+      {
+       "position": 7,
+       "need": 0,
+       "cue": 5,
+       "rng": 48773,
+       "weather": 38991,
+       "weights": [
+        -6,
+        -6
+       ],
+       "action": 0,
+       "drives": [
+        24,
+        23
+       ]
+      },
+      {
+       "position": 7,
+       "need": 0,
+       "cue": 5,
+       "rng": 48773,
+       "weather": 38991,
+       "weights": [
+        0,
+        -6
+       ],
+       "action": 1,
+       "drives": [
+        18,
+        23
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": 1002,
+   "environment": "volatile",
+   "total": {
+    "executed": {
+     "count": 5,
+     "first": 128,
+     "last": 133,
+     "firstEqualAfter": 129,
+     "equalThroughEndFrom": 134
+    },
+    "proposed": {
+     "count": 4,
+     "first": 130,
+     "last": 133,
+     "firstEqualAfter": 134,
+     "equalThroughEndFrom": 134
+    },
+    "arrival": {
+     "count": 5,
+     "first": 128,
+     "last": 132,
+     "firstEqualAfter": 133,
+     "equalThroughEndFrom": 133
+    },
+    "cue": {
+     "count": 5,
+     "first": 129,
+     "last": 133,
+     "firstEqualAfter": 134,
+     "equalThroughEndFrom": 134
+    },
+    "need": {
+     "count": 4,
+     "first": 129,
+     "last": 134,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 135
+    },
+    "returned": {
+     "count": 4,
+     "first": 128,
+     "last": 133,
+     "firstEqualAfter": 129,
+     "equalThroughEndFrom": 134
+    },
+    "writtenAddress": {
+     "count": 6,
+     "first": 128,
+     "last": 133,
+     "firstEqualAfter": 134,
+     "equalThroughEndFrom": 134
+    },
+    "weights": {
+     "count": 30,
+     "first": 128,
+     "last": 157,
+     "firstEqualAfter": 158,
+     "equalThroughEndFrom": 158
+    },
+    "state": {
+     "count": 30,
+     "first": 128,
+     "last": 157,
+     "firstEqualAfter": 158,
+     "equalThroughEndFrom": 158
+    },
+    "agent": {
+     "count": 30,
+     "first": 128,
+     "last": 157,
+     "firstEqualAfter": 158,
+     "equalThroughEndFrom": 158
+    },
+    "unforced": {
+     "count": 4,
+     "first": 130,
+     "last": 133,
+     "firstEqualAfter": 134,
+     "equalThroughEndFrom": 134
+    },
+    "maxChangedWeights": 3,
+    "sameActionDifferentState": 25,
+    "exposureCounts": [
+     [
+      23,
+      11,
+      17,
+      18,
+      14,
+      4,
+      19,
+      22
+     ],
+     [
+      23,
+      11,
+      16,
+      20,
+      14,
+      4,
+      22,
+      18
+     ]
+    ],
+    "observedObjects": [
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    ],
+    "met": [
+     109,
+     113
+    ],
+    "probe144": {
+     "weightPairsDifferent": 4,
+     "decisionsDifferent": 2,
+     "first": [
+      {
+       "position": 3,
+       "need": 0,
+       "cue": 7,
+       "rng": 24674,
+       "weather": 8711,
+       "weights": [
+        -3,
+        -6
+       ],
+       "action": 1,
+       "drives": [
+        20,
+        25
+       ]
+      },
+      {
+       "position": 3,
+       "need": 0,
+       "cue": 7,
+       "rng": 24674,
+       "weather": 8711,
+       "weights": [
+        -3,
+        0
+       ],
+       "action": 0,
+       "drives": [
+        20,
+        19
+       ]
+      }
+     ]
+    },
+    "probe256": {
+     "weightPairsDifferent": 0,
+     "decisionsDifferent": 0,
+     "first": null
+    }
+   },
+   "movementOnly": {
+    "executed": {
+     "count": 58,
+     "first": 129,
+     "last": 243,
+     "firstEqualAfter": 131,
+     "equalThroughEndFrom": 244
+    },
+    "proposed": {
+     "count": 58,
+     "first": 129,
+     "last": 243,
+     "firstEqualAfter": 131,
+     "equalThroughEndFrom": 244
+    },
+    "arrival": {
+     "count": 83,
+     "first": 128,
+     "last": 223,
+     "firstEqualAfter": 129,
+     "equalThroughEndFrom": 224
+    },
+    "cue": {
+     "count": 83,
+     "first": 129,
+     "last": 224,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 225
+    },
+    "need": {
+     "count": 69,
+     "first": 130,
+     "last": 244,
+     "firstEqualAfter": 136,
+     "equalThroughEndFrom": 245
+    },
+    "returned": {
+     "count": 69,
+     "first": 129,
+     "last": 243,
+     "firstEqualAfter": 135,
+     "equalThroughEndFrom": 244
+    },
+    "writtenAddress": {
+     "count": 93,
+     "first": 129,
+     "last": 243,
+     "firstEqualAfter": 162,
+     "equalThroughEndFrom": 244
+    },
+    "weights": {
+     "count": 127,
+     "first": 129,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "state": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "agent": {
+     "count": 127,
+     "first": 129,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "unforced": {
+     "count": 58,
+     "first": 129,
+     "last": 243,
+     "firstEqualAfter": 131,
+     "equalThroughEndFrom": 244
+    },
+    "maxChangedWeights": 8,
+    "sameActionDifferentState": 70,
+    "exposureCounts": [
+     [
+      28,
+      8,
+      16,
+      23,
+      10,
+      2,
+      20,
+      21
+     ],
+     [
+      23,
+      11,
+      16,
+      20,
+      14,
+      4,
+      22,
+      18
+     ]
+    ],
+    "observedObjects": [
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    ],
+    "met": [
+     109,
+     113
+    ],
+    "probe144": {
+     "weightPairsDifferent": 10,
+     "decisionsDifferent": 5,
+     "first": [
+      {
+       "position": 2,
+       "need": 0,
+       "cue": 0,
+       "rng": 24674,
+       "weather": 8711,
+       "weights": [
+        0,
+        -3
+       ],
+       "action": 1,
+       "drives": [
+        17,
+        22
+       ]
+      },
+      {
+       "position": 2,
+       "need": 0,
+       "cue": 0,
+       "rng": 24674,
+       "weather": 8711,
+       "weights": [
+        -3,
+        0
+       ],
+       "action": 0,
+       "drives": [
+        20,
+        19
+       ]
+      }
+     ]
+    },
+    "probe256": {
+     "weightPairsDifferent": 2,
+     "decisionsDifferent": 1,
+     "first": [
+      {
+       "position": 7,
+       "need": 1,
+       "cue": 5,
+       "rng": 48773,
+       "weather": 38991,
+       "weights": [
+        -6,
+        -6
+       ],
+       "action": 0,
+       "drives": [
+        12,
+        11
+       ]
+      },
+      {
+       "position": 7,
+       "need": 1,
+       "cue": 5,
+       "rng": 48773,
+       "weather": 38991,
+       "weights": [
+        -6,
+        0
+       ],
+       "action": 1,
+       "drives": [
+        12,
+        17
+       ]
+      }
+     ]
+    }
+   },
+   "outcomeOnly": {
+    "executed": {
+     "count": 59,
+     "first": 128,
+     "last": 243,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 244
+    },
+    "proposed": {
+     "count": 58,
+     "first": 129,
+     "last": 243,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 244
+    },
+    "arrival": {
+     "count": 84,
+     "first": 129,
+     "last": 223,
+     "firstEqualAfter": 150,
+     "equalThroughEndFrom": 224
+    },
+    "cue": {
+     "count": 84,
+     "first": 130,
+     "last": 224,
+     "firstEqualAfter": 151,
+     "equalThroughEndFrom": 225
+    },
+    "need": {
+     "count": 67,
+     "first": 129,
+     "last": 244,
+     "firstEqualAfter": 131,
+     "equalThroughEndFrom": 245
+    },
+    "returned": {
+     "count": 67,
+     "first": 128,
+     "last": 243,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 244
+    },
+    "writtenAddress": {
+     "count": 94,
+     "first": 128,
+     "last": 243,
+     "firstEqualAfter": 162,
+     "equalThroughEndFrom": 244
+    },
+    "weights": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "state": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "agent": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "unforced": {
+     "count": 58,
+     "first": 129,
+     "last": 243,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 244
+    },
+    "maxChangedWeights": 8,
+    "sameActionDifferentState": 69,
+    "exposureCounts": [
+     [
+      23,
+      11,
+      17,
+      18,
+      14,
+      4,
+      19,
+      22
+     ],
+     [
+      28,
+      8,
+      16,
+      23,
+      10,
+      2,
+      20,
+      21
+     ]
+    ],
+    "observedObjects": [
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    ],
+    "met": [
+     109,
+     109
+    ],
+    "probe144": {
+     "weightPairsDifferent": 8,
+     "decisionsDifferent": 5,
+     "first": [
+      {
+       "position": 2,
+       "need": 0,
+       "cue": 0,
+       "rng": 24674,
+       "weather": 8711,
+       "weights": [
+        -3,
+        0
+       ],
+       "action": 0,
+       "drives": [
+        20,
+        19
+       ]
+      },
+      {
+       "position": 2,
+       "need": 0,
+       "cue": 0,
+       "rng": 24674,
+       "weather": 8711,
+       "weights": [
+        0,
+        -3
+       ],
+       "action": 1,
+       "drives": [
+        17,
+        22
+       ]
+      }
+     ]
+    },
+    "probe256": {
+     "weightPairsDifferent": 2,
+     "decisionsDifferent": 1,
+     "first": [
+      {
+       "position": 7,
+       "need": 1,
+       "cue": 5,
+       "rng": 48773,
+       "weather": 38991,
+       "weights": [
+        -6,
+        0
+       ],
+       "action": 1,
+       "drives": [
+        12,
+        17
+       ]
+      },
+      {
+       "position": 7,
+       "need": 1,
+       "cue": 5,
+       "rng": 48773,
+       "weather": 38991,
+       "weights": [
+        -6,
+        -6
+       ],
+       "action": 0,
+       "drives": [
+        12,
+        11
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": 1002,
+   "environment": "rich",
+   "total": {
+    "executed": {
+     "count": 59,
+     "first": 128,
+     "last": 223,
+     "firstEqualAfter": 129,
+     "equalThroughEndFrom": 224
+    },
+    "proposed": {
+     "count": 58,
+     "first": 130,
+     "last": 223,
+     "firstEqualAfter": 136,
+     "equalThroughEndFrom": 224
+    },
+    "arrival": {
+     "count": 89,
+     "first": 128,
+     "last": 223,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 224
+    },
+    "cue": {
+     "count": 89,
+     "first": 129,
+     "last": 224,
+     "firstEqualAfter": 131,
+     "equalThroughEndFrom": 225
+    },
+    "need": {
+     "count": 58,
+     "first": 129,
+     "last": 217,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 218
+    },
+    "returned": {
+     "count": 58,
+     "first": 128,
+     "last": 216,
+     "firstEqualAfter": 129,
+     "equalThroughEndFrom": 217
+    },
+    "writtenAddress": {
+     "count": 97,
+     "first": 128,
+     "last": 224,
+     "firstEqualAfter": 225,
+     "equalThroughEndFrom": 225
+    },
+    "weights": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "state": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "agent": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "unforced": {
+     "count": 58,
+     "first": 130,
+     "last": 223,
+     "firstEqualAfter": 136,
+     "equalThroughEndFrom": 224
+    },
+    "maxChangedWeights": 9,
+    "sameActionDifferentState": 69,
+    "exposureCounts": [
+     [
+      25,
+      8,
+      16,
+      20,
+      11,
+      4,
+      23,
+      21
+     ],
+     [
+      30,
+      10,
+      10,
+      21,
+      5,
+      4,
+      17,
+      31
+     ]
+    ],
+    "observedObjects": [
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    ],
+    "met": [
+     108,
+     106
+    ],
+    "probe144": {
+     "weightPairsDifferent": 10,
+     "decisionsDifferent": 1,
+     "first": [
+      {
+       "position": 2,
+       "need": 1,
+       "cue": 0,
+       "rng": 24674,
+       "weather": 8711,
+       "weights": [
+        -3,
+        -6
+       ],
+       "action": 0,
+       "drives": [
+        14,
+        13
+       ]
+      },
+      {
+       "position": 2,
+       "need": 1,
+       "cue": 0,
+       "rng": 24674,
+       "weather": 8711,
+       "weights": [
+        -6,
+        -6
+       ],
+       "action": 1,
+       "drives": [
+        11,
+        13
+       ]
+      }
+     ]
+    },
+    "probe256": {
+     "weightPairsDifferent": 2,
+     "decisionsDifferent": 0,
+     "first": null
+    }
+   },
+   "movementOnly": {
+    "executed": {
+     "count": 28,
+     "first": 131,
+     "last": 223,
+     "firstEqualAfter": 132,
+     "equalThroughEndFrom": 224
+    },
+    "proposed": {
+     "count": 28,
+     "first": 131,
+     "last": 223,
+     "firstEqualAfter": 132,
+     "equalThroughEndFrom": 224
+    },
+    "arrival": {
+     "count": 62,
+     "first": 128,
+     "last": 223,
+     "firstEqualAfter": 133,
+     "equalThroughEndFrom": 224
+    },
+    "cue": {
+     "count": 62,
+     "first": 129,
+     "last": 224,
+     "firstEqualAfter": 134,
+     "equalThroughEndFrom": 225
+    },
+    "need": {
+     "count": 34,
+     "first": 133,
+     "last": 217,
+     "firstEqualAfter": 137,
+     "equalThroughEndFrom": 218
+    },
+    "returned": {
+     "count": 34,
+     "first": 132,
+     "last": 216,
+     "firstEqualAfter": 136,
+     "equalThroughEndFrom": 217
+    },
+    "writtenAddress": {
+     "count": 66,
+     "first": 129,
+     "last": 224,
+     "firstEqualAfter": 175,
+     "equalThroughEndFrom": 225
+    },
+    "weights": {
+     "count": 127,
+     "first": 129,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "state": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "agent": {
+     "count": 127,
+     "first": 129,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "unforced": {
+     "count": 28,
+     "first": 131,
+     "last": 223,
+     "firstEqualAfter": 132,
+     "equalThroughEndFrom": 224
+    },
+    "maxChangedWeights": 10,
+    "sameActionDifferentState": 100,
+    "exposureCounts": [
+     [
+      32,
+      8,
+      14,
+      22,
+      15,
+      3,
+      18,
+      16
+     ],
+     [
+      30,
+      10,
+      10,
+      21,
+      5,
+      4,
+      17,
+      31
+     ]
+    ],
+    "observedObjects": [
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    ],
+    "met": [
+     110,
+     106
+    ],
+    "probe144": {
+     "weightPairsDifferent": 12,
+     "decisionsDifferent": 1,
+     "first": [
+      {
+       "position": 2,
+       "need": 1,
+       "cue": 0,
+       "rng": 24674,
+       "weather": 8711,
+       "weights": [
+        6,
+        -3
+       ],
+       "action": 0,
+       "drives": [
+        23,
+        16
+       ]
+      },
+      {
+       "position": 2,
+       "need": 1,
+       "cue": 0,
+       "rng": 24674,
+       "weather": 8711,
+       "weights": [
+        -6,
+        -6
+       ],
+       "action": 1,
+       "drives": [
+        11,
+        13
+       ]
+      }
+     ]
+    },
+    "probe256": {
+     "weightPairsDifferent": 4,
+     "decisionsDifferent": 1,
+     "first": [
+      {
+       "position": 7,
+       "need": 0,
+       "cue": 5,
+       "rng": 48773,
+       "weather": 38991,
+       "weights": [
+        -3,
+        -6
+       ],
+       "action": 1,
+       "drives": [
+        21,
+        23
+       ]
+      },
+      {
+       "position": 7,
+       "need": 0,
+       "cue": 5,
+       "rng": 48773,
+       "weather": 38991,
+       "weights": [
+        -6,
+        -6
+       ],
+       "action": 0,
+       "drives": [
+        24,
+        23
+       ]
+      }
+     ]
+    }
+   },
+   "outcomeOnly": {
+    "executed": {
+     "count": 39,
+     "first": 128,
+     "last": 216,
+     "firstEqualAfter": 129,
+     "equalThroughEndFrom": 217
+    },
+    "proposed": {
+     "count": 38,
+     "first": 130,
+     "last": 216,
+     "firstEqualAfter": 131,
+     "equalThroughEndFrom": 217
+    },
+    "arrival": {
+     "count": 56,
+     "first": 130,
+     "last": 215,
+     "firstEqualAfter": 131,
+     "equalThroughEndFrom": 216
+    },
+    "cue": {
+     "count": 56,
+     "first": 131,
+     "last": 216,
+     "firstEqualAfter": 132,
+     "equalThroughEndFrom": 217
+    },
+    "need": {
+     "count": 54,
+     "first": 129,
+     "last": 216,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 217
+    },
+    "returned": {
+     "count": 54,
+     "first": 128,
+     "last": 215,
+     "firstEqualAfter": 129,
+     "equalThroughEndFrom": 216
+    },
+    "writtenAddress": {
+     "count": 64,
+     "first": 128,
+     "last": 216,
+     "firstEqualAfter": 129,
+     "equalThroughEndFrom": 217
+    },
+    "weights": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "state": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "agent": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "unforced": {
+     "count": 38,
+     "first": 130,
+     "last": 216,
+     "firstEqualAfter": 131,
+     "equalThroughEndFrom": 217
+    },
+    "maxChangedWeights": 5,
+    "sameActionDifferentState": 89,
+    "exposureCounts": [
+     [
+      25,
+      8,
+      16,
+      20,
+      11,
+      4,
+      23,
+      21
+     ],
+     [
+      32,
+      8,
+      14,
+      22,
+      15,
+      3,
+      18,
+      16
+     ]
+    ],
+    "observedObjects": [
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    ],
+    "met": [
+     108,
+     110
+    ],
+    "probe144": {
+     "weightPairsDifferent": 6,
+     "decisionsDifferent": 0,
+     "first": null
+    },
+    "probe256": {
+     "weightPairsDifferent": 4,
+     "decisionsDifferent": 1,
+     "first": [
+      {
+       "position": 7,
+       "need": 0,
+       "cue": 5,
+       "rng": 48773,
+       "weather": 38991,
+       "weights": [
+        -6,
+        -6
+       ],
+       "action": 0,
+       "drives": [
+        24,
+        23
+       ]
+      },
+      {
+       "position": 7,
+       "need": 0,
+       "cue": 5,
+       "rng": 48773,
+       "weather": 38991,
+       "weights": [
+        -3,
+        -6
+       ],
+       "action": 1,
+       "drives": [
+        21,
+        23
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": 1003,
+   "environment": "stable",
+   "total": {
+    "executed": {
+     "count": 8,
+     "first": 128,
+     "last": 145,
+     "firstEqualAfter": 129,
+     "equalThroughEndFrom": 146
+    },
+    "proposed": {
+     "count": 7,
+     "first": 133,
+     "last": 145,
+     "firstEqualAfter": 134,
+     "equalThroughEndFrom": 146
+    },
+    "arrival": {
+     "count": 13,
+     "first": 128,
+     "last": 144,
+     "firstEqualAfter": 133,
+     "equalThroughEndFrom": 145
+    },
+    "cue": {
+     "count": 13,
+     "first": 129,
+     "last": 145,
+     "firstEqualAfter": 134,
+     "equalThroughEndFrom": 146
+    },
+    "need": {
+     "count": 7,
+     "first": 129,
+     "last": 142,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 143
+    },
+    "returned": {
+     "count": 7,
+     "first": 128,
+     "last": 141,
+     "firstEqualAfter": 129,
+     "equalThroughEndFrom": 142
+    },
+    "writtenAddress": {
+     "count": 16,
+     "first": 128,
+     "last": 145,
+     "firstEqualAfter": 134,
+     "equalThroughEndFrom": 146
+    },
+    "weights": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "state": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "agent": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "unforced": {
+     "count": 7,
+     "first": 133,
+     "last": 145,
+     "firstEqualAfter": 134,
+     "equalThroughEndFrom": 146
+    },
+    "maxChangedWeights": 4,
+    "sameActionDifferentState": 120,
+    "exposureCounts": [
+     [
+      23,
+      0,
+      5,
+      42,
+      3,
+      0,
+      41,
+      14
+     ],
+     [
+      24,
+      0,
+      2,
+      44,
+      0,
+      0,
+      47,
+      11
+     ]
+    ],
+    "observedObjects": [
+     [
+      0,
+      2,
+      3,
+      4,
+      6,
+      7
+     ],
+     [
+      0,
+      2,
+      3,
+      6,
+      7
+     ]
+    ],
+    "met": [
+     114,
+     116
+    ],
+    "probe144": {
+     "weightPairsDifferent": 6,
+     "decisionsDifferent": 0,
+     "first": null
+    },
+    "probe256": {
+     "weightPairsDifferent": 4,
+     "decisionsDifferent": 1,
+     "first": [
+      {
+       "position": 4,
+       "need": 1,
+       "cue": 2,
+       "rng": 31150,
+       "weather": 25425,
+       "weights": [
+        6,
+        6
+       ],
+       "action": 0,
+       "drives": [
+        26,
+        25
+       ]
+      },
+      {
+       "position": 4,
+       "need": 1,
+       "cue": 2,
+       "rng": 31150,
+       "weather": 25425,
+       "weights": [
+        0,
+        6
+       ],
+       "action": 1,
+       "drives": [
+        20,
+        25
+       ]
+      }
+     ]
+    }
+   },
+   "movementOnly": {
+    "executed": {
+     "count": 57,
+     "first": 129,
+     "last": 220,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 221
+    },
+    "proposed": {
+     "count": 57,
+     "first": 129,
+     "last": 220,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 221
+    },
+    "arrival": {
+     "count": 84,
+     "first": 128,
+     "last": 220,
+     "firstEqualAfter": 133,
+     "equalThroughEndFrom": 221
+    },
+    "cue": {
+     "count": 84,
+     "first": 129,
+     "last": 221,
+     "firstEqualAfter": 134,
+     "equalThroughEndFrom": 222
+    },
+    "need": {
+     "count": 74,
+     "first": 130,
+     "last": 221,
+     "firstEqualAfter": 132,
+     "equalThroughEndFrom": 222
+    },
+    "returned": {
+     "count": 74,
+     "first": 129,
+     "last": 220,
+     "firstEqualAfter": 131,
+     "equalThroughEndFrom": 221
+    },
+    "writtenAddress": {
+     "count": 91,
+     "first": 129,
+     "last": 221,
+     "firstEqualAfter": 134,
+     "equalThroughEndFrom": 222
+    },
+    "weights": {
+     "count": 127,
+     "first": 129,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "state": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "agent": {
+     "count": 127,
+     "first": 129,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "unforced": {
+     "count": 57,
+     "first": 129,
+     "last": 220,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 221
+    },
+    "maxChangedWeights": 5,
+    "sameActionDifferentState": 71,
+    "exposureCounts": [
+     [
+      16,
+      5,
+      9,
+      29,
+      14,
+      0,
+      29,
+      26
+     ],
+     [
+      24,
+      0,
+      2,
+      44,
+      0,
+      0,
+      47,
+      11
+     ]
+    ],
+    "observedObjects": [
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7
+     ],
+     [
+      0,
+      2,
+      3,
+      6,
+      7
+     ]
+    ],
+    "met": [
+     114,
+     116
+    ],
+    "probe144": {
+     "weightPairsDifferent": 6,
+     "decisionsDifferent": 0,
+     "first": null
+    },
+    "probe256": {
+     "weightPairsDifferent": 4,
+     "decisionsDifferent": 2,
+     "first": [
+      {
+       "position": 4,
+       "need": 0,
+       "cue": 2,
+       "rng": 31150,
+       "weather": 25425,
+       "weights": [
+        6,
+        -3
+       ],
+       "action": 1,
+       "drives": [
+        14,
+        22
+       ]
+      },
+      {
+       "position": 4,
+       "need": 0,
+       "cue": 2,
+       "rng": 31150,
+       "weather": 25425,
+       "weights": [
+        0,
+        6
+       ],
+       "action": 0,
+       "drives": [
+        20,
+        13
+       ]
+      }
+     ]
+    }
+   },
+   "outcomeOnly": {
+    "executed": {
+     "count": 59,
+     "first": 128,
+     "last": 220,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 221
+    },
+    "proposed": {
+     "count": 58,
+     "first": 129,
+     "last": 220,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 221
+    },
+    "arrival": {
+     "count": 80,
+     "first": 129,
+     "last": 220,
+     "firstEqualAfter": 131,
+     "equalThroughEndFrom": 221
+    },
+    "cue": {
+     "count": 80,
+     "first": 130,
+     "last": 221,
+     "firstEqualAfter": 132,
+     "equalThroughEndFrom": 222
+    },
+    "need": {
+     "count": 71,
+     "first": 129,
+     "last": 221,
+     "firstEqualAfter": 131,
+     "equalThroughEndFrom": 222
+    },
+    "returned": {
+     "count": 71,
+     "first": 128,
+     "last": 220,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 221
+    },
+    "writtenAddress": {
+     "count": 91,
+     "first": 128,
+     "last": 221,
+     "firstEqualAfter": 132,
+     "equalThroughEndFrom": 222
+    },
+    "weights": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "state": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "agent": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "unforced": {
+     "count": 58,
+     "first": 129,
+     "last": 220,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 221
+    },
+    "maxChangedWeights": 5,
+    "sameActionDifferentState": 69,
+    "exposureCounts": [
+     [
+      23,
+      0,
+      5,
+      42,
+      3,
+      0,
+      41,
+      14
+     ],
+     [
+      16,
+      5,
+      9,
+      29,
+      14,
+      0,
+      29,
+      26
+     ]
+    ],
+    "observedObjects": [
+     [
+      0,
+      2,
+      3,
+      4,
+      6,
+      7
+     ],
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7
+     ]
+    ],
+    "met": [
+     114,
+     114
+    ],
+    "probe144": {
+     "weightPairsDifferent": 6,
+     "decisionsDifferent": 0,
+     "first": null
+    },
+    "probe256": {
+     "weightPairsDifferent": 2,
+     "decisionsDifferent": 1,
+     "first": [
+      {
+       "position": 4,
+       "need": 0,
+       "cue": 2,
+       "rng": 31150,
+       "weather": 25425,
+       "weights": [
+        6,
+        6
+       ],
+       "action": 0,
+       "drives": [
+        14,
+        13
+       ]
+      },
+      {
+       "position": 4,
+       "need": 0,
+       "cue": 2,
+       "rng": 31150,
+       "weather": 25425,
+       "weights": [
+        6,
+        -3
+       ],
+       "action": 1,
+       "drives": [
+        14,
+        22
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": 1003,
+   "environment": "volatile",
+   "total": {
+    "executed": {
+     "count": 40,
+     "first": 128,
+     "last": 185,
+     "firstEqualAfter": 129,
+     "equalThroughEndFrom": 186
+    },
+    "proposed": {
+     "count": 39,
+     "first": 133,
+     "last": 185,
+     "firstEqualAfter": 134,
+     "equalThroughEndFrom": 186
+    },
+    "arrival": {
+     "count": 46,
+     "first": 128,
+     "last": 185,
+     "firstEqualAfter": 133,
+     "equalThroughEndFrom": 186
+    },
+    "cue": {
+     "count": 46,
+     "first": 129,
+     "last": 186,
+     "firstEqualAfter": 134,
+     "equalThroughEndFrom": 187
+    },
+    "need": {
+     "count": 41,
+     "first": 129,
+     "last": 179,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 180
+    },
+    "returned": {
+     "count": 41,
+     "first": 128,
+     "last": 178,
+     "firstEqualAfter": 129,
+     "equalThroughEndFrom": 179
+    },
+    "writtenAddress": {
+     "count": 58,
+     "first": 128,
+     "last": 186,
+     "firstEqualAfter": 134,
+     "equalThroughEndFrom": 187
+    },
+    "weights": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "state": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "agent": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "unforced": {
+     "count": 39,
+     "first": 133,
+     "last": 185,
+     "firstEqualAfter": 134,
+     "equalThroughEndFrom": 186
+    },
+    "maxChangedWeights": 4,
+    "sameActionDifferentState": 88,
+    "exposureCounts": [
+     [
+      24,
+      0,
+      0,
+      48,
+      1,
+      0,
+      45,
+      10
+     ],
+     [
+      23,
+      0,
+      5,
+      42,
+      3,
+      0,
+      41,
+      14
+     ]
+    ],
+    "observedObjects": [
+     [
+      0,
+      3,
+      4,
+      6,
+      7
+     ],
+     [
+      0,
+      2,
+      3,
+      4,
+      6,
+      7
+     ]
+    ],
+    "met": [
+     119,
+     115
+    ],
+    "probe144": {
+     "weightPairsDifferent": 6,
+     "decisionsDifferent": 2,
+     "first": [
+      {
+       "position": 2,
+       "need": 0,
+       "cue": 0,
+       "rng": 49574,
+       "weather": 56546,
+       "weights": [
+        0,
+        6
+       ],
+       "action": 0,
+       "drives": [
+        18,
+        13
+       ]
+      },
+      {
+       "position": 2,
+       "need": 0,
+       "cue": 0,
+       "rng": 49574,
+       "weather": 56546,
+       "weights": [
+        6,
+        6
+       ],
+       "action": 1,
+       "drives": [
+        12,
+        13
+       ]
+      }
+     ]
+    },
+    "probe256": {
+     "weightPairsDifferent": 4,
+     "decisionsDifferent": 1,
+     "first": [
+      {
+       "position": 4,
+       "need": 1,
+       "cue": 2,
+       "rng": 31150,
+       "weather": 25425,
+       "weights": [
+        -6,
+        6
+       ],
+       "action": 1,
+       "drives": [
+        14,
+        25
+       ]
+      },
+      {
+       "position": 4,
+       "need": 1,
+       "cue": 2,
+       "rng": 31150,
+       "weather": 25425,
+       "weights": [
+        6,
+        6
+       ],
+       "action": 0,
+       "drives": [
+        26,
+        25
+       ]
+      }
+     ]
+    }
+   },
+   "movementOnly": {
+    "executed": {
+     "count": 38,
+     "first": 129,
+     "last": 185,
+     "firstEqualAfter": 131,
+     "equalThroughEndFrom": 186
+    },
+    "proposed": {
+     "count": 38,
+     "first": 129,
+     "last": 185,
+     "firstEqualAfter": 131,
+     "equalThroughEndFrom": 186
+    },
+    "arrival": {
+     "count": 52,
+     "first": 128,
+     "last": 185,
+     "firstEqualAfter": 129,
+     "equalThroughEndFrom": 186
+    },
+    "cue": {
+     "count": 52,
+     "first": 129,
+     "last": 186,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 187
+    },
+    "need": {
+     "count": 45,
+     "first": 130,
+     "last": 179,
+     "firstEqualAfter": 133,
+     "equalThroughEndFrom": 180
+    },
+    "returned": {
+     "count": 45,
+     "first": 129,
+     "last": 178,
+     "firstEqualAfter": 132,
+     "equalThroughEndFrom": 179
+    },
+    "writtenAddress": {
+     "count": 58,
+     "first": 129,
+     "last": 186,
+     "firstEqualAfter": 187,
+     "equalThroughEndFrom": 187
+    },
+    "weights": {
+     "count": 127,
+     "first": 129,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "state": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "agent": {
+     "count": 127,
+     "first": 129,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "unforced": {
+     "count": 38,
+     "first": 129,
+     "last": 185,
+     "firstEqualAfter": 131,
+     "equalThroughEndFrom": 186
+    },
+    "maxChangedWeights": 10,
+    "sameActionDifferentState": 90,
+    "exposureCounts": [
+     [
+      24,
+      6,
+      1,
+      43,
+      5,
+      6,
+      34,
+      9
+     ],
+     [
+      23,
+      0,
+      5,
+      42,
+      3,
+      0,
+      41,
+      14
+     ]
+    ],
+    "observedObjects": [
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     [
+      0,
+      2,
+      3,
+      4,
+      6,
+      7
+     ]
+    ],
+    "met": [
+     121,
+     115
+    ],
+    "probe144": {
+     "weightPairsDifferent": 10,
+     "decisionsDifferent": 4,
+     "first": [
+      {
+       "position": 3,
+       "need": 0,
+       "cue": 7,
+       "rng": 49574,
+       "weather": 56546,
+       "weights": [
+        -6,
+        -3
+       ],
+       "action": 0,
+       "drives": [
+        24,
+        22
+       ]
+      },
+      {
+       "position": 3,
+       "need": 0,
+       "cue": 7,
+       "rng": 49574,
+       "weather": 56546,
+       "weights": [
+        6,
+        -6
+       ],
+       "action": 1,
+       "drives": [
+        12,
+        25
+       ]
+      }
+     ]
+    },
+    "probe256": {
+     "weightPairsDifferent": 10,
+     "decisionsDifferent": 3,
+     "first": [
+      {
+       "position": 4,
+       "need": 1,
+       "cue": 2,
+       "rng": 31150,
+       "weather": 25425,
+       "weights": [
+        -6,
+        3
+       ],
+       "action": 1,
+       "drives": [
+        14,
+        22
+       ]
+      },
+      {
+       "position": 4,
+       "need": 1,
+       "cue": 2,
+       "rng": 31150,
+       "weather": 25425,
+       "weights": [
+        6,
+        6
+       ],
+       "action": 0,
+       "drives": [
+        26,
+        25
+       ]
+      }
+     ]
+    }
+   },
+   "outcomeOnly": {
+    "executed": {
+     "count": 8,
+     "first": 128,
+     "last": 148,
+     "firstEqualAfter": 131,
+     "equalThroughEndFrom": 149
+    },
+    "proposed": {
+     "count": 7,
+     "first": 129,
+     "last": 148,
+     "firstEqualAfter": 131,
+     "equalThroughEndFrom": 149
+    },
+    "arrival": {
+     "count": 28,
+     "first": 129,
+     "last": 156,
+     "firstEqualAfter": 157,
+     "equalThroughEndFrom": 157
+    },
+    "cue": {
+     "count": 28,
+     "first": 130,
+     "last": 157,
+     "firstEqualAfter": 158,
+     "equalThroughEndFrom": 158
+    },
+    "need": {
+     "count": 16,
+     "first": 129,
+     "last": 148,
+     "firstEqualAfter": 131,
+     "equalThroughEndFrom": 149
+    },
+    "returned": {
+     "count": 16,
+     "first": 128,
+     "last": 147,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 148
+    },
+    "writtenAddress": {
+     "count": 30,
+     "first": 128,
+     "last": 157,
+     "firstEqualAfter": 158,
+     "equalThroughEndFrom": 158
+    },
+    "weights": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "state": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "agent": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "unforced": {
+     "count": 7,
+     "first": 129,
+     "last": 148,
+     "firstEqualAfter": 131,
+     "equalThroughEndFrom": 149
+    },
+    "maxChangedWeights": 9,
+    "sameActionDifferentState": 120,
+    "exposureCounts": [
+     [
+      24,
+      0,
+      0,
+      48,
+      1,
+      0,
+      45,
+      10
+     ],
+     [
+      24,
+      6,
+      1,
+      43,
+      5,
+      6,
+      34,
+      9
+     ]
+    ],
+    "observedObjects": [
+     [
+      0,
+      3,
+      4,
+      6,
+      7
+     ],
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    ],
+    "met": [
+     119,
+     121
+    ],
+    "probe144": {
+     "weightPairsDifferent": 12,
+     "decisionsDifferent": 6,
+     "first": [
+      {
+       "position": 2,
+       "need": 0,
+       "cue": 0,
+       "rng": 49574,
+       "weather": 56546,
+       "weights": [
+        0,
+        6
+       ],
+       "action": 0,
+       "drives": [
+        18,
+        13
+       ]
+      },
+      {
+       "position": 2,
+       "need": 0,
+       "cue": 0,
+       "rng": 49574,
+       "weather": 56546,
+       "weights": [
+        6,
+        6
+       ],
+       "action": 1,
+       "drives": [
+        12,
+        13
+       ]
+      }
+     ]
+    },
+    "probe256": {
+     "weightPairsDifferent": 10,
+     "decisionsDifferent": 2,
+     "first": [
+      {
+       "position": 6,
+       "need": 0,
+       "cue": 1,
+       "rng": 31150,
+       "weather": 25425,
+       "weights": [
+        -3,
+        -3
+       ],
+       "action": 0,
+       "drives": [
+        23,
+        22
+       ]
+      },
+      {
+       "position": 6,
+       "need": 0,
+       "cue": 1,
+       "rng": 31150,
+       "weather": 25425,
+       "weights": [
+        6,
+        -6
+       ],
+       "action": 1,
+       "drives": [
+        14,
+        25
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": 1003,
+   "environment": "rich",
+   "total": {
+    "executed": {
+     "count": 32,
+     "first": 128,
+     "last": 185,
+     "firstEqualAfter": 131,
+     "equalThroughEndFrom": 186
+    },
+    "proposed": {
+     "count": 31,
+     "first": 129,
+     "last": 185,
+     "firstEqualAfter": 131,
+     "equalThroughEndFrom": 186
+    },
+    "arrival": {
+     "count": 52,
+     "first": 128,
+     "last": 185,
+     "firstEqualAfter": 129,
+     "equalThroughEndFrom": 186
+    },
+    "cue": {
+     "count": 52,
+     "first": 129,
+     "last": 186,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 187
+    },
+    "need": {
+     "count": 38,
+     "first": 129,
+     "last": 179,
+     "firstEqualAfter": 136,
+     "equalThroughEndFrom": 180
+    },
+    "returned": {
+     "count": 38,
+     "first": 128,
+     "last": 178,
+     "firstEqualAfter": 135,
+     "equalThroughEndFrom": 179
+    },
+    "writtenAddress": {
+     "count": 58,
+     "first": 128,
+     "last": 186,
+     "firstEqualAfter": 164,
+     "equalThroughEndFrom": 187
+    },
+    "weights": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "state": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "agent": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "unforced": {
+     "count": 31,
+     "first": 129,
+     "last": 185,
+     "firstEqualAfter": 131,
+     "equalThroughEndFrom": 186
+    },
+    "maxChangedWeights": 10,
+    "sameActionDifferentState": 96,
+    "exposureCounts": [
+     [
+      20,
+      0,
+      6,
+      46,
+      4,
+      0,
+      39,
+      13
+     ],
+     [
+      17,
+      7,
+      7,
+      37,
+      12,
+      3,
+      36,
+      9
+     ]
+    ],
+    "observedObjects": [
+     [
+      0,
+      2,
+      3,
+      4,
+      6,
+      7
+     ],
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    ],
+    "met": [
+     117,
+     117
+    ],
+    "probe144": {
+     "weightPairsDifferent": 10,
+     "decisionsDifferent": 4,
+     "first": [
+      {
+       "position": 2,
+       "need": 0,
+       "cue": 0,
+       "rng": 49574,
+       "weather": 56546,
+       "weights": [
+        3,
+        6
+       ],
+       "action": 0,
+       "drives": [
+        15,
+        13
+       ]
+      },
+      {
+       "position": 2,
+       "need": 0,
+       "cue": 0,
+       "rng": 49574,
+       "weather": 56546,
+       "weights": [
+        3,
+        3
+       ],
+       "action": 1,
+       "drives": [
+        15,
+        16
+       ]
+      }
+     ]
+    },
+    "probe256": {
+     "weightPairsDifferent": 6,
+     "decisionsDifferent": 2,
+     "first": [
+      {
+       "position": 4,
+       "need": 0,
+       "cue": 2,
+       "rng": 31150,
+       "weather": 25425,
+       "weights": [
+        6,
+        6
+       ],
+       "action": 0,
+       "drives": [
+        14,
+        13
+       ]
+      },
+      {
+       "position": 4,
+       "need": 0,
+       "cue": 2,
+       "rng": 31150,
+       "weather": 25425,
+       "weights": [
+        0,
+        -6
+       ],
+       "action": 1,
+       "drives": [
+        20,
+        25
+       ]
+      }
+     ]
+    }
+   },
+   "movementOnly": {
+    "executed": {
+     "count": 29,
+     "first": 132,
+     "last": 185,
+     "firstEqualAfter": 136,
+     "equalThroughEndFrom": 186
+    },
+    "proposed": {
+     "count": 29,
+     "first": 132,
+     "last": 185,
+     "firstEqualAfter": 136,
+     "equalThroughEndFrom": 186
+    },
+    "arrival": {
+     "count": 53,
+     "first": 128,
+     "last": 185,
+     "firstEqualAfter": 132,
+     "equalThroughEndFrom": 186
+    },
+    "cue": {
+     "count": 53,
+     "first": 129,
+     "last": 186,
+     "firstEqualAfter": 133,
+     "equalThroughEndFrom": 187
+    },
+    "need": {
+     "count": 36,
+     "first": 131,
+     "last": 179,
+     "firstEqualAfter": 136,
+     "equalThroughEndFrom": 180
+    },
+    "returned": {
+     "count": 36,
+     "first": 130,
+     "last": 178,
+     "firstEqualAfter": 135,
+     "equalThroughEndFrom": 179
+    },
+    "writtenAddress": {
+     "count": 57,
+     "first": 129,
+     "last": 186,
+     "firstEqualAfter": 164,
+     "equalThroughEndFrom": 187
+    },
+    "weights": {
+     "count": 127,
+     "first": 129,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "state": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "agent": {
+     "count": 127,
+     "first": 129,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "unforced": {
+     "count": 29,
+     "first": 132,
+     "last": 185,
+     "firstEqualAfter": 136,
+     "equalThroughEndFrom": 186
+    },
+    "maxChangedWeights": 10,
+    "sameActionDifferentState": 99,
+    "exposureCounts": [
+     [
+      20,
+      0,
+      6,
+      46,
+      4,
+      0,
+      40,
+      12
+     ],
+     [
+      17,
+      7,
+      7,
+      37,
+      12,
+      3,
+      36,
+      9
+     ]
+    ],
+    "observedObjects": [
+     [
+      0,
+      2,
+      3,
+      4,
+      6,
+      7
+     ],
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    ],
+    "met": [
+     117,
+     117
+    ],
+    "probe144": {
+     "weightPairsDifferent": 12,
+     "decisionsDifferent": 5,
+     "first": [
+      {
+       "position": 1,
+       "need": 0,
+       "cue": 6,
+       "rng": 49574,
+       "weather": 56546,
+       "weights": [
+        0,
+        3
+       ],
+       "action": 0,
+       "drives": [
+        18,
+        16
+       ]
+      },
+      {
+       "position": 1,
+       "need": 0,
+       "cue": 6,
+       "rng": 49574,
+       "weather": 56546,
+       "weights": [
+        0,
+        0
+       ],
+       "action": 1,
+       "drives": [
+        18,
+        19
+       ]
+      }
+     ]
+    },
+    "probe256": {
+     "weightPairsDifferent": 6,
+     "decisionsDifferent": 2,
+     "first": [
+      {
+       "position": 4,
+       "need": 0,
+       "cue": 2,
+       "rng": 31150,
+       "weather": 25425,
+       "weights": [
+        6,
+        6
+       ],
+       "action": 0,
+       "drives": [
+        14,
+        13
+       ]
+      },
+      {
+       "position": 4,
+       "need": 0,
+       "cue": 2,
+       "rng": 31150,
+       "weather": 25425,
+       "weights": [
+        0,
+        -6
+       ],
+       "action": 1,
+       "drives": [
+        20,
+        25
+       ]
+      }
+     ]
+    }
+   },
+   "outcomeOnly": {
+    "executed": {
+     "count": 3,
+     "first": 128,
+     "last": 130,
+     "firstEqualAfter": 131,
+     "equalThroughEndFrom": 131
+    },
+    "proposed": {
+     "count": 2,
+     "first": 129,
+     "last": 130,
+     "firstEqualAfter": 131,
+     "equalThroughEndFrom": 131
+    },
+    "arrival": {
+     "count": 1,
+     "first": 129,
+     "last": 129,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 130
+    },
+    "cue": {
+     "count": 1,
+     "first": 130,
+     "last": 130,
+     "firstEqualAfter": 131,
+     "equalThroughEndFrom": 131
+    },
+    "need": {
+     "count": 2,
+     "first": 129,
+     "last": 130,
+     "firstEqualAfter": 131,
+     "equalThroughEndFrom": 131
+    },
+    "returned": {
+     "count": 2,
+     "first": 128,
+     "last": 129,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 130
+    },
+    "writtenAddress": {
+     "count": 3,
+     "first": 128,
+     "last": 130,
+     "firstEqualAfter": 131,
+     "equalThroughEndFrom": 131
+    },
+    "weights": {
+     "count": 27,
+     "first": 128,
+     "last": 155,
+     "firstEqualAfter": 129,
+     "equalThroughEndFrom": 156
+    },
+    "state": {
+     "count": 28,
+     "first": 128,
+     "last": 155,
+     "firstEqualAfter": 156,
+     "equalThroughEndFrom": 156
+    },
+    "agent": {
+     "count": 28,
+     "first": 128,
+     "last": 155,
+     "firstEqualAfter": 156,
+     "equalThroughEndFrom": 156
+    },
+    "unforced": {
+     "count": 2,
+     "first": 129,
+     "last": 130,
+     "firstEqualAfter": 131,
+     "equalThroughEndFrom": 131
+    },
+    "maxChangedWeights": 2,
+    "sameActionDifferentState": 25,
+    "exposureCounts": [
+     [
+      20,
+      0,
+      6,
+      46,
+      4,
+      0,
+      39,
+      13
+     ],
+     [
+      20,
+      0,
+      6,
+      46,
+      4,
+      0,
+      40,
+      12
+     ]
+    ],
+    "observedObjects": [
+     [
+      0,
+      2,
+      3,
+      4,
+      6,
+      7
+     ],
+     [
+      0,
+      2,
+      3,
+      4,
+      6,
+      7
+     ]
+    ],
+    "met": [
+     117,
+     117
+    ],
+    "probe144": {
+     "weightPairsDifferent": 2,
+     "decisionsDifferent": 1,
+     "first": [
+      {
+       "position": 1,
+       "need": 0,
+       "cue": 6,
+       "rng": 49574,
+       "weather": 56546,
+       "weights": [
+        0,
+        0
+       ],
+       "action": 1,
+       "drives": [
+        18,
+        19
+       ]
+      },
+      {
+       "position": 1,
+       "need": 0,
+       "cue": 6,
+       "rng": 49574,
+       "weather": 56546,
+       "weights": [
+        0,
+        3
+       ],
+       "action": 0,
+       "drives": [
+        18,
+        16
+       ]
+      }
+     ]
+    },
+    "probe256": {
+     "weightPairsDifferent": 0,
+     "decisionsDifferent": 0,
+     "first": null
+    }
+   }
+  },
+  {
+   "id": 1004,
+   "environment": "stable",
+   "total": {
+    "executed": {
+     "count": 26,
+     "first": 128,
+     "last": 225,
+     "firstEqualAfter": 129,
+     "equalThroughEndFrom": 226
+    },
+    "proposed": {
+     "count": 25,
+     "first": 131,
+     "last": 225,
+     "firstEqualAfter": 132,
+     "equalThroughEndFrom": 226
+    },
+    "arrival": {
+     "count": 58,
+     "first": 128,
+     "last": 227,
+     "firstEqualAfter": 131,
+     "equalThroughEndFrom": 228
+    },
+    "cue": {
+     "count": 58,
+     "first": 129,
+     "last": 228,
+     "firstEqualAfter": 132,
+     "equalThroughEndFrom": 229
+    },
+    "need": {
+     "count": 25,
+     "first": 129,
+     "last": 198,
+     "firstEqualAfter": 131,
+     "equalThroughEndFrom": 199
+    },
+    "returned": {
+     "count": 25,
+     "first": 128,
+     "last": 197,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 198
+    },
+    "writtenAddress": {
+     "count": 65,
+     "first": 128,
+     "last": 228,
+     "firstEqualAfter": 132,
+     "equalThroughEndFrom": 229
+    },
+    "weights": {
+     "count": 82,
+     "first": 128,
+     "last": 209,
+     "firstEqualAfter": 210,
+     "equalThroughEndFrom": 210
+    },
+    "state": {
+     "count": 100,
+     "first": 128,
+     "last": 227,
+     "firstEqualAfter": 228,
+     "equalThroughEndFrom": 228
+    },
+    "agent": {
+     "count": 88,
+     "first": 128,
+     "last": 225,
+     "firstEqualAfter": 210,
+     "equalThroughEndFrom": 226
+    },
+    "unforced": {
+     "count": 25,
+     "first": 131,
+     "last": 225,
+     "firstEqualAfter": 132,
+     "equalThroughEndFrom": 226
+    },
+    "maxChangedWeights": 6,
+    "sameActionDifferentState": 74,
+    "exposureCounts": [
+     [
+      29,
+      2,
+      14,
+      22,
+      11,
+      0,
+      27,
+      23
+     ],
+     [
+      23,
+      9,
+      26,
+      18,
+      16,
+      0,
+      22,
+      14
+     ]
+    ],
+    "observedObjects": [
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7
+     ],
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7
+     ]
+    ],
+    "met": [
+     107,
+     109
+    ],
+    "probe144": {
+     "weightPairsDifferent": 6,
+     "decisionsDifferent": 2,
+     "first": [
+      {
+       "position": 2,
+       "need": 1,
+       "cue": 0,
+       "rng": 52704,
+       "weather": 42904,
+       "weights": [
+        -3,
+        -6
+       ],
+       "action": 0,
+       "drives": [
+        14,
+        13
+       ]
+      },
+      {
+       "position": 2,
+       "need": 1,
+       "cue": 0,
+       "rng": 52704,
+       "weather": 42904,
+       "weights": [
+        -6,
+        -3
+       ],
+       "action": 1,
+       "drives": [
+        11,
+        16
+       ]
+      }
+     ]
+    },
+    "probe256": {
+     "weightPairsDifferent": 0,
+     "decisionsDifferent": 0,
+     "first": null
+    }
+   },
+   "movementOnly": {
+    "executed": {
+     "count": 27,
+     "first": 129,
+     "last": 225,
+     "firstEqualAfter": 132,
+     "equalThroughEndFrom": 226
+    },
+    "proposed": {
+     "count": 27,
+     "first": 129,
+     "last": 225,
+     "firstEqualAfter": 132,
+     "equalThroughEndFrom": 226
+    },
+    "arrival": {
+     "count": 58,
+     "first": 128,
+     "last": 227,
+     "firstEqualAfter": 131,
+     "equalThroughEndFrom": 228
+    },
+    "cue": {
+     "count": 58,
+     "first": 129,
+     "last": 228,
+     "firstEqualAfter": 132,
+     "equalThroughEndFrom": 229
+    },
+    "need": {
+     "count": 23,
+     "first": 140,
+     "last": 198,
+     "firstEqualAfter": 141,
+     "equalThroughEndFrom": 199
+    },
+    "returned": {
+     "count": 23,
+     "first": 139,
+     "last": 197,
+     "firstEqualAfter": 140,
+     "equalThroughEndFrom": 198
+    },
+    "writtenAddress": {
+     "count": 64,
+     "first": 129,
+     "last": 228,
+     "firstEqualAfter": 132,
+     "equalThroughEndFrom": 229
+    },
+    "weights": {
+     "count": 81,
+     "first": 129,
+     "last": 209,
+     "firstEqualAfter": 210,
+     "equalThroughEndFrom": 210
+    },
+    "state": {
+     "count": 100,
+     "first": 128,
+     "last": 227,
+     "firstEqualAfter": 228,
+     "equalThroughEndFrom": 228
+    },
+    "agent": {
+     "count": 87,
+     "first": 129,
+     "last": 225,
+     "firstEqualAfter": 210,
+     "equalThroughEndFrom": 226
+    },
+    "unforced": {
+     "count": 27,
+     "first": 129,
+     "last": 225,
+     "firstEqualAfter": 132,
+     "equalThroughEndFrom": 226
+    },
+    "maxChangedWeights": 5,
+    "sameActionDifferentState": 73,
+    "exposureCounts": [
+     [
+      29,
+      2,
+      14,
+      22,
+      11,
+      0,
+      28,
+      22
+     ],
+     [
+      23,
+      9,
+      26,
+      18,
+      16,
+      0,
+      22,
+      14
+     ]
+    ],
+    "observedObjects": [
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7
+     ],
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7
+     ]
+    ],
+    "met": [
+     109,
+     109
+    ],
+    "probe144": {
+     "weightPairsDifferent": 6,
+     "decisionsDifferent": 2,
+     "first": [
+      {
+       "position": 2,
+       "need": 1,
+       "cue": 0,
+       "rng": 52704,
+       "weather": 42904,
+       "weights": [
+        0,
+        -3
+       ],
+       "action": 0,
+       "drives": [
+        17,
+        16
+       ]
+      },
+      {
+       "position": 2,
+       "need": 1,
+       "cue": 0,
+       "rng": 52704,
+       "weather": 42904,
+       "weights": [
+        -6,
+        -3
+       ],
+       "action": 1,
+       "drives": [
+        11,
+        16
+       ]
+      }
+     ]
+    },
+    "probe256": {
+     "weightPairsDifferent": 0,
+     "decisionsDifferent": 0,
+     "first": null
+    }
+   },
+   "outcomeOnly": {
+    "executed": {
+     "count": 3,
+     "first": 128,
+     "last": 130,
+     "firstEqualAfter": 131,
+     "equalThroughEndFrom": 131
+    },
+    "proposed": {
+     "count": 2,
+     "first": 129,
+     "last": 130,
+     "firstEqualAfter": 131,
+     "equalThroughEndFrom": 131
+    },
+    "arrival": {
+     "count": 1,
+     "first": 129,
+     "last": 129,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 130
+    },
+    "cue": {
+     "count": 1,
+     "first": 130,
+     "last": 130,
+     "firstEqualAfter": 131,
+     "equalThroughEndFrom": 131
+    },
+    "need": {
+     "count": 2,
+     "first": 129,
+     "last": 130,
+     "firstEqualAfter": 131,
+     "equalThroughEndFrom": 131
+    },
+    "returned": {
+     "count": 2,
+     "first": 128,
+     "last": 129,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 130
+    },
+    "writtenAddress": {
+     "count": 3,
+     "first": 128,
+     "last": 130,
+     "firstEqualAfter": 131,
+     "equalThroughEndFrom": 131
+    },
+    "weights": {
+     "count": 76,
+     "first": 128,
+     "last": 203,
+     "firstEqualAfter": 204,
+     "equalThroughEndFrom": 204
+    },
+    "state": {
+     "count": 76,
+     "first": 128,
+     "last": 203,
+     "firstEqualAfter": 204,
+     "equalThroughEndFrom": 204
+    },
+    "agent": {
+     "count": 76,
+     "first": 128,
+     "last": 203,
+     "firstEqualAfter": 204,
+     "equalThroughEndFrom": 204
+    },
+    "unforced": {
+     "count": 2,
+     "first": 129,
+     "last": 130,
+     "firstEqualAfter": 131,
+     "equalThroughEndFrom": 131
+    },
+    "maxChangedWeights": 4,
+    "sameActionDifferentState": 73,
+    "exposureCounts": [
+     [
+      29,
+      2,
+      14,
+      22,
+      11,
+      0,
+      27,
+      23
+     ],
+     [
+      29,
+      2,
+      14,
+      22,
+      11,
+      0,
+      28,
+      22
+     ]
+    ],
+    "observedObjects": [
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7
+     ],
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7
+     ]
+    ],
+    "met": [
+     107,
+     109
+    ],
+    "probe144": {
+     "weightPairsDifferent": 4,
+     "decisionsDifferent": 0,
+     "first": null
+    },
+    "probe256": {
+     "weightPairsDifferent": 0,
+     "decisionsDifferent": 0,
+     "first": null
+    }
+   }
+  },
+  {
+   "id": 1004,
+   "environment": "volatile",
+   "total": {
+    "executed": {
+     "count": 27,
+     "first": 128,
+     "last": 219,
+     "firstEqualAfter": 129,
+     "equalThroughEndFrom": 220
+    },
+    "proposed": {
+     "count": 26,
+     "first": 130,
+     "last": 219,
+     "firstEqualAfter": 133,
+     "equalThroughEndFrom": 220
+    },
+    "arrival": {
+     "count": 33,
+     "first": 128,
+     "last": 218,
+     "firstEqualAfter": 136,
+     "equalThroughEndFrom": 219
+    },
+    "cue": {
+     "count": 33,
+     "first": 129,
+     "last": 219,
+     "firstEqualAfter": 137,
+     "equalThroughEndFrom": 220
+    },
+    "need": {
+     "count": 22,
+     "first": 129,
+     "last": 219,
+     "firstEqualAfter": 132,
+     "equalThroughEndFrom": 220
+    },
+    "returned": {
+     "count": 22,
+     "first": 128,
+     "last": 218,
+     "firstEqualAfter": 131,
+     "equalThroughEndFrom": 219
+    },
+    "writtenAddress": {
+     "count": 42,
+     "first": 128,
+     "last": 219,
+     "firstEqualAfter": 137,
+     "equalThroughEndFrom": 220
+    },
+    "weights": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "state": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "agent": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "unforced": {
+     "count": 26,
+     "first": 130,
+     "last": 219,
+     "firstEqualAfter": 133,
+     "equalThroughEndFrom": 220
+    },
+    "maxChangedWeights": 8,
+    "sameActionDifferentState": 101,
+    "exposureCounts": [
+     [
+      24,
+      8,
+      15,
+      21,
+      15,
+      1,
+      24,
+      20
+     ],
+     [
+      26,
+      9,
+      9,
+      23,
+      12,
+      5,
+      29,
+      15
+     ]
+    ],
+    "observedObjects": [
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    ],
+    "met": [
+     108,
+     108
+    ],
+    "probe144": {
+     "weightPairsDifferent": 10,
+     "decisionsDifferent": 3,
+     "first": [
+      {
+       "position": 2,
+       "need": 1,
+       "cue": 0,
+       "rng": 52704,
+       "weather": 42904,
+       "weights": [
+        3,
+        3
+       ],
+       "action": 1,
+       "drives": [
+        20,
+        22
+       ]
+      },
+      {
+       "position": 2,
+       "need": 1,
+       "cue": 0,
+       "rng": 52704,
+       "weather": 42904,
+       "weights": [
+        6,
+        0
+       ],
+       "action": 0,
+       "drives": [
+        23,
+        19
+       ]
+      }
+     ]
+    },
+    "probe256": {
+     "weightPairsDifferent": 2,
+     "decisionsDifferent": 1,
+     "first": [
+      {
+       "position": 7,
+       "need": 0,
+       "cue": 5,
+       "rng": 33422,
+       "weather": 9448,
+       "weights": [
+        6,
+        6
+       ],
+       "action": 0,
+       "drives": [
+        14,
+        11
+       ]
+      },
+      {
+       "position": 7,
+       "need": 0,
+       "cue": 5,
+       "rng": 33422,
+       "weather": 9448,
+       "weights": [
+        6,
+        0
+       ],
+       "action": 1,
+       "drives": [
+        14,
+        17
+       ]
+      }
+     ]
+    }
+   },
+   "movementOnly": {
+    "executed": {
+     "count": 14,
+     "first": 129,
+     "last": 231,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 232
+    },
+    "proposed": {
+     "count": 14,
+     "first": 129,
+     "last": 231,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 232
+    },
+    "arrival": {
+     "count": 16,
+     "first": 128,
+     "last": 231,
+     "firstEqualAfter": 129,
+     "equalThroughEndFrom": 232
+    },
+    "cue": {
+     "count": 16,
+     "first": 129,
+     "last": 232,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 233
+    },
+    "need": {
+     "count": 18,
+     "first": 145,
+     "last": 232,
+     "firstEqualAfter": 150,
+     "equalThroughEndFrom": 233
+    },
+    "returned": {
+     "count": 18,
+     "first": 144,
+     "last": 231,
+     "firstEqualAfter": 149,
+     "equalThroughEndFrom": 232
+    },
+    "writtenAddress": {
+     "count": 21,
+     "first": 129,
+     "last": 232,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 233
+    },
+    "weights": {
+     "count": 126,
+     "first": 129,
+     "last": 254,
+     "firstEqualAfter": 255,
+     "equalThroughEndFrom": 255
+    },
+    "state": {
+     "count": 127,
+     "first": 128,
+     "last": 254,
+     "firstEqualAfter": 255,
+     "equalThroughEndFrom": 255
+    },
+    "agent": {
+     "count": 126,
+     "first": 129,
+     "last": 254,
+     "firstEqualAfter": 255,
+     "equalThroughEndFrom": 255
+    },
+    "unforced": {
+     "count": 14,
+     "first": 129,
+     "last": 231,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 232
+    },
+    "maxChangedWeights": 2,
+    "sameActionDifferentState": 113,
+    "exposureCounts": [
+     [
+      24,
+      9,
+      12,
+      21,
+      14,
+      5,
+      27,
+      16
+     ],
+     [
+      26,
+      9,
+      9,
+      23,
+      12,
+      5,
+      29,
+      15
+     ]
+    ],
+    "observedObjects": [
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    ],
+    "met": [
+     108,
+     108
+    ],
+    "probe144": {
+     "weightPairsDifferent": 4,
+     "decisionsDifferent": 1,
+     "first": [
+      {
+       "position": 2,
+       "need": 1,
+       "cue": 0,
+       "rng": 52704,
+       "weather": 42904,
+       "weights": [
+        6,
+        3
+       ],
+       "action": 1,
+       "drives": [
+        23,
+        22
+       ]
+      },
+      {
+       "position": 2,
+       "need": 1,
+       "cue": 0,
+       "rng": 52704,
+       "weather": 42904,
+       "weights": [
+        6,
+        0
+       ],
+       "action": 0,
+       "drives": [
+        23,
+        19
+       ]
+      }
+     ]
+    },
+    "probe256": {
+     "weightPairsDifferent": 0,
+     "decisionsDifferent": 0,
+     "first": null
+    }
+   },
+   "outcomeOnly": {
+    "executed": {
+     "count": 29,
+     "first": 128,
+     "last": 231,
+     "firstEqualAfter": 133,
+     "equalThroughEndFrom": 232
+    },
+    "proposed": {
+     "count": 28,
+     "first": 129,
+     "last": 231,
+     "firstEqualAfter": 133,
+     "equalThroughEndFrom": 232
+    },
+    "arrival": {
+     "count": 39,
+     "first": 129,
+     "last": 231,
+     "firstEqualAfter": 136,
+     "equalThroughEndFrom": 232
+    },
+    "cue": {
+     "count": 39,
+     "first": 130,
+     "last": 232,
+     "firstEqualAfter": 137,
+     "equalThroughEndFrom": 233
+    },
+    "need": {
+     "count": 30,
+     "first": 129,
+     "last": 232,
+     "firstEqualAfter": 132,
+     "equalThroughEndFrom": 233
+    },
+    "returned": {
+     "count": 30,
+     "first": 128,
+     "last": 231,
+     "firstEqualAfter": 131,
+     "equalThroughEndFrom": 232
+    },
+    "writtenAddress": {
+     "count": 49,
+     "first": 128,
+     "last": 232,
+     "firstEqualAfter": 137,
+     "equalThroughEndFrom": 233
+    },
+    "weights": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "state": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "agent": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "unforced": {
+     "count": 28,
+     "first": 129,
+     "last": 231,
+     "firstEqualAfter": 133,
+     "equalThroughEndFrom": 232
+    },
+    "maxChangedWeights": 8,
+    "sameActionDifferentState": 99,
+    "exposureCounts": [
+     [
+      24,
+      8,
+      15,
+      21,
+      15,
+      1,
+      24,
+      20
+     ],
+     [
+      24,
+      9,
+      12,
+      21,
+      14,
+      5,
+      27,
+      16
+     ]
+    ],
+    "observedObjects": [
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    ],
+    "met": [
+     108,
+     108
+    ],
+    "probe144": {
+     "weightPairsDifferent": 10,
+     "decisionsDifferent": 2,
+     "first": [
+      {
+       "position": 3,
+       "need": 1,
+       "cue": 7,
+       "rng": 52704,
+       "weather": 42904,
+       "weights": [
+        -6,
+        -3
+       ],
+       "action": 1,
+       "drives": [
+        11,
+        16
+       ]
+      },
+      {
+       "position": 3,
+       "need": 1,
+       "cue": 7,
+       "rng": 52704,
+       "weather": 42904,
+       "weights": [
+        -3,
+        -6
+       ],
+       "action": 0,
+       "drives": [
+        14,
+        13
+       ]
+      }
+     ]
+    },
+    "probe256": {
+     "weightPairsDifferent": 2,
+     "decisionsDifferent": 1,
+     "first": [
+      {
+       "position": 7,
+       "need": 0,
+       "cue": 5,
+       "rng": 33422,
+       "weather": 9448,
+       "weights": [
+        6,
+        6
+       ],
+       "action": 0,
+       "drives": [
+        14,
+        11
+       ]
+      },
+      {
+       "position": 7,
+       "need": 0,
+       "cue": 5,
+       "rng": 33422,
+       "weather": 9448,
+       "weights": [
+        6,
+        0
+       ],
+       "action": 1,
+       "drives": [
+        14,
+        17
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": 1004,
+   "environment": "rich",
+   "total": {
+    "executed": {
+     "count": 28,
+     "first": 128,
+     "last": 200,
+     "firstEqualAfter": 131,
+     "equalThroughEndFrom": 201
+    },
+    "proposed": {
+     "count": 27,
+     "first": 129,
+     "last": 200,
+     "firstEqualAfter": 131,
+     "equalThroughEndFrom": 201
+    },
+    "arrival": {
+     "count": 29,
+     "first": 128,
+     "last": 200,
+     "firstEqualAfter": 132,
+     "equalThroughEndFrom": 201
+    },
+    "cue": {
+     "count": 29,
+     "first": 129,
+     "last": 201,
+     "firstEqualAfter": 133,
+     "equalThroughEndFrom": 202
+    },
+    "need": {
+     "count": 28,
+     "first": 129,
+     "last": 201,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 202
+    },
+    "returned": {
+     "count": 28,
+     "first": 128,
+     "last": 200,
+     "firstEqualAfter": 129,
+     "equalThroughEndFrom": 201
+    },
+    "writtenAddress": {
+     "count": 36,
+     "first": 128,
+     "last": 201,
+     "firstEqualAfter": 133,
+     "equalThroughEndFrom": 202
+    },
+    "weights": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "state": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "agent": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "unforced": {
+     "count": 27,
+     "first": 129,
+     "last": 200,
+     "firstEqualAfter": 131,
+     "equalThroughEndFrom": 201
+    },
+    "maxChangedWeights": 6,
+    "sameActionDifferentState": 100,
+    "exposureCounts": [
+     [
+      28,
+      6,
+      15,
+      19,
+      15,
+      1,
+      24,
+      20
+     ],
+     [
+      22,
+      6,
+      23,
+      15,
+      14,
+      1,
+      24,
+      23
+     ]
+    ],
+    "observedObjects": [
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    ],
+    "met": [
+     113,
+     115
+    ],
+    "probe144": {
+     "weightPairsDifferent": 4,
+     "decisionsDifferent": 1,
+     "first": [
+      {
+       "position": 4,
+       "need": 1,
+       "cue": 2,
+       "rng": 52704,
+       "weather": 42904,
+       "weights": [
+        6,
+        -3
+       ],
+       "action": 0,
+       "drives": [
+        23,
+        16
+       ]
+      },
+      {
+       "position": 4,
+       "need": 1,
+       "cue": 2,
+       "rng": 52704,
+       "weather": 42904,
+       "weights": [
+        0,
+        0
+       ],
+       "action": 1,
+       "drives": [
+        17,
+        19
+       ]
+      }
+     ]
+    },
+    "probe256": {
+     "weightPairsDifferent": 2,
+     "decisionsDifferent": 1,
+     "first": [
+      {
+       "position": 6,
+       "need": 1,
+       "cue": 1,
+       "rng": 33422,
+       "weather": 9448,
+       "weights": [
+        -6,
+        -3
+       ],
+       "action": 0,
+       "drives": [
+        14,
+        14
+       ]
+      },
+      {
+       "position": 6,
+       "need": 1,
+       "cue": 1,
+       "rng": 33422,
+       "weather": 9448,
+       "weights": [
+        -6,
+        0
+       ],
+       "action": 1,
+       "drives": [
+        14,
+        17
+       ]
+      }
+     ]
+    }
+   },
+   "movementOnly": {
+    "executed": {
+     "count": 27,
+     "first": 129,
+     "last": 200,
+     "firstEqualAfter": 131,
+     "equalThroughEndFrom": 201
+    },
+    "proposed": {
+     "count": 27,
+     "first": 129,
+     "last": 200,
+     "firstEqualAfter": 131,
+     "equalThroughEndFrom": 201
+    },
+    "arrival": {
+     "count": 29,
+     "first": 128,
+     "last": 200,
+     "firstEqualAfter": 132,
+     "equalThroughEndFrom": 201
+    },
+    "cue": {
+     "count": 29,
+     "first": 129,
+     "last": 201,
+     "firstEqualAfter": 133,
+     "equalThroughEndFrom": 202
+    },
+    "need": {
+     "count": 27,
+     "first": 132,
+     "last": 201,
+     "firstEqualAfter": 133,
+     "equalThroughEndFrom": 202
+    },
+    "returned": {
+     "count": 27,
+     "first": 131,
+     "last": 200,
+     "firstEqualAfter": 132,
+     "equalThroughEndFrom": 201
+    },
+    "writtenAddress": {
+     "count": 35,
+     "first": 129,
+     "last": 201,
+     "firstEqualAfter": 133,
+     "equalThroughEndFrom": 202
+    },
+    "weights": {
+     "count": 127,
+     "first": 129,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "state": {
+     "count": 128,
+     "first": 128,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "agent": {
+     "count": 127,
+     "first": 129,
+     "last": 255,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "unforced": {
+     "count": 27,
+     "first": 129,
+     "last": 200,
+     "firstEqualAfter": 131,
+     "equalThroughEndFrom": 201
+    },
+    "maxChangedWeights": 4,
+    "sameActionDifferentState": 101,
+    "exposureCounts": [
+     [
+      28,
+      6,
+      15,
+      19,
+      15,
+      1,
+      24,
+      20
+     ],
+     [
+      22,
+      6,
+      23,
+      15,
+      14,
+      1,
+      24,
+      23
+     ]
+    ],
+    "observedObjects": [
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    ],
+    "met": [
+     113,
+     115
+    ],
+    "probe144": {
+     "weightPairsDifferent": 4,
+     "decisionsDifferent": 1,
+     "first": [
+      {
+       "position": 4,
+       "need": 1,
+       "cue": 2,
+       "rng": 52704,
+       "weather": 42904,
+       "weights": [
+        6,
+        -3
+       ],
+       "action": 0,
+       "drives": [
+        23,
+        16
+       ]
+      },
+      {
+       "position": 4,
+       "need": 1,
+       "cue": 2,
+       "rng": 52704,
+       "weather": 42904,
+       "weights": [
+        0,
+        0
+       ],
+       "action": 1,
+       "drives": [
+        17,
+        19
+       ]
+      }
+     ]
+    },
+    "probe256": {
+     "weightPairsDifferent": 2,
+     "decisionsDifferent": 1,
+     "first": [
+      {
+       "position": 6,
+       "need": 1,
+       "cue": 1,
+       "rng": 33422,
+       "weather": 9448,
+       "weights": [
+        -6,
+        -3
+       ],
+       "action": 0,
+       "drives": [
+        14,
+        14
+       ]
+      },
+      {
+       "position": 6,
+       "need": 1,
+       "cue": 1,
+       "rng": 33422,
+       "weather": 9448,
+       "weights": [
+        -6,
+        0
+       ],
+       "action": 1,
+       "drives": [
+        14,
+        17
+       ]
+      }
+     ]
+    }
+   },
+   "outcomeOnly": {
+    "executed": {
+     "count": 1,
+     "first": 128,
+     "last": 128,
+     "firstEqualAfter": 129,
+     "equalThroughEndFrom": 129
+    },
+    "proposed": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "arrival": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "cue": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "need": {
+     "count": 1,
+     "first": 129,
+     "last": 129,
+     "firstEqualAfter": 130,
+     "equalThroughEndFrom": 130
+    },
+    "returned": {
+     "count": 1,
+     "first": 128,
+     "last": 128,
+     "firstEqualAfter": 129,
+     "equalThroughEndFrom": 129
+    },
+    "writtenAddress": {
+     "count": 1,
+     "first": 128,
+     "last": 128,
+     "firstEqualAfter": 129,
+     "equalThroughEndFrom": 129
+    },
+    "weights": {
+     "count": 14,
+     "first": 128,
+     "last": 141,
+     "firstEqualAfter": 142,
+     "equalThroughEndFrom": 142
+    },
+    "state": {
+     "count": 14,
+     "first": 128,
+     "last": 141,
+     "firstEqualAfter": 142,
+     "equalThroughEndFrom": 142
+    },
+    "agent": {
+     "count": 14,
+     "first": 128,
+     "last": 141,
+     "firstEqualAfter": 142,
+     "equalThroughEndFrom": 142
+    },
+    "unforced": {
+     "count": 0,
+     "first": null,
+     "last": null,
+     "firstEqualAfter": null,
+     "equalThroughEndFrom": null
+    },
+    "maxChangedWeights": 2,
+    "sameActionDifferentState": 13,
+    "exposureCounts": [
+     [
+      28,
+      6,
+      15,
+      19,
+      15,
+      1,
+      24,
+      20
+     ],
+     [
+      28,
+      6,
+      15,
+      19,
+      15,
+      1,
+      24,
+      20
+     ]
+    ],
+    "observedObjects": [
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    ],
+    "met": [
+     113,
+     113
+    ],
+    "probe144": {
+     "weightPairsDifferent": 0,
+     "decisionsDifferent": 0,
+     "first": null
+    },
+    "probe256": {
+     "weightPairsDifferent": 0,
+     "decisionsDifferent": 0,
+     "first": null
+    }
+   }
+  }
+ ],
+ "first": {
+  "natural": [
+   {
+    "t": 128,
+    "scene": 6,
+    "page": 68,
+    "auxPage": 69,
+    "word": 0,
+    "event": "0706fa035a0c",
+    "aux": "1cf7c301130c",
+    "rng": 63260,
+    "external": 451,
+    "gust": 0,
+    "position": 3,
+    "cue": 7,
+    "need": 1,
+    "repeat": 0,
+    "read": [
+     6,
+     -6
+    ],
+    "drives": [
+     26,
+     12
+    ],
+    "explore": 0,
+    "proposed": 0,
+    "forced": false,
+    "executed": 0,
+    "positionOnlyByProposal": false,
+    "returned": 0,
+    "met": 0,
+    "arrival": 2,
+    "readAddresses": [
+     14,
+     15
+    ],
+    "writtenAddress": 14,
+    "old": 6,
+    "updated": 3,
+    "afterDerived": {
+     "id": 1001,
+     "rng": 60984,
+     "age": 129,
+     "seed": 49655,
+     "demand": 1,
+     "pending": 0,
+     "miss": 1,
+     "seen": 3,
+     "prev": 0,
+     "w": [
+      6,
+      -6,
+      -6,
+      6,
+      -6,
+      6,
+      6,
+      -6,
+      6,
+      -6,
+      -6,
+      6,
+      -6,
+      6,
+      3,
+      -6,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "weather": 46305,
+     "pos": 2,
+     "scene": 6,
+     "wiring": 57
+    },
+    "id": 1001,
+    "version": "B-001/83",
+    "source": "rtl",
+    "branch": "stable_natural_a",
+    "origin": "stable_natural_origin",
+    "environment": "423030330639ffff01"
+   },
+   {
+    "t": 129,
+    "scene": 6,
+    "page": 68,
+    "auxPage": 69,
+    "word": 1,
+    "event": "0c06fa031f08",
+    "aux": "38eee1b4120c",
+    "rng": 60984,
+    "external": 46305,
+    "gust": 1,
+    "position": 2,
+    "cue": 0,
+    "need": 1,
+    "repeat": 1,
+    "read": [
+     6,
+     -6
+    ],
+    "drives": [
+     31,
+     8
+    ],
+    "explore": 0,
+    "proposed": 0,
+    "forced": false,
+    "executed": 0,
+    "positionOnlyByProposal": false,
+    "returned": 0,
+    "met": 0,
+    "arrival": 2,
+    "readAddresses": [
+     0,
+     1
+    ],
+    "writtenAddress": 0,
+    "old": 6,
+    "updated": 3,
+    "afterDerived": {
+     "id": 1001,
+     "rng": 56433,
+     "age": 130,
+     "seed": 49655,
+     "demand": 1,
+     "pending": 1,
+     "miss": 1,
+     "seen": 3,
+     "prev": 0,
+     "w": [
+      3,
+      -6,
+      -6,
+      6,
+      -6,
+      6,
+      6,
+      -6,
+      6,
+      -6,
+      -6,
+      6,
+      -6,
+      6,
+      3,
+      -6,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "weather": 61040,
+     "pos": 2,
+     "scene": 6,
+     "wiring": 57
+    },
+    "id": 1001,
+    "version": "B-001/83",
+    "source": "rtl",
+    "branch": "stable_natural_a",
+    "origin": "stable_natural_origin",
+    "environment": "423030330639ffff01"
+   },
+   {
+    "t": 130,
+    "scene": 6,
+    "page": 68,
+    "auxPage": 69,
+    "word": 2,
+    "event": "fc03fafd1708",
+    "aux": "71dc70ee520c",
+    "rng": 56433,
+    "external": 61040,
+    "gust": -1,
+    "position": 2,
+    "cue": 0,
+    "need": 1,
+    "repeat": 1,
+    "read": [
+     3,
+     -6
+    ],
+    "drives": [
+     23,
+     8
+    ],
+    "explore": 1,
+    "proposed": 1,
+    "forced": false,
+    "executed": 1,
+    "positionOnlyByProposal": false,
+    "returned": 1,
+    "met": 1,
+    "arrival": 2,
+    "readAddresses": [
+     0,
+     1
+    ],
+    "writtenAddress": 1,
+    "old": -6,
+    "updated": -3,
+    "afterDerived": {
+     "id": 1001,
+     "rng": 47331,
+     "age": 131,
+     "seed": 49655,
+     "demand": 0,
+     "pending": 0,
+     "miss": 0,
+     "seen": 3,
+     "prev": 1,
+     "w": [
+      3,
+      -3,
+      -6,
+      6,
+      -6,
+      6,
+      6,
+      -6,
+      6,
+      -6,
+      -6,
+      6,
+      -6,
+      6,
+      3,
+      -6,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "weather": 30520,
+     "pos": 2,
+     "scene": 6,
+     "wiring": 57
+    },
+    "id": 1001,
+    "version": "B-001/83",
+    "source": "rtl",
+    "branch": "stable_natural_a",
+    "origin": "stable_natural_origin",
+    "environment": "423030330639ffff01"
+   }
+  ],
+  "override": [
+   {
+    "t": 128,
+    "scene": 6,
+    "page": 81,
+    "auxPage": 82,
+    "word": 0,
+    "event": "7706fafd5a0c",
+    "aux": "1cf7c301a30c",
+    "rng": 63260,
+    "external": 451,
+    "gust": 0,
+    "position": 3,
+    "cue": 7,
+    "need": 1,
+    "repeat": 0,
+    "read": [
+     6,
+     -6
+    ],
+    "drives": [
+     26,
+     12
+    ],
+    "explore": 0,
+    "proposed": 0,
+    "forced": true,
+    "executed": 1,
+    "positionOnlyByProposal": false,
+    "returned": 1,
+    "met": 1,
+    "arrival": 4,
+    "readAddresses": [
+     14,
+     15
+    ],
+    "writtenAddress": 15,
+    "old": -6,
+    "updated": -3,
+    "afterDerived": {
+     "id": 1001,
+     "rng": 60984,
+     "age": 129,
+     "seed": 49655,
+     "demand": 0,
+     "pending": 0,
+     "miss": 0,
+     "seen": 3,
+     "prev": 1,
+     "w": [
+      6,
+      -6,
+      -6,
+      6,
+      -6,
+      6,
+      6,
+      -6,
+      6,
+      -6,
+      -6,
+      6,
+      -6,
+      6,
+      6,
+      -3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "weather": 46305,
+     "pos": 4,
+     "scene": 6,
+     "wiring": 57
+    },
+    "id": 1001,
+    "version": "B-001/83",
+    "source": "rtl",
+    "branch": "stable_override_a",
+    "origin": "stable_override_origin",
+    "environment": "423030330e39800001"
+   },
+   {
+    "t": 129,
+    "scene": 6,
+    "page": 81,
+    "auxPage": 82,
+    "word": 1,
+    "event": "22fa06fd190e",
+    "aux": "38eee1b4240c",
+    "rng": 60984,
+    "external": 46305,
+    "gust": 1,
+    "position": 4,
+    "cue": 2,
+    "need": 0,
+    "repeat": 0,
+    "read": [
+     -6,
+     6
+    ],
+    "drives": [
+     25,
+     14
+    ],
+    "explore": 0,
+    "proposed": 0,
+    "forced": false,
+    "executed": 0,
+    "positionOnlyByProposal": false,
+    "returned": 1,
+    "met": 0,
+    "arrival": 4,
+    "readAddresses": [
+     4,
+     5
+    ],
+    "writtenAddress": 4,
+    "old": -6,
+    "updated": -3,
+    "afterDerived": {
+     "id": 1001,
+     "rng": 56433,
+     "age": 130,
+     "seed": 49655,
+     "demand": 0,
+     "pending": 0,
+     "miss": 1,
+     "seen": 3,
+     "prev": 0,
+     "w": [
+      6,
+      -6,
+      -6,
+      6,
+      -3,
+      6,
+      6,
+      -6,
+      6,
+      -6,
+      -6,
+      6,
+      -6,
+      6,
+      6,
+      -3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "weather": 61040,
+     "pos": 4,
+     "scene": 6,
+     "wiring": 57
+    },
+    "id": 1001,
+    "version": "B-001/83",
+    "source": "rtl",
+    "branch": "stable_override_a",
+    "origin": "stable_override_origin",
+    "environment": "423030330e39800001"
+   },
+   {
+    "t": 130,
+    "scene": 6,
+    "page": 81,
+    "auxPage": 82,
+    "word": 2,
+    "event": "dafd06031708",
+    "aux": "71dc70ee640c",
+    "rng": 56433,
+    "external": 61040,
+    "gust": -1,
+    "position": 4,
+    "cue": 2,
+    "need": 0,
+    "repeat": 1,
+    "read": [
+     -3,
+     6
+    ],
+    "drives": [
+     23,
+     8
+    ],
+    "explore": 1,
+    "proposed": 1,
+    "forced": false,
+    "executed": 1,
+    "positionOnlyByProposal": false,
+    "returned": 0,
+    "met": 1,
+    "arrival": 4,
+    "readAddresses": [
+     4,
+     5
+    ],
+    "writtenAddress": 5,
+    "old": 6,
+    "updated": 3,
+    "afterDerived": {
+     "id": 1001,
+     "rng": 47331,
+     "age": 131,
+     "seed": 49655,
+     "demand": 1,
+     "pending": 0,
+     "miss": 0,
+     "seen": 3,
+     "prev": 1,
+     "w": [
+      6,
+      -6,
+      -6,
+      6,
+      -3,
+      3,
+      6,
+      -6,
+      6,
+      -6,
+      -6,
+      6,
+      -6,
+      6,
+      6,
+      -3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "weather": 30520,
+     "pos": 4,
+     "scene": 6,
+     "wiring": 57
+    },
+    "id": 1001,
+    "version": "B-001/83",
+    "source": "rtl",
+    "branch": "stable_override_a",
+    "origin": "stable_override_origin",
+    "environment": "423030330e39800001"
+   }
+  ],
+  "clutch": [
+   {
+    "t": 128,
+    "scene": 6,
+    "page": 94,
+    "auxPage": 95,
+    "word": 0,
+    "event": "7706fafd5a0c",
+    "aux": "1cf7c301930d",
+    "rng": 63260,
+    "external": 451,
+    "gust": 0,
+    "position": 3,
+    "cue": 7,
+    "need": 1,
+    "repeat": 0,
+    "read": [
+     6,
+     -6
+    ],
+    "drives": [
+     26,
+     12
+    ],
+    "explore": 0,
+    "proposed": 0,
+    "forced": true,
+    "executed": 1,
+    "positionOnlyByProposal": true,
+    "returned": 1,
+    "met": 1,
+    "arrival": 2,
+    "readAddresses": [
+     14,
+     15
+    ],
+    "writtenAddress": 15,
+    "old": -6,
+    "updated": -3,
+    "afterDerived": {
+     "id": 1001,
+     "rng": 60984,
+     "age": 129,
+     "seed": 49655,
+     "demand": 0,
+     "pending": 0,
+     "miss": 0,
+     "seen": 3,
+     "prev": 1,
+     "w": [
+      6,
+      -6,
+      -6,
+      6,
+      -6,
+      6,
+      6,
+      -6,
+      6,
+      -6,
+      -6,
+      6,
+      -6,
+      6,
+      6,
+      -3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "weather": 46305,
+     "pos": 2,
+     "scene": 6,
+     "wiring": 57
+    },
+    "id": 1001,
+    "version": "B-001/83",
+    "source": "rtl",
+    "branch": "stable_clutch_a",
+    "origin": "stable_clutch_origin",
+    "environment": "423030331639800001"
+   },
+   {
+    "t": 129,
+    "scene": 6,
+    "page": 94,
+    "auxPage": 95,
+    "word": 1,
+    "event": "3006fafd0d1a",
+    "aux": "38eee1b4620c",
+    "rng": 60984,
+    "external": 46305,
+    "gust": 1,
+    "position": 2,
+    "cue": 0,
+    "need": 0,
+    "repeat": 0,
+    "read": [
+     6,
+     -6
+    ],
+    "drives": [
+     13,
+     26
+    ],
+    "explore": 0,
+    "proposed": 1,
+    "forced": false,
+    "executed": 1,
+    "positionOnlyByProposal": false,
+    "returned": 1,
+    "met": 0,
+    "arrival": 4,
+    "readAddresses": [
+     0,
+     1
+    ],
+    "writtenAddress": 1,
+    "old": -6,
+    "updated": -3,
+    "afterDerived": {
+     "id": 1001,
+     "rng": 56433,
+     "age": 130,
+     "seed": 49655,
+     "demand": 0,
+     "pending": 0,
+     "miss": 1,
+     "seen": 3,
+     "prev": 1,
+     "w": [
+      6,
+      -3,
+      -6,
+      6,
+      -6,
+      6,
+      6,
+      -6,
+      6,
+      -6,
+      -6,
+      6,
+      -6,
+      6,
+      6,
+      -3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "weather": 61040,
+     "pos": 4,
+     "scene": 6,
+     "wiring": 57
+    },
+    "id": 1001,
+    "version": "B-001/83",
+    "source": "rtl",
+    "branch": "stable_clutch_a",
+    "origin": "stable_clutch_origin",
+    "environment": "423030331639800001"
+   },
+   {
+    "t": 130,
+    "scene": 6,
+    "page": 94,
+    "auxPage": 95,
+    "word": 2,
+    "event": "dafa06031d08",
+    "aux": "71dc70ee640c",
+    "rng": 56433,
+    "external": 61040,
+    "gust": -1,
+    "position": 4,
+    "cue": 2,
+    "need": 0,
+    "repeat": 1,
+    "read": [
+     -6,
+     6
+    ],
+    "drives": [
+     29,
+     8
+    ],
+    "explore": 1,
+    "proposed": 1,
+    "forced": false,
+    "executed": 1,
+    "positionOnlyByProposal": false,
+    "returned": 0,
+    "met": 1,
+    "arrival": 4,
+    "readAddresses": [
+     4,
+     5
+    ],
+    "writtenAddress": 5,
+    "old": 6,
+    "updated": 3,
+    "afterDerived": {
+     "id": 1001,
+     "rng": 47331,
+     "age": 131,
+     "seed": 49655,
+     "demand": 1,
+     "pending": 0,
+     "miss": 0,
+     "seen": 3,
+     "prev": 1,
+     "w": [
+      6,
+      -3,
+      -6,
+      6,
+      -6,
+      3,
+      6,
+      -6,
+      6,
+      -6,
+      -6,
+      6,
+      -6,
+      6,
+      6,
+      -3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "weather": 30520,
+     "pos": 4,
+     "scene": 6,
+     "wiring": 57
+    },
+    "id": 1001,
+    "version": "B-001/83",
+    "source": "rtl",
+    "branch": "stable_clutch_a",
+    "origin": "stable_clutch_origin",
+    "environment": "423030331639800001"
+   }
+  ]
+ },
+ "contrasts": [
+  {
+   "label": "所有影响",
+   "comparison": "total",
+   "pairs": 12,
+   "differentNextCue": 12,
+   "laterCue": 12,
+   "otherLaterProposals": 12,
+   "differentWeights": 12,
+   "diffAt144": 11,
+   "diffAt256": 5,
+   "sameFinal": 3,
+   "differentExposureCounts": 12,
+   "differentObjectSet": 3
+  },
+  {
+   "label": "仅移动改变",
+   "comparison": "movementOnly",
+   "pairs": 12,
+   "differentNextCue": 12,
+   "laterCue": 12,
+   "otherLaterProposals": 12,
+   "differentWeights": 12,
+   "diffAt144": 11,
+   "diffAt256": 7,
+   "sameFinal": 2,
+   "differentExposureCounts": 12,
+   "differentObjectSet": 3
+  },
+  {
+   "label": "位移按原提议，动作和对应返回改变",
+   "comparison": "outcomeOnly",
+   "pairs": 12,
+   "differentNextCue": 0,
+   "laterCue": 8,
+   "otherLaterProposals": 10,
+   "differentWeights": 12,
+   "diffAt144": 8,
+   "diffAt256": 6,
+   "sameFinal": 4,
+   "differentExposureCounts": 10,
+   "differentObjectSet": 2
+  }
+ ]
+}

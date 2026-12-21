@@ -1,0 +1,17 @@
+import fs from 'node:fs';import path from 'node:path';import {fileURLToPath} from 'node:url';import {createHash} from 'node:crypto';import assert from 'node:assert/strict';
+const src=path.dirname(fileURLToPath(import.meta.url)),out=path.join(src,'validation'),get=k=>fs.readFileSync(path.join(src,k),'utf8'),hash=k=>createHash('sha256').update(fs.readFileSync(path.join(out,k))).digest('hex');
+fs.mkdirSync(out,{recursive:true});
+const write=(k,v)=>{if(fs.existsSync(path.join(out,k)))assert.equal(fs.readFileSync(path.join(out,k),'utf8'),v);else fs.writeFileSync(path.join(out,k),v)};
+for(const f of ['selector.py','launch.py'])write(f,get(f));
+const policy=JSON.parse(get('policy.json'));
+policy.authors='Fresh author session, no access to any prior items or results. 12 independent settings by construction, 6 examples per setting. 6 settings each language. Synthetic authored, not an external human evaluation.';
+policy.primary='Unchanged fast vs full on new 72 cases. Require strictly more correct, no fewer correct writes, no more false writes or misses and lower billed input tokens. Also report against legacy and guard. Not pooled into previous 288.';
+policy.secondary='No new thresholds or code changes. Report accuracy, wins, losses, actions, input token count, paired 95% 10000-resample interval across 12 scenarios, flips, and cross-sentence effects.';
+write('policy.json',JSON.stringify(policy,null,2));
+write('run.py',get('run.py').replaceAll("folder.parent/'round15", "folder.parent.parent/'round15").replace("[('zh',108),('en',108),('hard',72)]","[('confirm',72)]").replace('len(arms)==288','len(arms)==72'));
+const h=Object.fromEntries(['selector.py','policy.json','run.py'].map(f=>[f,hash(f)]));assert.equal(h['selector.py'],JSON.parse(get('freeze.json'))['selector.py']);
+if(!fs.existsSync(path.join(out,'freeze.json')))write('freeze.json',JSON.stringify({...h,created:new Date().toISOString()},null,2));
+const score=get('score.mjs').replace("[['zh',108],['en',108],['hard',72]]","[['confirm',72]]").replace(')).size,288',')).size,72').replace(/const sets=\{main:.*\};/,"const sets={main:all,all,direct:all.filter(x=>x.kind==='direct'),cross:all.filter(x=>x.kind!=='direct'),zh:all.filter(x=>x.lang==='zh'),en:all.filter(x=>x.lang==='en')};").replace("['main','hard','all','direct','cross']","['all','direct','cross']").replace('288 条','72 条');
+write('score.mjs',score);
+if(fs.existsSync(path.join(src,'confirm.json')))write('confirm.json',get('confirm.json'));
+console.log(h);

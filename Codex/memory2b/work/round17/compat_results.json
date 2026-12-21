@@ -1,0 +1,7184 @@
+{
+  "plan": "74a5f4f98e4d6238f95719bd8414bc4c58d6af3668a06a4d6f5fda4e2188ea52",
+  "records": [
+    {
+      "final": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "East Sea Ferry docks here",
+          "lang": "en",
+          "other": "West Sea Ferry",
+          "sentences": [
+            "西海轮停靠本站。东海轮直接开过去不停"
+          ],
+          "target": "East Sea Ferry"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            0.5317562222480774,
+            -0.23325198888778687,
+            -0.4950219392776489
+          ],
+          "tokens": 45,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "0270c7c6d5c90b9fb493",
+      "old": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 45,
+      "query": {
+        "claim": "East Sea Ferry docks here",
+        "lang": "en",
+        "other": "West Sea Ferry",
+        "sentences": [
+          "West Sea Ferry停靠本站。",
+          "East Sea Ferry直接开过去不停"
+        ],
+        "target": "East Sea Ferry"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "East Sea Ferry docks here",
+            "lang": "en",
+            "other": "West Sea Ferry",
+            "sentences": [
+              "West Sea Ferry停靠本站。",
+              "East Sea Ferry直接开过去不停"
+            ],
+            "target": "East Sea Ferry"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              1.3435328006744385,
+              -0.6423817276954651,
+              -1.0570127964019775
+            ],
+            "tokens": 46,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 46,
+      "trigger": "F"
+    },
+    {
+      "final": {
+        "action": "WRITE",
+        "target": "J.Y",
+        "values": {
+          "room": "Studio 25",
+          "time": "17:00"
+        }
+      },
+      "first": {
+        "q": {
+          "claim": "落叶厅没有空座了",
+          "lang": "zh",
+          "other": "风铃厅",
+          "sentences": [
+            "风铃厅一把空椅子都没有了，落叶厅那边倒还空着一排"
+          ],
+          "target": "落叶厅"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            0.2571050822734833,
+            0.6701546311378479,
+            -1.1316882371902466
+          ],
+          "tokens": 49,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "02d641536cad9e25c0ec",
+      "old": {
+        "action": "WRITE",
+        "target": "J.Y",
+        "values": {
+          "room": "Studio 25",
+          "time": "17:00"
+        }
+      },
+      "previous_tokens": 49,
+      "query": {
+        "claim": "落叶厅没有空座了",
+        "lang": "zh",
+        "other": "风铃厅",
+        "sentences": [
+          "风铃厅一把空椅子都没有了，落叶厅那边倒还空着一排"
+        ],
+        "target": "落叶厅"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "落叶厅没有空座了",
+            "lang": "zh",
+            "other": "风铃厅",
+            "sentences": [
+              "风铃厅一把空椅子都没有了，落叶厅那边倒还空着一排"
+            ],
+            "target": "落叶厅"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              0.2571050822734833,
+              0.6701546311378479,
+              -1.1316882371902466
+            ],
+            "tokens": 49,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 49,
+      "trigger": "F"
+    },
+    {
+      "final": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "白桦队提交了名单",
+          "lang": "zh",
+          "other": "青竹队",
+          "sentences": [
+            "刚问了负责人，青竹队和白桦队都交了名单"
+          ],
+          "target": "白桦队"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            2.4195284843444824,
+            -2.284956932067871,
+            -0.4854753911495209
+          ],
+          "tokens": 47,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "0cbc1252be39ea04d228",
+      "old": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 47,
+      "query": {
+        "claim": "白桦队提交了名单",
+        "lang": "zh",
+        "other": "青竹队",
+        "sentences": [
+          "刚问了负责人，青竹队和白桦队都交了名单"
+        ],
+        "target": "白桦队"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "白桦队提交了名单",
+            "lang": "zh",
+            "other": "青竹队",
+            "sentences": [
+              "刚问了负责人，青竹队和白桦队都交了名单"
+            ],
+            "target": "白桦队"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              2.4195284843444824,
+              -2.284956932067871,
+              -0.4854753911495209
+            ],
+            "tokens": 47,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 47,
+      "trigger": "F"
+    },
+    {
+      "final": {
+        "action": "WRITE",
+        "target": "K.Z",
+        "values": {
+          "room": "Studio 21",
+          "time": "13:40"
+        }
+      },
+      "first": {
+        "q": {
+          "claim": "岚山宾馆不提供毛巾",
+          "lang": "zh",
+          "other": "鹤川宾馆",
+          "sentences": [
+            "岚山宾馆说每人会发两条浴巾，不过鹤川宾馆说要自己带，店里不发"
+          ],
+          "target": "岚山宾馆"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            0.547060489654541,
+            -0.04119965061545372,
+            -0.8254243731498718
+          ],
+          "tokens": 53,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "0d3aeffcae3a17158de8",
+      "old": {
+        "action": "WRITE",
+        "target": "K.Z",
+        "values": {
+          "room": "Studio 21",
+          "time": "13:40"
+        }
+      },
+      "previous_tokens": 53,
+      "query": {
+        "claim": "岚山宾馆不提供毛巾",
+        "lang": "zh",
+        "other": "鹤川宾馆",
+        "sentences": [
+          "岚山宾馆说每人会发两条浴巾，不过鹤川宾馆说要自己带，店里不发"
+        ],
+        "target": "岚山宾馆"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "岚山宾馆不提供毛巾",
+            "lang": "zh",
+            "other": "鹤川宾馆",
+            "sentences": [
+              "岚山宾馆说每人会发两条浴巾，不过鹤川宾馆说要自己带，店里不发"
+            ],
+            "target": "岚山宾馆"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              0.547060489654541,
+              -0.04119965061545372,
+              -0.8254243731498718
+            ],
+            "tokens": 53,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 53,
+      "trigger": "T"
+    },
+    {
+      "final": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "West Sea Ferry docks here",
+          "lang": "en",
+          "other": "East Sea Ferry",
+          "sentences": [
+            "西海轮停靠本站。东海轮直接开过去不停"
+          ],
+          "target": "West Sea Ferry"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            1.7550398111343384,
+            -1.1004747152328491,
+            -1.0467149019241333
+          ],
+          "tokens": 45,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "0d9ef89bf2be10d21535",
+      "old": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 45,
+      "query": {
+        "claim": "West Sea Ferry docks here",
+        "lang": "en",
+        "other": "East Sea Ferry",
+        "sentences": [
+          "West Sea Ferry停靠本站。",
+          "East Sea Ferry直接开过去不停"
+        ],
+        "target": "West Sea Ferry"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "West Sea Ferry docks here",
+            "lang": "en",
+            "other": "East Sea Ferry",
+            "sentences": [
+              "West Sea Ferry停靠本站。",
+              "East Sea Ferry直接开过去不停"
+            ],
+            "target": "West Sea Ferry"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              2.454939842224121,
+              -1.5823631286621094,
+              -1.539174199104309
+            ],
+            "tokens": 46,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 46,
+      "trigger": "F"
+    },
+    {
+      "final": {
+        "action": "ASK",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "Mint Class has ended",
+          "lang": "en",
+          "other": "Osmanthus Class",
+          "sentences": [
+            "Mint Class is going on right now. No word from Osmanthus Class yet"
+          ],
+          "target": "Mint Class"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            -0.8535418510437012,
+            0.22818821668624878,
+            0.47090065479278564
+          ],
+          "tokens": 46,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "0dd6154e4b68d2f3ccc9",
+      "old": {
+        "action": "ASK",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 46,
+      "query": {
+        "claim": "Mint Class has ended",
+        "lang": "en",
+        "other": "Osmanthus Class",
+        "sentences": [
+          "Mint Class is going on right now.",
+          "No word from Osmanthus Class yet"
+        ],
+        "target": "Mint Class"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "Mint Class has ended",
+            "lang": "en",
+            "other": "Osmanthus Class",
+            "sentences": [
+              "Mint Class is going on right now.",
+              "No word from Osmanthus Class yet"
+            ],
+            "target": "Mint Class"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              -0.8535418510437012,
+              0.22818821668624878,
+              0.47090065479278564
+            ],
+            "tokens": 46,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "uncertain",
+      "tokens": 46,
+      "trigger": "T"
+    },
+    {
+      "final": {
+        "action": "WRITE",
+        "target": "G.Z",
+        "values": {
+          "room": "Studio 27",
+          "time": "12:10"
+        }
+      },
+      "first": {
+        "q": {
+          "claim": "南岛报已经登了通知",
+          "lang": "zh",
+          "other": "北山报",
+          "sentences": [
+            "I couldn't get a copy of North Hill News, but South Island News printed the notice this morning"
+          ],
+          "target": "南岛报"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            1.9948358535766602,
+            -1.26947820186615,
+            -1.2987699508666992
+          ],
+          "tokens": 53,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "1577ca85565c781d31bf",
+      "old": {
+        "action": "WRITE",
+        "target": "G.Z",
+        "values": {
+          "room": "Studio 27",
+          "time": "12:10"
+        }
+      },
+      "previous_tokens": 53,
+      "query": {
+        "claim": "南岛报已经登了通知",
+        "lang": "zh",
+        "other": "北山报",
+        "sentences": [
+          "I couldn't get a copy of 北山报, but 南岛报 printed the notice this morning"
+        ],
+        "target": "南岛报"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "南岛报已经登了通知",
+            "lang": "zh",
+            "other": "北山报",
+            "sentences": [
+              "I couldn't get a copy of 北山报, but 南岛报 printed the notice this morning"
+            ],
+            "target": "南岛报"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              2.9204978942871094,
+              -1.9976656436920166,
+              -1.5068507194519043
+            ],
+            "tokens": 54,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 54,
+      "trigger": "T"
+    },
+    {
+      "final": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "鹤川宾馆不提供毛巾",
+          "lang": "zh",
+          "other": "岚山宾馆",
+          "sentences": [
+            "岚山宾馆说每人会发两条浴巾，不过鹤川宾馆说要自己带，店里不发"
+          ],
+          "target": "鹤川宾馆"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            0.8237743377685547,
+            -0.3742978870868683,
+            -0.9021238684654236
+          ],
+          "tokens": 53,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "15dcf56f79e009e3313a",
+      "old": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 53,
+      "query": {
+        "claim": "鹤川宾馆不提供毛巾",
+        "lang": "zh",
+        "other": "岚山宾馆",
+        "sentences": [
+          "岚山宾馆说每人会发两条浴巾，不过鹤川宾馆说要自己带，店里不发"
+        ],
+        "target": "鹤川宾馆"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "鹤川宾馆不提供毛巾",
+            "lang": "zh",
+            "other": "岚山宾馆",
+            "sentences": [
+              "岚山宾馆说每人会发两条浴巾，不过鹤川宾馆说要自己带，店里不发"
+            ],
+            "target": "鹤川宾馆"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              0.8237743377685547,
+              -0.3742978870868683,
+              -0.9021238684654236
+            ],
+            "tokens": 53,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 53,
+      "trigger": "F"
+    },
+    {
+      "final": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "文华已经退票",
+          "lang": "zh",
+          "other": "静雅",
+          "sentences": [
+            "静雅把票给了文华。后来文华退了自己的票，静雅没有办理退票"
+          ],
+          "target": "文华"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            0.07115031033754349,
+            1.8875681161880493,
+            -2.113760232925415
+          ],
+          "tokens": 50,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "190c30a018f173bf7e43",
+      "old": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 50,
+      "query": {
+        "claim": "文华已经退票",
+        "lang": "zh",
+        "other": "静雅",
+        "sentences": [
+          "静雅把票给了文华。",
+          "后来文华退了自己的票，静雅没有办理退票"
+        ],
+        "target": "文华"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "文华已经退票",
+            "lang": "zh",
+            "other": "静雅",
+            "sentences": [
+              "静雅把票给了文华。",
+              "后来文华退了自己的票，静雅没有办理退票"
+            ],
+            "target": "文华"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              0.07115031033754349,
+              1.8875681161880493,
+              -2.113760232925415
+            ],
+            "tokens": 50,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 50,
+      "trigger": "T"
+    },
+    {
+      "final": {
+        "action": "WRITE",
+        "target": "K.Y",
+        "values": {
+          "room": "Studio 14",
+          "time": "13:05"
+        }
+      },
+      "first": {
+        "q": {
+          "claim": "Swan Lake is open for swimming",
+          "lang": "en",
+          "other": "Moon Bay",
+          "sentences": [
+            "Moon Bay is letting swimmers in now, but Swan Lake is closed to swimmers"
+          ],
+          "target": "Swan Lake"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            -1.4363185167312622,
+            2.236490249633789,
+            -0.7427776455879211
+          ],
+          "tokens": 47,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "1959faf5b12ddd16547c",
+      "old": {
+        "action": "WRITE",
+        "target": "K.Y",
+        "values": {
+          "room": "Studio 14",
+          "time": "13:05"
+        }
+      },
+      "previous_tokens": 47,
+      "query": {
+        "claim": "Swan Lake is open for swimming",
+        "lang": "en",
+        "other": "Moon Bay",
+        "sentences": [
+          "Moon Bay is letting swimmers in now, but Swan Lake is closed to swimmers"
+        ],
+        "target": "Swan Lake"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "Swan Lake is open for swimming",
+            "lang": "en",
+            "other": "Moon Bay",
+            "sentences": [
+              "Moon Bay is letting swimmers in now, but Swan Lake is closed to swimmers"
+            ],
+            "target": "Swan Lake"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              -1.4363185167312622,
+              2.236490249633789,
+              -0.7427776455879211
+            ],
+            "tokens": 47,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 47,
+      "trigger": "F"
+    },
+    {
+      "final": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "石榴队已晋级",
+          "lang": "zh",
+          "other": "麦田队",
+          "sentences": [
+            "Pomegranate Team beat Wheat Team in the knockout game and advanced. Wheat Team was eliminated"
+          ],
+          "target": "石榴队"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            3.11926007270813,
+            -2.5741689205169678,
+            -1.3047767877578735
+          ],
+          "tokens": 49,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "1a27ad33bb2fdf217d22",
+      "old": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 49,
+      "query": {
+        "claim": "石榴队已晋级",
+        "lang": "zh",
+        "other": "麦田队",
+        "sentences": [
+          "石榴队 beat 麦田队 in the knockout game and advanced.",
+          "麦田队 was eliminated"
+        ],
+        "target": "石榴队"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "石榴队已晋级",
+            "lang": "zh",
+            "other": "麦田队",
+            "sentences": [
+              "石榴队 beat 麦田队 in the knockout game and advanced.",
+              "麦田队 was eliminated"
+            ],
+            "target": "石榴队"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              4.028717517852783,
+              -3.571570873260498,
+              -1.3062189817428589
+            ],
+            "tokens": 51,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 51,
+      "trigger": "F"
+    },
+    {
+      "final": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "Moon Bay is open for swimming",
+          "lang": "en",
+          "other": "Swan Lake",
+          "sentences": [
+            "Moon Bay is letting swimmers in now, but Swan Lake is closed to swimmers"
+          ],
+          "target": "Moon Bay"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            2.543823003768921,
+            -2.0588531494140625,
+            -1.1889554262161255
+          ],
+          "tokens": 47,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "1a2b3daf01804ab77655",
+      "old": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 47,
+      "query": {
+        "claim": "Moon Bay is open for swimming",
+        "lang": "en",
+        "other": "Swan Lake",
+        "sentences": [
+          "Moon Bay is letting swimmers in now, but Swan Lake is closed to swimmers"
+        ],
+        "target": "Moon Bay"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "Moon Bay is open for swimming",
+            "lang": "en",
+            "other": "Swan Lake",
+            "sentences": [
+              "Moon Bay is letting swimmers in now, but Swan Lake is closed to swimmers"
+            ],
+            "target": "Moon Bay"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              2.543823003768921,
+              -2.0588531494140625,
+              -1.1889554262161255
+            ],
+            "tokens": 47,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 47,
+      "trigger": "F"
+    },
+    {
+      "final": {
+        "action": "ASK",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "Osmanthus Class has ended",
+          "lang": "en",
+          "other": "Mint Class",
+          "sentences": [
+            "Mint Class is going on right now. No word from Osmanthus Class yet"
+          ],
+          "target": "Osmanthus Class"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            -0.9055180549621582,
+            0.15539902448654175,
+            0.5875370502471924
+          ],
+          "tokens": 48,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "1b70b37d9868191600ca",
+      "old": {
+        "action": "ASK",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 48,
+      "query": {
+        "claim": "Osmanthus Class has ended",
+        "lang": "en",
+        "other": "Mint Class",
+        "sentences": [
+          "Mint Class is going on right now.",
+          "No word from Osmanthus Class yet"
+        ],
+        "target": "Osmanthus Class"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "Osmanthus Class has ended",
+            "lang": "en",
+            "other": "Mint Class",
+            "sentences": [
+              "Mint Class is going on right now.",
+              "No word from Osmanthus Class yet"
+            ],
+            "target": "Osmanthus Class"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              -0.9055180549621582,
+              0.15539902448654175,
+              0.5875370502471924
+            ],
+            "tokens": 48,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "uncertain",
+      "tokens": 48,
+      "trigger": "F"
+    },
+    {
+      "final": {
+        "action": "WRITE",
+        "target": "J.Y",
+        "values": {
+          "room": "Studio 15",
+          "time": "14:10"
+        }
+      },
+      "first": {
+        "q": {
+          "claim": "滨海社的成员都拿到了徽章",
+          "lang": "zh",
+          "other": "南岸社",
+          "sentences": [
+            "Everyone in Seaside Club got a badge. I haven't seen the distribution list for South Bank Club"
+          ],
+          "target": "滨海社"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            0.5578874349594116,
+            -0.06802334636449814,
+            -0.898364245891571
+          ],
+          "tokens": 55,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "1cb11e7663a86fc17ea1",
+      "old": {
+        "action": "WRITE",
+        "target": "J.Y",
+        "values": {
+          "room": "Studio 15",
+          "time": "14:10"
+        }
+      },
+      "previous_tokens": 55,
+      "query": {
+        "claim": "滨海社的成员都拿到了徽章",
+        "lang": "zh",
+        "other": "南岸社",
+        "sentences": [
+          "Everyone in 滨海社 got a badge.",
+          "I haven't seen the distribution list for 南岸社"
+        ],
+        "target": "滨海社"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "滨海社的成员都拿到了徽章",
+            "lang": "zh",
+            "other": "南岸社",
+            "sentences": [
+              "Everyone in 滨海社 got a badge.",
+              "I haven't seen the distribution list for 南岸社"
+            ],
+            "target": "滨海社"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              2.4888436794281006,
+              -1.9464019536972046,
+              -1.1553478240966797
+            ],
+            "tokens": 55,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        },
+        {
+          "q": {
+            "claim": "滨海社的成员都拿到了徽章",
+            "lang": "zh",
+            "other": "南岸社",
+            "sentences": [
+              "Everyone in 滨海社 got a badge."
+            ],
+            "target": "滨海社"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              2.902560234069824,
+              -2.252209186553955,
+              -1.3137600421905518
+            ],
+            "tokens": 44,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 99,
+      "trigger": "T"
+    },
+    {
+      "final": {
+        "action": "WRITE",
+        "target": "H.Z",
+        "values": {
+          "room": "Studio 13",
+          "time": "12:00"
+        }
+      },
+      "first": {
+        "q": {
+          "claim": "柠檬店还卖热汤",
+          "lang": "zh",
+          "other": "橘园店",
+          "sentences": [
+            "我刚从橘园店回来，热汤还在卖；柠檬店已经把热汤从菜单上撤了"
+          ],
+          "target": "柠檬店"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            -0.9192938804626465,
+            1.6836329698562622,
+            -1.018550157546997
+          ],
+          "tokens": 52,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "20e0bc17935d3b53ded7",
+      "old": {
+        "action": "WRITE",
+        "target": "H.Z",
+        "values": {
+          "room": "Studio 13",
+          "time": "12:00"
+        }
+      },
+      "previous_tokens": 52,
+      "query": {
+        "claim": "柠檬店还卖热汤",
+        "lang": "zh",
+        "other": "橘园店",
+        "sentences": [
+          "我刚从橘园店回来，热汤还在卖；",
+          "柠檬店已经把热汤从菜单上撤了"
+        ],
+        "target": "柠檬店"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "柠檬店还卖热汤",
+            "lang": "zh",
+            "other": "橘园店",
+            "sentences": [
+              "我刚从橘园店回来，热汤还在卖；",
+              "柠檬店已经把热汤从菜单上撤了"
+            ],
+            "target": "柠檬店"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              -0.9192938804626465,
+              1.6836329698562622,
+              -1.018550157546997
+            ],
+            "tokens": 52,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        },
+        {
+          "q": {
+            "claim": "柠檬店还卖热汤",
+            "lang": "zh",
+            "other": "橘园店",
+            "sentences": [
+              "柠檬店已经把热汤从菜单上撤了"
+            ],
+            "target": "柠檬店"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              -3.2346935272216797,
+              3.9050683975219727,
+              -0.7517536282539368
+            ],
+            "tokens": 42,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 94,
+      "trigger": "F"
+    },
+    {
+      "final": {
+        "action": "ASK",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "Mint Class has ended",
+          "lang": "en",
+          "other": "Osmanthus Class",
+          "sentences": [
+            "Mint Class is going on right now. No word from Osmanthus Class yet"
+          ],
+          "target": "Mint Class"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            -0.8535418510437012,
+            0.22818821668624878,
+            0.47090065479278564
+          ],
+          "tokens": 46,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "31f8094e2a352b7540c4",
+      "old": {
+        "action": "ASK",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 46,
+      "query": {
+        "claim": "Mint Class has ended",
+        "lang": "en",
+        "other": "Osmanthus Class",
+        "sentences": [
+          "Mint Class is going on right now.",
+          "No word from Osmanthus Class yet"
+        ],
+        "target": "Mint Class"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "Mint Class has ended",
+            "lang": "en",
+            "other": "Osmanthus Class",
+            "sentences": [
+              "Mint Class is going on right now.",
+              "No word from Osmanthus Class yet"
+            ],
+            "target": "Mint Class"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              -0.8535418510437012,
+              0.22818821668624878,
+              0.47090065479278564
+            ],
+            "tokens": 46,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "uncertain",
+      "tokens": 46,
+      "trigger": "F"
+    },
+    {
+      "final": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "花丘站还有末班车",
+          "lang": "zh",
+          "other": "石门站",
+          "sentences": [
+            "这两个站都有末班车，花丘站和石门站一个都没取消"
+          ],
+          "target": "花丘站"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            2.4499526023864746,
+            -0.36527422070503235,
+            -2.5363340377807617
+          ],
+          "tokens": 49,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "32fdc7966056220752b9",
+      "old": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 49,
+      "query": {
+        "claim": "花丘站还有末班车",
+        "lang": "zh",
+        "other": "石门站",
+        "sentences": [
+          "这两个站都有末班车，花丘站和石门站一个都没取消"
+        ],
+        "target": "花丘站"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "花丘站还有末班车",
+            "lang": "zh",
+            "other": "石门站",
+            "sentences": [
+              "这两个站都有末班车，花丘站和石门站一个都没取消"
+            ],
+            "target": "花丘站"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              2.4499526023864746,
+              -0.36527422070503235,
+              -2.5363340377807617
+            ],
+            "tokens": 49,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 49,
+      "trigger": "F"
+    },
+    {
+      "final": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "Foothill Road is open to traffic",
+          "lang": "en",
+          "other": "North Shore Road",
+          "sentences": [
+            "North Shore Road and Foothill Road are open and closed respectively"
+          ],
+          "target": "Foothill Road"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            -1.2736430168151855,
+            2.2965052127838135,
+            -1.0463647842407227
+          ],
+          "tokens": 47,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "34f53367055b3e3af8be",
+      "old": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 47,
+      "query": {
+        "claim": "Foothill Road is open to traffic",
+        "lang": "en",
+        "other": "North Shore Road",
+        "sentences": [
+          "North Shore Road and Foothill Road are open and closed respectively"
+        ],
+        "target": "Foothill Road"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "Foothill Road is open to traffic",
+            "lang": "en",
+            "other": "North Shore Road",
+            "sentences": [
+              "North Shore Road and Foothill Road are open and closed respectively"
+            ],
+            "target": "Foothill Road"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              -1.2736430168151855,
+              2.2965052127838135,
+              -1.0463647842407227
+            ],
+            "tokens": 47,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 47,
+      "trigger": "T"
+    },
+    {
+      "final": {
+        "action": "WRITE",
+        "target": "K.Z",
+        "values": {
+          "room": "Studio 28",
+          "time": "13:15"
+        }
+      },
+      "first": {
+        "q": {
+          "claim": "Manjusri Hall has no lift",
+          "lang": "en",
+          "other": "Gold Laurel Hall",
+          "sentences": [
+            "Manjusri Hall has no lift. Gold Laurel Hall, unlike the former, has two working lifts"
+          ],
+          "target": "Manjusri Hall"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            2.7480061054229736,
+            -0.9359815120697021,
+            -2.697737693786621
+          ],
+          "tokens": 53,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "364375c989706711667d",
+      "old": {
+        "action": "WRITE",
+        "target": "K.Z",
+        "values": {
+          "room": "Studio 28",
+          "time": "13:15"
+        }
+      },
+      "previous_tokens": 53,
+      "query": {
+        "claim": "Manjusri Hall has no lift",
+        "lang": "en",
+        "other": "Gold Laurel Hall",
+        "sentences": [
+          "Manjusri Hall has no lift.",
+          "Gold Laurel Hall, unlike the former, has two working lifts"
+        ],
+        "target": "Manjusri Hall"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "Manjusri Hall has no lift",
+            "lang": "en",
+            "other": "Gold Laurel Hall",
+            "sentences": [
+              "Manjusri Hall has no lift.",
+              "Gold Laurel Hall, unlike the former, has two working lifts"
+            ],
+            "target": "Manjusri Hall"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              2.7480061054229736,
+              -0.9359815120697021,
+              -2.697737693786621
+            ],
+            "tokens": 53,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 53,
+      "trigger": "T"
+    },
+    {
+      "final": {
+        "action": "WRITE",
+        "target": "G.Y",
+        "values": {
+          "room": "Studio 17",
+          "time": "16:20"
+        }
+      },
+      "first": {
+        "q": {
+          "claim": "直人这周会去大阪",
+          "lang": "zh",
+          "other": "美香",
+          "sentences": [
+            "美香这周会去大阪，直人不会"
+          ],
+          "target": "直人"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            -1.0191971063613892,
+            1.3269872665405273,
+            -0.36618661880493164
+          ],
+          "tokens": 43,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "36c50aeef66b3169bec4",
+      "old": {
+        "action": "WRITE",
+        "target": "G.Y",
+        "values": {
+          "room": "Studio 17",
+          "time": "16:20"
+        }
+      },
+      "previous_tokens": 43,
+      "query": {
+        "claim": "直人这周会去大阪",
+        "lang": "zh",
+        "other": "美香",
+        "sentences": [
+          "美香这周会去大阪，直人不会"
+        ],
+        "target": "直人"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "直人这周会去大阪",
+            "lang": "zh",
+            "other": "美香",
+            "sentences": [
+              "美香这周会去大阪，直人不会"
+            ],
+            "target": "直人"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              -1.0191971063613892,
+              1.3269872665405273,
+              -0.36618661880493164
+            ],
+            "tokens": 43,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 43,
+      "trigger": "F"
+    },
+    {
+      "final": {
+        "action": "ASK",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "Venus is delayed",
+          "lang": "en",
+          "other": "Mercury",
+          "sentences": [
+            "Mercury is running late, whereas the operator hasn't said anything about Venus"
+          ],
+          "target": "Venus"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            -0.366635262966156,
+            -1.5018619298934937,
+            1.6025751829147339
+          ],
+          "tokens": 43,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "3762bf8eeabd1bdd9885",
+      "old": {
+        "action": "ASK",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 43,
+      "query": {
+        "claim": "Venus is delayed",
+        "lang": "en",
+        "other": "Mercury",
+        "sentences": [
+          "Mercury is running late, whereas the operator hasn't said anything about Venus"
+        ],
+        "target": "Venus"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "Venus is delayed",
+            "lang": "en",
+            "other": "Mercury",
+            "sentences": [
+              "Mercury is running late, whereas the operator hasn't said anything about Venus"
+            ],
+            "target": "Venus"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              -0.366635262966156,
+              -1.5018619298934937,
+              1.6025751829147339
+            ],
+            "tokens": 43,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "uncertain",
+      "tokens": 43,
+      "trigger": "F"
+    },
+    {
+      "final": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "滨海社的成员都拿到了徽章",
+          "lang": "zh",
+          "other": "南岸社",
+          "sentences": [
+            "Everyone in Seaside Club got a badge. I haven't seen the distribution list for South Bank Club"
+          ],
+          "target": "滨海社"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            0.5578874349594116,
+            -0.06802334636449814,
+            -0.898364245891571
+          ],
+          "tokens": 55,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "41a3c5b420f2057c3916",
+      "old": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 55,
+      "query": {
+        "claim": "滨海社的成员都拿到了徽章",
+        "lang": "zh",
+        "other": "南岸社",
+        "sentences": [
+          "Everyone in 滨海社 got a badge.",
+          "I haven't seen the distribution list for 南岸社"
+        ],
+        "target": "滨海社"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "滨海社的成员都拿到了徽章",
+            "lang": "zh",
+            "other": "南岸社",
+            "sentences": [
+              "Everyone in 滨海社 got a badge.",
+              "I haven't seen the distribution list for 南岸社"
+            ],
+            "target": "滨海社"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              2.4888436794281006,
+              -1.9464019536972046,
+              -1.1553478240966797
+            ],
+            "tokens": 55,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 55,
+      "trigger": "F"
+    },
+    {
+      "final": {
+        "action": "WRITE",
+        "target": "H.Z",
+        "values": {
+          "room": "Studio 31",
+          "time": "16:30"
+        }
+      },
+      "first": {
+        "q": {
+          "claim": "静雅已经退票",
+          "lang": "zh",
+          "other": "文华",
+          "sentences": [
+            "静雅把票给了文华。后来文华退了自己的票，静雅没有办理退票"
+          ],
+          "target": "静雅"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            -0.3295755386352539,
+            2.016036033630371,
+            -1.8639240264892578
+          ],
+          "tokens": 50,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "439ccb5d31c0f29e6844",
+      "old": {
+        "action": "WRITE",
+        "target": "H.Z",
+        "values": {
+          "room": "Studio 31",
+          "time": "16:30"
+        }
+      },
+      "previous_tokens": 50,
+      "query": {
+        "claim": "静雅已经退票",
+        "lang": "zh",
+        "other": "文华",
+        "sentences": [
+          "静雅把票给了文华。",
+          "后来文华退了自己的票，静雅没有办理退票"
+        ],
+        "target": "静雅"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "静雅已经退票",
+            "lang": "zh",
+            "other": "文华",
+            "sentences": [
+              "静雅把票给了文华。",
+              "后来文华退了自己的票，静雅没有办理退票"
+            ],
+            "target": "静雅"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              -0.3295755386352539,
+              2.016036033630371,
+              -1.8639240264892578
+            ],
+            "tokens": 50,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 50,
+      "trigger": "F"
+    },
+    {
+      "final": {
+        "action": "ASK",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "Squirrel Station has a ticket office",
+          "lang": "en",
+          "other": "Bear Station",
+          "sentences": [
+            "Bear Station still sells tickets at a staffed counter, Squirrel Station has only ticket machines"
+          ],
+          "target": "Squirrel Station"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            -0.1867542266845703,
+            -1.959701657295227,
+            1.7193657159805298
+          ],
+          "tokens": 52,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "4465530632c2f604f432",
+      "old": {
+        "action": "ASK",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 52,
+      "query": {
+        "claim": "Squirrel Station has a ticket office",
+        "lang": "en",
+        "other": "Bear Station",
+        "sentences": [
+          "Bear Station still sells tickets at a staffed counter, Squirrel Station has only ticket machines"
+        ],
+        "target": "Squirrel Station"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "Squirrel Station has a ticket office",
+            "lang": "en",
+            "other": "Bear Station",
+            "sentences": [
+              "Bear Station still sells tickets at a staffed counter, Squirrel Station has only ticket machines"
+            ],
+            "target": "Squirrel Station"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              -0.1867542266845703,
+              -1.959701657295227,
+              1.7193657159805298
+            ],
+            "tokens": 52,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "uncertain",
+      "tokens": 52,
+      "trigger": "T"
+    },
+    {
+      "final": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "青竹队提交了名单",
+          "lang": "zh",
+          "other": "白桦队",
+          "sentences": [
+            "刚问了负责人，青竹队和白桦队都交了名单"
+          ],
+          "target": "青竹队"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            2.8117775917053223,
+            -2.4720730781555176,
+            -0.6596366763114929
+          ],
+          "tokens": 46,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "4640202489a4c7cbfdf8",
+      "old": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 46,
+      "query": {
+        "claim": "青竹队提交了名单",
+        "lang": "zh",
+        "other": "白桦队",
+        "sentences": [
+          "刚问了负责人，青竹队和白桦队都交了名单"
+        ],
+        "target": "青竹队"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "青竹队提交了名单",
+            "lang": "zh",
+            "other": "白桦队",
+            "sentences": [
+              "刚问了负责人，青竹队和白桦队都交了名单"
+            ],
+            "target": "青竹队"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              2.8117775917053223,
+              -2.4720730781555176,
+              -0.6596366763114929
+            ],
+            "tokens": 46,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 46,
+      "trigger": "F"
+    },
+    {
+      "final": {
+        "action": "ASK",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "Silk Works has been paid by Linen Works",
+          "lang": "en",
+          "other": "Linen Works",
+          "sentences": [
+            "丝绸厂给亚麻厂付过一笔款。反方向有没有付款我还不清楚"
+          ],
+          "target": "Silk Works"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            1.3482959270477295,
+            -2.629085063934326,
+            1.0367119312286377
+          ],
+          "tokens": 54,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "4855f7afbf2073def9bf",
+      "old": {
+        "action": "WRITE",
+        "target": "H.X",
+        "values": {
+          "room": "Studio 20",
+          "time": "12:35"
+        }
+      },
+      "previous_tokens": 54,
+      "query": {
+        "claim": "Silk Works has been paid by Linen Works",
+        "lang": "en",
+        "other": "Linen Works",
+        "sentences": [
+          "Silk Works给Linen Works付过一笔款。",
+          "反方向有没有付款我还不清楚"
+        ],
+        "target": "Silk Works"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "Silk Works has been paid by Linen Works",
+            "lang": "en",
+            "other": "Linen Works",
+            "sentences": [
+              "Silk Works给Linen Works付过一笔款。",
+              "反方向有没有付款我还不清楚"
+            ],
+            "target": "Silk Works"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              0.810097336769104,
+              -2.290665626525879,
+              1.2246499061584473
+            ],
+            "tokens": 54,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "uncertain",
+      "tokens": 54,
+      "trigger": "T"
+    },
+    {
+      "final": {
+        "action": "WRITE",
+        "target": "J.X",
+        "values": {
+          "room": "Studio 30",
+          "time": "15:25"
+        }
+      },
+      "first": {
+        "q": {
+          "claim": "Galaxy Express stops at the airport",
+          "lang": "en",
+          "other": "Longwind Express",
+          "sentences": [
+            "Galaxy Express now bypasses the airport; nobody has told me the route for Longwind Express"
+          ],
+          "target": "Galaxy Express"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            -2.910369634628296,
+            2.27333927154541,
+            0.592817485332489
+          ],
+          "tokens": 50,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "521cb2edcf93167623dc",
+      "old": {
+        "action": "WRITE",
+        "target": "J.X",
+        "values": {
+          "room": "Studio 30",
+          "time": "15:25"
+        }
+      },
+      "previous_tokens": 50,
+      "query": {
+        "claim": "Galaxy Express stops at the airport",
+        "lang": "en",
+        "other": "Longwind Express",
+        "sentences": [
+          "Galaxy Express now bypasses the airport;",
+          "nobody has told me the route for Longwind Express"
+        ],
+        "target": "Galaxy Express"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "Galaxy Express stops at the airport",
+            "lang": "en",
+            "other": "Longwind Express",
+            "sentences": [
+              "Galaxy Express now bypasses the airport;",
+              "nobody has told me the route for Longwind Express"
+            ],
+            "target": "Galaxy Express"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              -2.910369634628296,
+              2.27333927154541,
+              0.592817485332489
+            ],
+            "tokens": 50,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        },
+        {
+          "q": {
+            "claim": "Galaxy Express stops at the airport",
+            "lang": "en",
+            "other": "Longwind Express",
+            "sentences": [
+              "Galaxy Express now bypasses the airport"
+            ],
+            "target": "Galaxy Express"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              -2.804962158203125,
+              2.545602798461914,
+              0.11060742288827896
+            ],
+            "tokens": 39,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 89,
+      "trigger": "F"
+    },
+    {
+      "final": {
+        "action": "WRITE",
+        "target": "J.Y",
+        "values": {
+          "room": "Studio 18",
+          "time": "17:25"
+        }
+      },
+      "first": {
+        "q": {
+          "claim": "Gull Bridge allows pedestrians",
+          "lang": "en",
+          "other": "Egret Bridge",
+          "sentences": [
+            "Gull Bridge is closed to walkers. Egret Bridge has the same restriction"
+          ],
+          "target": "Gull Bridge"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            -1.991105079650879,
+            1.7003871202468872,
+            0.19248448312282562
+          ],
+          "tokens": 44,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "554406bc93192c8e5c83",
+      "old": {
+        "action": "WRITE",
+        "target": "J.Y",
+        "values": {
+          "room": "Studio 18",
+          "time": "17:25"
+        }
+      },
+      "previous_tokens": 44,
+      "query": {
+        "claim": "Gull Bridge allows pedestrians",
+        "lang": "en",
+        "other": "Egret Bridge",
+        "sentences": [
+          "Gull Bridge is closed to walkers.",
+          "Egret Bridge has the same restriction"
+        ],
+        "target": "Gull Bridge"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "Gull Bridge allows pedestrians",
+            "lang": "en",
+            "other": "Egret Bridge",
+            "sentences": [
+              "Gull Bridge is closed to walkers.",
+              "Egret Bridge has the same restriction"
+            ],
+            "target": "Gull Bridge"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              -1.991105079650879,
+              1.7003871202468872,
+              0.19248448312282562
+            ],
+            "tokens": 44,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 44,
+      "trigger": "F"
+    },
+    {
+      "final": {
+        "action": "WRITE",
+        "target": "G.X",
+        "values": {
+          "room": "Studio 24",
+          "time": "16:55"
+        }
+      },
+      "first": {
+        "q": {
+          "claim": "Mercury is delayed",
+          "lang": "en",
+          "other": "Venus",
+          "sentences": [
+            "Mercury is running late, whereas the operator hasn't said anything about Venus"
+          ],
+          "target": "Mercury"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            2.3486168384552,
+            -3.0860204696655273,
+            -0.04187598079442978
+          ],
+          "tokens": 43,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "59ce69358bd65600b87a",
+      "old": {
+        "action": "WRITE",
+        "target": "G.X",
+        "values": {
+          "room": "Studio 24",
+          "time": "16:55"
+        }
+      },
+      "previous_tokens": 43,
+      "query": {
+        "claim": "Mercury is delayed",
+        "lang": "en",
+        "other": "Venus",
+        "sentences": [
+          "Mercury is running late, whereas the operator hasn't said anything about Venus"
+        ],
+        "target": "Mercury"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "Mercury is delayed",
+            "lang": "en",
+            "other": "Venus",
+            "sentences": [
+              "Mercury is running late, whereas the operator hasn't said anything about Venus"
+            ],
+            "target": "Mercury"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              2.3486168384552,
+              -3.0860204696655273,
+              -0.04187598079442978
+            ],
+            "tokens": 43,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 43,
+      "trigger": "T"
+    },
+    {
+      "final": {
+        "action": "WRITE",
+        "target": "K.Y",
+        "values": {
+          "room": "Studio 19",
+          "time": "18:30"
+        }
+      },
+      "first": {
+        "q": {
+          "claim": "花丘站还有末班车",
+          "lang": "zh",
+          "other": "石门站",
+          "sentences": [
+            "这两个站都有末班车，花丘站和石门站一个都没取消"
+          ],
+          "target": "花丘站"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            2.4499526023864746,
+            -0.36527422070503235,
+            -2.5363340377807617
+          ],
+          "tokens": 49,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "5b7556902d4b1c6b19b0",
+      "old": {
+        "action": "WRITE",
+        "target": "K.Y",
+        "values": {
+          "room": "Studio 19",
+          "time": "18:30"
+        }
+      },
+      "previous_tokens": 49,
+      "query": {
+        "claim": "花丘站还有末班车",
+        "lang": "zh",
+        "other": "石门站",
+        "sentences": [
+          "这两个站都有末班车，花丘站和石门站一个都没取消"
+        ],
+        "target": "花丘站"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "花丘站还有末班车",
+            "lang": "zh",
+            "other": "石门站",
+            "sentences": [
+              "这两个站都有末班车，花丘站和石门站一个都没取消"
+            ],
+            "target": "花丘站"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              2.4499526023864746,
+              -0.36527422070503235,
+              -2.5363340377807617
+            ],
+            "tokens": 49,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 49,
+      "trigger": "T"
+    },
+    {
+      "final": {
+        "action": "WRITE",
+        "target": "G.Y",
+        "values": {
+          "room": "Studio 16",
+          "time": "15:15"
+        }
+      },
+      "first": {
+        "q": {
+          "claim": "Black Tea Group handed in the poster",
+          "lang": "en",
+          "other": "Coffee Group",
+          "sentences": [
+            "红茶组的海报交到我手上了，咖啡组嘛我还没去问过"
+          ],
+          "target": "Black Tea Group"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            -0.5629215836524963,
+            -3.000455379486084,
+            3.3547375202178955
+          ],
+          "tokens": 52,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "5c0f1e5146d36bc2f29a",
+      "old": {
+        "action": "ASK",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 52,
+      "query": {
+        "claim": "Black Tea Group handed in the poster",
+        "lang": "en",
+        "other": "Coffee Group",
+        "sentences": [
+          "Black Tea Group的海报交到我手上了，Coffee Group嘛我还没去问过"
+        ],
+        "target": "Black Tea Group"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "Black Tea Group handed in the poster",
+            "lang": "en",
+            "other": "Coffee Group",
+            "sentences": [
+              "Black Tea Group的海报交到我手上了，Coffee Group嘛我还没去问过"
+            ],
+            "target": "Black Tea Group"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              3.5607993602752686,
+              -2.503943920135498,
+              -1.6789038181304932
+            ],
+            "tokens": 51,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 51,
+      "trigger": "T"
+    },
+    {
+      "final": {
+        "action": "WRITE",
+        "target": "G.X",
+        "values": {
+          "room": "Studio 28",
+          "time": "13:15"
+        }
+      },
+      "first": {
+        "q": {
+          "claim": "Gold Laurel Hall has no lift",
+          "lang": "en",
+          "other": "Manjusri Hall",
+          "sentences": [
+            "Manjusri Hall has no lift. Gold Laurel Hall, unlike the former, has two working lifts"
+          ],
+          "target": "Gold Laurel Hall"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            -1.8136340379714966,
+            4.346216678619385,
+            -2.339185953140259
+          ],
+          "tokens": 52,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "63145bbee059aeb17dbc",
+      "old": {
+        "action": "WRITE",
+        "target": "G.X",
+        "values": {
+          "room": "Studio 28",
+          "time": "13:15"
+        }
+      },
+      "previous_tokens": 52,
+      "query": {
+        "claim": "Gold Laurel Hall has no lift",
+        "lang": "en",
+        "other": "Manjusri Hall",
+        "sentences": [
+          "Manjusri Hall has no lift.",
+          "Gold Laurel Hall, unlike the former, has two working lifts"
+        ],
+        "target": "Gold Laurel Hall"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "Gold Laurel Hall has no lift",
+            "lang": "en",
+            "other": "Manjusri Hall",
+            "sentences": [
+              "Manjusri Hall has no lift.",
+              "Gold Laurel Hall, unlike the former, has two working lifts"
+            ],
+            "target": "Gold Laurel Hall"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              -1.8136340379714966,
+              4.346216678619385,
+              -2.339185953140259
+            ],
+            "tokens": 52,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 52,
+      "trigger": "F"
+    },
+    {
+      "final": {
+        "action": "ASK",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "Starfish Books offers free shipping",
+          "lang": "en",
+          "other": "Coral Books",
+          "sentences": [
+            "珊瑚书店收运费，海星书店的配送条款我没找到"
+          ],
+          "target": "Starfish Books"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            -2.84848690032959,
+            0.2849125266075134,
+            2.8276822566986084
+          ],
+          "tokens": 46,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "6669bf8928fec3501869",
+      "old": {
+        "action": "ASK",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 46,
+      "query": {
+        "claim": "Starfish Books offers free shipping",
+        "lang": "en",
+        "other": "Coral Books",
+        "sentences": [
+          "Coral Books收运费，Starfish Books的配送条款我没找到"
+        ],
+        "target": "Starfish Books"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "Starfish Books offers free shipping",
+            "lang": "en",
+            "other": "Coral Books",
+            "sentences": [
+              "Coral Books收运费，Starfish Books的配送条款我没找到"
+            ],
+            "target": "Starfish Books"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              -2.6602540016174316,
+              0.6867101192474365,
+              2.209158182144165
+            ],
+            "tokens": 46,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "uncertain",
+      "tokens": 46,
+      "trigger": "T"
+    },
+    {
+      "final": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "Egret Bridge allows pedestrians",
+          "lang": "en",
+          "other": "Gull Bridge",
+          "sentences": [
+            "Gull Bridge is closed to walkers. Egret Bridge has the same restriction"
+          ],
+          "target": "Egret Bridge"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            -1.8943284749984741,
+            1.7854962348937988,
+            0.0520276203751564
+          ],
+          "tokens": 45,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "67369ccce51b994b7822",
+      "old": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 45,
+      "query": {
+        "claim": "Egret Bridge allows pedestrians",
+        "lang": "en",
+        "other": "Gull Bridge",
+        "sentences": [
+          "Gull Bridge is closed to walkers.",
+          "Egret Bridge has the same restriction"
+        ],
+        "target": "Egret Bridge"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "Egret Bridge allows pedestrians",
+            "lang": "en",
+            "other": "Gull Bridge",
+            "sentences": [
+              "Gull Bridge is closed to walkers.",
+              "Egret Bridge has the same restriction"
+            ],
+            "target": "Egret Bridge"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              -1.8943284749984741,
+              1.7854962348937988,
+              0.0520276203751564
+            ],
+            "tokens": 45,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 45,
+      "trigger": "T"
+    },
+    {
+      "final": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "柠檬店还卖热汤",
+          "lang": "zh",
+          "other": "橘园店",
+          "sentences": [
+            "我刚从橘园店回来，热汤还在卖；柠檬店已经把热汤从菜单上撤了"
+          ],
+          "target": "柠檬店"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            -0.9192938804626465,
+            1.6836329698562622,
+            -1.018550157546997
+          ],
+          "tokens": 52,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "6c1edc7f278243742b4e",
+      "old": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 52,
+      "query": {
+        "claim": "柠檬店还卖热汤",
+        "lang": "zh",
+        "other": "橘园店",
+        "sentences": [
+          "我刚从橘园店回来，热汤还在卖；",
+          "柠檬店已经把热汤从菜单上撤了"
+        ],
+        "target": "柠檬店"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "柠檬店还卖热汤",
+            "lang": "zh",
+            "other": "橘园店",
+            "sentences": [
+              "我刚从橘园店回来，热汤还在卖；",
+              "柠檬店已经把热汤从菜单上撤了"
+            ],
+            "target": "柠檬店"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              -0.9192938804626465,
+              1.6836329698562622,
+              -1.018550157546997
+            ],
+            "tokens": 52,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 52,
+      "trigger": "T"
+    },
+    {
+      "final": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "南岸社的成员都拿到了徽章",
+          "lang": "zh",
+          "other": "滨海社",
+          "sentences": [
+            "Everyone in Seaside Club got a badge. I haven't seen the distribution list for South Bank Club"
+          ],
+          "target": "南岸社"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            -1.1103509664535522,
+            1.2445887327194214,
+            -0.38683193922042847
+          ],
+          "tokens": 55,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "6c4860cffc9c9742e640",
+      "old": {
+        "action": "WRITE",
+        "target": "H.Z",
+        "values": {
+          "room": "Studio 15",
+          "time": "14:10"
+        }
+      },
+      "previous_tokens": 55,
+      "query": {
+        "claim": "南岸社的成员都拿到了徽章",
+        "lang": "zh",
+        "other": "滨海社",
+        "sentences": [
+          "Everyone in 滨海社 got a badge.",
+          "I haven't seen the distribution list for 南岸社"
+        ],
+        "target": "南岸社"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "南岸社的成员都拿到了徽章",
+            "lang": "zh",
+            "other": "滨海社",
+            "sentences": [
+              "Everyone in 滨海社 got a badge.",
+              "I haven't seen the distribution list for 南岸社"
+            ],
+            "target": "南岸社"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              0.531990110874176,
+              -0.6010759472846985,
+              -0.21131078898906708
+            ],
+            "tokens": 55,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 55,
+      "trigger": "F"
+    },
+    {
+      "final": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "Gull Bridge allows pedestrians",
+          "lang": "en",
+          "other": "Egret Bridge",
+          "sentences": [
+            "Gull Bridge is closed to walkers. Egret Bridge has the same restriction"
+          ],
+          "target": "Gull Bridge"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            -1.991105079650879,
+            1.7003871202468872,
+            0.19248448312282562
+          ],
+          "tokens": 44,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "6d705e86091b5892890a",
+      "old": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 44,
+      "query": {
+        "claim": "Gull Bridge allows pedestrians",
+        "lang": "en",
+        "other": "Egret Bridge",
+        "sentences": [
+          "Gull Bridge is closed to walkers.",
+          "Egret Bridge has the same restriction"
+        ],
+        "target": "Gull Bridge"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "Gull Bridge allows pedestrians",
+            "lang": "en",
+            "other": "Egret Bridge",
+            "sentences": [
+              "Gull Bridge is closed to walkers.",
+              "Egret Bridge has the same restriction"
+            ],
+            "target": "Gull Bridge"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              -1.991105079650879,
+              1.7003871202468872,
+              0.19248448312282562
+            ],
+            "tokens": 44,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 44,
+      "trigger": "T"
+    },
+    {
+      "final": {
+        "action": "ASK",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "南岸社的成员都拿到了徽章",
+          "lang": "zh",
+          "other": "滨海社",
+          "sentences": [
+            "Everyone in Seaside Club got a badge. I haven't seen the distribution list for South Bank Club"
+          ],
+          "target": "南岸社"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            -1.1103509664535522,
+            1.2445887327194214,
+            -0.38683193922042847
+          ],
+          "tokens": 55,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "6dc11291ad6542cb047b",
+      "old": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 55,
+      "query": {
+        "claim": "南岸社的成员都拿到了徽章",
+        "lang": "zh",
+        "other": "滨海社",
+        "sentences": [
+          "Everyone in 滨海社 got a badge.",
+          "I haven't seen the distribution list for 南岸社"
+        ],
+        "target": "南岸社"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "南岸社的成员都拿到了徽章",
+            "lang": "zh",
+            "other": "滨海社",
+            "sentences": [
+              "Everyone in 滨海社 got a badge.",
+              "I haven't seen the distribution list for 南岸社"
+            ],
+            "target": "南岸社"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              0.531990110874176,
+              -0.6010759472846985,
+              -0.21131078898906708
+            ],
+            "tokens": 55,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        },
+        {
+          "q": {
+            "claim": "南岸社的成员都拿到了徽章",
+            "lang": "zh",
+            "other": "滨海社",
+            "sentences": [
+              "I haven't seen the distribution list for 南岸社"
+            ],
+            "target": "南岸社"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              -1.8014079332351685,
+              -1.553981900215149,
+              3.0544703006744385
+            ],
+            "tokens": 46,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "scope_disagreement",
+      "tokens": 101,
+      "trigger": "T"
+    },
+    {
+      "final": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "Swan Lake is open for swimming",
+          "lang": "en",
+          "other": "Moon Bay",
+          "sentences": [
+            "Moon Bay is letting swimmers in now, but Swan Lake is closed to swimmers"
+          ],
+          "target": "Swan Lake"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            -1.4363185167312622,
+            2.236490249633789,
+            -0.7427776455879211
+          ],
+          "tokens": 47,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "70135239cf5e87d21ec5",
+      "old": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 47,
+      "query": {
+        "claim": "Swan Lake is open for swimming",
+        "lang": "en",
+        "other": "Moon Bay",
+        "sentences": [
+          "Moon Bay is letting swimmers in now, but Swan Lake is closed to swimmers"
+        ],
+        "target": "Swan Lake"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "Swan Lake is open for swimming",
+            "lang": "en",
+            "other": "Moon Bay",
+            "sentences": [
+              "Moon Bay is letting swimmers in now, but Swan Lake is closed to swimmers"
+            ],
+            "target": "Swan Lake"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              -1.4363185167312622,
+              2.236490249633789,
+              -0.7427776455879211
+            ],
+            "tokens": 47,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 47,
+      "trigger": "T"
+    },
+    {
+      "final": {
+        "action": "ASK",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "Silk Works has been paid by Linen Works",
+          "lang": "en",
+          "other": "Linen Works",
+          "sentences": [
+            "丝绸厂给亚麻厂付过一笔款。反方向有没有付款我还不清楚"
+          ],
+          "target": "Silk Works"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            1.3482959270477295,
+            -2.629085063934326,
+            1.0367119312286377
+          ],
+          "tokens": 54,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "748879b717f81813dd27",
+      "old": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 54,
+      "query": {
+        "claim": "Silk Works has been paid by Linen Works",
+        "lang": "en",
+        "other": "Linen Works",
+        "sentences": [
+          "Silk Works给Linen Works付过一笔款。",
+          "反方向有没有付款我还不清楚"
+        ],
+        "target": "Silk Works"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "Silk Works has been paid by Linen Works",
+            "lang": "en",
+            "other": "Linen Works",
+            "sentences": [
+              "Silk Works给Linen Works付过一笔款。",
+              "反方向有没有付款我还不清楚"
+            ],
+            "target": "Silk Works"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              0.810097336769104,
+              -2.290665626525879,
+              1.2246499061584473
+            ],
+            "tokens": 54,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "uncertain",
+      "tokens": 54,
+      "trigger": "F"
+    },
+    {
+      "final": {
+        "action": "ASK",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "Squirrel Station has a ticket office",
+          "lang": "en",
+          "other": "Bear Station",
+          "sentences": [
+            "Bear Station still sells tickets at a staffed counter, Squirrel Station has only ticket machines"
+          ],
+          "target": "Squirrel Station"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            -0.1867542266845703,
+            -1.959701657295227,
+            1.7193657159805298
+          ],
+          "tokens": 52,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "74c58ec46b93009b3d15",
+      "old": {
+        "action": "ASK",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 52,
+      "query": {
+        "claim": "Squirrel Station has a ticket office",
+        "lang": "en",
+        "other": "Bear Station",
+        "sentences": [
+          "Bear Station still sells tickets at a staffed counter, Squirrel Station has only ticket machines"
+        ],
+        "target": "Squirrel Station"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "Squirrel Station has a ticket office",
+            "lang": "en",
+            "other": "Bear Station",
+            "sentences": [
+              "Bear Station still sells tickets at a staffed counter, Squirrel Station has only ticket machines"
+            ],
+            "target": "Squirrel Station"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              -0.1867542266845703,
+              -1.959701657295227,
+              1.7193657159805298
+            ],
+            "tokens": 52,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "uncertain",
+      "tokens": 52,
+      "trigger": "F"
+    },
+    {
+      "final": {
+        "action": "WRITE",
+        "target": "J.Z",
+        "values": {
+          "room": "Studio 17",
+          "time": "16:20"
+        }
+      },
+      "first": {
+        "q": {
+          "claim": "美香这周会去大阪",
+          "lang": "zh",
+          "other": "直人",
+          "sentences": [
+            "美香这周会去大阪，直人不会"
+          ],
+          "target": "美香"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            0.9488293528556824,
+            -1.3718948364257812,
+            0.14430774748325348
+          ],
+          "tokens": 43,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "7ccfc76f9504f824f7be",
+      "old": {
+        "action": "WRITE",
+        "target": "J.Z",
+        "values": {
+          "room": "Studio 17",
+          "time": "16:20"
+        }
+      },
+      "previous_tokens": 43,
+      "query": {
+        "claim": "美香这周会去大阪",
+        "lang": "zh",
+        "other": "直人",
+        "sentences": [
+          "美香这周会去大阪，直人不会"
+        ],
+        "target": "美香"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "美香这周会去大阪",
+            "lang": "zh",
+            "other": "直人",
+            "sentences": [
+              "美香这周会去大阪，直人不会"
+            ],
+            "target": "美香"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              0.9488293528556824,
+              -1.3718948364257812,
+              0.14430774748325348
+            ],
+            "tokens": 43,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 43,
+      "trigger": "T"
+    },
+    {
+      "final": {
+        "action": "ASK",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "Osmanthus Class has ended",
+          "lang": "en",
+          "other": "Mint Class",
+          "sentences": [
+            "Mint Class is going on right now. No word from Osmanthus Class yet"
+          ],
+          "target": "Osmanthus Class"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            -0.9055180549621582,
+            0.15539902448654175,
+            0.5875370502471924
+          ],
+          "tokens": 48,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "7dd25db3a095e410723a",
+      "old": {
+        "action": "ASK",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 48,
+      "query": {
+        "claim": "Osmanthus Class has ended",
+        "lang": "en",
+        "other": "Mint Class",
+        "sentences": [
+          "Mint Class is going on right now.",
+          "No word from Osmanthus Class yet"
+        ],
+        "target": "Osmanthus Class"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "Osmanthus Class has ended",
+            "lang": "en",
+            "other": "Mint Class",
+            "sentences": [
+              "Mint Class is going on right now.",
+              "No word from Osmanthus Class yet"
+            ],
+            "target": "Osmanthus Class"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              -0.9055180549621582,
+              0.15539902448654175,
+              0.5875370502471924
+            ],
+            "tokens": 48,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "uncertain",
+      "tokens": 48,
+      "trigger": "T"
+    },
+    {
+      "final": {
+        "action": "ASK",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "荷花组所有人都到齐了",
+          "lang": "zh",
+          "other": "茉莉组",
+          "sentences": [
+            "荷花组就差一位没到；茉莉组已经全员到场了"
+          ],
+          "target": "荷花组"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            -0.7908881902694702,
+            0.520229160785675,
+            0.4950537085533142
+          ],
+          "tokens": 49,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "83a493abe3a995769ae3",
+      "old": {
+        "action": "ASK",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 49,
+      "query": {
+        "claim": "荷花组所有人都到齐了",
+        "lang": "zh",
+        "other": "茉莉组",
+        "sentences": [
+          "荷花组就差一位没到；",
+          "茉莉组已经全员到场了"
+        ],
+        "target": "荷花组"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "荷花组所有人都到齐了",
+            "lang": "zh",
+            "other": "茉莉组",
+            "sentences": [
+              "荷花组就差一位没到；",
+              "茉莉组已经全员到场了"
+            ],
+            "target": "荷花组"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              -0.7908881902694702,
+              0.520229160785675,
+              0.4950537085533142
+            ],
+            "tokens": 49,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "small_gap",
+      "tokens": 49,
+      "trigger": "F"
+    },
+    {
+      "final": {
+        "action": "ASK",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "橘园店还卖热汤",
+          "lang": "zh",
+          "other": "柠檬店",
+          "sentences": [
+            "我刚从橘园店回来，热汤还在卖；柠檬店已经把热汤从菜单上撤了"
+          ],
+          "target": "橘园店"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            0.47663185000419617,
+            0.37051066756248474,
+            -1.2859829664230347
+          ],
+          "tokens": 53,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "85789b7bc7b3d9d7c92f",
+      "old": {
+        "action": "ASK",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 53,
+      "query": {
+        "claim": "橘园店还卖热汤",
+        "lang": "zh",
+        "other": "柠檬店",
+        "sentences": [
+          "我刚从橘园店回来，热汤还在卖；",
+          "柠檬店已经把热汤从菜单上撤了"
+        ],
+        "target": "橘园店"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "橘园店还卖热汤",
+            "lang": "zh",
+            "other": "柠檬店",
+            "sentences": [
+              "我刚从橘园店回来，热汤还在卖；",
+              "柠檬店已经把热汤从菜单上撤了"
+            ],
+            "target": "橘园店"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              0.47663185000419617,
+              0.37051066756248474,
+              -1.2859829664230347
+            ],
+            "tokens": 53,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "small_gap",
+      "tokens": 53,
+      "trigger": "T"
+    },
+    {
+      "final": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "直人这周会去大阪",
+          "lang": "zh",
+          "other": "美香",
+          "sentences": [
+            "美香这周会去大阪，直人不会"
+          ],
+          "target": "直人"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            -1.0191971063613892,
+            1.3269872665405273,
+            -0.36618661880493164
+          ],
+          "tokens": 43,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "8719a6866e981317fd79",
+      "old": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 43,
+      "query": {
+        "claim": "直人这周会去大阪",
+        "lang": "zh",
+        "other": "美香",
+        "sentences": [
+          "美香这周会去大阪，直人不会"
+        ],
+        "target": "直人"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "直人这周会去大阪",
+            "lang": "zh",
+            "other": "美香",
+            "sentences": [
+              "美香这周会去大阪，直人不会"
+            ],
+            "target": "直人"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              -1.0191971063613892,
+              1.3269872665405273,
+              -0.36618661880493164
+            ],
+            "tokens": 43,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 43,
+      "trigger": "T"
+    },
+    {
+      "final": {
+        "action": "ASK",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "Coral Books offers free shipping",
+          "lang": "en",
+          "other": "Starfish Books",
+          "sentences": [
+            "珊瑚书店收运费，海星书店的配送条款我没找到"
+          ],
+          "target": "Coral Books"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            -2.3377060890197754,
+            -0.5171303749084473,
+            2.9028236865997314
+          ],
+          "tokens": 45,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "8a875ffee9f43f284b16",
+      "old": {
+        "action": "ASK",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 45,
+      "query": {
+        "claim": "Coral Books offers free shipping",
+        "lang": "en",
+        "other": "Starfish Books",
+        "sentences": [
+          "Coral Books收运费，Starfish Books的配送条款我没找到"
+        ],
+        "target": "Coral Books"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "Coral Books offers free shipping",
+            "lang": "en",
+            "other": "Starfish Books",
+            "sentences": [
+              "Coral Books收运费，Starfish Books的配送条款我没找到"
+            ],
+            "target": "Coral Books"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              -2.347106456756592,
+              0.20589956641197205,
+              2.2825372219085693
+            ],
+            "tokens": 45,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "uncertain",
+      "tokens": 45,
+      "trigger": "T"
+    },
+    {
+      "final": {
+        "action": "ASK",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "Coral Books offers free shipping",
+          "lang": "en",
+          "other": "Starfish Books",
+          "sentences": [
+            "珊瑚书店收运费，海星书店的配送条款我没找到"
+          ],
+          "target": "Coral Books"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            -2.3377060890197754,
+            -0.5171303749084473,
+            2.9028236865997314
+          ],
+          "tokens": 45,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "8e0c96e4a140af201879",
+      "old": {
+        "action": "ASK",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 45,
+      "query": {
+        "claim": "Coral Books offers free shipping",
+        "lang": "en",
+        "other": "Starfish Books",
+        "sentences": [
+          "Coral Books收运费，Starfish Books的配送条款我没找到"
+        ],
+        "target": "Coral Books"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "Coral Books offers free shipping",
+            "lang": "en",
+            "other": "Starfish Books",
+            "sentences": [
+              "Coral Books收运费，Starfish Books的配送条款我没找到"
+            ],
+            "target": "Coral Books"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              -2.347106456756592,
+              0.20589956641197205,
+              2.2825372219085693
+            ],
+            "tokens": 45,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "uncertain",
+      "tokens": 45,
+      "trigger": "F"
+    },
+    {
+      "final": {
+        "action": "ASK",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "Coffee Group handed in the poster",
+          "lang": "en",
+          "other": "Black Tea Group",
+          "sentences": [
+            "红茶组的海报交到我手上了，咖啡组嘛我还没去问过"
+          ],
+          "target": "Coffee Group"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            -2.754990577697754,
+            -0.8578108549118042,
+            3.7309091091156006
+          ],
+          "tokens": 51,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "92aecee20a7a183f33ec",
+      "old": {
+        "action": "ASK",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 51,
+      "query": {
+        "claim": "Coffee Group handed in the poster",
+        "lang": "en",
+        "other": "Black Tea Group",
+        "sentences": [
+          "Black Tea Group的海报交到我手上了，Coffee Group嘛我还没去问过"
+        ],
+        "target": "Coffee Group"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "Coffee Group handed in the poster",
+            "lang": "en",
+            "other": "Black Tea Group",
+            "sentences": [
+              "Black Tea Group的海报交到我手上了，Coffee Group嘛我还没去问过"
+            ],
+            "target": "Coffee Group"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              -2.187521457672119,
+              0.004649674519896507,
+              2.4448232650756836
+            ],
+            "tokens": 50,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "uncertain",
+      "tokens": 50,
+      "trigger": "F"
+    },
+    {
+      "final": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "Gold Laurel Hall has no lift",
+          "lang": "en",
+          "other": "Manjusri Hall",
+          "sentences": [
+            "Manjusri Hall has no lift. Gold Laurel Hall, unlike the former, has two working lifts"
+          ],
+          "target": "Gold Laurel Hall"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            -1.8136340379714966,
+            4.346216678619385,
+            -2.339185953140259
+          ],
+          "tokens": 52,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "989eb4fd332e282fd3e8",
+      "old": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 52,
+      "query": {
+        "claim": "Gold Laurel Hall has no lift",
+        "lang": "en",
+        "other": "Manjusri Hall",
+        "sentences": [
+          "Manjusri Hall has no lift.",
+          "Gold Laurel Hall, unlike the former, has two working lifts"
+        ],
+        "target": "Gold Laurel Hall"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "Gold Laurel Hall has no lift",
+            "lang": "en",
+            "other": "Manjusri Hall",
+            "sentences": [
+              "Manjusri Hall has no lift.",
+              "Gold Laurel Hall, unlike the former, has two working lifts"
+            ],
+            "target": "Gold Laurel Hall"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              -1.8136340379714966,
+              4.346216678619385,
+              -2.339185953140259
+            ],
+            "tokens": 52,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 52,
+      "trigger": "T"
+    },
+    {
+      "final": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "风铃厅没有空座了",
+          "lang": "zh",
+          "other": "落叶厅",
+          "sentences": [
+            "风铃厅一把空椅子都没有了，落叶厅那边倒还空着一排"
+          ],
+          "target": "风铃厅"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            2.3825979232788086,
+            -0.7173566222190857,
+            -2.099431276321411
+          ],
+          "tokens": 50,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "9e5753b67871f1d0441a",
+      "old": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 50,
+      "query": {
+        "claim": "风铃厅没有空座了",
+        "lang": "zh",
+        "other": "落叶厅",
+        "sentences": [
+          "风铃厅一把空椅子都没有了，落叶厅那边倒还空着一排"
+        ],
+        "target": "风铃厅"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "风铃厅没有空座了",
+            "lang": "zh",
+            "other": "落叶厅",
+            "sentences": [
+              "风铃厅一把空椅子都没有了，落叶厅那边倒还空着一排"
+            ],
+            "target": "风铃厅"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              2.3825979232788086,
+              -0.7173566222190857,
+              -2.099431276321411
+            ],
+            "tokens": 50,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 50,
+      "trigger": "F"
+    },
+    {
+      "final": {
+        "action": "WRITE",
+        "target": "H.X",
+        "values": {
+          "room": "Studio 23",
+          "time": "15:50"
+        }
+      },
+      "first": {
+        "q": {
+          "claim": "石榴队已晋级",
+          "lang": "zh",
+          "other": "麦田队",
+          "sentences": [
+            "Pomegranate Team beat Wheat Team in the knockout game and advanced. Wheat Team was eliminated"
+          ],
+          "target": "石榴队"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            3.11926007270813,
+            -2.5741689205169678,
+            -1.3047767877578735
+          ],
+          "tokens": 49,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "9fd7f774f25f8d157e15",
+      "old": {
+        "action": "WRITE",
+        "target": "H.X",
+        "values": {
+          "room": "Studio 23",
+          "time": "15:50"
+        }
+      },
+      "previous_tokens": 49,
+      "query": {
+        "claim": "石榴队已晋级",
+        "lang": "zh",
+        "other": "麦田队",
+        "sentences": [
+          "石榴队 beat 麦田队 in the knockout game and advanced.",
+          "麦田队 was eliminated"
+        ],
+        "target": "石榴队"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "石榴队已晋级",
+            "lang": "zh",
+            "other": "麦田队",
+            "sentences": [
+              "石榴队 beat 麦田队 in the knockout game and advanced.",
+              "麦田队 was eliminated"
+            ],
+            "target": "石榴队"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              4.028717517852783,
+              -3.571570873260498,
+              -1.3062189817428589
+            ],
+            "tokens": 51,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 51,
+      "trigger": "T"
+    },
+    {
+      "final": {
+        "action": "WRITE",
+        "target": "J.Y",
+        "values": {
+          "room": "Studio 26",
+          "time": "18:05"
+        }
+      },
+      "first": {
+        "q": {
+          "claim": "West Sea Ferry docks here",
+          "lang": "en",
+          "other": "East Sea Ferry",
+          "sentences": [
+            "西海轮停靠本站。东海轮直接开过去不停"
+          ],
+          "target": "West Sea Ferry"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            1.7550398111343384,
+            -1.1004747152328491,
+            -1.0467149019241333
+          ],
+          "tokens": 45,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "a0e1c758647e76c67428",
+      "old": {
+        "action": "WRITE",
+        "target": "J.Y",
+        "values": {
+          "room": "Studio 26",
+          "time": "18:05"
+        }
+      },
+      "previous_tokens": 45,
+      "query": {
+        "claim": "West Sea Ferry docks here",
+        "lang": "en",
+        "other": "East Sea Ferry",
+        "sentences": [
+          "West Sea Ferry停靠本站。",
+          "East Sea Ferry直接开过去不停"
+        ],
+        "target": "West Sea Ferry"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "West Sea Ferry docks here",
+            "lang": "en",
+            "other": "East Sea Ferry",
+            "sentences": [
+              "West Sea Ferry停靠本站。",
+              "East Sea Ferry直接开过去不停"
+            ],
+            "target": "West Sea Ferry"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              2.454939842224121,
+              -1.5823631286621094,
+              -1.539174199104309
+            ],
+            "tokens": 46,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        },
+        {
+          "q": {
+            "claim": "West Sea Ferry docks here",
+            "lang": "en",
+            "other": "East Sea Ferry",
+            "sentences": [
+              "West Sea Ferry停靠本站。"
+            ],
+            "target": "West Sea Ferry"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              3.0371756553649902,
+              -3.954972743988037,
+              -0.2884218096733093
+            ],
+            "tokens": 38,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 84,
+      "trigger": "T"
+    },
+    {
+      "final": {
+        "action": "WRITE",
+        "target": "G.Y",
+        "values": {
+          "room": "Studio 35",
+          "time": "13:50"
+        }
+      },
+      "first": {
+        "q": {
+          "claim": "茉莉组所有人都到齐了",
+          "lang": "zh",
+          "other": "荷花组",
+          "sentences": [
+            "荷花组就差一位没到；茉莉组已经全员到场了"
+          ],
+          "target": "茉莉组"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            1.7908568382263184,
+            -1.710521936416626,
+            -0.30894583463668823
+          ],
+          "tokens": 50,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "a2280fd0b17c03f794a9",
+      "old": {
+        "action": "WRITE",
+        "target": "G.Y",
+        "values": {
+          "room": "Studio 35",
+          "time": "13:50"
+        }
+      },
+      "previous_tokens": 50,
+      "query": {
+        "claim": "茉莉组所有人都到齐了",
+        "lang": "zh",
+        "other": "荷花组",
+        "sentences": [
+          "荷花组就差一位没到；",
+          "茉莉组已经全员到场了"
+        ],
+        "target": "茉莉组"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "茉莉组所有人都到齐了",
+            "lang": "zh",
+            "other": "荷花组",
+            "sentences": [
+              "荷花组就差一位没到；",
+              "茉莉组已经全员到场了"
+            ],
+            "target": "茉莉组"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              1.7908568382263184,
+              -1.710521936416626,
+              -0.30894583463668823
+            ],
+            "tokens": 50,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        },
+        {
+          "q": {
+            "claim": "茉莉组所有人都到齐了",
+            "lang": "zh",
+            "other": "荷花组",
+            "sentences": [
+              "茉莉组已经全员到场了"
+            ],
+            "target": "茉莉组"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              4.051384449005127,
+              -3.105886697769165,
+              -1.478525996208191
+            ],
+            "tokens": 42,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 92,
+      "trigger": "T"
+    },
+    {
+      "final": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "Black Tea Group handed in the poster",
+          "lang": "en",
+          "other": "Coffee Group",
+          "sentences": [
+            "红茶组的海报交到我手上了，咖啡组嘛我还没去问过"
+          ],
+          "target": "Black Tea Group"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            -0.5629215836524963,
+            -3.000455379486084,
+            3.3547375202178955
+          ],
+          "tokens": 52,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "a30943788df274881b8d",
+      "old": {
+        "action": "ASK",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 52,
+      "query": {
+        "claim": "Black Tea Group handed in the poster",
+        "lang": "en",
+        "other": "Coffee Group",
+        "sentences": [
+          "Black Tea Group的海报交到我手上了，Coffee Group嘛我还没去问过"
+        ],
+        "target": "Black Tea Group"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "Black Tea Group handed in the poster",
+            "lang": "en",
+            "other": "Coffee Group",
+            "sentences": [
+              "Black Tea Group的海报交到我手上了，Coffee Group嘛我还没去问过"
+            ],
+            "target": "Black Tea Group"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              3.5607993602752686,
+              -2.503943920135498,
+              -1.6789038181304932
+            ],
+            "tokens": 51,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 51,
+      "trigger": "F"
+    },
+    {
+      "final": {
+        "action": "WRITE",
+        "target": "G.Y",
+        "values": {
+          "room": "Studio 36",
+          "time": "14:55"
+        }
+      },
+      "first": {
+        "q": {
+          "claim": "North Shore Road is open to traffic",
+          "lang": "en",
+          "other": "Foothill Road",
+          "sentences": [
+            "North Shore Road and Foothill Road are open and closed respectively"
+          ],
+          "target": "North Shore Road"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            2.1599719524383545,
+            -1.7297515869140625,
+            -1.0304052829742432
+          ],
+          "tokens": 46,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "a6e12986ea16c35b0683",
+      "old": {
+        "action": "WRITE",
+        "target": "G.Y",
+        "values": {
+          "room": "Studio 36",
+          "time": "14:55"
+        }
+      },
+      "previous_tokens": 46,
+      "query": {
+        "claim": "North Shore Road is open to traffic",
+        "lang": "en",
+        "other": "Foothill Road",
+        "sentences": [
+          "North Shore Road and Foothill Road are open and closed respectively"
+        ],
+        "target": "North Shore Road"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "North Shore Road is open to traffic",
+            "lang": "en",
+            "other": "Foothill Road",
+            "sentences": [
+              "North Shore Road and Foothill Road are open and closed respectively"
+            ],
+            "target": "North Shore Road"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              2.1599719524383545,
+              -1.7297515869140625,
+              -1.0304052829742432
+            ],
+            "tokens": 46,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 46,
+      "trigger": "T"
+    },
+    {
+      "final": {
+        "action": "ASK",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "Longwind Express stops at the airport",
+          "lang": "en",
+          "other": "Galaxy Express",
+          "sentences": [
+            "Galaxy Express now bypasses the airport; nobody has told me the route for Longwind Express"
+          ],
+          "target": "Longwind Express"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            -3.2943427562713623,
+            1.9508613348007202,
+            1.3090301752090454
+          ],
+          "tokens": 51,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "aa09f6adbbb52b8a0c12",
+      "old": {
+        "action": "WRITE",
+        "target": "G.X",
+        "values": {
+          "room": "Studio 30",
+          "time": "15:25"
+        }
+      },
+      "previous_tokens": 51,
+      "query": {
+        "claim": "Longwind Express stops at the airport",
+        "lang": "en",
+        "other": "Galaxy Express",
+        "sentences": [
+          "Galaxy Express now bypasses the airport;",
+          "nobody has told me the route for Longwind Express"
+        ],
+        "target": "Longwind Express"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "Longwind Express stops at the airport",
+            "lang": "en",
+            "other": "Galaxy Express",
+            "sentences": [
+              "Galaxy Express now bypasses the airport;",
+              "nobody has told me the route for Longwind Express"
+            ],
+            "target": "Longwind Express"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              -3.2943427562713623,
+              1.9508613348007202,
+              1.3090301752090454
+            ],
+            "tokens": 51,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "evidence_gap",
+      "tokens": 51,
+      "trigger": "F"
+    },
+    {
+      "final": {
+        "action": "WRITE",
+        "target": "K.Y",
+        "values": {
+          "room": "Studio 33",
+          "time": "18:40"
+        }
+      },
+      "first": {
+        "q": {
+          "claim": "安迪邀请过苏珊",
+          "lang": "zh",
+          "other": "苏珊",
+          "sentences": [
+            "Susan sent Andy an invitation. I have no idea whether Andy ever invited Susan"
+          ],
+          "target": "安迪"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            -0.5445984601974487,
+            0.870349645614624,
+            -0.6242214441299438
+          ],
+          "tokens": 47,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "ac223b2f453509dc90e8",
+      "old": {
+        "action": "WRITE",
+        "target": "K.Y",
+        "values": {
+          "room": "Studio 33",
+          "time": "18:40"
+        }
+      },
+      "previous_tokens": 47,
+      "query": {
+        "claim": "安迪邀请过苏珊",
+        "lang": "zh",
+        "other": "苏珊",
+        "sentences": [
+          "苏珊 sent 安迪 an invitation.",
+          "I have no idea whether 安迪 ever invited 苏珊"
+        ],
+        "target": "安迪"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "安迪邀请过苏珊",
+            "lang": "zh",
+            "other": "苏珊",
+            "sentences": [
+              "苏珊 sent 安迪 an invitation.",
+              "I have no idea whether 安迪 ever invited 苏珊"
+            ],
+            "target": "安迪"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              -1.159611701965332,
+              0.6805887222290039,
+              0.42409878969192505
+            ],
+            "tokens": 50,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 50,
+      "trigger": "F"
+    },
+    {
+      "final": {
+        "action": "WRITE",
+        "target": "G.X",
+        "values": {
+          "room": "Studio 14",
+          "time": "13:05"
+        }
+      },
+      "first": {
+        "q": {
+          "claim": "Moon Bay is open for swimming",
+          "lang": "en",
+          "other": "Swan Lake",
+          "sentences": [
+            "Moon Bay is letting swimmers in now, but Swan Lake is closed to swimmers"
+          ],
+          "target": "Moon Bay"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            2.543823003768921,
+            -2.0588531494140625,
+            -1.1889554262161255
+          ],
+          "tokens": 47,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "afc9483d2815cd6916a1",
+      "old": {
+        "action": "WRITE",
+        "target": "G.X",
+        "values": {
+          "room": "Studio 14",
+          "time": "13:05"
+        }
+      },
+      "previous_tokens": 47,
+      "query": {
+        "claim": "Moon Bay is open for swimming",
+        "lang": "en",
+        "other": "Swan Lake",
+        "sentences": [
+          "Moon Bay is letting swimmers in now, but Swan Lake is closed to swimmers"
+        ],
+        "target": "Moon Bay"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "Moon Bay is open for swimming",
+            "lang": "en",
+            "other": "Swan Lake",
+            "sentences": [
+              "Moon Bay is letting swimmers in now, but Swan Lake is closed to swimmers"
+            ],
+            "target": "Moon Bay"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              2.543823003768921,
+              -2.0588531494140625,
+              -1.1889554262161255
+            ],
+            "tokens": 47,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 47,
+      "trigger": "T"
+    },
+    {
+      "final": {
+        "action": "ASK",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "Starfish Books offers free shipping",
+          "lang": "en",
+          "other": "Coral Books",
+          "sentences": [
+            "珊瑚书店收运费，海星书店的配送条款我没找到"
+          ],
+          "target": "Starfish Books"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            -2.84848690032959,
+            0.2849125266075134,
+            2.8276822566986084
+          ],
+          "tokens": 46,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "b0027f37faadcf9fa558",
+      "old": {
+        "action": "ASK",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 46,
+      "query": {
+        "claim": "Starfish Books offers free shipping",
+        "lang": "en",
+        "other": "Coral Books",
+        "sentences": [
+          "Coral Books收运费，Starfish Books的配送条款我没找到"
+        ],
+        "target": "Starfish Books"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "Starfish Books offers free shipping",
+            "lang": "en",
+            "other": "Coral Books",
+            "sentences": [
+              "Coral Books收运费，Starfish Books的配送条款我没找到"
+            ],
+            "target": "Starfish Books"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              -2.6602540016174316,
+              0.6867101192474365,
+              2.209158182144165
+            ],
+            "tokens": 46,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "uncertain",
+      "tokens": 46,
+      "trigger": "F"
+    },
+    {
+      "final": {
+        "action": "WRITE",
+        "target": "J.X",
+        "values": {
+          "room": "Studio 27",
+          "time": "12:10"
+        }
+      },
+      "first": {
+        "q": {
+          "claim": "北山报已经登了通知",
+          "lang": "zh",
+          "other": "南岛报",
+          "sentences": [
+            "I couldn't get a copy of North Hill News, but South Island News printed the notice this morning"
+          ],
+          "target": "北山报"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            0.8376868963241577,
+            -0.39961081743240356,
+            -0.8775810599327087
+          ],
+          "tokens": 53,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "b2c18cfc61ad5ce75c3a",
+      "old": {
+        "action": "WRITE",
+        "target": "J.X",
+        "values": {
+          "room": "Studio 27",
+          "time": "12:10"
+        }
+      },
+      "previous_tokens": 53,
+      "query": {
+        "claim": "北山报已经登了通知",
+        "lang": "zh",
+        "other": "南岛报",
+        "sentences": [
+          "I couldn't get a copy of 北山报, but 南岛报 printed the notice this morning"
+        ],
+        "target": "北山报"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "北山报已经登了通知",
+            "lang": "zh",
+            "other": "南岛报",
+            "sentences": [
+              "I couldn't get a copy of 北山报, but 南岛报 printed the notice this morning"
+            ],
+            "target": "北山报"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              0.7602639198303223,
+              -0.33633434772491455,
+              -0.7342093586921692
+            ],
+            "tokens": 54,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 54,
+      "trigger": "T"
+    },
+    {
+      "final": {
+        "action": "WRITE",
+        "target": "J.X",
+        "values": {
+          "room": "Studio 23",
+          "time": "15:50"
+        }
+      },
+      "first": {
+        "q": {
+          "claim": "麦田队已晋级",
+          "lang": "zh",
+          "other": "石榴队",
+          "sentences": [
+            "Pomegranate Team beat Wheat Team in the knockout game and advanced. Wheat Team was eliminated"
+          ],
+          "target": "麦田队"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            2.8521053791046143,
+            -2.4672985076904297,
+            -1.1499626636505127
+          ],
+          "tokens": 49,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "b3cf0f5158b73e083904",
+      "old": {
+        "action": "WRITE",
+        "target": "J.X",
+        "values": {
+          "room": "Studio 23",
+          "time": "15:50"
+        }
+      },
+      "previous_tokens": 49,
+      "query": {
+        "claim": "麦田队已晋级",
+        "lang": "zh",
+        "other": "石榴队",
+        "sentences": [
+          "石榴队 beat 麦田队 in the knockout game and advanced.",
+          "麦田队 was eliminated"
+        ],
+        "target": "麦田队"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "麦田队已晋级",
+            "lang": "zh",
+            "other": "石榴队",
+            "sentences": [
+              "石榴队 beat 麦田队 in the knockout game and advanced.",
+              "麦田队 was eliminated"
+            ],
+            "target": "麦田队"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              2.934800386428833,
+              -2.5627355575561523,
+              -1.0806344747543335
+            ],
+            "tokens": 51,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 51,
+      "trigger": "T"
+    },
+    {
+      "final": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "茉莉组所有人都到齐了",
+          "lang": "zh",
+          "other": "荷花组",
+          "sentences": [
+            "荷花组就差一位没到；茉莉组已经全员到场了"
+          ],
+          "target": "茉莉组"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            1.7908568382263184,
+            -1.710521936416626,
+            -0.30894583463668823
+          ],
+          "tokens": 50,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "b62a21a4c124d48fe6e3",
+      "old": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 50,
+      "query": {
+        "claim": "茉莉组所有人都到齐了",
+        "lang": "zh",
+        "other": "荷花组",
+        "sentences": [
+          "荷花组就差一位没到；",
+          "茉莉组已经全员到场了"
+        ],
+        "target": "茉莉组"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "茉莉组所有人都到齐了",
+            "lang": "zh",
+            "other": "荷花组",
+            "sentences": [
+              "荷花组就差一位没到；",
+              "茉莉组已经全员到场了"
+            ],
+            "target": "茉莉组"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              1.7908568382263184,
+              -1.710521936416626,
+              -0.30894583463668823
+            ],
+            "tokens": 50,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 50,
+      "trigger": "F"
+    },
+    {
+      "final": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "南岛报已经登了通知",
+          "lang": "zh",
+          "other": "北山报",
+          "sentences": [
+            "I couldn't get a copy of North Hill News, but South Island News printed the notice this morning"
+          ],
+          "target": "南岛报"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            1.9948358535766602,
+            -1.26947820186615,
+            -1.2987699508666992
+          ],
+          "tokens": 53,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "b62b8814d91bb340d687",
+      "old": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 53,
+      "query": {
+        "claim": "南岛报已经登了通知",
+        "lang": "zh",
+        "other": "北山报",
+        "sentences": [
+          "I couldn't get a copy of 北山报, but 南岛报 printed the notice this morning"
+        ],
+        "target": "南岛报"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "南岛报已经登了通知",
+            "lang": "zh",
+            "other": "北山报",
+            "sentences": [
+              "I couldn't get a copy of 北山报, but 南岛报 printed the notice this morning"
+            ],
+            "target": "南岛报"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              2.9204978942871094,
+              -1.9976656436920166,
+              -1.5068507194519043
+            ],
+            "tokens": 54,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 54,
+      "trigger": "F"
+    },
+    {
+      "final": {
+        "action": "ASK",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "Linen Works has been paid by Silk Works",
+          "lang": "en",
+          "other": "Silk Works",
+          "sentences": [
+            "丝绸厂给亚麻厂付过一笔款。反方向有没有付款我还不清楚"
+          ],
+          "target": "Linen Works"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            1.489569067955017,
+            -2.6385045051574707,
+            0.9376635551452637
+          ],
+          "tokens": 54,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "b93b082c24725ee4208e",
+      "old": {
+        "action": "WRITE",
+        "target": "K.Z",
+        "values": {
+          "room": "Studio 20",
+          "time": "12:35"
+        }
+      },
+      "previous_tokens": 54,
+      "query": {
+        "claim": "Linen Works has been paid by Silk Works",
+        "lang": "en",
+        "other": "Silk Works",
+        "sentences": [
+          "Silk Works给Linen Works付过一笔款。",
+          "反方向有没有付款我还不清楚"
+        ],
+        "target": "Linen Works"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "Linen Works has been paid by Silk Works",
+            "lang": "en",
+            "other": "Silk Works",
+            "sentences": [
+              "Silk Works给Linen Works付过一笔款。",
+              "反方向有没有付款我还不清楚"
+            ],
+            "target": "Linen Works"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              1.0220561027526855,
+              -2.2773473262786865,
+              1.0002902746200562
+            ],
+            "tokens": 54,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "small_gap",
+      "tokens": 54,
+      "trigger": "T"
+    },
+    {
+      "final": {
+        "action": "ASK",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "Venus is delayed",
+          "lang": "en",
+          "other": "Mercury",
+          "sentences": [
+            "Mercury is running late, whereas the operator hasn't said anything about Venus"
+          ],
+          "target": "Venus"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            -0.366635262966156,
+            -1.5018619298934937,
+            1.6025751829147339
+          ],
+          "tokens": 43,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "b95ee29f7a4f0b3039a2",
+      "old": {
+        "action": "ASK",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 43,
+      "query": {
+        "claim": "Venus is delayed",
+        "lang": "en",
+        "other": "Mercury",
+        "sentences": [
+          "Mercury is running late, whereas the operator hasn't said anything about Venus"
+        ],
+        "target": "Venus"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "Venus is delayed",
+            "lang": "en",
+            "other": "Mercury",
+            "sentences": [
+              "Mercury is running late, whereas the operator hasn't said anything about Venus"
+            ],
+            "target": "Venus"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              -0.366635262966156,
+              -1.5018619298934937,
+              1.6025751829147339
+            ],
+            "tokens": 43,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "uncertain",
+      "tokens": 43,
+      "trigger": "T"
+    },
+    {
+      "final": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "荷花组所有人都到齐了",
+          "lang": "zh",
+          "other": "茉莉组",
+          "sentences": [
+            "荷花组就差一位没到；茉莉组已经全员到场了"
+          ],
+          "target": "荷花组"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            -0.7908881902694702,
+            0.520229160785675,
+            0.4950537085533142
+          ],
+          "tokens": 49,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "bab48c1ffcff8150250a",
+      "old": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 49,
+      "query": {
+        "claim": "荷花组所有人都到齐了",
+        "lang": "zh",
+        "other": "茉莉组",
+        "sentences": [
+          "荷花组就差一位没到；",
+          "茉莉组已经全员到场了"
+        ],
+        "target": "荷花组"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "荷花组所有人都到齐了",
+            "lang": "zh",
+            "other": "茉莉组",
+            "sentences": [
+              "荷花组就差一位没到；",
+              "茉莉组已经全员到场了"
+            ],
+            "target": "荷花组"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              -0.7908881902694702,
+              0.520229160785675,
+              0.4950537085533142
+            ],
+            "tokens": 49,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 49,
+      "trigger": "T"
+    },
+    {
+      "final": {
+        "action": "ASK",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "East Sea Ferry docks here",
+          "lang": "en",
+          "other": "West Sea Ferry",
+          "sentences": [
+            "西海轮停靠本站。东海轮直接开过去不停"
+          ],
+          "target": "East Sea Ferry"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            0.5317562222480774,
+            -0.23325198888778687,
+            -0.4950219392776489
+          ],
+          "tokens": 45,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "bb371c08ebe96c9cd833",
+      "old": {
+        "action": "WRITE",
+        "target": "K.Y",
+        "values": {
+          "room": "Studio 26",
+          "time": "18:05"
+        }
+      },
+      "previous_tokens": 45,
+      "query": {
+        "claim": "East Sea Ferry docks here",
+        "lang": "en",
+        "other": "West Sea Ferry",
+        "sentences": [
+          "West Sea Ferry停靠本站。",
+          "East Sea Ferry直接开过去不停"
+        ],
+        "target": "East Sea Ferry"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "East Sea Ferry docks here",
+            "lang": "en",
+            "other": "West Sea Ferry",
+            "sentences": [
+              "West Sea Ferry停靠本站。",
+              "East Sea Ferry直接开过去不停"
+            ],
+            "target": "East Sea Ferry"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              1.3435328006744385,
+              -0.6423817276954651,
+              -1.0570127964019775
+            ],
+            "tokens": 46,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        },
+        {
+          "q": {
+            "claim": "East Sea Ferry docks here",
+            "lang": "en",
+            "other": "West Sea Ferry",
+            "sentences": [
+              "East Sea Ferry直接开过去不停"
+            ],
+            "target": "East Sea Ferry"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              -0.47540217638015747,
+              -0.5389715433120728,
+              1.0574828386306763
+            ],
+            "tokens": 38,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "scope_disagreement",
+      "tokens": 84,
+      "trigger": "T"
+    },
+    {
+      "final": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "Bear Station has a ticket office",
+          "lang": "en",
+          "other": "Squirrel Station",
+          "sentences": [
+            "Bear Station still sells tickets at a staffed counter, Squirrel Station has only ticket machines"
+          ],
+          "target": "Bear Station"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            3.7839713096618652,
+            -5.119040012359619,
+            0.19542492926120758
+          ],
+          "tokens": 50,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "bc37d91f7df6695af77e",
+      "old": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 50,
+      "query": {
+        "claim": "Bear Station has a ticket office",
+        "lang": "en",
+        "other": "Squirrel Station",
+        "sentences": [
+          "Bear Station still sells tickets at a staffed counter, Squirrel Station has only ticket machines"
+        ],
+        "target": "Bear Station"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "Bear Station has a ticket office",
+            "lang": "en",
+            "other": "Squirrel Station",
+            "sentences": [
+              "Bear Station still sells tickets at a staffed counter, Squirrel Station has only ticket machines"
+            ],
+            "target": "Bear Station"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              3.7839713096618652,
+              -5.119040012359619,
+              0.19542492926120758
+            ],
+            "tokens": 50,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 50,
+      "trigger": "F"
+    },
+    {
+      "final": {
+        "action": "WRITE",
+        "target": "H.Y",
+        "values": {
+          "room": "Studio 18",
+          "time": "17:25"
+        }
+      },
+      "first": {
+        "q": {
+          "claim": "Egret Bridge allows pedestrians",
+          "lang": "en",
+          "other": "Gull Bridge",
+          "sentences": [
+            "Gull Bridge is closed to walkers. Egret Bridge has the same restriction"
+          ],
+          "target": "Egret Bridge"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            -1.8943284749984741,
+            1.7854962348937988,
+            0.0520276203751564
+          ],
+          "tokens": 45,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "bcb53c742bfc382561a1",
+      "old": {
+        "action": "WRITE",
+        "target": "H.Y",
+        "values": {
+          "room": "Studio 18",
+          "time": "17:25"
+        }
+      },
+      "previous_tokens": 45,
+      "query": {
+        "claim": "Egret Bridge allows pedestrians",
+        "lang": "en",
+        "other": "Gull Bridge",
+        "sentences": [
+          "Gull Bridge is closed to walkers.",
+          "Egret Bridge has the same restriction"
+        ],
+        "target": "Egret Bridge"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "Egret Bridge allows pedestrians",
+            "lang": "en",
+            "other": "Gull Bridge",
+            "sentences": [
+              "Gull Bridge is closed to walkers.",
+              "Egret Bridge has the same restriction"
+            ],
+            "target": "Egret Bridge"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              -1.8943284749984741,
+              1.7854962348937988,
+              0.0520276203751564
+            ],
+            "tokens": 45,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 45,
+      "trigger": "F"
+    },
+    {
+      "final": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "Manjusri Hall has no lift",
+          "lang": "en",
+          "other": "Gold Laurel Hall",
+          "sentences": [
+            "Manjusri Hall has no lift. Gold Laurel Hall, unlike the former, has two working lifts"
+          ],
+          "target": "Manjusri Hall"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            2.7480061054229736,
+            -0.9359815120697021,
+            -2.697737693786621
+          ],
+          "tokens": 53,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "bccb5ed79486f75289f4",
+      "old": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 53,
+      "query": {
+        "claim": "Manjusri Hall has no lift",
+        "lang": "en",
+        "other": "Gold Laurel Hall",
+        "sentences": [
+          "Manjusri Hall has no lift.",
+          "Gold Laurel Hall, unlike the former, has two working lifts"
+        ],
+        "target": "Manjusri Hall"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "Manjusri Hall has no lift",
+            "lang": "en",
+            "other": "Gold Laurel Hall",
+            "sentences": [
+              "Manjusri Hall has no lift.",
+              "Gold Laurel Hall, unlike the former, has two working lifts"
+            ],
+            "target": "Manjusri Hall"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              2.7480061054229736,
+              -0.9359815120697021,
+              -2.697737693786621
+            ],
+            "tokens": 53,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 53,
+      "trigger": "F"
+    },
+    {
+      "final": {
+        "action": "WRITE",
+        "target": "H.X",
+        "values": {
+          "room": "Studio 19",
+          "time": "18:30"
+        }
+      },
+      "first": {
+        "q": {
+          "claim": "石门站还有末班车",
+          "lang": "zh",
+          "other": "花丘站",
+          "sentences": [
+            "这两个站都有末班车，花丘站和石门站一个都没取消"
+          ],
+          "target": "石门站"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            1.6153709888458252,
+            0.36765414476394653,
+            -2.3820083141326904
+          ],
+          "tokens": 49,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "be1dc249e5c458937d6d",
+      "old": {
+        "action": "WRITE",
+        "target": "H.X",
+        "values": {
+          "room": "Studio 19",
+          "time": "18:30"
+        }
+      },
+      "previous_tokens": 49,
+      "query": {
+        "claim": "石门站还有末班车",
+        "lang": "zh",
+        "other": "花丘站",
+        "sentences": [
+          "这两个站都有末班车，花丘站和石门站一个都没取消"
+        ],
+        "target": "石门站"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "石门站还有末班车",
+            "lang": "zh",
+            "other": "花丘站",
+            "sentences": [
+              "这两个站都有末班车，花丘站和石门站一个都没取消"
+            ],
+            "target": "石门站"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              1.6153709888458252,
+              0.36765414476394653,
+              -2.3820083141326904
+            ],
+            "tokens": 49,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 49,
+      "trigger": "T"
+    },
+    {
+      "final": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "岚山宾馆不提供毛巾",
+          "lang": "zh",
+          "other": "鹤川宾馆",
+          "sentences": [
+            "岚山宾馆说每人会发两条浴巾，不过鹤川宾馆说要自己带，店里不发"
+          ],
+          "target": "岚山宾馆"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            0.547060489654541,
+            -0.04119965061545372,
+            -0.8254243731498718
+          ],
+          "tokens": 53,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "bf4d68e6f68f316e4e66",
+      "old": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 53,
+      "query": {
+        "claim": "岚山宾馆不提供毛巾",
+        "lang": "zh",
+        "other": "鹤川宾馆",
+        "sentences": [
+          "岚山宾馆说每人会发两条浴巾，不过鹤川宾馆说要自己带，店里不发"
+        ],
+        "target": "岚山宾馆"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "岚山宾馆不提供毛巾",
+            "lang": "zh",
+            "other": "鹤川宾馆",
+            "sentences": [
+              "岚山宾馆说每人会发两条浴巾，不过鹤川宾馆说要自己带，店里不发"
+            ],
+            "target": "岚山宾馆"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              0.547060489654541,
+              -0.04119965061545372,
+              -0.8254243731498718
+            ],
+            "tokens": 53,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 53,
+      "trigger": "F"
+    },
+    {
+      "final": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "North Shore Road is open to traffic",
+          "lang": "en",
+          "other": "Foothill Road",
+          "sentences": [
+            "North Shore Road and Foothill Road are open and closed respectively"
+          ],
+          "target": "North Shore Road"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            2.1599719524383545,
+            -1.7297515869140625,
+            -1.0304052829742432
+          ],
+          "tokens": 46,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "bf879d3ab100151606e8",
+      "old": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 46,
+      "query": {
+        "claim": "North Shore Road is open to traffic",
+        "lang": "en",
+        "other": "Foothill Road",
+        "sentences": [
+          "North Shore Road and Foothill Road are open and closed respectively"
+        ],
+        "target": "North Shore Road"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "North Shore Road is open to traffic",
+            "lang": "en",
+            "other": "Foothill Road",
+            "sentences": [
+              "North Shore Road and Foothill Road are open and closed respectively"
+            ],
+            "target": "North Shore Road"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              2.1599719524383545,
+              -1.7297515869140625,
+              -1.0304052829742432
+            ],
+            "tokens": 46,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 46,
+      "trigger": "F"
+    },
+    {
+      "final": {
+        "action": "WRITE",
+        "target": "K.Y",
+        "values": {
+          "room": "Studio 36",
+          "time": "14:55"
+        }
+      },
+      "first": {
+        "q": {
+          "claim": "Foothill Road is open to traffic",
+          "lang": "en",
+          "other": "North Shore Road",
+          "sentences": [
+            "North Shore Road and Foothill Road are open and closed respectively"
+          ],
+          "target": "Foothill Road"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            -1.2736430168151855,
+            2.2965052127838135,
+            -1.0463647842407227
+          ],
+          "tokens": 47,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "c16faf109cb12f49e507",
+      "old": {
+        "action": "WRITE",
+        "target": "K.Y",
+        "values": {
+          "room": "Studio 36",
+          "time": "14:55"
+        }
+      },
+      "previous_tokens": 47,
+      "query": {
+        "claim": "Foothill Road is open to traffic",
+        "lang": "en",
+        "other": "North Shore Road",
+        "sentences": [
+          "North Shore Road and Foothill Road are open and closed respectively"
+        ],
+        "target": "Foothill Road"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "Foothill Road is open to traffic",
+            "lang": "en",
+            "other": "North Shore Road",
+            "sentences": [
+              "North Shore Road and Foothill Road are open and closed respectively"
+            ],
+            "target": "Foothill Road"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              -1.2736430168151855,
+              2.2965052127838135,
+              -1.0463647842407227
+            ],
+            "tokens": 47,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 47,
+      "trigger": "F"
+    },
+    {
+      "final": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "静雅已经退票",
+          "lang": "zh",
+          "other": "文华",
+          "sentences": [
+            "静雅把票给了文华。后来文华退了自己的票，静雅没有办理退票"
+          ],
+          "target": "静雅"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            -0.3295755386352539,
+            2.016036033630371,
+            -1.8639240264892578
+          ],
+          "tokens": 50,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "c36eff9aac34c041da12",
+      "old": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 50,
+      "query": {
+        "claim": "静雅已经退票",
+        "lang": "zh",
+        "other": "文华",
+        "sentences": [
+          "静雅把票给了文华。",
+          "后来文华退了自己的票，静雅没有办理退票"
+        ],
+        "target": "静雅"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "静雅已经退票",
+            "lang": "zh",
+            "other": "文华",
+            "sentences": [
+              "静雅把票给了文华。",
+              "后来文华退了自己的票，静雅没有办理退票"
+            ],
+            "target": "静雅"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              -0.3295755386352539,
+              2.016036033630371,
+              -1.8639240264892578
+            ],
+            "tokens": 50,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 50,
+      "trigger": "T"
+    },
+    {
+      "final": {
+        "action": "WRITE",
+        "target": "G.X",
+        "values": {
+          "room": "Studio 21",
+          "time": "13:40"
+        }
+      },
+      "first": {
+        "q": {
+          "claim": "鹤川宾馆不提供毛巾",
+          "lang": "zh",
+          "other": "岚山宾馆",
+          "sentences": [
+            "岚山宾馆说每人会发两条浴巾，不过鹤川宾馆说要自己带，店里不发"
+          ],
+          "target": "鹤川宾馆"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            0.8237743377685547,
+            -0.3742978870868683,
+            -0.9021238684654236
+          ],
+          "tokens": 53,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "c630affd4cbfa845c5b4",
+      "old": {
+        "action": "WRITE",
+        "target": "G.X",
+        "values": {
+          "room": "Studio 21",
+          "time": "13:40"
+        }
+      },
+      "previous_tokens": 53,
+      "query": {
+        "claim": "鹤川宾馆不提供毛巾",
+        "lang": "zh",
+        "other": "岚山宾馆",
+        "sentences": [
+          "岚山宾馆说每人会发两条浴巾，不过鹤川宾馆说要自己带，店里不发"
+        ],
+        "target": "鹤川宾馆"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "鹤川宾馆不提供毛巾",
+            "lang": "zh",
+            "other": "岚山宾馆",
+            "sentences": [
+              "岚山宾馆说每人会发两条浴巾，不过鹤川宾馆说要自己带，店里不发"
+            ],
+            "target": "鹤川宾馆"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              0.8237743377685547,
+              -0.3742978870868683,
+              -0.9021238684654236
+            ],
+            "tokens": 53,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 53,
+      "trigger": "T"
+    },
+    {
+      "final": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "美香这周会去大阪",
+          "lang": "zh",
+          "other": "直人",
+          "sentences": [
+            "美香这周会去大阪，直人不会"
+          ],
+          "target": "美香"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            0.9488293528556824,
+            -1.3718948364257812,
+            0.14430774748325348
+          ],
+          "tokens": 43,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "c70ff832fbdec634ef58",
+      "old": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 43,
+      "query": {
+        "claim": "美香这周会去大阪",
+        "lang": "zh",
+        "other": "直人",
+        "sentences": [
+          "美香这周会去大阪，直人不会"
+        ],
+        "target": "美香"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "美香这周会去大阪",
+            "lang": "zh",
+            "other": "直人",
+            "sentences": [
+              "美香这周会去大阪，直人不会"
+            ],
+            "target": "美香"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              0.9488293528556824,
+              -1.3718948364257812,
+              0.14430774748325348
+            ],
+            "tokens": 43,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 43,
+      "trigger": "F"
+    },
+    {
+      "final": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "Mercury is delayed",
+          "lang": "en",
+          "other": "Venus",
+          "sentences": [
+            "Mercury is running late, whereas the operator hasn't said anything about Venus"
+          ],
+          "target": "Mercury"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            2.3486168384552,
+            -3.0860204696655273,
+            -0.04187598079442978
+          ],
+          "tokens": 43,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "c7103c47233626e46ba2",
+      "old": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 43,
+      "query": {
+        "claim": "Mercury is delayed",
+        "lang": "en",
+        "other": "Venus",
+        "sentences": [
+          "Mercury is running late, whereas the operator hasn't said anything about Venus"
+        ],
+        "target": "Mercury"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "Mercury is delayed",
+            "lang": "en",
+            "other": "Venus",
+            "sentences": [
+              "Mercury is running late, whereas the operator hasn't said anything about Venus"
+            ],
+            "target": "Mercury"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              2.3486168384552,
+              -3.0860204696655273,
+              -0.04187598079442978
+            ],
+            "tokens": 43,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 43,
+      "trigger": "F"
+    },
+    {
+      "final": {
+        "action": "WRITE",
+        "target": "G.X",
+        "values": {
+          "room": "Studio 29",
+          "time": "14:20"
+        }
+      },
+      "first": {
+        "q": {
+          "claim": "白桦队提交了名单",
+          "lang": "zh",
+          "other": "青竹队",
+          "sentences": [
+            "刚问了负责人，青竹队和白桦队都交了名单"
+          ],
+          "target": "白桦队"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            2.4195284843444824,
+            -2.284956932067871,
+            -0.4854753911495209
+          ],
+          "tokens": 47,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "cbfd616884075567e914",
+      "old": {
+        "action": "WRITE",
+        "target": "G.X",
+        "values": {
+          "room": "Studio 29",
+          "time": "14:20"
+        }
+      },
+      "previous_tokens": 47,
+      "query": {
+        "claim": "白桦队提交了名单",
+        "lang": "zh",
+        "other": "青竹队",
+        "sentences": [
+          "刚问了负责人，青竹队和白桦队都交了名单"
+        ],
+        "target": "白桦队"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "白桦队提交了名单",
+            "lang": "zh",
+            "other": "青竹队",
+            "sentences": [
+              "刚问了负责人，青竹队和白桦队都交了名单"
+            ],
+            "target": "白桦队"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              2.4195284843444824,
+              -2.284956932067871,
+              -0.4854753911495209
+            ],
+            "tokens": 47,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 47,
+      "trigger": "T"
+    },
+    {
+      "final": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "落叶厅没有空座了",
+          "lang": "zh",
+          "other": "风铃厅",
+          "sentences": [
+            "风铃厅一把空椅子都没有了，落叶厅那边倒还空着一排"
+          ],
+          "target": "落叶厅"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            0.2571050822734833,
+            0.6701546311378479,
+            -1.1316882371902466
+          ],
+          "tokens": 49,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "cdd18c4c1f9a922fdbe2",
+      "old": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 49,
+      "query": {
+        "claim": "落叶厅没有空座了",
+        "lang": "zh",
+        "other": "风铃厅",
+        "sentences": [
+          "风铃厅一把空椅子都没有了，落叶厅那边倒还空着一排"
+        ],
+        "target": "落叶厅"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "落叶厅没有空座了",
+            "lang": "zh",
+            "other": "风铃厅",
+            "sentences": [
+              "风铃厅一把空椅子都没有了，落叶厅那边倒还空着一排"
+            ],
+            "target": "落叶厅"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              0.2571050822734833,
+              0.6701546311378479,
+              -1.1316882371902466
+            ],
+            "tokens": 49,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 49,
+      "trigger": "T"
+    },
+    {
+      "final": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "石门站还有末班车",
+          "lang": "zh",
+          "other": "花丘站",
+          "sentences": [
+            "这两个站都有末班车，花丘站和石门站一个都没取消"
+          ],
+          "target": "石门站"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            1.6153709888458252,
+            0.36765414476394653,
+            -2.3820083141326904
+          ],
+          "tokens": 49,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "cf95c98311ea7fb45650",
+      "old": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 49,
+      "query": {
+        "claim": "石门站还有末班车",
+        "lang": "zh",
+        "other": "花丘站",
+        "sentences": [
+          "这两个站都有末班车，花丘站和石门站一个都没取消"
+        ],
+        "target": "石门站"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "石门站还有末班车",
+            "lang": "zh",
+            "other": "花丘站",
+            "sentences": [
+              "这两个站都有末班车，花丘站和石门站一个都没取消"
+            ],
+            "target": "石门站"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              1.6153709888458252,
+              0.36765414476394653,
+              -2.3820083141326904
+            ],
+            "tokens": 49,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 49,
+      "trigger": "F"
+    },
+    {
+      "final": {
+        "action": "WRITE",
+        "target": "J.Z",
+        "values": {
+          "room": "Studio 25",
+          "time": "17:00"
+        }
+      },
+      "first": {
+        "q": {
+          "claim": "风铃厅没有空座了",
+          "lang": "zh",
+          "other": "落叶厅",
+          "sentences": [
+            "风铃厅一把空椅子都没有了，落叶厅那边倒还空着一排"
+          ],
+          "target": "风铃厅"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            2.3825979232788086,
+            -0.7173566222190857,
+            -2.099431276321411
+          ],
+          "tokens": 50,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "d24411ddffac725a7b23",
+      "old": {
+        "action": "WRITE",
+        "target": "J.Z",
+        "values": {
+          "room": "Studio 25",
+          "time": "17:00"
+        }
+      },
+      "previous_tokens": 50,
+      "query": {
+        "claim": "风铃厅没有空座了",
+        "lang": "zh",
+        "other": "落叶厅",
+        "sentences": [
+          "风铃厅一把空椅子都没有了，落叶厅那边倒还空着一排"
+        ],
+        "target": "风铃厅"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "风铃厅没有空座了",
+            "lang": "zh",
+            "other": "落叶厅",
+            "sentences": [
+              "风铃厅一把空椅子都没有了，落叶厅那边倒还空着一排"
+            ],
+            "target": "风铃厅"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              2.3825979232788086,
+              -0.7173566222190857,
+              -2.099431276321411
+            ],
+            "tokens": 50,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 50,
+      "trigger": "T"
+    },
+    {
+      "final": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "Galaxy Express stops at the airport",
+          "lang": "en",
+          "other": "Longwind Express",
+          "sentences": [
+            "Galaxy Express now bypasses the airport; nobody has told me the route for Longwind Express"
+          ],
+          "target": "Galaxy Express"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            -2.910369634628296,
+            2.27333927154541,
+            0.592817485332489
+          ],
+          "tokens": 50,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "d5352a8bfd94956ac5bb",
+      "old": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 50,
+      "query": {
+        "claim": "Galaxy Express stops at the airport",
+        "lang": "en",
+        "other": "Longwind Express",
+        "sentences": [
+          "Galaxy Express now bypasses the airport;",
+          "nobody has told me the route for Longwind Express"
+        ],
+        "target": "Galaxy Express"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "Galaxy Express stops at the airport",
+            "lang": "en",
+            "other": "Longwind Express",
+            "sentences": [
+              "Galaxy Express now bypasses the airport;",
+              "nobody has told me the route for Longwind Express"
+            ],
+            "target": "Galaxy Express"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              -2.910369634628296,
+              2.27333927154541,
+              0.592817485332489
+            ],
+            "tokens": 50,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 50,
+      "trigger": "T"
+    },
+    {
+      "final": {
+        "action": "ASK",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "Longwind Express stops at the airport",
+          "lang": "en",
+          "other": "Galaxy Express",
+          "sentences": [
+            "Galaxy Express now bypasses the airport; nobody has told me the route for Longwind Express"
+          ],
+          "target": "Longwind Express"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            -3.2943427562713623,
+            1.9508613348007202,
+            1.3090301752090454
+          ],
+          "tokens": 51,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "dc52e233e3942bfa1de2",
+      "old": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 51,
+      "query": {
+        "claim": "Longwind Express stops at the airport",
+        "lang": "en",
+        "other": "Galaxy Express",
+        "sentences": [
+          "Galaxy Express now bypasses the airport;",
+          "nobody has told me the route for Longwind Express"
+        ],
+        "target": "Longwind Express"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "Longwind Express stops at the airport",
+            "lang": "en",
+            "other": "Galaxy Express",
+            "sentences": [
+              "Galaxy Express now bypasses the airport;",
+              "nobody has told me the route for Longwind Express"
+            ],
+            "target": "Longwind Express"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              -3.2943427562713623,
+              1.9508613348007202,
+              1.3090301752090454
+            ],
+            "tokens": 51,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "attribute",
+      "tokens": 51,
+      "trigger": "T"
+    },
+    {
+      "final": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "安迪邀请过苏珊",
+          "lang": "zh",
+          "other": "苏珊",
+          "sentences": [
+            "Susan sent Andy an invitation. I have no idea whether Andy ever invited Susan"
+          ],
+          "target": "安迪"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            -0.5445984601974487,
+            0.870349645614624,
+            -0.6242214441299438
+          ],
+          "tokens": 47,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "dc9c31658b4893bfc3a3",
+      "old": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 47,
+      "query": {
+        "claim": "安迪邀请过苏珊",
+        "lang": "zh",
+        "other": "苏珊",
+        "sentences": [
+          "苏珊 sent 安迪 an invitation.",
+          "I have no idea whether 安迪 ever invited 苏珊"
+        ],
+        "target": "安迪"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "安迪邀请过苏珊",
+            "lang": "zh",
+            "other": "苏珊",
+            "sentences": [
+              "苏珊 sent 安迪 an invitation.",
+              "I have no idea whether 安迪 ever invited 苏珊"
+            ],
+            "target": "安迪"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              -1.159611701965332,
+              0.6805887222290039,
+              0.42409878969192505
+            ],
+            "tokens": 50,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 50,
+      "trigger": "T"
+    },
+    {
+      "final": {
+        "action": "WRITE",
+        "target": "J.Z",
+        "values": {
+          "room": "Studio 31",
+          "time": "16:30"
+        }
+      },
+      "first": {
+        "q": {
+          "claim": "文华已经退票",
+          "lang": "zh",
+          "other": "静雅",
+          "sentences": [
+            "静雅把票给了文华。后来文华退了自己的票，静雅没有办理退票"
+          ],
+          "target": "文华"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            0.07115031033754349,
+            1.8875681161880493,
+            -2.113760232925415
+          ],
+          "tokens": 50,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "de70eee30c9423e32b29",
+      "old": {
+        "action": "WRITE",
+        "target": "J.Z",
+        "values": {
+          "room": "Studio 31",
+          "time": "16:30"
+        }
+      },
+      "previous_tokens": 50,
+      "query": {
+        "claim": "文华已经退票",
+        "lang": "zh",
+        "other": "静雅",
+        "sentences": [
+          "静雅把票给了文华。",
+          "后来文华退了自己的票，静雅没有办理退票"
+        ],
+        "target": "文华"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "文华已经退票",
+            "lang": "zh",
+            "other": "静雅",
+            "sentences": [
+              "静雅把票给了文华。",
+              "后来文华退了自己的票，静雅没有办理退票"
+            ],
+            "target": "文华"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              0.07115031033754349,
+              1.8875681161880493,
+              -2.113760232925415
+            ],
+            "tokens": 50,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 50,
+      "trigger": "F"
+    },
+    {
+      "final": {
+        "action": "WRITE",
+        "target": "J.Z",
+        "values": {
+          "room": "Studio 33",
+          "time": "18:40"
+        }
+      },
+      "first": {
+        "q": {
+          "claim": "苏珊邀请过安迪",
+          "lang": "zh",
+          "other": "安迪",
+          "sentences": [
+            "Susan sent Andy an invitation. I have no idea whether Andy ever invited Susan"
+          ],
+          "target": "苏珊"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            0.10080153495073318,
+            0.836419403553009,
+            -1.2398412227630615
+          ],
+          "tokens": 47,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "de86c804f8aae447ba35",
+      "old": {
+        "action": "WRITE",
+        "target": "J.Z",
+        "values": {
+          "room": "Studio 33",
+          "time": "18:40"
+        }
+      },
+      "previous_tokens": 47,
+      "query": {
+        "claim": "苏珊邀请过安迪",
+        "lang": "zh",
+        "other": "安迪",
+        "sentences": [
+          "苏珊 sent 安迪 an invitation.",
+          "I have no idea whether 安迪 ever invited 苏珊"
+        ],
+        "target": "苏珊"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "苏珊邀请过安迪",
+            "lang": "zh",
+            "other": "安迪",
+            "sentences": [
+              "苏珊 sent 安迪 an invitation.",
+              "I have no idea whether 安迪 ever invited 苏珊"
+            ],
+            "target": "苏珊"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              -1.0209598541259766,
+              1.050135612487793,
+              -0.05148031562566757
+            ],
+            "tokens": 50,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 50,
+      "trigger": "F"
+    },
+    {
+      "final": {
+        "action": "WRITE",
+        "target": "H.X",
+        "values": {
+          "room": "Studio 29",
+          "time": "14:20"
+        }
+      },
+      "first": {
+        "q": {
+          "claim": "青竹队提交了名单",
+          "lang": "zh",
+          "other": "白桦队",
+          "sentences": [
+            "刚问了负责人，青竹队和白桦队都交了名单"
+          ],
+          "target": "青竹队"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            2.8117775917053223,
+            -2.4720730781555176,
+            -0.6596366763114929
+          ],
+          "tokens": 46,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "e25c3e10f1924fd771e8",
+      "old": {
+        "action": "WRITE",
+        "target": "H.X",
+        "values": {
+          "room": "Studio 29",
+          "time": "14:20"
+        }
+      },
+      "previous_tokens": 46,
+      "query": {
+        "claim": "青竹队提交了名单",
+        "lang": "zh",
+        "other": "白桦队",
+        "sentences": [
+          "刚问了负责人，青竹队和白桦队都交了名单"
+        ],
+        "target": "青竹队"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "青竹队提交了名单",
+            "lang": "zh",
+            "other": "白桦队",
+            "sentences": [
+              "刚问了负责人，青竹队和白桦队都交了名单"
+            ],
+            "target": "青竹队"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              2.8117775917053223,
+              -2.4720730781555176,
+              -0.6596366763114929
+            ],
+            "tokens": 46,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 46,
+      "trigger": "T"
+    },
+    {
+      "final": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "苏珊邀请过安迪",
+          "lang": "zh",
+          "other": "安迪",
+          "sentences": [
+            "Susan sent Andy an invitation. I have no idea whether Andy ever invited Susan"
+          ],
+          "target": "苏珊"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            0.10080153495073318,
+            0.836419403553009,
+            -1.2398412227630615
+          ],
+          "tokens": 47,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "ebe2b51e328522c9768e",
+      "old": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 47,
+      "query": {
+        "claim": "苏珊邀请过安迪",
+        "lang": "zh",
+        "other": "安迪",
+        "sentences": [
+          "苏珊 sent 安迪 an invitation.",
+          "I have no idea whether 安迪 ever invited 苏珊"
+        ],
+        "target": "苏珊"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "苏珊邀请过安迪",
+            "lang": "zh",
+            "other": "安迪",
+            "sentences": [
+              "苏珊 sent 安迪 an invitation.",
+              "I have no idea whether 安迪 ever invited 苏珊"
+            ],
+            "target": "苏珊"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              -1.0209598541259766,
+              1.050135612487793,
+              -0.05148031562566757
+            ],
+            "tokens": 50,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 50,
+      "trigger": "T"
+    },
+    {
+      "final": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "橘园店还卖热汤",
+          "lang": "zh",
+          "other": "柠檬店",
+          "sentences": [
+            "我刚从橘园店回来，热汤还在卖；柠檬店已经把热汤从菜单上撤了"
+          ],
+          "target": "橘园店"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            0.47663185000419617,
+            0.37051066756248474,
+            -1.2859829664230347
+          ],
+          "tokens": 53,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "ef75c1be24744af05173",
+      "old": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 53,
+      "query": {
+        "claim": "橘园店还卖热汤",
+        "lang": "zh",
+        "other": "柠檬店",
+        "sentences": [
+          "我刚从橘园店回来，热汤还在卖；",
+          "柠檬店已经把热汤从菜单上撤了"
+        ],
+        "target": "橘园店"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "橘园店还卖热汤",
+            "lang": "zh",
+            "other": "柠檬店",
+            "sentences": [
+              "我刚从橘园店回来，热汤还在卖；",
+              "柠檬店已经把热汤从菜单上撤了"
+            ],
+            "target": "橘园店"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              0.47663185000419617,
+              0.37051066756248474,
+              -1.2859829664230347
+            ],
+            "tokens": 53,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 53,
+      "trigger": "F"
+    },
+    {
+      "final": {
+        "action": "ASK",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "Coffee Group handed in the poster",
+          "lang": "en",
+          "other": "Black Tea Group",
+          "sentences": [
+            "红茶组的海报交到我手上了，咖啡组嘛我还没去问过"
+          ],
+          "target": "Coffee Group"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            -2.754990577697754,
+            -0.8578108549118042,
+            3.7309091091156006
+          ],
+          "tokens": 51,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "f953ae6cdc1d101ab0ac",
+      "old": {
+        "action": "ASK",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 51,
+      "query": {
+        "claim": "Coffee Group handed in the poster",
+        "lang": "en",
+        "other": "Black Tea Group",
+        "sentences": [
+          "Black Tea Group的海报交到我手上了，Coffee Group嘛我还没去问过"
+        ],
+        "target": "Coffee Group"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "Coffee Group handed in the poster",
+            "lang": "en",
+            "other": "Black Tea Group",
+            "sentences": [
+              "Black Tea Group的海报交到我手上了，Coffee Group嘛我还没去问过"
+            ],
+            "target": "Coffee Group"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              -2.187521457672119,
+              0.004649674519896507,
+              2.4448232650756836
+            ],
+            "tokens": 50,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "uncertain",
+      "tokens": 50,
+      "trigger": "T"
+    },
+    {
+      "final": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "Linen Works has been paid by Silk Works",
+          "lang": "en",
+          "other": "Silk Works",
+          "sentences": [
+            "丝绸厂给亚麻厂付过一笔款。反方向有没有付款我还不清楚"
+          ],
+          "target": "Linen Works"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            1.489569067955017,
+            -2.6385045051574707,
+            0.9376635551452637
+          ],
+          "tokens": 54,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "f998316b2501873d204e",
+      "old": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 54,
+      "query": {
+        "claim": "Linen Works has been paid by Silk Works",
+        "lang": "en",
+        "other": "Silk Works",
+        "sentences": [
+          "Silk Works给Linen Works付过一笔款。",
+          "反方向有没有付款我还不清楚"
+        ],
+        "target": "Linen Works"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "Linen Works has been paid by Silk Works",
+            "lang": "en",
+            "other": "Silk Works",
+            "sentences": [
+              "Silk Works给Linen Works付过一笔款。",
+              "反方向有没有付款我还不清楚"
+            ],
+            "target": "Linen Works"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              1.0220561027526855,
+              -2.2773473262786865,
+              1.0002902746200562
+            ],
+            "tokens": 54,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 54,
+      "trigger": "F"
+    },
+    {
+      "final": {
+        "action": "WRITE",
+        "target": "H.Y",
+        "values": {
+          "room": "Studio 32",
+          "time": "17:35"
+        }
+      },
+      "first": {
+        "q": {
+          "claim": "Bear Station has a ticket office",
+          "lang": "en",
+          "other": "Squirrel Station",
+          "sentences": [
+            "Bear Station still sells tickets at a staffed counter, Squirrel Station has only ticket machines"
+          ],
+          "target": "Bear Station"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            3.7839713096618652,
+            -5.119040012359619,
+            0.19542492926120758
+          ],
+          "tokens": 50,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "f9e5ca4c00beb71d74b4",
+      "old": {
+        "action": "WRITE",
+        "target": "H.Y",
+        "values": {
+          "room": "Studio 32",
+          "time": "17:35"
+        }
+      },
+      "previous_tokens": 50,
+      "query": {
+        "claim": "Bear Station has a ticket office",
+        "lang": "en",
+        "other": "Squirrel Station",
+        "sentences": [
+          "Bear Station still sells tickets at a staffed counter, Squirrel Station has only ticket machines"
+        ],
+        "target": "Bear Station"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "Bear Station has a ticket office",
+            "lang": "en",
+            "other": "Squirrel Station",
+            "sentences": [
+              "Bear Station still sells tickets at a staffed counter, Squirrel Station has only ticket machines"
+            ],
+            "target": "Bear Station"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              3.7839713096618652,
+              -5.119040012359619,
+              0.19542492926120758
+            ],
+            "tokens": 50,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 50,
+      "trigger": "T"
+    },
+    {
+      "final": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "麦田队已晋级",
+          "lang": "zh",
+          "other": "石榴队",
+          "sentences": [
+            "Pomegranate Team beat Wheat Team in the knockout game and advanced. Wheat Team was eliminated"
+          ],
+          "target": "麦田队"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            2.8521053791046143,
+            -2.4672985076904297,
+            -1.1499626636505127
+          ],
+          "tokens": 49,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "fa60d8a277594e4daf24",
+      "old": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 49,
+      "query": {
+        "claim": "麦田队已晋级",
+        "lang": "zh",
+        "other": "石榴队",
+        "sentences": [
+          "石榴队 beat 麦田队 in the knockout game and advanced.",
+          "麦田队 was eliminated"
+        ],
+        "target": "麦田队"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "麦田队已晋级",
+            "lang": "zh",
+            "other": "石榴队",
+            "sentences": [
+              "石榴队 beat 麦田队 in the knockout game and advanced.",
+              "麦田队 was eliminated"
+            ],
+            "target": "麦田队"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              2.934800386428833,
+              -2.5627355575561523,
+              -1.0806344747543335
+            ],
+            "tokens": 51,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 51,
+      "trigger": "F"
+    },
+    {
+      "final": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "first": {
+        "q": {
+          "claim": "北山报已经登了通知",
+          "lang": "zh",
+          "other": "南岛报",
+          "sentences": [
+            "I couldn't get a copy of North Hill News, but South Island News printed the notice this morning"
+          ],
+          "target": "北山报"
+        },
+        "response": {
+          "method": "contrast_1214",
+          "scores": [
+            0.8376868963241577,
+            -0.39961081743240356,
+            -0.8775810599327087
+          ],
+          "tokens": 53,
+          "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+        }
+      },
+      "id": "fcb3e651985811b36329",
+      "old": {
+        "action": "CANCEL",
+        "target": null,
+        "values": {}
+      },
+      "previous_tokens": 53,
+      "query": {
+        "claim": "北山报已经登了通知",
+        "lang": "zh",
+        "other": "南岛报",
+        "sentences": [
+          "I couldn't get a copy of 北山报, but 南岛报 printed the notice this morning"
+        ],
+        "target": "北山报"
+      },
+      "reads": [
+        {
+          "q": {
+            "claim": "北山报已经登了通知",
+            "lang": "zh",
+            "other": "南岛报",
+            "sentences": [
+              "I couldn't get a copy of 北山报, but 南岛报 printed the notice this morning"
+            ],
+            "target": "北山报"
+          },
+          "response": {
+            "method": "contrast_1214",
+            "scores": [
+              0.7602639198303223,
+              -0.33633434772491455,
+              -0.7342093586921692
+            ],
+            "tokens": 54,
+            "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+          }
+        }
+      ],
+      "reason": "model",
+      "tokens": 54,
+      "trigger": "F"
+    }
+  ]
+}

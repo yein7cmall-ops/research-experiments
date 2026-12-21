@@ -1,0 +1,637 @@
+{
+  "restore": {
+    "n": 72,
+    "questions": 72,
+    "changed": 71,
+    "median_prefix": 1011.0,
+    "initial": {
+      "calls": 72,
+      "prefill": 102685,
+      "decode": 163,
+      "processed": 102848,
+      "output_tokens": 235,
+      "text_equal": 24,
+      "ids_equal": 24,
+      "em": 8,
+      "elapsed_ms": 256732.903,
+      "median_ms": 3213.894,
+      "mismatches": [
+        "5c40ec5b",
+        "7a87bd0c",
+        "2133c1b5",
+        "08e075c7",
+        "a1eacc2a",
+        "0f05491a",
+        "830ce83f",
+        "c6853660",
+        "59524333",
+        "e493bb7c",
+        "45dc21b6",
+        "50635ada",
+        "c7dc5443",
+        "dad224aa",
+        "ed4ddc30",
+        "031748ae",
+        "4b24c848",
+        "eace081b",
+        "7401057b",
+        "0ddfec37",
+        "f9e8c073",
+        "42ec0761",
+        "affe2881",
+        "6a27ffc2",
+        "5831f84d",
+        "852ce960",
+        "9bbe84a2",
+        "06db6396",
+        "618f13b2",
+        "6071bd76",
+        "d7c942c3",
+        "72e3ee87",
+        "26bdc477",
+        "01493427",
+        "ba61f0b9",
+        "2698e78f",
+        "5a4f22c0",
+        "e61a7584",
+        "945e3d21",
+        "b6019101",
+        "0e4e4c46",
+        "c4ea545c",
+        "cf22b7bf",
+        "f685340e",
+        "a2f3aa27",
+        "41698283",
+        "89941a93",
+        "6aeb4375"
+      ]
+    },
+    "full": {
+      "calls": 72,
+      "prefill": 104847,
+      "decode": 175,
+      "processed": 105022,
+      "output_tokens": 247,
+      "text_equal": 72,
+      "ids_equal": 72,
+      "em": 39,
+      "elapsed_ms": 281169.149,
+      "median_ms": 3826.472,
+      "mismatches": []
+    },
+    "answer_cache": {
+      "calls": 71,
+      "prefill": 103241,
+      "decode": 170,
+      "processed": 103411,
+      "output_tokens": 241,
+      "text_equal": 72,
+      "ids_equal": 72,
+      "em": 39,
+      "elapsed_ms": 275103.262,
+      "median_ms": 3763.733,
+      "mismatches": []
+    },
+    "block_16": {
+      "calls": 71,
+      "prefill": 36297,
+      "decode": 170,
+      "processed": 36467,
+      "output_tokens": 241,
+      "text_equal": 72,
+      "ids_equal": 72,
+      "em": 39,
+      "elapsed_ms": 199365.656,
+      "median_ms": 2486.502,
+      "mismatches": []
+    },
+    "prefix": {
+      "calls": 71,
+      "prefill": 35791,
+      "decode": 170,
+      "processed": 35961,
+      "output_tokens": 241,
+      "text_equal": 72,
+      "ids_equal": 72,
+      "em": 39,
+      "elapsed_ms": 195588.514,
+      "median_ms": 2523.345,
+      "mismatches": []
+    },
+    "contrasts": {
+      "full": {
+        "prefill": {
+          "reduction": 0.658636,
+          "interval": [
+            0.604671,
+            0.707081
+          ]
+        },
+        "processed": {
+          "reduction": 0.657586,
+          "interval": [
+            0.603809,
+            0.705973
+          ]
+        },
+        "elapsed_ms": {
+          "reduction": 0.304374,
+          "interval": [
+            0.183267,
+            0.410559
+          ]
+        }
+      },
+      "answer_cache": {
+        "prefill": {
+          "reduction": 0.653326,
+          "interval": [
+            0.598796,
+            0.702455
+          ]
+        },
+        "processed": {
+          "reduction": 0.652252,
+          "interval": [
+            0.597758,
+            0.701364
+          ]
+        },
+        "elapsed_ms": {
+          "reduction": 0.289036,
+          "interval": [
+            0.168379,
+            0.396035
+          ]
+        }
+      },
+      "block_16": {
+        "prefill": {
+          "reduction": 0.013941,
+          "interval": [
+            0.010883,
+            0.017529
+          ]
+        },
+        "processed": {
+          "reduction": 0.013876,
+          "interval": [
+            0.010845,
+            0.017433
+          ]
+        },
+        "elapsed_ms": {
+          "reduction": 0.018946,
+          "interval": [
+            -0.160794,
+            0.171103
+          ]
+        }
+      }
+    }
+  },
+  "correct": {
+    "n": 68,
+    "questions": 68,
+    "changed": 67,
+    "median_prefix": 1045.5,
+    "initial": {
+      "calls": 68,
+      "prefill": 99420,
+      "decode": 165,
+      "processed": 99585,
+      "output_tokens": 233,
+      "text_equal": 13,
+      "ids_equal": 13,
+      "em": 7,
+      "elapsed_ms": 240863.236,
+      "median_ms": 3211.32,
+      "mismatches": [
+        "7401057b",
+        "cf22b7bf",
+        "b6019101",
+        "4b24c848",
+        "5c40ec5b",
+        "89941a93",
+        "41698283",
+        "618f13b2",
+        "6a27ffc2",
+        "e493bb7c",
+        "ba61f0b9",
+        "945e3d21",
+        "6071bd76",
+        "45dc21b6",
+        "852ce960",
+        "ed4ddc30",
+        "18bc8abd",
+        "5a4f22c0",
+        "a2f3aa27",
+        "0977f2af",
+        "2698e78f",
+        "42ec0761",
+        "72e3ee87",
+        "affe2881",
+        "d7c942c3",
+        "c6853660",
+        "10e09553",
+        "c7dc5443",
+        "9bbe84a2",
+        "3ba21379",
+        "f9e8c073",
+        "01493427",
+        "5831f84d",
+        "71315a70",
+        "a1eacc2a",
+        "ce6d2d27",
+        "7a87bd0c",
+        "89941a94",
+        "08e075c7",
+        "0f05491a",
+        "59524333",
+        "6aeb4375",
+        "26bdc477",
+        "f685340e",
+        "603deb26",
+        "c4ea545c",
+        "2133c1b5",
+        "50635ada",
+        "0e4e4c46",
+        "06db6396",
+        "dad224aa",
+        "4d6b87c8",
+        "0ddfec37",
+        "031748ae",
+        "e61a7584"
+      ]
+    },
+    "full": {
+      "calls": 68,
+      "prefill": 99429,
+      "decode": 168,
+      "processed": 99597,
+      "output_tokens": 236,
+      "text_equal": 68,
+      "ids_equal": 68,
+      "em": 37,
+      "elapsed_ms": 272673.088,
+      "median_ms": 3937.342,
+      "mismatches": []
+    },
+    "answer_cache": {
+      "calls": 67,
+      "prefill": 97823,
+      "decode": 163,
+      "processed": 97986,
+      "output_tokens": 230,
+      "text_equal": 68,
+      "ids_equal": 68,
+      "em": 37,
+      "elapsed_ms": 265829.124,
+      "median_ms": 3842.602,
+      "mismatches": []
+    },
+    "block_16": {
+      "calls": 67,
+      "prefill": 32447,
+      "decode": 163,
+      "processed": 32610,
+      "output_tokens": 230,
+      "text_equal": 68,
+      "ids_equal": 68,
+      "em": 37,
+      "elapsed_ms": 193408.827,
+      "median_ms": 3012.106,
+      "mismatches": []
+    },
+    "prefix": {
+      "calls": 67,
+      "prefill": 31965,
+      "decode": 163,
+      "processed": 32128,
+      "output_tokens": 230,
+      "text_equal": 68,
+      "ids_equal": 68,
+      "em": 37,
+      "elapsed_ms": 204691.531,
+      "median_ms": 2788.943,
+      "mismatches": []
+    },
+    "contrasts": {
+      "full": {
+        "prefill": {
+          "reduction": 0.678514,
+          "interval": [
+            0.63053,
+            0.723999
+          ]
+        },
+        "processed": {
+          "reduction": 0.67742,
+          "interval": [
+            0.629497,
+            0.722782
+          ]
+        },
+        "elapsed_ms": {
+          "reduction": 0.249315,
+          "interval": [
+            0.149261,
+            0.346513
+          ]
+        }
+      },
+      "answer_cache": {
+        "prefill": {
+          "reduction": 0.673236,
+          "interval": [
+            0.624241,
+            0.718902
+          ]
+        },
+        "processed": {
+          "reduction": 0.672116,
+          "interval": [
+            0.623302,
+            0.717659
+          ]
+        },
+        "elapsed_ms": {
+          "reduction": 0.229988,
+          "interval": [
+            0.132265,
+            0.323397
+          ]
+        }
+      },
+      "block_16": {
+        "prefill": {
+          "reduction": 0.014855,
+          "interval": [
+            0.011864,
+            0.018231
+          ]
+        },
+        "processed": {
+          "reduction": 0.014781,
+          "interval": [
+            0.011808,
+            0.018121
+          ]
+        },
+        "elapsed_ms": {
+          "reduction": -0.058336,
+          "interval": [
+            -0.228734,
+            0.091539
+          ]
+        }
+      }
+    }
+  },
+  "all": {
+    "n": 140,
+    "questions": 72,
+    "changed": 138,
+    "median_prefix": 1023.0,
+    "initial": {
+      "calls": 140,
+      "prefill": 202105,
+      "decode": 328,
+      "processed": 202433,
+      "output_tokens": 468,
+      "text_equal": 37,
+      "ids_equal": 37,
+      "em": 15,
+      "elapsed_ms": 497596.139,
+      "median_ms": 3211.32,
+      "mismatches": [
+        "5c40ec5b",
+        "7401057b",
+        "7a87bd0c",
+        "cf22b7bf",
+        "b6019101",
+        "4b24c848",
+        "5c40ec5b",
+        "89941a93",
+        "2133c1b5",
+        "41698283",
+        "618f13b2",
+        "6a27ffc2",
+        "08e075c7",
+        "a1eacc2a",
+        "e493bb7c",
+        "0f05491a",
+        "ba61f0b9",
+        "945e3d21",
+        "6071bd76",
+        "45dc21b6",
+        "852ce960",
+        "830ce83f",
+        "c6853660",
+        "ed4ddc30",
+        "18bc8abd",
+        "59524333",
+        "e493bb7c",
+        "5a4f22c0",
+        "45dc21b6",
+        "a2f3aa27",
+        "50635ada",
+        "c7dc5443",
+        "0977f2af",
+        "2698e78f",
+        "dad224aa",
+        "ed4ddc30",
+        "031748ae",
+        "4b24c848",
+        "eace081b",
+        "7401057b",
+        "0ddfec37",
+        "f9e8c073",
+        "42ec0761",
+        "72e3ee87",
+        "42ec0761",
+        "affe2881",
+        "d7c942c3",
+        "c6853660",
+        "10e09553",
+        "c7dc5443",
+        "affe2881",
+        "6a27ffc2",
+        "9bbe84a2",
+        "3ba21379",
+        "f9e8c073",
+        "5831f84d",
+        "01493427",
+        "5831f84d",
+        "71315a70",
+        "a1eacc2a",
+        "852ce960",
+        "ce6d2d27",
+        "9bbe84a2",
+        "06db6396",
+        "618f13b2",
+        "7a87bd0c",
+        "89941a94",
+        "6071bd76",
+        "08e075c7",
+        "0f05491a",
+        "59524333",
+        "6aeb4375",
+        "d7c942c3",
+        "72e3ee87",
+        "26bdc477",
+        "01493427",
+        "ba61f0b9",
+        "2698e78f",
+        "5a4f22c0",
+        "26bdc477",
+        "f685340e",
+        "e61a7584",
+        "945e3d21",
+        "b6019101",
+        "603deb26",
+        "c4ea545c",
+        "2133c1b5",
+        "0e4e4c46",
+        "c4ea545c",
+        "cf22b7bf",
+        "50635ada",
+        "0e4e4c46",
+        "f685340e",
+        "a2f3aa27",
+        "41698283",
+        "06db6396",
+        "dad224aa",
+        "89941a93",
+        "4d6b87c8",
+        "0ddfec37",
+        "6aeb4375",
+        "031748ae",
+        "e61a7584"
+      ]
+    },
+    "full": {
+      "calls": 140,
+      "prefill": 204276,
+      "decode": 343,
+      "processed": 204619,
+      "output_tokens": 483,
+      "text_equal": 140,
+      "ids_equal": 140,
+      "em": 76,
+      "elapsed_ms": 553842.237,
+      "median_ms": 3884.564,
+      "mismatches": []
+    },
+    "answer_cache": {
+      "calls": 138,
+      "prefill": 201064,
+      "decode": 333,
+      "processed": 201397,
+      "output_tokens": 471,
+      "text_equal": 140,
+      "ids_equal": 140,
+      "em": 76,
+      "elapsed_ms": 540932.386,
+      "median_ms": 3778.172,
+      "mismatches": []
+    },
+    "block_16": {
+      "calls": 138,
+      "prefill": 68744,
+      "decode": 333,
+      "processed": 69077,
+      "output_tokens": 471,
+      "text_equal": 140,
+      "ids_equal": 140,
+      "em": 76,
+      "elapsed_ms": 392774.483,
+      "median_ms": 2696.42,
+      "mismatches": []
+    },
+    "prefix": {
+      "calls": 138,
+      "prefill": 67756,
+      "decode": 333,
+      "processed": 68089,
+      "output_tokens": 471,
+      "text_equal": 140,
+      "ids_equal": 140,
+      "em": 76,
+      "elapsed_ms": 400280.045,
+      "median_ms": 2598.645,
+      "mismatches": []
+    },
+    "contrasts": {
+      "full": {
+        "prefill": {
+          "reduction": 0.668312,
+          "interval": [
+            0.620972,
+            0.712527
+          ]
+        },
+        "processed": {
+          "reduction": 0.66724,
+          "interval": [
+            0.620023,
+            0.711407
+          ]
+        },
+        "elapsed_ms": {
+          "reduction": 0.277267,
+          "interval": [
+            0.197128,
+            0.356101
+          ]
+        }
+      },
+      "answer_cache": {
+        "prefill": {
+          "reduction": 0.663013,
+          "interval": [
+            0.616265,
+            0.707099
+          ]
+        },
+        "processed": {
+          "reduction": 0.661917,
+          "interval": [
+            0.615281,
+            0.705911
+          ]
+        },
+        "elapsed_ms": {
+          "reduction": 0.260018,
+          "interval": [
+            0.184527,
+            0.333275
+          ]
+        }
+      },
+      "block_16": {
+        "prefill": {
+          "reduction": 0.014372,
+          "interval": [
+            0.011459,
+            0.017789
+          ]
+        },
+        "processed": {
+          "reduction": 0.014303,
+          "interval": [
+            0.011409,
+            0.017695
+          ]
+        },
+        "elapsed_ms": {
+          "reduction": -0.019109,
+          "interval": [
+            -0.132761,
+            0.08455
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "max_nll_error": 0.0,
+  "compared_values": 360,
+  "budget_equal": true,
+  "passed": true,
+  "model": "gla340m",
+  "episode": 40,
+  "fast_seconds": 85.93908280000323,
+  "implementation_sha256": "78388293ee4ca5521d32483276e8bc35e810a8b7c11125b2311018d7cf8bb814",
+  "input_shard_sha256": {},
+  "peak_gpu_bytes": 2471480320
+}

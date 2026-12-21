@@ -1,0 +1,261 @@
+{
+  "all": {
+    "scores": {
+      "full": {
+        "n": 12,
+        "ok": 10,
+        "good": 4,
+        "bad": 0,
+        "miss": 0,
+        "need": 4,
+        "asked": 2,
+        "uncancel": 2,
+        "unwrite": 0,
+        "cancel": 4,
+        "tokens": 527,
+        "cut": 0,
+        "fixed": 0,
+        "calls": 12,
+        "sem": 10
+      },
+      "legacy": {
+        "n": 12,
+        "ok": 11,
+        "good": 4,
+        "bad": 0,
+        "miss": 0,
+        "need": 4,
+        "asked": 3,
+        "uncancel": 1,
+        "unwrite": 0,
+        "cancel": 4,
+        "tokens": 470,
+        "cut": 8,
+        "fixed": 0,
+        "calls": 12,
+        "sem": 11
+      },
+      "literal": {
+        "n": 12,
+        "ok": 11,
+        "good": 4,
+        "bad": 0,
+        "miss": 0,
+        "need": 4,
+        "asked": 3,
+        "uncancel": 1,
+        "unwrite": 0,
+        "cancel": 4,
+        "tokens": 461,
+        "cut": 9,
+        "fixed": 0,
+        "calls": 12,
+        "sem": 11
+      },
+      "guard": {
+        "n": 12,
+        "ok": 11,
+        "good": 4,
+        "bad": 0,
+        "miss": 0,
+        "need": 4,
+        "asked": 3,
+        "uncancel": 1,
+        "unwrite": 0,
+        "cancel": 4,
+        "tokens": 461,
+        "cut": 9,
+        "fixed": 0,
+        "calls": 12,
+        "sem": 11
+      },
+      "fast": {
+        "n": 12,
+        "ok": 11,
+        "good": 4,
+        "bad": 0,
+        "miss": 0,
+        "need": 4,
+        "asked": 3,
+        "uncancel": 1,
+        "unwrite": 0,
+        "cancel": 4,
+        "tokens": 386,
+        "cut": 9,
+        "fixed": 2,
+        "calls": 10,
+        "sem": 11
+      }
+    },
+    "against": {
+      "guard": {
+        "gain": 1,
+        "loss": 0,
+        "pp": 8.333333333333334,
+        "ci": [
+          0,
+          25
+        ]
+      },
+      "fast": {
+        "gain": 1,
+        "loss": 0,
+        "pp": 8.333333333333334,
+        "ci": [
+          0,
+          25
+        ]
+      },
+      "legacy": {
+        "gain": 1,
+        "loss": 0,
+        "pp": 8.333333333333334,
+        "ci": [
+          0,
+          25
+        ]
+      },
+      "literal": {
+        "gain": 1,
+        "loss": 0,
+        "pp": 8.333333333333334,
+        "ci": [
+          0,
+          25
+        ]
+      }
+    },
+    "flip": {
+      "full": {
+        "n": 12,
+        "ok": 11,
+        "good": 4,
+        "bad": 1,
+        "miss": 0,
+        "need": 4,
+        "asked": 3,
+        "uncancel": 0,
+        "unwrite": 1,
+        "cancel": 4,
+        "tokens": 527,
+        "cut": 0,
+        "fixed": 0,
+        "calls": 12,
+        "sem": 10
+      },
+      "legacy": {
+        "n": 12,
+        "ok": 12,
+        "good": 4,
+        "bad": 0,
+        "miss": 0,
+        "need": 4,
+        "asked": 4,
+        "uncancel": 0,
+        "unwrite": 0,
+        "cancel": 4,
+        "tokens": 470,
+        "cut": 8,
+        "fixed": 0,
+        "calls": 12,
+        "sem": 11
+      },
+      "literal": {
+        "n": 12,
+        "ok": 12,
+        "good": 4,
+        "bad": 0,
+        "miss": 0,
+        "need": 4,
+        "asked": 4,
+        "uncancel": 0,
+        "unwrite": 0,
+        "cancel": 4,
+        "tokens": 461,
+        "cut": 9,
+        "fixed": 0,
+        "calls": 12,
+        "sem": 11
+      },
+      "guard": {
+        "n": 12,
+        "ok": 12,
+        "good": 4,
+        "bad": 0,
+        "miss": 0,
+        "need": 4,
+        "asked": 4,
+        "uncancel": 0,
+        "unwrite": 0,
+        "cancel": 4,
+        "tokens": 461,
+        "cut": 9,
+        "fixed": 0,
+        "calls": 12,
+        "sem": 11
+      },
+      "fast": {
+        "n": 12,
+        "ok": 12,
+        "good": 4,
+        "bad": 0,
+        "miss": 0,
+        "need": 4,
+        "asked": 4,
+        "uncancel": 0,
+        "unwrite": 0,
+        "cancel": 4,
+        "tokens": 386,
+        "cut": 9,
+        "fixed": 2,
+        "calls": 10,
+        "sem": 11
+      }
+    },
+    "pair": {
+      "full": {
+        "pairs": 0,
+        "changed": 0,
+        "both": 0
+      },
+      "legacy": {
+        "pairs": 0,
+        "changed": 0,
+        "both": 0
+      },
+      "literal": {
+        "pairs": 0,
+        "changed": 0,
+        "both": 0
+      },
+      "guard": {
+        "pairs": 0,
+        "changed": 0,
+        "both": 0
+      },
+      "fast": {
+        "pairs": 0,
+        "changed": 0,
+        "both": 0
+      }
+    },
+    "vsLegacy": {
+      "gain": 0,
+      "loss": 0,
+      "pp": 0,
+      "ci": [
+        0,
+        0
+      ]
+    },
+    "fastVsLegacy": {
+      "gain": 0,
+      "loss": 0,
+      "pp": 0,
+      "ci": [
+        0,
+        0
+      ]
+    }
+  }
+}

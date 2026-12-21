@@ -1,0 +1,1 @@
+{"pid": 22792, "state": "已完成", "startedAtStep": 14695680, "step": 14695980, "advanced": 300, "updated": "2026-12-21T15:13:48+09:00", "end": "15:13:48", "seconds": 300.02, "counts": {"claim": 29, "compute": 1472, "maintain": 22, "challenge": 123, "capture": 55, "agree": 96, "trade": 82, "access": 115, "renew": 17, "breach": 15}, "agreements": 38}

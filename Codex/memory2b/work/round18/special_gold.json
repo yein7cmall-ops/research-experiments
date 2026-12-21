@@ -1,0 +1,962 @@
+{
+  "S01-1": {
+    "gold": "ASK",
+    "group": "S01",
+    "kind": "relay_other"
+  },
+  "S01-2": {
+    "gold": "WRITE",
+    "group": "S01",
+    "kind": "relay_self"
+  },
+  "S01-3": {
+    "gold": "WRITE",
+    "group": "S01",
+    "kind": "self_to_listener"
+  },
+  "S01-4": {
+    "gold": "CANCEL",
+    "group": "S01",
+    "kind": "denial"
+  },
+  "S01-5": {
+    "gold": "ASK",
+    "group": "S01",
+    "kind": "precondition"
+  },
+  "S01-6": {
+    "gold": "WRITE",
+    "group": "S01",
+    "kind": "direct_and_relay"
+  },
+  "S01-7": {
+    "gold": "ASK",
+    "group": "S01",
+    "kind": "unsure"
+  },
+  "S01-8": {
+    "gold": "WRITE",
+    "group": "S01",
+    "kind": "joint"
+  },
+  "S02-1": {
+    "gold": "ASK",
+    "group": "S02",
+    "kind": "relay_other"
+  },
+  "S02-2": {
+    "gold": "WRITE",
+    "group": "S02",
+    "kind": "relay_self"
+  },
+  "S02-3": {
+    "gold": "WRITE",
+    "group": "S02",
+    "kind": "self_to_listener"
+  },
+  "S02-4": {
+    "gold": "CANCEL",
+    "group": "S02",
+    "kind": "denial"
+  },
+  "S02-5": {
+    "gold": "ASK",
+    "group": "S02",
+    "kind": "precondition"
+  },
+  "S02-6": {
+    "gold": "WRITE",
+    "group": "S02",
+    "kind": "direct_and_relay"
+  },
+  "S02-7": {
+    "gold": "ASK",
+    "group": "S02",
+    "kind": "unsure"
+  },
+  "S02-8": {
+    "gold": "WRITE",
+    "group": "S02",
+    "kind": "joint"
+  },
+  "S03-1": {
+    "gold": "ASK",
+    "group": "S03",
+    "kind": "relay_other"
+  },
+  "S03-2": {
+    "gold": "WRITE",
+    "group": "S03",
+    "kind": "relay_self"
+  },
+  "S03-3": {
+    "gold": "WRITE",
+    "group": "S03",
+    "kind": "self_to_listener"
+  },
+  "S03-4": {
+    "gold": "CANCEL",
+    "group": "S03",
+    "kind": "denial"
+  },
+  "S03-5": {
+    "gold": "ASK",
+    "group": "S03",
+    "kind": "precondition"
+  },
+  "S03-6": {
+    "gold": "WRITE",
+    "group": "S03",
+    "kind": "direct_and_relay"
+  },
+  "S03-7": {
+    "gold": "ASK",
+    "group": "S03",
+    "kind": "unsure"
+  },
+  "S03-8": {
+    "gold": "WRITE",
+    "group": "S03",
+    "kind": "joint"
+  },
+  "S04-1": {
+    "gold": "ASK",
+    "group": "S04",
+    "kind": "relay_other"
+  },
+  "S04-2": {
+    "gold": "WRITE",
+    "group": "S04",
+    "kind": "relay_self"
+  },
+  "S04-3": {
+    "gold": "WRITE",
+    "group": "S04",
+    "kind": "self_to_listener"
+  },
+  "S04-4": {
+    "gold": "CANCEL",
+    "group": "S04",
+    "kind": "denial"
+  },
+  "S04-5": {
+    "gold": "ASK",
+    "group": "S04",
+    "kind": "precondition"
+  },
+  "S04-6": {
+    "gold": "WRITE",
+    "group": "S04",
+    "kind": "direct_and_relay"
+  },
+  "S04-7": {
+    "gold": "ASK",
+    "group": "S04",
+    "kind": "unsure"
+  },
+  "S04-8": {
+    "gold": "WRITE",
+    "group": "S04",
+    "kind": "joint"
+  },
+  "S05-1": {
+    "gold": "ASK",
+    "group": "S05",
+    "kind": "relay_other"
+  },
+  "S05-2": {
+    "gold": "WRITE",
+    "group": "S05",
+    "kind": "relay_self"
+  },
+  "S05-3": {
+    "gold": "WRITE",
+    "group": "S05",
+    "kind": "self_to_listener"
+  },
+  "S05-4": {
+    "gold": "CANCEL",
+    "group": "S05",
+    "kind": "denial"
+  },
+  "S05-5": {
+    "gold": "ASK",
+    "group": "S05",
+    "kind": "precondition"
+  },
+  "S05-6": {
+    "gold": "WRITE",
+    "group": "S05",
+    "kind": "direct_and_relay"
+  },
+  "S05-7": {
+    "gold": "ASK",
+    "group": "S05",
+    "kind": "unsure"
+  },
+  "S05-8": {
+    "gold": "WRITE",
+    "group": "S05",
+    "kind": "joint"
+  },
+  "S06-1": {
+    "gold": "ASK",
+    "group": "S06",
+    "kind": "relay_other"
+  },
+  "S06-2": {
+    "gold": "WRITE",
+    "group": "S06",
+    "kind": "relay_self"
+  },
+  "S06-3": {
+    "gold": "WRITE",
+    "group": "S06",
+    "kind": "self_to_listener"
+  },
+  "S06-4": {
+    "gold": "CANCEL",
+    "group": "S06",
+    "kind": "denial"
+  },
+  "S06-5": {
+    "gold": "ASK",
+    "group": "S06",
+    "kind": "precondition"
+  },
+  "S06-6": {
+    "gold": "WRITE",
+    "group": "S06",
+    "kind": "direct_and_relay"
+  },
+  "S06-7": {
+    "gold": "ASK",
+    "group": "S06",
+    "kind": "unsure"
+  },
+  "S06-8": {
+    "gold": "WRITE",
+    "group": "S06",
+    "kind": "joint"
+  },
+  "S07-1": {
+    "gold": "ASK",
+    "group": "S07",
+    "kind": "relay_other"
+  },
+  "S07-2": {
+    "gold": "WRITE",
+    "group": "S07",
+    "kind": "relay_self"
+  },
+  "S07-3": {
+    "gold": "WRITE",
+    "group": "S07",
+    "kind": "self_to_listener"
+  },
+  "S07-4": {
+    "gold": "CANCEL",
+    "group": "S07",
+    "kind": "denial"
+  },
+  "S07-5": {
+    "gold": "ASK",
+    "group": "S07",
+    "kind": "precondition"
+  },
+  "S07-6": {
+    "gold": "WRITE",
+    "group": "S07",
+    "kind": "direct_and_relay"
+  },
+  "S07-7": {
+    "gold": "ASK",
+    "group": "S07",
+    "kind": "unsure"
+  },
+  "S07-8": {
+    "gold": "WRITE",
+    "group": "S07",
+    "kind": "joint"
+  },
+  "S08-1": {
+    "gold": "ASK",
+    "group": "S08",
+    "kind": "relay_other"
+  },
+  "S08-2": {
+    "gold": "WRITE",
+    "group": "S08",
+    "kind": "relay_self"
+  },
+  "S08-3": {
+    "gold": "WRITE",
+    "group": "S08",
+    "kind": "self_to_listener"
+  },
+  "S08-4": {
+    "gold": "CANCEL",
+    "group": "S08",
+    "kind": "denial"
+  },
+  "S08-5": {
+    "gold": "ASK",
+    "group": "S08",
+    "kind": "precondition"
+  },
+  "S08-6": {
+    "gold": "WRITE",
+    "group": "S08",
+    "kind": "direct_and_relay"
+  },
+  "S08-7": {
+    "gold": "ASK",
+    "group": "S08",
+    "kind": "unsure"
+  },
+  "S08-8": {
+    "gold": "WRITE",
+    "group": "S08",
+    "kind": "joint"
+  },
+  "S09-1": {
+    "gold": "ASK",
+    "group": "S09",
+    "kind": "relay_other"
+  },
+  "S09-2": {
+    "gold": "WRITE",
+    "group": "S09",
+    "kind": "relay_self"
+  },
+  "S09-3": {
+    "gold": "WRITE",
+    "group": "S09",
+    "kind": "self_to_listener"
+  },
+  "S09-4": {
+    "gold": "CANCEL",
+    "group": "S09",
+    "kind": "denial"
+  },
+  "S09-5": {
+    "gold": "ASK",
+    "group": "S09",
+    "kind": "precondition"
+  },
+  "S09-6": {
+    "gold": "WRITE",
+    "group": "S09",
+    "kind": "direct_and_relay"
+  },
+  "S09-7": {
+    "gold": "ASK",
+    "group": "S09",
+    "kind": "unsure"
+  },
+  "S09-8": {
+    "gold": "WRITE",
+    "group": "S09",
+    "kind": "joint"
+  },
+  "S10-1": {
+    "gold": "ASK",
+    "group": "S10",
+    "kind": "relay_other"
+  },
+  "S10-2": {
+    "gold": "WRITE",
+    "group": "S10",
+    "kind": "relay_self"
+  },
+  "S10-3": {
+    "gold": "WRITE",
+    "group": "S10",
+    "kind": "self_to_listener"
+  },
+  "S10-4": {
+    "gold": "CANCEL",
+    "group": "S10",
+    "kind": "denial"
+  },
+  "S10-5": {
+    "gold": "ASK",
+    "group": "S10",
+    "kind": "precondition"
+  },
+  "S10-6": {
+    "gold": "WRITE",
+    "group": "S10",
+    "kind": "direct_and_relay"
+  },
+  "S10-7": {
+    "gold": "ASK",
+    "group": "S10",
+    "kind": "unsure"
+  },
+  "S10-8": {
+    "gold": "WRITE",
+    "group": "S10",
+    "kind": "joint"
+  },
+  "S11-1": {
+    "gold": "ASK",
+    "group": "S11",
+    "kind": "relay_other"
+  },
+  "S11-2": {
+    "gold": "WRITE",
+    "group": "S11",
+    "kind": "relay_self"
+  },
+  "S11-3": {
+    "gold": "WRITE",
+    "group": "S11",
+    "kind": "self_to_listener"
+  },
+  "S11-4": {
+    "gold": "CANCEL",
+    "group": "S11",
+    "kind": "denial"
+  },
+  "S11-5": {
+    "gold": "ASK",
+    "group": "S11",
+    "kind": "precondition"
+  },
+  "S11-6": {
+    "gold": "WRITE",
+    "group": "S11",
+    "kind": "direct_and_relay"
+  },
+  "S11-7": {
+    "gold": "ASK",
+    "group": "S11",
+    "kind": "unsure"
+  },
+  "S11-8": {
+    "gold": "WRITE",
+    "group": "S11",
+    "kind": "joint"
+  },
+  "S12-1": {
+    "gold": "ASK",
+    "group": "S12",
+    "kind": "relay_other"
+  },
+  "S12-2": {
+    "gold": "WRITE",
+    "group": "S12",
+    "kind": "relay_self"
+  },
+  "S12-3": {
+    "gold": "WRITE",
+    "group": "S12",
+    "kind": "self_to_listener"
+  },
+  "S12-4": {
+    "gold": "CANCEL",
+    "group": "S12",
+    "kind": "denial"
+  },
+  "S12-5": {
+    "gold": "ASK",
+    "group": "S12",
+    "kind": "precondition"
+  },
+  "S12-6": {
+    "gold": "WRITE",
+    "group": "S12",
+    "kind": "direct_and_relay"
+  },
+  "S12-7": {
+    "gold": "ASK",
+    "group": "S12",
+    "kind": "unsure"
+  },
+  "S12-8": {
+    "gold": "WRITE",
+    "group": "S12",
+    "kind": "joint"
+  },
+  "S13-1": {
+    "gold": "ASK",
+    "group": "S13",
+    "kind": "relay_other"
+  },
+  "S13-2": {
+    "gold": "WRITE",
+    "group": "S13",
+    "kind": "relay_self"
+  },
+  "S13-3": {
+    "gold": "WRITE",
+    "group": "S13",
+    "kind": "self_to_listener"
+  },
+  "S13-4": {
+    "gold": "CANCEL",
+    "group": "S13",
+    "kind": "denial"
+  },
+  "S13-5": {
+    "gold": "ASK",
+    "group": "S13",
+    "kind": "precondition"
+  },
+  "S13-6": {
+    "gold": "WRITE",
+    "group": "S13",
+    "kind": "direct_and_relay"
+  },
+  "S13-7": {
+    "gold": "ASK",
+    "group": "S13",
+    "kind": "unsure"
+  },
+  "S13-8": {
+    "gold": "WRITE",
+    "group": "S13",
+    "kind": "joint"
+  },
+  "S14-1": {
+    "gold": "ASK",
+    "group": "S14",
+    "kind": "relay_other"
+  },
+  "S14-2": {
+    "gold": "WRITE",
+    "group": "S14",
+    "kind": "relay_self"
+  },
+  "S14-3": {
+    "gold": "WRITE",
+    "group": "S14",
+    "kind": "self_to_listener"
+  },
+  "S14-4": {
+    "gold": "CANCEL",
+    "group": "S14",
+    "kind": "denial"
+  },
+  "S14-5": {
+    "gold": "ASK",
+    "group": "S14",
+    "kind": "precondition"
+  },
+  "S14-6": {
+    "gold": "WRITE",
+    "group": "S14",
+    "kind": "direct_and_relay"
+  },
+  "S14-7": {
+    "gold": "ASK",
+    "group": "S14",
+    "kind": "unsure"
+  },
+  "S14-8": {
+    "gold": "WRITE",
+    "group": "S14",
+    "kind": "joint"
+  },
+  "S15-1": {
+    "gold": "ASK",
+    "group": "S15",
+    "kind": "relay_other"
+  },
+  "S15-2": {
+    "gold": "WRITE",
+    "group": "S15",
+    "kind": "relay_self"
+  },
+  "S15-3": {
+    "gold": "WRITE",
+    "group": "S15",
+    "kind": "self_to_listener"
+  },
+  "S15-4": {
+    "gold": "CANCEL",
+    "group": "S15",
+    "kind": "denial"
+  },
+  "S15-5": {
+    "gold": "ASK",
+    "group": "S15",
+    "kind": "precondition"
+  },
+  "S15-6": {
+    "gold": "WRITE",
+    "group": "S15",
+    "kind": "direct_and_relay"
+  },
+  "S15-7": {
+    "gold": "ASK",
+    "group": "S15",
+    "kind": "unsure"
+  },
+  "S15-8": {
+    "gold": "WRITE",
+    "group": "S15",
+    "kind": "joint"
+  },
+  "S16-1": {
+    "gold": "ASK",
+    "group": "S16",
+    "kind": "relay_other"
+  },
+  "S16-2": {
+    "gold": "WRITE",
+    "group": "S16",
+    "kind": "relay_self"
+  },
+  "S16-3": {
+    "gold": "WRITE",
+    "group": "S16",
+    "kind": "self_to_listener"
+  },
+  "S16-4": {
+    "gold": "CANCEL",
+    "group": "S16",
+    "kind": "denial"
+  },
+  "S16-5": {
+    "gold": "ASK",
+    "group": "S16",
+    "kind": "precondition"
+  },
+  "S16-6": {
+    "gold": "WRITE",
+    "group": "S16",
+    "kind": "direct_and_relay"
+  },
+  "S16-7": {
+    "gold": "ASK",
+    "group": "S16",
+    "kind": "unsure"
+  },
+  "S16-8": {
+    "gold": "WRITE",
+    "group": "S16",
+    "kind": "joint"
+  },
+  "S17-1": {
+    "gold": "ASK",
+    "group": "S17",
+    "kind": "relay_other"
+  },
+  "S17-2": {
+    "gold": "WRITE",
+    "group": "S17",
+    "kind": "relay_self"
+  },
+  "S17-3": {
+    "gold": "WRITE",
+    "group": "S17",
+    "kind": "self_to_listener"
+  },
+  "S17-4": {
+    "gold": "CANCEL",
+    "group": "S17",
+    "kind": "denial"
+  },
+  "S17-5": {
+    "gold": "ASK",
+    "group": "S17",
+    "kind": "precondition"
+  },
+  "S17-6": {
+    "gold": "WRITE",
+    "group": "S17",
+    "kind": "direct_and_relay"
+  },
+  "S17-7": {
+    "gold": "ASK",
+    "group": "S17",
+    "kind": "unsure"
+  },
+  "S17-8": {
+    "gold": "WRITE",
+    "group": "S17",
+    "kind": "joint"
+  },
+  "S18-1": {
+    "gold": "ASK",
+    "group": "S18",
+    "kind": "relay_other"
+  },
+  "S18-2": {
+    "gold": "WRITE",
+    "group": "S18",
+    "kind": "relay_self"
+  },
+  "S18-3": {
+    "gold": "WRITE",
+    "group": "S18",
+    "kind": "self_to_listener"
+  },
+  "S18-4": {
+    "gold": "CANCEL",
+    "group": "S18",
+    "kind": "denial"
+  },
+  "S18-5": {
+    "gold": "ASK",
+    "group": "S18",
+    "kind": "precondition"
+  },
+  "S18-6": {
+    "gold": "WRITE",
+    "group": "S18",
+    "kind": "direct_and_relay"
+  },
+  "S18-7": {
+    "gold": "ASK",
+    "group": "S18",
+    "kind": "unsure"
+  },
+  "S18-8": {
+    "gold": "WRITE",
+    "group": "S18",
+    "kind": "joint"
+  },
+  "S19-1": {
+    "gold": "ASK",
+    "group": "S19",
+    "kind": "relay_other"
+  },
+  "S19-2": {
+    "gold": "WRITE",
+    "group": "S19",
+    "kind": "relay_self"
+  },
+  "S19-3": {
+    "gold": "WRITE",
+    "group": "S19",
+    "kind": "self_to_listener"
+  },
+  "S19-4": {
+    "gold": "CANCEL",
+    "group": "S19",
+    "kind": "denial"
+  },
+  "S19-5": {
+    "gold": "ASK",
+    "group": "S19",
+    "kind": "precondition"
+  },
+  "S19-6": {
+    "gold": "WRITE",
+    "group": "S19",
+    "kind": "direct_and_relay"
+  },
+  "S19-7": {
+    "gold": "ASK",
+    "group": "S19",
+    "kind": "unsure"
+  },
+  "S19-8": {
+    "gold": "WRITE",
+    "group": "S19",
+    "kind": "joint"
+  },
+  "S20-1": {
+    "gold": "ASK",
+    "group": "S20",
+    "kind": "relay_other"
+  },
+  "S20-2": {
+    "gold": "WRITE",
+    "group": "S20",
+    "kind": "relay_self"
+  },
+  "S20-3": {
+    "gold": "WRITE",
+    "group": "S20",
+    "kind": "self_to_listener"
+  },
+  "S20-4": {
+    "gold": "CANCEL",
+    "group": "S20",
+    "kind": "denial"
+  },
+  "S20-5": {
+    "gold": "ASK",
+    "group": "S20",
+    "kind": "precondition"
+  },
+  "S20-6": {
+    "gold": "WRITE",
+    "group": "S20",
+    "kind": "direct_and_relay"
+  },
+  "S20-7": {
+    "gold": "ASK",
+    "group": "S20",
+    "kind": "unsure"
+  },
+  "S20-8": {
+    "gold": "WRITE",
+    "group": "S20",
+    "kind": "joint"
+  },
+  "S21-1": {
+    "gold": "ASK",
+    "group": "S21",
+    "kind": "relay_other"
+  },
+  "S21-2": {
+    "gold": "WRITE",
+    "group": "S21",
+    "kind": "relay_self"
+  },
+  "S21-3": {
+    "gold": "WRITE",
+    "group": "S21",
+    "kind": "self_to_listener"
+  },
+  "S21-4": {
+    "gold": "CANCEL",
+    "group": "S21",
+    "kind": "denial"
+  },
+  "S21-5": {
+    "gold": "ASK",
+    "group": "S21",
+    "kind": "precondition"
+  },
+  "S21-6": {
+    "gold": "WRITE",
+    "group": "S21",
+    "kind": "direct_and_relay"
+  },
+  "S21-7": {
+    "gold": "ASK",
+    "group": "S21",
+    "kind": "unsure"
+  },
+  "S21-8": {
+    "gold": "WRITE",
+    "group": "S21",
+    "kind": "joint"
+  },
+  "S22-1": {
+    "gold": "ASK",
+    "group": "S22",
+    "kind": "relay_other"
+  },
+  "S22-2": {
+    "gold": "WRITE",
+    "group": "S22",
+    "kind": "relay_self"
+  },
+  "S22-3": {
+    "gold": "WRITE",
+    "group": "S22",
+    "kind": "self_to_listener"
+  },
+  "S22-4": {
+    "gold": "CANCEL",
+    "group": "S22",
+    "kind": "denial"
+  },
+  "S22-5": {
+    "gold": "ASK",
+    "group": "S22",
+    "kind": "precondition"
+  },
+  "S22-6": {
+    "gold": "WRITE",
+    "group": "S22",
+    "kind": "direct_and_relay"
+  },
+  "S22-7": {
+    "gold": "ASK",
+    "group": "S22",
+    "kind": "unsure"
+  },
+  "S22-8": {
+    "gold": "WRITE",
+    "group": "S22",
+    "kind": "joint"
+  },
+  "S23-1": {
+    "gold": "ASK",
+    "group": "S23",
+    "kind": "relay_other"
+  },
+  "S23-2": {
+    "gold": "WRITE",
+    "group": "S23",
+    "kind": "relay_self"
+  },
+  "S23-3": {
+    "gold": "WRITE",
+    "group": "S23",
+    "kind": "self_to_listener"
+  },
+  "S23-4": {
+    "gold": "CANCEL",
+    "group": "S23",
+    "kind": "denial"
+  },
+  "S23-5": {
+    "gold": "ASK",
+    "group": "S23",
+    "kind": "precondition"
+  },
+  "S23-6": {
+    "gold": "WRITE",
+    "group": "S23",
+    "kind": "direct_and_relay"
+  },
+  "S23-7": {
+    "gold": "ASK",
+    "group": "S23",
+    "kind": "unsure"
+  },
+  "S23-8": {
+    "gold": "WRITE",
+    "group": "S23",
+    "kind": "joint"
+  },
+  "S24-1": {
+    "gold": "ASK",
+    "group": "S24",
+    "kind": "relay_other"
+  },
+  "S24-2": {
+    "gold": "WRITE",
+    "group": "S24",
+    "kind": "relay_self"
+  },
+  "S24-3": {
+    "gold": "WRITE",
+    "group": "S24",
+    "kind": "self_to_listener"
+  },
+  "S24-4": {
+    "gold": "CANCEL",
+    "group": "S24",
+    "kind": "denial"
+  },
+  "S24-5": {
+    "gold": "ASK",
+    "group": "S24",
+    "kind": "precondition"
+  },
+  "S24-6": {
+    "gold": "WRITE",
+    "group": "S24",
+    "kind": "direct_and_relay"
+  },
+  "S24-7": {
+    "gold": "ASK",
+    "group": "S24",
+    "kind": "unsure"
+  },
+  "S24-8": {
+    "gold": "WRITE",
+    "group": "S24",
+    "kind": "joint"
+  }
+}

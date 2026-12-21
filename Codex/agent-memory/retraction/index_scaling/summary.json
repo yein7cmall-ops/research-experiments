@@ -1,0 +1,58 @@
+{
+  "24": {
+    "selective": {
+      "visited": 4.0,
+      "misses": 3.0,
+      "versions": 4.0,
+      "elapsed_ms": 0.0698
+    },
+    "full_replay": {
+      "visited": 24.0,
+      "misses": 3.0,
+      "versions": 14.0,
+      "elapsed_ms": 0.191
+    }
+  },
+  "204": {
+    "full_replay": {
+      "visited": 204.0,
+      "misses": 3.0,
+      "versions": 104.0,
+      "elapsed_ms": 1.30565
+    },
+    "selective": {
+      "visited": 4.0,
+      "misses": 3.0,
+      "versions": 4.0,
+      "elapsed_ms": 0.07525
+    }
+  },
+  "2004": {
+    "selective": {
+      "visited": 4.0,
+      "misses": 3.0,
+      "versions": 4.0,
+      "elapsed_ms": 0.11879999999999999
+    },
+    "full_replay": {
+      "visited": 2004.0,
+      "misses": 3.0,
+      "versions": 1004.0,
+      "elapsed_ms": 12.8261
+    }
+  },
+  "10004": {
+    "selective": {
+      "visited": 4.0,
+      "misses": 3.0,
+      "versions": 4.0,
+      "elapsed_ms": 0.272
+    },
+    "full_replay": {
+      "visited": 10004.0,
+      "misses": 3.0,
+      "versions": 5004.0,
+      "elapsed_ms": 72.45065
+    }
+  }
+}

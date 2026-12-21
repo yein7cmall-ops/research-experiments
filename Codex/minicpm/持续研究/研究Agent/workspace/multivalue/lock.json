@@ -1,0 +1,81 @@
+{
+  "arms": {
+    "all_versions": {
+      "keep": "all",
+      "method": "trees",
+      "refine": true,
+      "threshold": 0.225
+    },
+    "baseline": {
+      "method": "basic"
+    },
+    "best_top": {
+      "keep": "distinct",
+      "method": "consensus",
+      "threshold": 0.15
+    },
+    "bm": {
+      "method": "bm"
+    },
+    "main": {
+      "keep": "distinct",
+      "method": "trees",
+      "refine": true,
+      "threshold": 0.225
+    },
+    "same_year": {
+      "ambiguity": 0.0,
+      "keep": "same_year",
+      "method": "dated"
+    },
+    "single": {
+      "keep": "single",
+      "method": "trees"
+    },
+    "time": {
+      "depth": 2,
+      "method": "time"
+    }
+  },
+  "code": {
+    "SCALE.md": "8ef2751d1fa948e176ad18635cbf74012a169778b5c5f31a49e90c67cc2ad96d",
+    "agent/common.py": "630295383ad6de8ee66ae182449e1dcac8dfacf6ce94abd4e2861a974f1ca41d",
+    "agent/linker.py": "d359d99fbd6eec2d0b26fca8b1bd23cdc195b2bbb2888644b46c10f0b90e1704",
+    "agent/retrieve_dev.py": "26bb184355220d7ee6eaff6f729b9d8d951cf52b08086ad4205511b222c29d0f",
+    "agent/scale_link.py": "98aedd052cc611321e2b1d0669bd8a0dec17ea1f3285541387d1d249cf5668f5",
+    "agent/scale_study.py": "e5bfe33206dde3ea571c8742e8eddcaaa74b5f98f94b5b3a632e91c8fe454f8b",
+    "source/stale/release/evaluate.py": "bade3cdff81eb3af4c0cdf641ca8b7bf16dc37b2a43062dcdca62fb146503fee",
+    "source/stale/scale_files.json": "6f41755fa3c3152745a6a51e35b65f0d9a2de460ea498680dd0e1ffb29abc8ef"
+  },
+  "dev": {
+    "complete_set": 0.9320214669051878,
+    "contamination@5": 0.05008944543828265,
+    "current@1": 0.9320214669051878,
+    "current@5": 0.9499105545617174,
+    "id_recall": 0.5680790090450197,
+    "miss_rate": 0.05366726296958855,
+    "n": 559,
+    "pure_complete": 0.8872987477638641,
+    "stale_rate": 0.014311270125223614,
+    "value_recall": 0.9405187835420393
+  },
+  "fit_sha": "0a2cad20954205ef06a7bacbcd673c4acac8163cc8410274a3d7f8d67b299d36",
+  "history": "1d94ffb35823d1855ed4e8d7c40590aeced47d0ad04059045f9ccacd63cd7f77",
+  "lib": "1.8.0",
+  "n": 45,
+  "partitions": {
+    "fit": 1657,
+    "lockbox": 530,
+    "select": 559
+  },
+  "sha": "b6ce1b85b20f30e5ab60326791f158c61db76247228fcde215ac7d3e0f9d0b47",
+  "source": {
+    "features_s": 13.312999999994645,
+    "n": 2746,
+    "ready_s": 0.35899999999674037,
+    "total_slots": 14721,
+    "unmatched": 0,
+    "unparsed_query": 0
+  },
+  "when": "2026-12-13T17:55:25+09:00"
+}

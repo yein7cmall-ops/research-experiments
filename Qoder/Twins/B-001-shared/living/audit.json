@@ -1,0 +1,34 @@
+{
+ "provenance": "physical UART replies; environment executed locally. Snapshot probes offline. No other histories counted.",
+ "id": "L01-8101",
+ "sourcePlan": "2bef57b2dc926a9d7110340876638d54f6be4ea1729c91c92eb907c2dcdd40c2",
+ "manifest": "9c0127ca8b55dc6c81b37f9f0ea7ed27c9ccc8c80cbf0d240c5c108e1cae84ec",
+ "main": 640,
+ "totalWithControls": 1312,
+ "pages": 2632,
+ "mainSeconds": 20.297,
+ "mainStepsPerSec": 31.531753461102625,
+ "totalSeconds": 247.281,
+ "sessionSeconds": 41.671,
+ "first": "2026-12-21T01:12:39.434182+09:00",
+ "last": "2026-12-21T01:12:59.737869+09:00",
+ "mainLogBytes": 294196,
+ "mainSnapshotBytes": 11047,
+ "allArchiveBytes": 655121,
+ "rawAndProtectionBytes": 6340279,
+ "restored": 2151,
+ "sweeps": [
+  1043,
+  1049
+ ],
+ "restoredSteps": 32,
+ "diskReplayHash": "e5cf54879383003b0567211bed05ade63bae4f6aefc3a2513854b0ee1d6ba19f",
+ "wire": "e6c67266ed1070ded205ea62b276db7d4af1c4666b1823c7325459e07ef3c0ee",
+ "payload": "dbe19e3ea893dc26ba88b3a1bb17b3ff08bd6e1411a5ad5bf9e7f20295a1fa20",
+ "changedSiteErrors": [
+  325,
+  364,
+  365,
+  498
+ ]
+}

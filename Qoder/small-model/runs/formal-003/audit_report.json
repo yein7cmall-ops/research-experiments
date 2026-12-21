@@ -1,0 +1,50 @@
+{
+  "run_dir": "D:\\rsi\\runs\\formal-003",
+  "summary": {
+    "budget_seconds": 3600.0,
+    "elapsed_seconds": 3600.047,
+    "final_checkpoint": "D:\\rsi\\runs\\formal-003\\step_000002554.pt",
+    "final_evaluation": "D:\\rsi\\runs\\formal-003\\evaluation_final.json",
+    "input_tokens": 83705856,
+    "micro_steps": 10218,
+    "optimizer_steps": 2554,
+    "preflight": false,
+    "resumed_from": null,
+    "run_id": "formal-003",
+    "stop_reason": "budget_exhausted",
+    "target_tokens": 83664984,
+    "unique_parameters": 98601984
+  },
+  "checkpoint_metadata": {
+    "bytes": 1183390299,
+    "created_at": "2026-11-12T14:39:47.531676+00:00",
+    "elapsed_seconds": 3600.0469999997877,
+    "filename": "step_000002554.pt",
+    "is_best": false,
+    "sha256": "4ceb9f5351167e4e7173c7479e3ebace0d94473db3c7b2cdcedc808d58e016b0",
+    "step": 2554,
+    "target_tokens": 83664984,
+    "file": "step_000002554.pt",
+    "path": "D:\\rsi\\runs\\formal-003\\step_000002554.pt",
+    "role": "last"
+  },
+  "unique_parameters": 98601984,
+  "initial_overall_loss": 10.554960503366207,
+  "final_overall_loss": 5.800971422069645,
+  "log_entries": 255,
+  "checks": {
+    "summary_exists": true,
+    "checkpoint_loads": true,
+    "parameter_count_matches": true,
+    "budget_3600": true,
+    "elapsed_at_least_budget": true,
+    "stop_reason_budget": true,
+    "optimizer_steps_positive": true,
+    "initial_eval_exists": true,
+    "final_eval_exists": true,
+    "human_fields_null": true,
+    "loss_logs_present": true,
+    "final_loss_not_nan": true
+  },
+  "all_checks_passed": true
+}

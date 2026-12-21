@@ -1,0 +1,15 @@
+import fs from 'node:fs';import path from 'node:path';import {fileURLToPath} from 'node:url';import {createHash} from 'node:crypto';import assert from 'node:assert/strict';
+const src=path.dirname(fileURLToPath(import.meta.url)),out=path.join(src,'blind'),get=k=>fs.readFileSync(path.join(src,k),'utf8'),hash=k=>createHash('sha256').update(fs.readFileSync(path.join(out,k))).digest('hex');
+fs.mkdirSync(out,{recursive:true});
+const write=(k,v)=>{if(fs.existsSync(path.join(out,k)))assert.equal(fs.readFileSync(path.join(out,k),'utf8'),v);else fs.writeFileSync(path.join(out,k),v)};
+for(const f of ['selector.py','launch.py','confirm_policy.json','check_cancel.py'])write(f,get(f));
+const policy=JSON.parse(get('policy.json')),latest=JSON.parse(get('confirm_policy.json'));
+policy.authors='Further independent writing session. Twenty synthetic groups (10 Chinese and 10 English) with 6 examples each. See confirm_policy.json. This stage was designed after the 72 validation results.';
+policy.primary=latest.primary;policy.secondary=latest.secondary;policy.gate=latest.check;
+write('policy.json',JSON.stringify(policy,null,2));
+write('run.py',get('validation/run.py').replace("('confirm',72)","('final_new',120)").replace('len(arms)==72','len(arms)==120'));
+const h=Object.fromEntries(['selector.py','policy.json','run.py'].map(f=>[f,hash(f)]));assert.equal(h['selector.py'],latest.selector);assert.equal(hash('check_cancel.py'),latest.check);
+if(!fs.existsSync(path.join(out,'freeze.json')))write('freeze.json',JSON.stringify({...h,created:new Date().toISOString()},null,2));
+write('score.mjs',get('validation/score.mjs').replace("[['confirm',72]]","[['final_new',120]]").replace(')).size,72',')).size,120').replace('72 条','120 条'));
+if(fs.existsSync(path.join(src,'final_new.json')))write('final_new.json',get('final_new.json'));
+console.log(h);

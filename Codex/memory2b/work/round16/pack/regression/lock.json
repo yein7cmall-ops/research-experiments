@@ -1,0 +1,18 @@
+{
+  "config": {
+    "arms": "cb6194f6e115af5e69591856c14500efa760eb4445566c19a9fd5a94a7a3feda",
+    "focus": "816fb2f6bee9f71cdd5cef5294826aba1c72eb60c82e5d2a3dda0a9ce5c14521",
+    "freeze": "26555febd635864824fa07c7bc86bf2e995d7f7b387c436da4d966809057bb35",
+    "legacy": "6f4f8b26cd8acef1af23dbe3c667b57db0f91c330d38ad167ff72e6871fdc76c",
+    "prompts": "9b1052cc7275abc1032d6b487f2b91d8f06f2fdba72f85e89c3f11180d472a6f",
+    "requests": "e833478813afb9ad4d732151558bc8235e7ffb6d111575307bcb9c5b5225ac0b",
+    "sources": {
+      "previous": "35e3dbb09ec13927180ee91297cf5b592f813a7e3519b922ee31b5be2512d91e"
+    },
+    "weights": [
+      "14fb8e7f0a18d53d1f239773758bf581cee7e456a4523a54622c3a245b64402c",
+      "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+    ]
+  },
+  "when": "2026-12-15T16:04:16+09:00"
+}

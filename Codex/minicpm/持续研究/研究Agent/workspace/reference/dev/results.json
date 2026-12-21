@@ -1,0 +1,159 @@
+{
+  "leader": "scope",
+  "methods": {
+    "last": {
+      "all": {
+        "both": 436,
+        "correct": 920,
+        "n": 1644,
+        "pairs": 822,
+        "stale": 14
+      },
+      "en": {
+        "both": 173,
+        "correct": 365,
+        "n": 822,
+        "pairs": 411,
+        "stale": 6
+      },
+      "task0": {
+        "both": 162,
+        "correct": 346,
+        "n": 368,
+        "pairs": 184,
+        "stale": 8
+      },
+      "task1": {
+        "both": 0,
+        "correct": 0,
+        "n": 472,
+        "pairs": 236,
+        "stale": 0
+      },
+      "task2": {
+        "both": 184,
+        "correct": 384,
+        "n": 404,
+        "pairs": 202,
+        "stale": 4
+      },
+      "task3": {
+        "both": 90,
+        "correct": 190,
+        "n": 400,
+        "pairs": 200,
+        "stale": 2
+      },
+      "zh": {
+        "both": 263,
+        "correct": 555,
+        "n": 822,
+        "pairs": 411,
+        "stale": 8
+      }
+    },
+    "prior": {
+      "all": {
+        "both": 90,
+        "correct": 774,
+        "n": 1644,
+        "pairs": 822,
+        "stale": 14
+      },
+      "en": {
+        "both": 0,
+        "correct": 292,
+        "n": 822,
+        "pairs": 411,
+        "stale": 6
+      },
+      "task0": {
+        "both": 0,
+        "correct": 172,
+        "n": 368,
+        "pairs": 184,
+        "stale": 4
+      },
+      "task1": {
+        "both": 0,
+        "correct": 224,
+        "n": 472,
+        "pairs": 236,
+        "stale": 4
+      },
+      "task2": {
+        "both": 0,
+        "correct": 188,
+        "n": 404,
+        "pairs": 202,
+        "stale": 4
+      },
+      "task3": {
+        "both": 90,
+        "correct": 190,
+        "n": 400,
+        "pairs": 200,
+        "stale": 2
+      },
+      "zh": {
+        "both": 90,
+        "correct": 482,
+        "n": 822,
+        "pairs": 411,
+        "stale": 8
+      }
+    },
+    "scope": {
+      "all": {
+        "both": 650,
+        "correct": 1370,
+        "n": 1644,
+        "pairs": 822,
+        "stale": 18
+      },
+      "en": {
+        "both": 280,
+        "correct": 590,
+        "n": 822,
+        "pairs": 411,
+        "stale": 8
+      },
+      "task0": {
+        "both": 162,
+        "correct": 346,
+        "n": 368,
+        "pairs": 184,
+        "stale": 8
+      },
+      "task1": {
+        "both": 214,
+        "correct": 450,
+        "n": 472,
+        "pairs": 236,
+        "stale": 4
+      },
+      "task2": {
+        "both": 184,
+        "correct": 384,
+        "n": 404,
+        "pairs": 202,
+        "stale": 4
+      },
+      "task3": {
+        "both": 90,
+        "correct": 190,
+        "n": 400,
+        "pairs": 200,
+        "stale": 2
+      },
+      "zh": {
+        "both": 370,
+        "correct": 780,
+        "n": 822,
+        "pairs": 411,
+        "stale": 10
+      }
+    }
+  },
+  "seal": "f13973a46cb60c7aea68db40947281fbd823501a7601c96f3d4d1d9b6e780a4d"
+}

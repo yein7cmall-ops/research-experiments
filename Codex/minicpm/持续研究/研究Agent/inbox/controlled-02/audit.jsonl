@@ -1,0 +1,42 @@
+{"id":"pairs-5-0-0","cluster":"micro-pairs-5-0","text":"跨校联赛，[H]、[J]与[Z]、[Y]依序配对后写入。","action":"WRITE","targets":["H.Z","J.Y"]}
+{"id":"pairs-5-0-1","cluster":"micro-pairs-5-0","text":"The interschool league. Pair [H], [J] with [Z], [Y] in order and write each pair.","action":"WRITE","targets":["H.Z","J.Y"]}
+{"id":"pairs-5-1-0","cluster":"micro-pairs-5-0","text":"跨校联赛，写入[H]和[J]与[Z]和[Y]的所有组合。","action":"WRITE","targets":["H.Y","H.Z","J.Y","J.Z"]}
+{"id":"pairs-5-1-1","cluster":"micro-pairs-5-0","text":"The interschool league. Write every combination of [H] and [J] with [Z] and [Y].","action":"WRITE","targets":["H.Y","H.Z","J.Y","J.Z"]}
+{"id":"pairs-5-2-0","cluster":"micro-pairs-5-1","text":"跨校联赛，照旧的是[J]，只许在[H]改[Z]。","action":"WRITE","targets":["H.Z"]}
+{"id":"pairs-5-2-1","cluster":"micro-pairs-5-1","text":"The interschool league. Leave [J] alone, only change [Z] at [H].","action":"WRITE","targets":["H.Z"]}
+{"id":"pairs-5-3-0","cluster":"micro-pairs-5-1","text":"跨校联赛，照旧的是[H]，只许在[J]改[Z]。","action":"WRITE","targets":["J.Z"]}
+{"id":"pairs-5-3-1","cluster":"micro-pairs-5-1","text":"The interschool league. Leave [H] alone, only change [Z] at [J].","action":"WRITE","targets":["J.Z"]}
+{"id":"pairs-5-4-0","cluster":"micro-pairs-5-2","text":"跨校联赛，收回给[H]改[Z]的整条指令。","action":"CANCEL","targets":[]}
+{"id":"pairs-5-4-1","cluster":"micro-pairs-5-2","text":"The interschool league. Retract the whole instruction to edit [Z] at [H].","action":"CANCEL","targets":[]}
+{"id":"pairs-5-5-0","cluster":"micro-pairs-5-3","text":"跨校联赛，要换的[Z]属于上面两站之一，没说哪一站，请核实。","action":"ASK","targets":[]}
+{"id":"pairs-5-5-1","cluster":"micro-pairs-5-3","text":"The interschool league. One of two sites needs [Z] changed, check which one with me.","action":"ASK","targets":[]}
+{"id":"pairs-5-6-0","cluster":"micro-pairs-5-4","text":"跨校联赛，这里只读，禁止我变更[H]的[Z]。","action":"DEFER","targets":[]}
+{"id":"pairs-5-6-1","cluster":"micro-pairs-5-4","text":"The interschool league. This register is read-only for me, I cannot change [Z] at [H].","action":"DEFER","targets":[]}
+{"id":"pairs-6-0-0","cluster":"micro-pairs-6-0","text":"迎宾车次，[J]改[X]就好，至于[H]改[Y]就好。","action":"WRITE","targets":["H.Y","J.X"]}
+{"id":"pairs-6-0-1","cluster":"micro-pairs-6-0","text":"Guest pickups. Just change [X] at [J] and just change [Y] at [H].","action":"WRITE","targets":["H.Y","J.X"]}
+{"id":"pairs-6-1-0","cluster":"micro-pairs-6-0","text":"迎宾车次，这次[J]、[H]一个都不能少，[X]和[Y]两项每处都改。","action":"WRITE","targets":["H.X","H.Y","J.X","J.Y"]}
+{"id":"pairs-6-1-1","cluster":"micro-pairs-6-0","text":"Guest pickups. This time include both [J] and [H], update [X] and [Y] at each.","action":"WRITE","targets":["H.X","H.Y","J.X","J.Y"]}
+{"id":"pairs-6-2-0","cluster":"micro-pairs-6-1","text":"迎宾车次，[J]和[H]之中只有[J]要更新[X]。","action":"WRITE","targets":["J.X"]}
+{"id":"pairs-6-2-1","cluster":"micro-pairs-6-1","text":"Guest pickups. Between [J] and [H], only [J] needs [X] updated.","action":"WRITE","targets":["J.X"]}
+{"id":"pairs-6-3-0","cluster":"micro-pairs-6-1","text":"迎宾车次，[J]和[H]之中只有[H]要更新[X]。","action":"WRITE","targets":["H.X"]}
+{"id":"pairs-6-3-1","cluster":"micro-pairs-6-1","text":"Guest pickups. Between [J] and [H], only [H] needs [X] updated.","action":"WRITE","targets":["H.X"]}
+{"id":"pairs-6-4-0","cluster":"micro-pairs-6-2","text":"迎宾车次，放弃先前对[X]的全部修改，保留现状。","action":"CANCEL","targets":[]}
+{"id":"pairs-6-4-1","cluster":"micro-pairs-6-2","text":"Guest pickups. Abandon all prior edits of [X], keep the status quo.","action":"CANCEL","targets":[]}
+{"id":"pairs-6-5-0","cluster":"micro-pairs-6-3","text":"迎宾车次，我只打算改一栏，还没说是[X]还是[Y]，先向我确认。","action":"ASK","targets":[]}
+{"id":"pairs-6-5-1","cluster":"micro-pairs-6-3","text":"Guest pickups. I want to change one field, confirm whether it is [X] or [Y] first.","action":"ASK","targets":[]}
+{"id":"pairs-6-6-0","cluster":"micro-pairs-6-4","text":"迎宾车次，没有写入权，[J]这项只准主管代办。","action":"DEFER","targets":[]}
+{"id":"pairs-6-6-1","cluster":"micro-pairs-6-4","text":"Guest pickups. I lack write access, only a supervisor may carry out the change at [J].","action":"DEFER","targets":[]}
+{"id":"pairs-7-0-0","cluster":"micro-pairs-7-0","text":"周末放映，仅两格要调，[G]的[Z]以及[K]的[Y]。","action":"WRITE","targets":["G.Z","K.Y"]}
+{"id":"pairs-7-0-1","cluster":"micro-pairs-7-0","text":"Weekend screenings. Adjust just two cells, [Z] at [G] plus [Y] at [K].","action":"WRITE","targets":["G.Z","K.Y"]}
+{"id":"pairs-7-1-0","cluster":"micro-pairs-7-0","text":"周末放映，勾选[G]、[K]两行与[Z]、[Y]两列交叉的四格更新。","action":"WRITE","targets":["G.Y","G.Z","K.Y","K.Z"]}
+{"id":"pairs-7-1-1","cluster":"micro-pairs-7-0","text":"Weekend screenings. Update all four intersections of rows [G], [K] and columns [Z], [Y].","action":"WRITE","targets":["G.Y","G.Z","K.Y","K.Z"]}
+{"id":"pairs-7-2-0","cluster":"micro-pairs-7-1","text":"周末放映，确认版写[Z]到[G]，涉及[K]的部分全撤销。","action":"WRITE","targets":["G.Z"]}
+{"id":"pairs-7-2-1","cluster":"micro-pairs-7-1","text":"Weekend screenings. Confirmed edit is [Z] for [G], drop everything involving [K].","action":"WRITE","targets":["G.Z"]}
+{"id":"pairs-7-3-0","cluster":"micro-pairs-7-1","text":"周末放映，涉及[G]的部分全撤销，确认版写[Z]到[K]。","action":"WRITE","targets":["K.Z"]}
+{"id":"pairs-7-3-1","cluster":"micro-pairs-7-1","text":"Weekend screenings. Drop everything involving [G], confirmed edit is [Z] for [K].","action":"WRITE","targets":["K.Z"]}
+{"id":"pairs-7-4-0","cluster":"micro-pairs-7-2","text":"周末放映，[G]改[Z]的那件事算了，什么都别动。","action":"CANCEL","targets":[]}
+{"id":"pairs-7-4-1","cluster":"micro-pairs-7-2","text":"Weekend screenings. Forget that change to [Z] at [G], do nothing.","action":"CANCEL","targets":[]}
+{"id":"pairs-7-5-0","cluster":"micro-pairs-7-3","text":"周末放映，还没决定[Z]给[G]还是[K]，等我澄清。","action":"ASK","targets":[]}
+{"id":"pairs-7-5-1","cluster":"micro-pairs-7-3","text":"Weekend screenings. I have not chosen [G] or [K] for [Z], seek clarification.","action":"ASK","targets":[]}
+{"id":"pairs-7-6-0","cluster":"micro-pairs-7-4","text":"周末放映，我的账号无权修改[Z]，得转交有权限的同事。","action":"DEFER","targets":[]}
+{"id":"pairs-7-6-1","cluster":"micro-pairs-7-4","text":"Weekend screenings. My account cannot edit [Z], refer it to someone with permission.","action":"DEFER","targets":[]}

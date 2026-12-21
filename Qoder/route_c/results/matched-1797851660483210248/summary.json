@@ -1,0 +1,1698 @@
+{
+  "scope": "matched order; RTL only",
+  "hardware_frames": 0,
+  "plan": "ff89c54668422c00b5b8a7d53dc102db9e7afad9cba9528fbf46604bec46936e",
+  "total": 16,
+  "counts": {
+    "ordered": 14,
+    "permuted": 11,
+    "only_ordered": [
+      "permuted-4fe9",
+      "permuted-6965",
+      "permuted-ddcb"
+    ],
+    "only_permuted": []
+  },
+  "rows": [
+    {
+      "id": "permuted-c517",
+      "raw": "f00d5e24060f747f87f39e76f64401021674af44e85928a29edc5799054d6464",
+      "prior": "3e2101941f9970aae7016d4c99fb2dcad314f4d2cdde57f409d4bb79f6ea0ae7",
+      "ordered": {
+        "raw": 0,
+        "strict": false,
+        "reverse": false,
+        "directions": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "reverse_directions": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "valid": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "scores": [
+          [
+            15360,
+            -11520
+          ],
+          [
+            -15360,
+            11520
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "phase": 27758,
+        "updates": 6,
+        "sources": [
+          "explore",
+          "explore",
+          "explore",
+          "explore"
+        ],
+        "masked_equal": true
+      },
+      "permuted": {
+        "raw": 0,
+        "strict": false,
+        "reverse": false,
+        "directions": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "reverse_directions": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "valid": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "scores": [
+          [
+            9728,
+            -28672
+          ],
+          [
+            -23552,
+            -128
+          ],
+          [
+            -10656,
+            -10656
+          ],
+          [
+            -10656,
+            -10656
+          ]
+        ],
+        "phase": 27758,
+        "updates": 6,
+        "sources": [
+          "explore",
+          "explore",
+          "explore",
+          "explore"
+        ],
+        "masked_equal": true
+      }
+    },
+    {
+      "id": "permuted-9ae3",
+      "raw": "8c3813bf7d1259c9ede102ca05476727710a3a5021c8690150745ad789baac93",
+      "prior": "a57c1f358472732f17d9516ddd5f4d23a9dc2226eea62152011b32fb4f7cb1cb",
+      "ordered": {
+        "raw": 0,
+        "strict": false,
+        "reverse": false,
+        "directions": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "reverse_directions": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "valid": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "scores": [
+          [
+            15360,
+            -11520
+          ],
+          [
+            -15360,
+            11520
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "phase": 59496,
+        "updates": 6,
+        "sources": [
+          "explore",
+          "explore",
+          "explore",
+          "explore"
+        ],
+        "masked_equal": true
+      },
+      "permuted": {
+        "raw": 0,
+        "strict": false,
+        "reverse": false,
+        "directions": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "reverse_directions": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "valid": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "scores": [
+          [
+            15696,
+            19792
+          ],
+          [
+            16112,
+            20208
+          ],
+          [
+            15776,
+            17760
+          ],
+          [
+            15776,
+            17760
+          ]
+        ],
+        "phase": 59496,
+        "updates": 10,
+        "sources": [
+          "explore",
+          "explore",
+          "explore",
+          "explore"
+        ],
+        "masked_equal": true
+      }
+    },
+    {
+      "id": "permuted-4fe9",
+      "raw": "a985bfe2b965dc8c8d002f02476cfa1cc3931e544923de287aee15a8b6119f5f",
+      "prior": "690b9cac995059f3b98462b6126ead9ad3fe65225f892749df52b872ae346549",
+      "ordered": {
+        "raw": 1,
+        "strict": true,
+        "reverse": true,
+        "directions": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "reverse_directions": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "valid": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "scores": [
+          [
+            14576,
+            -14576
+          ],
+          [
+            -12304,
+            12304
+          ],
+          [
+            -1344,
+            1344
+          ],
+          [
+            -1344,
+            1344
+          ]
+        ],
+        "phase": 51455,
+        "updates": 6,
+        "sources": [
+          "latency",
+          "latency",
+          "latency",
+          "latency"
+        ],
+        "masked_equal": true
+      },
+      "permuted": {
+        "raw": 1,
+        "strict": false,
+        "reverse": false,
+        "directions": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "reverse_directions": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "valid": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "scores": [
+          [
+            55200,
+            -14688
+          ],
+          [
+            18656,
+            9440
+          ],
+          [
+            33792,
+            1152
+          ],
+          [
+            33792,
+            1152
+          ]
+        ],
+        "phase": 51455,
+        "updates": 6,
+        "sources": [
+          "latency",
+          "tie_rng",
+          "latency",
+          "latency"
+        ],
+        "masked_equal": true
+      }
+    },
+    {
+      "id": "permuted-7854",
+      "raw": "d204ff69c51757d32df401b80cf317b1309023529f94c8b7eec8052e3489f376",
+      "prior": "64fe4a74907dcaf808e7c1b3573759f21244207b830f37e1d9f5ebb1cc57943f",
+      "ordered": {
+        "raw": 1,
+        "strict": true,
+        "reverse": true,
+        "directions": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "reverse_directions": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "valid": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "scores": [
+          [
+            15360,
+            -11520
+          ],
+          [
+            -15360,
+            11520
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "phase": 17590,
+        "updates": 6,
+        "sources": [
+          "latency",
+          "latency",
+          "tie_rng",
+          "tie_rng"
+        ],
+        "masked_equal": true
+      },
+      "permuted": {
+        "raw": 1,
+        "strict": true,
+        "reverse": true,
+        "directions": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "reverse_directions": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "valid": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "scores": [
+          [
+            1840,
+            -1904
+          ],
+          [
+            4272,
+            12816
+          ],
+          [
+            -17312,
+            -17760
+          ],
+          [
+            -17312,
+            -17760
+          ]
+        ],
+        "phase": 17590,
+        "updates": 10,
+        "sources": [
+          "latency",
+          "latency",
+          "tie_rng",
+          "tie_rng"
+        ],
+        "masked_equal": true
+      }
+    },
+    {
+      "id": "permuted-6226",
+      "raw": "31710c2f16d03ce2baed14fd6ed76d1ffa1d85f03a37b9c779fbd609fadfc7f9",
+      "prior": "5888ce12ca04b77c8dd6a9b4384e2616cadc2c9236ebd2a1731d10dab2bcdb78",
+      "ordered": {
+        "raw": 1,
+        "strict": true,
+        "reverse": true,
+        "directions": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "reverse_directions": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "valid": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "scores": [
+          [
+            11520,
+            -15360
+          ],
+          [
+            -11520,
+            15360
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "phase": 64889,
+        "updates": 6,
+        "sources": [
+          "latency",
+          "latency",
+          "tie_rng",
+          "tie_rng"
+        ],
+        "masked_equal": true
+      },
+      "permuted": {
+        "raw": 1,
+        "strict": true,
+        "reverse": true,
+        "directions": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "reverse_directions": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "valid": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "scores": [
+          [
+            29872,
+            -2704
+          ],
+          [
+            -4976,
+            18896
+          ],
+          [
+            11616,
+            8928
+          ],
+          [
+            11616,
+            8928
+          ]
+        ],
+        "phase": 64889,
+        "updates": 6,
+        "sources": [
+          "latency",
+          "latency",
+          "tie_rng",
+          "tie_rng"
+        ],
+        "masked_equal": true
+      }
+    },
+    {
+      "id": "permuted-4ad2",
+      "raw": "984572a7059851b73ee2b7fe1eeaaddd8591ffd4efd5a817b67f90992b81c834",
+      "prior": "518d3cd1482de7ae1ade39f95b090d375d0fd5210abfc422275ea52b3a896685",
+      "ordered": {
+        "raw": 1,
+        "strict": true,
+        "reverse": true,
+        "directions": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "reverse_directions": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "valid": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "scores": [
+          [
+            12304,
+            -12304
+          ],
+          [
+            -14576,
+            14576
+          ],
+          [
+            1344,
+            -1344
+          ],
+          [
+            1344,
+            -1344
+          ]
+        ],
+        "phase": 46356,
+        "updates": 6,
+        "sources": [
+          "latency",
+          "latency",
+          "latency",
+          "latency"
+        ],
+        "masked_equal": true
+      },
+      "permuted": {
+        "raw": 1,
+        "strict": true,
+        "reverse": true,
+        "directions": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "reverse_directions": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "valid": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "scores": [
+          [
+            -640,
+            -22144
+          ],
+          [
+            -26624,
+            8320
+          ],
+          [
+            -10272,
+            -10272
+          ],
+          [
+            -10272,
+            -10272
+          ]
+        ],
+        "phase": 46356,
+        "updates": 6,
+        "sources": [
+          "latency",
+          "latency",
+          "tie_rng",
+          "tie_rng"
+        ],
+        "masked_equal": true
+      }
+    },
+    {
+      "id": "permuted-6965",
+      "raw": "be29374b191395649300a7a3591d48e6f02183a949320695359b5b3f0df0d973",
+      "prior": "855ad9b14ef2ac8ce34b68896904ab22769dd0b5cb7202a182d9c5cca069ce41",
+      "ordered": {
+        "raw": 1,
+        "strict": true,
+        "reverse": true,
+        "directions": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "reverse_directions": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "valid": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "scores": [
+          [
+            14576,
+            -14576
+          ],
+          [
+            -12304,
+            12304
+          ],
+          [
+            -1344,
+            1344
+          ],
+          [
+            -1344,
+            1344
+          ]
+        ],
+        "phase": 44460,
+        "updates": 6,
+        "sources": [
+          "latency",
+          "latency",
+          "latency",
+          "latency"
+        ],
+        "masked_equal": true
+      },
+      "permuted": {
+        "raw": 0,
+        "strict": false,
+        "reverse": false,
+        "directions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "reverse_directions": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "valid": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "scores": [
+          [
+            8320,
+            -61440
+          ],
+          [
+            -22144,
+            -31360
+          ],
+          [
+            -10272,
+            -44064
+          ],
+          [
+            -10272,
+            -44064
+          ]
+        ],
+        "phase": 44460,
+        "updates": 6,
+        "sources": [
+          "latency",
+          "latency",
+          "latency",
+          "latency"
+        ],
+        "masked_equal": true
+      }
+    },
+    {
+      "id": "permuted-df4a",
+      "raw": "091cef9aefb91ed44140aed54643b3ca825c031b34c804836154012cf228324c",
+      "prior": "3c7eb0fe673abe3950882ccef4d61aa145b91123820f7fda3920cea62120440b",
+      "ordered": {
+        "raw": 1,
+        "strict": true,
+        "reverse": true,
+        "directions": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "reverse_directions": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "valid": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "scores": [
+          [
+            14576,
+            -14576
+          ],
+          [
+            -12304,
+            12304
+          ],
+          [
+            -1344,
+            1344
+          ],
+          [
+            -1344,
+            1344
+          ]
+        ],
+        "phase": 50575,
+        "updates": 6,
+        "sources": [
+          "latency",
+          "latency",
+          "latency",
+          "latency"
+        ],
+        "masked_equal": true
+      },
+      "permuted": {
+        "raw": 1,
+        "strict": true,
+        "reverse": true,
+        "directions": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "reverse_directions": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "valid": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "scores": [
+          [
+            24752,
+            -20272
+          ],
+          [
+            -19152,
+            14672
+          ],
+          [
+            960,
+            -960
+          ],
+          [
+            960,
+            -960
+          ]
+        ],
+        "phase": 50575,
+        "updates": 8,
+        "sources": [
+          "latency",
+          "latency",
+          "latency",
+          "latency"
+        ],
+        "masked_equal": true
+      }
+    },
+    {
+      "id": "permuted-8e2a",
+      "raw": "1caec46878d96bab9071f0e229fe4daabf9ac94c8e07a6b65414656318caa122",
+      "prior": "426cd1fe602f44523a0cbd024d67cfaab8304a64b4541efba38a9e7e2556061e",
+      "ordered": {
+        "raw": 1,
+        "strict": true,
+        "reverse": true,
+        "directions": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "reverse_directions": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "valid": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "scores": [
+          [
+            15360,
+            -11520
+          ],
+          [
+            -15360,
+            11520
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "phase": 2633,
+        "updates": 6,
+        "sources": [
+          "latency",
+          "latency",
+          "tie_rng",
+          "tie_rng"
+        ],
+        "masked_equal": true
+      },
+      "permuted": {
+        "raw": 1,
+        "strict": true,
+        "reverse": true,
+        "directions": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "reverse_directions": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "valid": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "scores": [
+          [
+            10800,
+            -35152
+          ],
+          [
+            -48112,
+            5264
+          ],
+          [
+            -17760,
+            -15776
+          ],
+          [
+            -17760,
+            -15776
+          ]
+        ],
+        "phase": 2633,
+        "updates": 10,
+        "sources": [
+          "latency",
+          "latency",
+          "latency",
+          "latency"
+        ],
+        "masked_equal": true
+      }
+    },
+    {
+      "id": "permuted-8f4c",
+      "raw": "fe897f4d9f45135bc4862644d4de9ff9477f5b9703c52cd9f02f39198c52845b",
+      "prior": "ddc17da9386c04d5021424e9ac133764b9af69554c35d624e42bac7015bc8df5",
+      "ordered": {
+        "raw": 1,
+        "strict": true,
+        "reverse": true,
+        "directions": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "reverse_directions": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "valid": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "scores": [
+          [
+            14576,
+            -14576
+          ],
+          [
+            -12304,
+            12304
+          ],
+          [
+            -1344,
+            1344
+          ],
+          [
+            -1344,
+            1344
+          ]
+        ],
+        "phase": 34406,
+        "updates": 6,
+        "sources": [
+          "latency",
+          "latency",
+          "latency",
+          "latency"
+        ],
+        "masked_equal": true
+      },
+      "permuted": {
+        "raw": 1,
+        "strict": true,
+        "reverse": true,
+        "directions": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "reverse_directions": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "valid": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "scores": [
+          [
+            24752,
+            -20112
+          ],
+          [
+            -19312,
+            14672
+          ],
+          [
+            960,
+            -960
+          ],
+          [
+            960,
+            -960
+          ]
+        ],
+        "phase": 34406,
+        "updates": 8,
+        "sources": [
+          "latency",
+          "latency",
+          "latency",
+          "latency"
+        ],
+        "masked_equal": true
+      }
+    },
+    {
+      "id": "permuted-6762",
+      "raw": "ffad610bd4e8e8361f5221db1fd73653f2831521324651a3b90fa8edba68c6fa",
+      "prior": "6f69408e1bccbff595e1226aea2bf88d43864ceceb3f24e63b0d7fe7f3d1c22c",
+      "ordered": {
+        "raw": 1,
+        "strict": true,
+        "reverse": true,
+        "directions": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "reverse_directions": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "valid": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "scores": [
+          [
+            8960,
+            -8960
+          ],
+          [
+            -8960,
+            8960
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "phase": 46841,
+        "updates": 4,
+        "sources": [
+          "latency",
+          "latency",
+          "tie_rng",
+          "tie_rng"
+        ],
+        "masked_equal": true
+      },
+      "permuted": {
+        "raw": 1,
+        "strict": true,
+        "reverse": true,
+        "directions": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "reverse_directions": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "valid": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "scores": [
+          [
+            8960,
+            -8960
+          ],
+          [
+            -8960,
+            8960
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "phase": 46841,
+        "updates": 4,
+        "sources": [
+          "latency",
+          "latency",
+          "tie_rng",
+          "tie_rng"
+        ],
+        "masked_equal": true
+      }
+    },
+    {
+      "id": "permuted-aed4",
+      "raw": "16e83fcdddc0b2747c0020eab7149f066c5b069b17e296e66b813c60396d129c",
+      "prior": "1d805f52bc5ee87a399773794a27bb23d61660ad54b5bff35e413e3cead4ecc3",
+      "ordered": {
+        "raw": 1,
+        "strict": true,
+        "reverse": true,
+        "directions": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "reverse_directions": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "valid": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "scores": [
+          [
+            14576,
+            -14576
+          ],
+          [
+            -12304,
+            12304
+          ],
+          [
+            -1344,
+            1344
+          ],
+          [
+            -1344,
+            1344
+          ]
+        ],
+        "phase": 59090,
+        "updates": 6,
+        "sources": [
+          "latency",
+          "latency",
+          "latency",
+          "latency"
+        ],
+        "masked_equal": true
+      },
+      "permuted": {
+        "raw": 1,
+        "strict": true,
+        "reverse": true,
+        "directions": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "reverse_directions": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "valid": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "scores": [
+          [
+            25872,
+            -30352
+          ],
+          [
+            -9072,
+            13552
+          ],
+          [
+            2880,
+            -2880
+          ],
+          [
+            2880,
+            -2880
+          ]
+        ],
+        "phase": 59090,
+        "updates": 8,
+        "sources": [
+          "latency",
+          "latency",
+          "latency",
+          "latency"
+        ],
+        "masked_equal": true
+      }
+    },
+    {
+      "id": "permuted-40a6",
+      "raw": "9e49d801237c6adfb5c0abab5f99f6e326fb49d88e013a377fd987842ca1818f",
+      "prior": "39870a703ce71e227c6424346ac661daac7aa71c5ad3df71c141f79d6aeb8e57",
+      "ordered": {
+        "raw": 1,
+        "strict": true,
+        "reverse": true,
+        "directions": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "reverse_directions": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "valid": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "scores": [
+          [
+            15360,
+            -11520
+          ],
+          [
+            -15360,
+            11520
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "phase": 20255,
+        "updates": 6,
+        "sources": [
+          "latency",
+          "latency",
+          "tie_rng",
+          "tie_rng"
+        ],
+        "masked_equal": true
+      },
+      "permuted": {
+        "raw": 1,
+        "strict": true,
+        "reverse": true,
+        "directions": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "reverse_directions": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "valid": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "scores": [
+          [
+            11872,
+            -9376
+          ],
+          [
+            -20192,
+            17696
+          ],
+          [
+            -1152,
+            1152
+          ],
+          [
+            -1152,
+            1152
+          ]
+        ],
+        "phase": 20255,
+        "updates": 6,
+        "sources": [
+          "latency",
+          "latency",
+          "latency",
+          "latency"
+        ],
+        "masked_equal": true
+      }
+    },
+    {
+      "id": "permuted-ddcb",
+      "raw": "911d7edb8252c8a9f71e8cfcc76c39b171e0b11ae0d5359e7e50cc29e41a324c",
+      "prior": "c8118895b2e3568271f89833f68c9264cb66890c863737f82bcf325eaf2f7303",
+      "ordered": {
+        "raw": 1,
+        "strict": true,
+        "reverse": true,
+        "directions": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "reverse_directions": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "valid": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "scores": [
+          [
+            11520,
+            -15360
+          ],
+          [
+            -11520,
+            15360
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "phase": 63249,
+        "updates": 6,
+        "sources": [
+          "latency",
+          "latency",
+          "tie_rng",
+          "tie_rng"
+        ],
+        "masked_equal": true
+      },
+      "permuted": {
+        "raw": 0,
+        "strict": false,
+        "reverse": false,
+        "directions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "reverse_directions": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "valid": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "scores": [
+          [
+            53280,
+            -10400
+          ],
+          [
+            32416,
+            30816
+          ],
+          [
+            44448,
+            10656
+          ],
+          [
+            44448,
+            10656
+          ]
+        ],
+        "phase": 63249,
+        "updates": 6,
+        "sources": [
+          "latency",
+          "tie_rng",
+          "latency",
+          "latency"
+        ],
+        "masked_equal": true
+      }
+    },
+    {
+      "id": "permuted-5a35",
+      "raw": "ca68bf34d8a4d11e4b255a80eda7aec99f3bbe0df46749566395bd75e4794460",
+      "prior": "51ac914663d60462a5a50b5aa244efe7298a017fe311e247b42b7727ad030574",
+      "ordered": {
+        "raw": 1,
+        "strict": true,
+        "reverse": true,
+        "directions": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "reverse_directions": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "valid": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "scores": [
+          [
+            11520,
+            -15360
+          ],
+          [
+            -11520,
+            15360
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "phase": 38890,
+        "updates": 6,
+        "sources": [
+          "latency",
+          "latency",
+          "tie_rng",
+          "tie_rng"
+        ],
+        "masked_equal": true
+      },
+      "permuted": {
+        "raw": 1,
+        "strict": true,
+        "reverse": true,
+        "directions": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "reverse_directions": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "valid": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "scores": [
+          [
+            2592,
+            -27296
+          ],
+          [
+            -21472,
+            5088
+          ],
+          [
+            -9120,
+            -11424
+          ],
+          [
+            -9120,
+            -11424
+          ]
+        ],
+        "phase": 38890,
+        "updates": 6,
+        "sources": [
+          "latency",
+          "latency",
+          "tie_rng",
+          "tie_rng"
+        ],
+        "masked_equal": true
+      }
+    },
+    {
+      "id": "permuted-d71a",
+      "raw": "02ded7f1deb693b87b5b05bffae2ffb7fb510ed8771c733341bb6ad9eb967e30",
+      "prior": "71c7bddee9136d4669101d1c327b8d18a9720f3e35cd4e769ea572b8ddab1d14",
+      "ordered": {
+        "raw": 1,
+        "strict": true,
+        "reverse": true,
+        "directions": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "reverse_directions": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "valid": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "scores": [
+          [
+            14576,
+            -14576
+          ],
+          [
+            -12304,
+            12304
+          ],
+          [
+            -1344,
+            1344
+          ],
+          [
+            -1344,
+            1344
+          ]
+        ],
+        "phase": 17396,
+        "updates": 6,
+        "sources": [
+          "latency",
+          "latency",
+          "latency",
+          "latency"
+        ],
+        "masked_equal": true
+      },
+      "permuted": {
+        "raw": 1,
+        "strict": true,
+        "reverse": true,
+        "directions": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "reverse_directions": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "valid": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "scores": [
+          [
+            17584,
+            -14576
+          ],
+          [
+            -11984,
+            12304
+          ],
+          [
+            0,
+            1344
+          ],
+          [
+            0,
+            1344
+          ]
+        ],
+        "phase": 17396,
+        "updates": 6,
+        "sources": [
+          "latency",
+          "latency",
+          "latency",
+          "latency"
+        ],
+        "masked_equal": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "best": false,
+  "cfg": {
+    "c": 5.0,
+    "floor": 0.65,
+    "method": "relative",
+    "model": "linear",
+    "pool": "mix",
+    "word": false
+  },
+  "key": "8ae09aac48449b81",
+  "metrics": {
+    "exact": 10,
+    "extra_cells": 0,
+    "good_write": 0,
+    "min_coverage": 0,
+    "missed": 12,
+    "n": 22,
+    "need": 12,
+    "omitted_cells": 12,
+    "unexpected": 0,
+    "unresolved": 11,
+    "utility": 6.25,
+    "write": 0,
+    "wrong_scope": 0,
+    "wrong_write": 0
+  },
+  "number": 8,
+  "predictions": "6dc2864d57f7b0805c912a10fd869b8f30a474c206ab49b6b9d966afa6b3b5ca",
+  "reason": "比较组误写 3 次，试验写入阈值 0.65",
+  "seconds": 0.0
+}

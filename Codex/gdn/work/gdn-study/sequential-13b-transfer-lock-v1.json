@@ -1,0 +1,26 @@
+{
+  "design": "Cross-checkpoint zero-tuning transfer of the frozen 340M rebased_0.060 method; not an interaction-repair experiment or a new-data generalization claim.",
+  "model": "m-a-p/1.3B-100B-GatedDeltaNet-pure",
+  "model_revision": "930ed6ae4ac629c86cb9855bb3dcb0a0974a29aa",
+  "shards_sha256": {
+    "model-00001-of-00002.safetensors": "9c0e888e15216569e57298de49a8310446dcea20083e41b0c00990b40e96562c",
+    "model-00002-of-00002.safetensors": "b89b26e250b5794b9785f7ae947ac6458a57fc07afb4262d06f09a52009e0bef"
+  },
+  "manifest_sha256": "b4cb2536d8c921b6c2fe2efee9df8ee6cb3d500560fb234dc8212114c105a504",
+  "upstream_code": "7690c408844eb132aae460dfd0c65280f2156b21",
+  "candidate": "Unchanged factor 1 + 0.060*(k-1)/3 for recurrent-cache edit only, chosen at 340M. No 1.3B fitting, parameter sweeps, or substitutions.",
+  "implementation": "Float32 full checkpoint; original solver variant shared between arms: local mixed-projection, no TF32, rank 32 every 64 tokens. CPU offload of evaluator-only reference memo preserves dtype and values. Mechanical failure does not allow a method change after unblinding.",
+  "evaluation": "TOFU episodes 40–79, both fixed orders and all four retained-text gaps. Primary endpoint pooled signed residual after gap 4, context bootstrap 20,000 with seed 192481. Forward/reverse and earlier steps also reported. Reference replay is offline for scoring only. Wall time is descriptive, not a hardware-comparable benchmark.",
+  "public_unwrite_baseline_pct": 1.8,
+  "public_propagation_reference_pct": 1.0,
+  "baseline_tolerance_pp": 0.30,
+  "retention_margin_nats_per_token": 0.001,
+  "gate": [
+    "Local Unwrite rank-32/every-64 baseline within 0.30 percentage points of 1.8%.",
+    "Candidate fourth point in [0,1.8), with upper 95% CI for paired difference against local corresponding baseline below zero.",
+    "Fourth unsigned error does not increase.",
+    "Both retained NLL differences are non-positive, both paired CI upper limits at most 0.001 nats/token.",
+    "Matched write token-rows, resident tracked dense cache, scheduled rank and interval; no model forward during any edit."
+  ],
+  "interpretation": "Propagation is not rerun; its score is context only. Numerical projection audit from 340M is not a 1.3B audit. Teacher-forced loss is not free-generation quality or leakage rate. Fourth-stage gate must not be evaluated before all 40 rows exist."
+}

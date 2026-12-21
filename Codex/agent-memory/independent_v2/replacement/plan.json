@@ -1,0 +1,26 @@
+{
+  "freeze": "73e9cbabd7bbc95f8756e086d1fed4da7aa147377dc198567ab50010f1378ee7",
+  "historical_plan": "cf93af5b2f4a1d430f0e42175f8da701b52f3ce512970b59cd0f67fd98e54be9",
+  "minimal_queue": "6cc6388466aaecd0672b064a46977747ae663893ed1517efaead31856caf4f04",
+  "views": "fbb2f290b5a3cb3df878ba9ffa036b6fbf2945ed9c6164611bbd5d6e60a5b9ca",
+  "writes": "fc736f96208a5ae01d819ad2d8b7cac328dbcde0f10e087b8bf1bc814a748989",
+  "queue": "a47326f17f3a1abf653a689a76e8035ff746f7686d9bfc87ffba8c076f2cba05",
+  "new_prompts": 35,
+  "reused": 191,
+  "unique_prompts": 226,
+  "arms": [
+    "raw",
+    "drop",
+    "clean"
+  ],
+  "dialogues": 19,
+  "requests": 21,
+  "queries": 171,
+  "by_kind": {
+    "old_replay": 21,
+    "replacement": 21,
+    "efficacy": 72,
+    "preservation": 57
+  },
+  "full_rebuilds": 513
+}

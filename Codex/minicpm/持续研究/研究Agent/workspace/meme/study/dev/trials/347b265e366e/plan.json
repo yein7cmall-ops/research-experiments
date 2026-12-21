@@ -1,0 +1,12 @@
+{
+  "cfg": {
+    "budget": 3000,
+    "k": 8,
+    "mode": "dense"
+  },
+  "n": 208,
+  "number": 2,
+  "prompt_digest": "fefe9d49dcc2f3def91d642348b1dfeb41b59fc5f16a3572239045e23090f5b2",
+  "time": "2026-12-13T18:07:46+09:00",
+  "why": "先完成固定基准和第一条时序方案"
+}

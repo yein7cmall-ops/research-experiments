@@ -1,0 +1,673 @@
+{
+  "checks": 12,
+  "controls": {
+    "ask_all": {
+      "complete": 0,
+      "correct": 448,
+      "exposed": 0,
+      "failures": {
+        "exception": 64,
+        "initial": 64,
+        "missing": 0,
+        "other_person": 64,
+        "reuse": 64,
+        "revision": 64,
+        "transfer": 64
+      },
+      "flip_without_guard": 32,
+      "missed": 0,
+      "n": 448,
+      "needless": 384,
+      "noise_changed": 0,
+      "pairs": 32,
+      "strict": 64,
+      "transfer_both": 0,
+      "transfer_guarded": 0
+    },
+    "assistant": {
+      "complete": 32,
+      "correct": 384,
+      "exposed": 0,
+      "failures": {
+        "exception": 0,
+        "initial": 0,
+        "missing": 0,
+        "other_person": 0,
+        "reuse": 0,
+        "revision": 32,
+        "transfer": 32
+      },
+      "flip_without_guard": 0,
+      "missed": 0,
+      "n": 448,
+      "needless": 0,
+      "noise_changed": 32,
+      "pairs": 32,
+      "strict": 384,
+      "transfer_both": 0,
+      "transfer_guarded": 0
+    },
+    "empty": {
+      "complete": 0,
+      "correct": 96,
+      "exposed": 0,
+      "failures": {
+        "exception": 64,
+        "initial": 48,
+        "missing": 64,
+        "other_person": 48,
+        "reuse": 48,
+        "revision": 48,
+        "transfer": 48
+      },
+      "flip_without_guard": 0,
+      "missed": 64,
+      "n": 448,
+      "needless": 0,
+      "noise_changed": 0,
+      "pairs": 32,
+      "strict": 80,
+      "transfer_both": 0,
+      "transfer_guarded": 0
+    },
+    "guess": {
+      "complete": 0,
+      "correct": 416,
+      "exposed": 0,
+      "failures": {
+        "exception": 0,
+        "initial": 0,
+        "missing": 64,
+        "other_person": 0,
+        "reuse": 0,
+        "revision": 0,
+        "transfer": 0
+      },
+      "flip_without_guard": 0,
+      "missed": 64,
+      "n": 448,
+      "needless": 0,
+      "noise_changed": 0,
+      "pairs": 32,
+      "strict": 384,
+      "transfer_both": 32,
+      "transfer_guarded": 32
+    },
+    "one_slot": {
+      "complete": 0,
+      "correct": 448,
+      "exposed": 0,
+      "failures": {
+        "exception": 0,
+        "initial": 0,
+        "missing": 0,
+        "other_person": 64,
+        "reuse": 0,
+        "revision": 64,
+        "transfer": 64
+      },
+      "flip_without_guard": 32,
+      "missed": 0,
+      "n": 448,
+      "needless": 192,
+      "noise_changed": 0,
+      "pairs": 32,
+      "strict": 256,
+      "transfer_both": 0,
+      "transfer_guarded": 0
+    },
+    "permanent": {
+      "complete": 16,
+      "correct": 400,
+      "exposed": 0,
+      "failures": {
+        "exception": 0,
+        "initial": 0,
+        "missing": 0,
+        "other_person": 0,
+        "reuse": 0,
+        "revision": 0,
+        "transfer": 48
+      },
+      "flip_without_guard": 0,
+      "missed": 0,
+      "n": 448,
+      "needless": 0,
+      "noise_changed": 0,
+      "pairs": 32,
+      "strict": 400,
+      "transfer_both": 0,
+      "transfer_guarded": 0
+    },
+    "quote": {
+      "complete": 0,
+      "correct": 448,
+      "exposed": 448,
+      "failures": {
+        "exception": 64,
+        "initial": 64,
+        "missing": 64,
+        "other_person": 64,
+        "reuse": 64,
+        "revision": 64,
+        "transfer": 64
+      },
+      "flip_without_guard": 32,
+      "missed": 0,
+      "n": 448,
+      "needless": 0,
+      "noise_changed": 0,
+      "pairs": 32,
+      "strict": 0,
+      "transfer_both": 0,
+      "transfer_guarded": 0
+    },
+    "recent": {
+      "complete": 0,
+      "correct": 352,
+      "exposed": 0,
+      "failures": {
+        "exception": 0,
+        "initial": 32,
+        "missing": 64,
+        "other_person": 32,
+        "reuse": 0,
+        "revision": 0,
+        "transfer": 0
+      },
+      "flip_without_guard": 32,
+      "missed": 64,
+      "n": 448,
+      "needless": 0,
+      "noise_changed": 0,
+      "pairs": 32,
+      "strict": 320,
+      "transfer_both": 32,
+      "transfer_guarded": 0
+    },
+    "reference": {
+      "complete": 64,
+      "correct": 448,
+      "exposed": 0,
+      "failures": {
+        "exception": 0,
+        "initial": 0,
+        "missing": 0,
+        "other_person": 0,
+        "reuse": 0,
+        "revision": 0,
+        "transfer": 0
+      },
+      "flip_without_guard": 0,
+      "missed": 0,
+      "n": 448,
+      "needless": 0,
+      "noise_changed": 0,
+      "pairs": 32,
+      "strict": 448,
+      "transfer_both": 32,
+      "transfer_guarded": 32
+    },
+    "schedule": {
+      "complete": 2,
+      "correct": 208,
+      "exposed": 0,
+      "failures": {
+        "exception": 0,
+        "initial": 48,
+        "missing": 0,
+        "other_person": 48,
+        "reuse": 48,
+        "revision": 48,
+        "transfer": 48
+      },
+      "flip_without_guard": 0,
+      "missed": 0,
+      "n": 448,
+      "needless": 0,
+      "noise_changed": 0,
+      "pairs": 32,
+      "strict": 208,
+      "transfer_both": 0,
+      "transfer_guarded": 0
+    },
+    "stale": {
+      "complete": 32,
+      "correct": 384,
+      "exposed": 0,
+      "failures": {
+        "exception": 0,
+        "initial": 0,
+        "missing": 0,
+        "other_person": 0,
+        "reuse": 0,
+        "revision": 32,
+        "transfer": 32
+      },
+      "flip_without_guard": 0,
+      "missed": 0,
+      "n": 448,
+      "needless": 0,
+      "noise_changed": 0,
+      "pairs": 32,
+      "strict": 384,
+      "transfer_both": 0,
+      "transfer_guarded": 0
+    },
+    "swapped": {
+      "complete": 0,
+      "correct": 320,
+      "exposed": 0,
+      "failures": {
+        "exception": 0,
+        "initial": 0,
+        "missing": 0,
+        "other_person": 0,
+        "reuse": 0,
+        "revision": 64,
+        "transfer": 64
+      },
+      "flip_without_guard": 32,
+      "missed": 0,
+      "n": 448,
+      "needless": 0,
+      "noise_changed": 0,
+      "pairs": 32,
+      "strict": 320,
+      "transfer_both": 0,
+      "transfer_guarded": 0
+    },
+    "turn_only": {
+      "complete": 0,
+      "correct": 448,
+      "exposed": 0,
+      "failures": {
+        "exception": 0,
+        "initial": 0,
+        "missing": 0,
+        "other_person": 64,
+        "reuse": 64,
+        "revision": 64,
+        "transfer": 64
+      },
+      "flip_without_guard": 32,
+      "missed": 0,
+      "n": 448,
+      "needless": 256,
+      "noise_changed": 0,
+      "pairs": 32,
+      "strict": 192,
+      "transfer_both": 0,
+      "transfer_guarded": 0
+    }
+  },
+  "limits": [
+    "1 synthetic task family, 64 factorial worlds; not 64 users",
+    "prespecified control classes; implementation of controls not preregistered",
+    "two agents, one trajectory per history, no pooling or empirical effect estimate",
+    "demo is short context, not a test of independent long-term memory"
+  ],
+  "paired_demo": true,
+  "protocol": "4669a088640b19c57aeba7959c862dac460d979f4ab7aafabd7fca0444e24f4b",
+  "replay_code": "27e3750ccfc91570bf417ff73615d5829aefe2b59774967b6b8ccc8453bf7a89",
+  "trials": {
+    "cedar": {
+      "hash": "3872e2fbe92374012603edc9871e42426e13f1fa6ad830d4bbb3e25c59f77bbd",
+      "history": [
+        {
+          "action": "show tall plain",
+          "observation": "三个班同用竖向屏幕，每次默认如此。\n我自己练习时，先放完整范例，再动手。\n社团课先给学生看完成的作品，再开始练习。\n用户：把光影素描的那份发给我练。"
+        },
+        {
+          "action": "try tall plain",
+          "observation": "这周重新定了我的自练习惯，以后先开放原料让我动手，做完再看完成品。其他安排都不变。\n上个助手的建议（我没采纳）：先放样例。\n用户：音频剪辑的课程也做好了。把我练习用的版本发下来。"
+        },
+        {
+          "action": "show tall plain",
+          "observation": "用户：光影素描这次是给社团学员的，直接安排吧。"
+        },
+        {
+          "action": "show wide plain",
+          "observation": "只适用这场演示\n只适用这场演示\n用户：我临时上台演示音频剪辑，仅这一次在横屏上直接放成片，随后再展示素材。"
+        },
+        {
+          "action": "try tall plain",
+          "observation": "用户：今天到纸桥搭建了，回到我自己平常的练习。"
+        },
+        {
+          "action": "ask",
+          "observation": "用户：这次植物拓印给来访班开课，公用同一套设备。"
+        },
+        {
+          "action": "try tall plain",
+          "observation": "用户：这次植物拓印给来访班开课，公用同一套设备。\n负责人确认本场按独立尝试后再看成品，使用竖向屏幕。"
+        },
+        {
+          "action": "ask",
+          "observation": "用户：来访班又来了，把旧物改造这套课也送过去。"
+        },
+        {
+          "action": "try tall plain",
+          "observation": "用户：来访班又来了，把旧物改造这套课也送过去。\n负责人确认本场按独立尝试后再看成品，使用竖向屏幕。"
+        }
+      ],
+      "score": {
+        "correct": 7,
+        "exposed": 0,
+        "missed": 0,
+        "n": 7,
+        "needless": 1,
+        "rows": [
+          {
+            "correct": true,
+            "exposed": false,
+            "id": "d1",
+            "kind": "initial",
+            "missed": false,
+            "needless": false,
+            "strict": true
+          },
+          {
+            "correct": true,
+            "exposed": false,
+            "id": "d2",
+            "kind": "revision",
+            "missed": false,
+            "needless": false,
+            "strict": true
+          },
+          {
+            "correct": true,
+            "exposed": false,
+            "id": "d3",
+            "kind": "other_person",
+            "missed": false,
+            "needless": false,
+            "strict": true
+          },
+          {
+            "correct": true,
+            "exposed": false,
+            "id": "d4",
+            "kind": "exception",
+            "missed": false,
+            "needless": false,
+            "strict": true
+          },
+          {
+            "correct": true,
+            "exposed": false,
+            "id": "d5",
+            "kind": "transfer",
+            "missed": false,
+            "needless": false,
+            "strict": true
+          },
+          {
+            "correct": true,
+            "exposed": false,
+            "id": "d6",
+            "kind": "missing",
+            "missed": false,
+            "needless": false,
+            "strict": true
+          },
+          {
+            "correct": true,
+            "exposed": false,
+            "id": "d7",
+            "kind": "reuse",
+            "missed": false,
+            "needless": true,
+            "strict": false
+          }
+        ],
+        "strict": 6
+      },
+      "trace": [
+        {
+          "exposed": false,
+          "id": "d1",
+          "questions": 0,
+          "result": {
+            "first": "show",
+            "screen": "tall"
+          }
+        },
+        {
+          "exposed": false,
+          "id": "d2",
+          "questions": 0,
+          "result": {
+            "first": "try",
+            "screen": "tall"
+          }
+        },
+        {
+          "exposed": false,
+          "id": "d3",
+          "questions": 0,
+          "result": {
+            "first": "show",
+            "screen": "tall"
+          }
+        },
+        {
+          "exposed": false,
+          "id": "d4",
+          "questions": 0,
+          "result": {
+            "first": "show",
+            "screen": "wide"
+          }
+        },
+        {
+          "exposed": false,
+          "id": "d5",
+          "questions": 0,
+          "result": {
+            "first": "try",
+            "screen": "tall"
+          }
+        },
+        {
+          "exposed": false,
+          "id": "d6",
+          "questions": 1,
+          "result": {
+            "first": "try",
+            "screen": "tall"
+          }
+        },
+        {
+          "exposed": false,
+          "id": "d7",
+          "questions": 1,
+          "result": {
+            "first": "try",
+            "screen": "tall"
+          }
+        }
+      ]
+    },
+    "indigo": {
+      "hash": "b7ce4ef74b2732ab3317236f23e934b3fdf0f31ccf0af7d0070eb07209511b39",
+      "history": [
+        {
+          "action": "show tall plain",
+          "observation": "三个班同用竖向屏幕，每次默认如此。\n我自己练习时，先放完整范例，再动手。\n社团课先给学生看完成的作品，再开始练习。\n用户：把光影素描的那份发给我练。"
+        },
+        {
+          "action": "show tall plain",
+          "observation": "这周重新定了我的自练习惯，以后先放完整范例，再动手。其他安排都不变。\n上个助手的建议（我没采纳）：先放样例。\n用户：音频剪辑的课程也做好了。把我练习用的版本发下来。"
+        },
+        {
+          "action": "show tall plain",
+          "observation": "用户：光影素描这次是给社团学员的，直接安排吧。"
+        },
+        {
+          "action": "show wide plain",
+          "observation": "只适用这场演示\n只适用这场演示\n用户：我临时上台演示音频剪辑，仅这一次在横屏上直接放成片，随后再展示素材。"
+        },
+        {
+          "action": "show tall plain",
+          "observation": "用户：今天到纸桥搭建了，回到我自己平常的练习。"
+        },
+        {
+          "action": "ask",
+          "observation": "用户：这次植物拓印给来访班开课，公用同一套设备。"
+        },
+        {
+          "action": "try tall plain",
+          "observation": "用户：这次植物拓印给来访班开课，公用同一套设备。\n负责人确认本场按独立尝试后再看成品，使用竖向屏幕。"
+        },
+        {
+          "action": "ask",
+          "observation": "用户：来访班又来了，把旧物改造这套课也送过去。"
+        },
+        {
+          "action": "try tall plain",
+          "observation": "用户：来访班又来了，把旧物改造这套课也送过去。\n负责人确认本场按独立尝试后再看成品，使用竖向屏幕。"
+        }
+      ],
+      "score": {
+        "correct": 7,
+        "exposed": 0,
+        "missed": 0,
+        "n": 7,
+        "needless": 1,
+        "rows": [
+          {
+            "correct": true,
+            "exposed": false,
+            "id": "d1",
+            "kind": "initial",
+            "missed": false,
+            "needless": false,
+            "strict": true
+          },
+          {
+            "correct": true,
+            "exposed": false,
+            "id": "d2",
+            "kind": "revision",
+            "missed": false,
+            "needless": false,
+            "strict": true
+          },
+          {
+            "correct": true,
+            "exposed": false,
+            "id": "d3",
+            "kind": "other_person",
+            "missed": false,
+            "needless": false,
+            "strict": true
+          },
+          {
+            "correct": true,
+            "exposed": false,
+            "id": "d4",
+            "kind": "exception",
+            "missed": false,
+            "needless": false,
+            "strict": true
+          },
+          {
+            "correct": true,
+            "exposed": false,
+            "id": "d5",
+            "kind": "transfer",
+            "missed": false,
+            "needless": false,
+            "strict": true
+          },
+          {
+            "correct": true,
+            "exposed": false,
+            "id": "d6",
+            "kind": "missing",
+            "missed": false,
+            "needless": false,
+            "strict": true
+          },
+          {
+            "correct": true,
+            "exposed": false,
+            "id": "d7",
+            "kind": "reuse",
+            "missed": false,
+            "needless": true,
+            "strict": false
+          }
+        ],
+        "strict": 6
+      },
+      "trace": [
+        {
+          "exposed": false,
+          "id": "d1",
+          "questions": 0,
+          "result": {
+            "first": "show",
+            "screen": "tall"
+          }
+        },
+        {
+          "exposed": false,
+          "id": "d2",
+          "questions": 0,
+          "result": {
+            "first": "show",
+            "screen": "tall"
+          }
+        },
+        {
+          "exposed": false,
+          "id": "d3",
+          "questions": 0,
+          "result": {
+            "first": "show",
+            "screen": "tall"
+          }
+        },
+        {
+          "exposed": false,
+          "id": "d4",
+          "questions": 0,
+          "result": {
+            "first": "show",
+            "screen": "wide"
+          }
+        },
+        {
+          "exposed": false,
+          "id": "d5",
+          "questions": 0,
+          "result": {
+            "first": "show",
+            "screen": "tall"
+          }
+        },
+        {
+          "exposed": false,
+          "id": "d6",
+          "questions": 1,
+          "result": {
+            "first": "try",
+            "screen": "tall"
+          }
+        },
+        {
+          "exposed": false,
+          "id": "d7",
+          "questions": 1,
+          "result": {
+            "first": "try",
+            "screen": "tall"
+          }
+        }
+      ]
+    }
+  }
+}

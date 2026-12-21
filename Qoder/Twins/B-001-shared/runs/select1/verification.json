@@ -1,0 +1,10 @@
+{
+ "pages": 1741,
+ "decisions": 868,
+ "rtlSHA": "2154acc532643a5fc398da97fa18dbed3a095a48747c9dca89f4156a84b78bb3",
+ "commandSHA": "d78bf7216b5c99cdf5467e2073035beb0d68d1733e8edfd8723e5db5c780a96a",
+ "source": "same RTL: 5101 histories 0 and 1, 4102 rev0 layout0 K zero M L; no hardware",
+ "seconds": 13.843,
+ "finished": "2026-12-21T00:09:58.731582+09:00",
+ "simulationSHA": "6e59153ecf337f373a1f694f7c97982dc43c7cc2a6eeaf526f700fa77ccf53a7"
+}

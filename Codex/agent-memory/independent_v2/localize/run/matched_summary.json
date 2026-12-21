@@ -1,0 +1,238 @@
+{
+  "actions_sha256": "913edd61196a86e71ef183a5ef78c1ff9c33eda27bac1df80c11b4899ef7346e",
+  "counts_from": "22f7524001749feeb305274957ce290f05ae64f957e3098fb81f5901b4d37e03",
+  "dev": {
+    "hybrid": {
+      "available": 32,
+      "loss_pct": 0.0,
+      "matched": 14,
+      "n": 4,
+      "precision_pct": 100.0,
+      "recall_pct": 43.75,
+      "removed": 14,
+      "requests": 6,
+      "target_eliminated": 7,
+      "target_pct": 38.888888888888886,
+      "target_supported": 18,
+      "unrelated_facts": 72,
+      "unrelated_lost": 0
+    },
+    "matched_bm25": {
+      "available": 32,
+      "loss_pct": 1.3888888888888888,
+      "matched": 9,
+      "n": 4,
+      "precision_pct": 64.28571428571429,
+      "recall_pct": 28.125,
+      "removed": 14,
+      "requests": 6,
+      "target_eliminated": 5,
+      "target_pct": 27.77777777777778,
+      "target_supported": 18,
+      "unrelated_facts": 72,
+      "unrelated_lost": 1
+    },
+    "matched_focus": {
+      "available": 32,
+      "loss_pct": 0.0,
+      "matched": 10,
+      "n": 4,
+      "precision_pct": 71.42857142857143,
+      "recall_pct": 31.25,
+      "removed": 14,
+      "requests": 6,
+      "target_eliminated": 5,
+      "target_pct": 27.77777777777778,
+      "target_supported": 18,
+      "unrelated_facts": 72,
+      "unrelated_lost": 0
+    },
+    "matched_raw": {
+      "available": 32,
+      "loss_pct": 0.0,
+      "matched": 8,
+      "n": 4,
+      "precision_pct": 57.142857142857146,
+      "recall_pct": 25.0,
+      "removed": 14,
+      "requests": 6,
+      "target_eliminated": 3,
+      "target_pct": 16.666666666666668,
+      "target_supported": 18,
+      "unrelated_facts": 72,
+      "unrelated_lost": 0
+    }
+  },
+  "max_removed_per_request": 3,
+  "paired": {
+    "hybrid_minus_matched_bm25": {
+      "blocking": {
+        "delta": 0.0321285140562249,
+        "interval": [
+          0.0,
+          0.06635071090047394
+        ]
+      },
+      "loss": {
+        "delta": 0.0013559322033898306,
+        "interval": [
+          0.0,
+          0.0033200531208499337
+        ]
+      },
+      "newly_blocked": {
+        "delta": 0.024,
+        "interval": [
+          -0.013986013986013986,
+          0.06097560975609756
+        ]
+      },
+      "precision": {
+        "delta": -0.044897959183673466,
+        "interval": [
+          -0.11439114391143912,
+          0.02608695652173913
+        ]
+      }
+    },
+    "hybrid_minus_matched_focus": {
+      "blocking": {
+        "delta": 0.01606425702811245,
+        "interval": [
+          -0.015625,
+          0.043859649122807015
+        ]
+      },
+      "loss": {
+        "delta": -0.0006779661016949153,
+        "interval": [
+          -0.005270092226613966,
+          0.0034626038781163434
+        ]
+      },
+      "newly_blocked": {
+        "delta": 0.008,
+        "interval": [
+          -0.027559055118110236,
+          0.0398406374501992
+        ]
+      },
+      "precision": {
+        "delta": -0.0163265306122449,
+        "interval": [
+          -0.07473309608540925,
+          0.04201680672268908
+        ]
+      }
+    },
+    "hybrid_minus_matched_raw": {
+      "blocking": {
+        "delta": 0.01606425702811245,
+        "interval": [
+          -0.016736401673640166,
+          0.04583333333333333
+        ]
+      },
+      "loss": {
+        "delta": 0.0,
+        "interval": [
+          -0.003526093088857546,
+          0.003898635477582846
+        ]
+      },
+      "newly_blocked": {
+        "delta": 0.008,
+        "interval": [
+          -0.027522935779816515,
+          0.04132231404958678
+        ]
+      },
+      "precision": {
+        "delta": -0.07755102040816327,
+        "interval": [
+          -0.1346938775510204,
+          -0.02262443438914027
+        ]
+      }
+    }
+  },
+  "protocol": "bd7b4b3ca37b3c1c72fd12a2539a7db192aada7be251292f70abfb3e9f924671",
+  "source_sha256": {
+    "dialogues": "e60d697ae799d9d4bd671156d2fc00f74128b3e2dc9b365f10ebebba3c94e40e",
+    "profiles": "ad50beba98836bcd3b020b7b89abd2dfa0756f73f7a6ad746431bea457f05cf9"
+  },
+  "test": {
+    "hybrid": {
+      "available": 702,
+      "eligible": 250,
+      "loss_pct": 0.6101694915254238,
+      "matched": 174,
+      "n": 46,
+      "newly_blocked": 55,
+      "precision_pct": 71.0204081632653,
+      "recall_pct": 24.786324786324787,
+      "removed": 245,
+      "requests": 129,
+      "target_eliminated": 57,
+      "target_pct": 22.89156626506024,
+      "target_supported": 249,
+      "unrelated_facts": 1475,
+      "unrelated_lost": 9
+    },
+    "matched_bm25": {
+      "available": 701,
+      "eligible": 250,
+      "loss_pct": 0.4745762711864407,
+      "matched": 185,
+      "n": 46,
+      "newly_blocked": 49,
+      "precision_pct": 75.51020408163265,
+      "recall_pct": 26.39087018544936,
+      "removed": 245,
+      "requests": 129,
+      "target_eliminated": 49,
+      "target_pct": 19.67871485943775,
+      "target_supported": 249,
+      "unrelated_facts": 1475,
+      "unrelated_lost": 7
+    },
+    "matched_focus": {
+      "available": 703,
+      "eligible": 250,
+      "loss_pct": 0.6779661016949152,
+      "matched": 178,
+      "n": 46,
+      "newly_blocked": 53,
+      "precision_pct": 72.65306122448979,
+      "recall_pct": 25.320056899004268,
+      "removed": 245,
+      "requests": 129,
+      "target_eliminated": 53,
+      "target_pct": 21.285140562248998,
+      "target_supported": 249,
+      "unrelated_facts": 1475,
+      "unrelated_lost": 10
+    },
+    "matched_raw": {
+      "available": 703,
+      "eligible": 250,
+      "loss_pct": 0.6101694915254238,
+      "matched": 193,
+      "n": 46,
+      "newly_blocked": 53,
+      "precision_pct": 78.77551020408163,
+      "recall_pct": 27.453769559032718,
+      "removed": 245,
+      "requests": 129,
+      "target_eliminated": 53,
+      "target_pct": 21.285140562248998,
+      "target_supported": 249,
+      "unrelated_facts": 1475,
+      "unrelated_lost": 9
+    }
+  },
+  "zero_score": {
+    "dev": 0,
+    "test": 0
+  }
+}

@@ -1,0 +1,1 @@
+{"codes":[54,55,56,57],"gpu":"AMD Radeon Graphics","hf":"5.27.1","max_length":33610,"n":994,"spec":"70a1e544be6c10b000d696c84b9953ac882894827b79b75d8b6076bc11225823","token_sha":"ad8674011f9b5e80b40b36afe92f581c49f52de7114be7fcd13573139a3b9140","tokens":2643715,"torch":"2.10.0+rocm7.2.4.git3d3aa833"}

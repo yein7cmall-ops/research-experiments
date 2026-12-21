@@ -1,0 +1,14 @@
+{
+  "budget_seconds": 75.0,
+  "elapsed_seconds": 75.062,
+  "final_checkpoint": "D:\\rsi\\runs\\preflight-002\\step_000000079.pt",
+  "input_tokens": 2613248,
+  "micro_steps": 319,
+  "optimizer_steps": 79,
+  "preflight": true,
+  "resumed_from": null,
+  "run_id": "preflight-002",
+  "stop_reason": "budget_exhausted",
+  "target_tokens": 2611972,
+  "unique_parameters": 98601984
+}

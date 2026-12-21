@@ -1,0 +1,11 @@
+{
+  "driver": "3fce96f5f67bb53027405724300bb02c631da60813e85c7c8dace37bc34d2e13",
+  "inputs": {
+    "counter_out.json": "37a6c071148b6bb08ccefc28dce65e3f8cb3fc82bb71270af0edb74f429df172",
+    "further_out.json": "955297185d4f5f8a3932f348386fc80ff35adb0a38d964e10d4697aab7a45aa7",
+    "live_out.json": "f4e6c9c9603c57e0da86c3ba963a45afd96882e21065d7c28f53edc4ba9c9d16",
+    "moments.json": "2c890213e851fac02423f850481afe1a7e64663f6167de88460903d1ff14bceb",
+    "other.json": "fadd291799974608d717b73eaace80607791782ddd7b3ae074fbd56fd69121d7"
+  },
+  "notes": "Previous answers ending at the token limit are regenerated greedily with only the stopping cap increased. Original texts kept. A common rule-writing prompt receives just the correction and cannot see the transfer message. These are exploratory, not a blind validation."
+}

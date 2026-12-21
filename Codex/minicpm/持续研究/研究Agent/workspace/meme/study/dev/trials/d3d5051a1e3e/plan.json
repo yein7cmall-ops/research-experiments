@@ -1,0 +1,19 @@
+{
+  "cfg": {
+    "bridge": 0.28,
+    "budget": 3000,
+    "dedup": true,
+    "dense": 0.82,
+    "k": 10,
+    "mode": "temporal",
+    "order": "relevance",
+    "prompt": "check",
+    "rule": 0.4,
+    "time": 0.06
+  },
+  "n": 222,
+  "number": 5,
+  "prompt_digest": "dbcf17ba188ef592ab4b0aff927c2ebe8bc7931b822d64474d82bbc9d41816d9",
+  "time": "2026-12-13T18:22:11+09:00",
+  "why": "多条汇总仍有 20 题未过，增加语义检索并按相关性排列"
+}

@@ -1,0 +1,29 @@
+{
+  "seeds": [
+    36001,
+    36128
+  ],
+  "histories": [
+    "predictive",
+    "irrelevant"
+  ],
+  "arms": [
+    "learned",
+    "always",
+    "never",
+    "untrained",
+    "swapped"
+  ],
+  "rationale": "The earlier 240/256 waste cannot be solved by magically knowing a hidden variable: under the two families observations are statistically indistinguishable before measurement. Add explicit, imperfect side information. A neutral binary context has P(useful | cue)=.875/.125 or .5/.5, assignment flipped across seeds. No cue has fixed reward. Each 32-unit training episode chooses by learned prediction improvement minus cost. Re-evaluate frozen decisions on new worlds, balanced exactly within cue. Same public view and no hidden seed/type input. No label of whether a sensor is useful is ever given to the controller.",
+  "training": "64 episodes plus 32 disjoint test episodes per seed. All episodes begin with four identical A=B probes, then choose whether to buy D. During the rest use the same neural query learner in all arms, sensor decision irrevocable until next episode. No test-time training of the policy, no score feedback. Report balance: excess full-input Brier plus 0.02 per unit for the 3-unit purchase. Also report unpenalized loss; buying D always has the most information.",
+  "gate": "Predictive context only: net cost beats both always and never and swapped by >0.005, wins more than half seeds against each, sensor bought in >70% of useful and <30% of noise worlds. Noninformative control must have <.05 absolute open-rate difference; report any failure. Cost valuation fixed before measurement; no claims of unaided identification.",
+  "pins": {
+    "value_test.cjs": "bc4b45cad34625ee46a1d787ff3968cc5dda929bb4c757c74942371425ebf4c7",
+    "value_of_information.js": "11c8cc111d1964f86c575614d46440d55a38c5d78642a5b6a3d8633b1dc2980d",
+    "scientist.js": "3030aeb49f1a5ed244a2ee7f972afccf610785161083024f6f683fb7f76ad828",
+    "check_inquiry.js": "132239300e95c2918820751f8ebefe3ad2a720dbf0947b4dc1b17077188a13ca",
+    "inquiry_world.js": "a0c4fd253923ef78890313662da7b29f7c415d47dd6f223a2200fa356258f667",
+    "../neuro/circuit.js": "efe10f442771173594a117e6ec53ce84328a48a84e0f528c65d87bf38c76c79d",
+    "archive.cjs": "c0fb6a5fffe4f1e8e43044e7cc69bb5ee6f2b464ee7179cf97a4d650aac35c39"
+  }
+}

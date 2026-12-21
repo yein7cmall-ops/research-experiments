@@ -1,0 +1,8 @@
+{
+  "runtime": "cube",
+  "trials": 1,
+  "stale_observed": 1,
+  "refused": 1,
+  "recovered": 1,
+  "late_rejected": 1
+}

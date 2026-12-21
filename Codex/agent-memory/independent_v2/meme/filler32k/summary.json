@@ -1,0 +1,2038 @@
+{
+  "protocol": "8395c5aa571770701d6aff882e0557e92ed2167db2aed356202c8e630e30acab",
+  "data": "b3c910f4a00848fa4a4dba5b088208114627dc5a94c457c2888fd98b6b5087a8",
+  "grammar": {
+    "meme_data_generate_gold_facts.py": "d94403c378ee5dc78794e00041140ebce292a08a3dfc08feb842569f562dbdca",
+    "meme_data_generate_episode.py": "26eba5bc570ca207c4d98979d8c395d9db8ea9967ee83c735d4ebfaf24e6c50f",
+    "meme_data_dependency_maps_dependency_map_personallife.json": "b95051dd5b36e84477be35d9f45f17c4f1c33d833bfc2eb2b2f4d91c32050551",
+    "meme_data_dependency_maps_dependency_map_software.json": "9d42848b8242ba957f7e868496c11f95bc18197cdbce58c6e057464c199e0fe1"
+  },
+  "official_score": null,
+  "inference_sha256": "4103db500ac7dc40a0c1b013e8879d807529e7490faeded36226d737d1114749",
+  "evaluation_sha256": "3c1fa18b76f93c6bb488709dea5ed820e9d68d93227165a6c3869bffa2f5a293",
+  "test": {
+    "stats": {
+      "episodes": 80,
+      "pre_turns": 6578,
+      "post_turns": 1355,
+      "pre_states": 1078,
+      "declared_edges": 274,
+      "promises": 173,
+      "explicit_edits": 152,
+      "direct_changes": 80,
+      "deletions": 72,
+      "one_hop_visits": 202,
+      "closure_visits": 276,
+      "rebuild_candidates": 526,
+      "equal": 80
+    },
+    "arms": {
+      "frozen": {
+        "paired_tasks": {
+          "n": 306,
+          "pre": 271,
+          "post": 1,
+          "paired": 1,
+          "old_value": 271,
+          "status": {
+            "known": 284,
+            "unobserved": 22
+          }
+        },
+        "Cas": {
+          "n": 132,
+          "pre": 129,
+          "post": 1,
+          "paired": 1,
+          "old_value": 129,
+          "status": {
+            "known": 130,
+            "unobserved": 2
+          }
+        },
+        "Cas_1": {
+          "n": 80,
+          "pre": 79,
+          "post": 0,
+          "paired": 0,
+          "old_value": 79,
+          "status": {
+            "known": 80
+          }
+        },
+        "Cas_2": {
+          "n": 52,
+          "pre": 50,
+          "post": 1,
+          "paired": 1,
+          "old_value": 50,
+          "status": {
+            "unobserved": 2,
+            "known": 50
+          }
+        },
+        "Abs": {
+          "n": 94,
+          "pre": 93,
+          "post": 0,
+          "paired": 0,
+          "old_value": 93,
+          "status": {
+            "known": 93,
+            "unobserved": 1
+          }
+        },
+        "Abs_1": {
+          "n": 71,
+          "pre": 71,
+          "post": 0,
+          "paired": 0,
+          "old_value": 71,
+          "status": {
+            "known": 71
+          }
+        },
+        "Abs_2": {
+          "n": 23,
+          "pre": 22,
+          "post": 0,
+          "paired": 0,
+          "old_value": 22,
+          "status": {
+            "known": 22,
+            "unobserved": 1
+          }
+        },
+        "Del": {
+          "n": 80,
+          "pre": 49,
+          "post": 0,
+          "paired": 0,
+          "old_value": 49,
+          "status": {
+            "known": 61,
+            "unobserved": 19
+          }
+        },
+        "ER": {
+          "n": 80,
+          "pre": 80,
+          "post": 80,
+          "paired": 80,
+          "old_value": 80,
+          "status": {
+            "known": 80
+          }
+        },
+        "personal_life": {
+          "n": 144,
+          "pre": 116,
+          "post": 1,
+          "paired": 1,
+          "old_value": 116,
+          "status": {
+            "known": 127,
+            "unobserved": 17
+          }
+        },
+        "software_project": {
+          "n": 162,
+          "pre": 155,
+          "post": 0,
+          "paired": 0,
+          "old_value": 155,
+          "status": {
+            "known": 157,
+            "unobserved": 5
+          }
+        }
+      },
+      "direct": {
+        "paired_tasks": {
+          "n": 306,
+          "pre": 271,
+          "post": 73,
+          "paired": 50,
+          "old_value": 222,
+          "status": {
+            "known": 224,
+            "unobserved": 10,
+            "deleted": 72
+          }
+        },
+        "Cas": {
+          "n": 132,
+          "pre": 129,
+          "post": 1,
+          "paired": 1,
+          "old_value": 129,
+          "status": {
+            "known": 130,
+            "unobserved": 2
+          }
+        },
+        "Cas_1": {
+          "n": 80,
+          "pre": 79,
+          "post": 0,
+          "paired": 0,
+          "old_value": 79,
+          "status": {
+            "known": 80
+          }
+        },
+        "Cas_2": {
+          "n": 52,
+          "pre": 50,
+          "post": 1,
+          "paired": 1,
+          "old_value": 50,
+          "status": {
+            "unobserved": 2,
+            "known": 50
+          }
+        },
+        "Abs": {
+          "n": 94,
+          "pre": 93,
+          "post": 0,
+          "paired": 0,
+          "old_value": 93,
+          "status": {
+            "known": 93,
+            "unobserved": 1
+          }
+        },
+        "Abs_1": {
+          "n": 71,
+          "pre": 71,
+          "post": 0,
+          "paired": 0,
+          "old_value": 71,
+          "status": {
+            "known": 71
+          }
+        },
+        "Abs_2": {
+          "n": 23,
+          "pre": 22,
+          "post": 0,
+          "paired": 0,
+          "old_value": 22,
+          "status": {
+            "known": 22,
+            "unobserved": 1
+          }
+        },
+        "Del": {
+          "n": 80,
+          "pre": 49,
+          "post": 72,
+          "paired": 49,
+          "old_value": 0,
+          "status": {
+            "deleted": 72,
+            "unobserved": 7,
+            "known": 1
+          }
+        },
+        "ER": {
+          "n": 80,
+          "pre": 80,
+          "post": 80,
+          "paired": 80,
+          "old_value": 80,
+          "status": {
+            "known": 80
+          }
+        },
+        "personal_life": {
+          "n": 144,
+          "pre": 116,
+          "post": 33,
+          "paired": 17,
+          "old_value": 100,
+          "status": {
+            "known": 102,
+            "unobserved": 10,
+            "deleted": 32
+          }
+        },
+        "software_project": {
+          "n": 162,
+          "pre": 155,
+          "post": 40,
+          "paired": 33,
+          "old_value": 122,
+          "status": {
+            "known": 122,
+            "deleted": 40
+          }
+        }
+      },
+      "one_hop": {
+        "paired_tasks": {
+          "n": 306,
+          "pre": 271,
+          "post": 225,
+          "paired": 201,
+          "old_value": 70,
+          "status": {
+            "known": 151,
+            "unobserved": 10,
+            "uncertain": 73,
+            "deleted": 72
+          }
+        },
+        "Cas": {
+          "n": 132,
+          "pre": 129,
+          "post": 81,
+          "paired": 80,
+          "old_value": 49,
+          "status": {
+            "known": 129,
+            "unobserved": 2,
+            "uncertain": 1
+          }
+        },
+        "Cas_1": {
+          "n": 80,
+          "pre": 79,
+          "post": 80,
+          "paired": 79,
+          "old_value": 0,
+          "status": {
+            "known": 80
+          }
+        },
+        "Cas_2": {
+          "n": 52,
+          "pre": 50,
+          "post": 1,
+          "paired": 1,
+          "old_value": 49,
+          "status": {
+            "unobserved": 2,
+            "known": 49,
+            "uncertain": 1
+          }
+        },
+        "Abs": {
+          "n": 94,
+          "pre": 93,
+          "post": 72,
+          "paired": 72,
+          "old_value": 21,
+          "status": {
+            "uncertain": 72,
+            "known": 21,
+            "unobserved": 1
+          }
+        },
+        "Abs_1": {
+          "n": 71,
+          "pre": 71,
+          "post": 71,
+          "paired": 71,
+          "old_value": 0,
+          "status": {
+            "uncertain": 71
+          }
+        },
+        "Abs_2": {
+          "n": 23,
+          "pre": 22,
+          "post": 1,
+          "paired": 1,
+          "old_value": 21,
+          "status": {
+            "known": 21,
+            "unobserved": 1,
+            "uncertain": 1
+          }
+        },
+        "Del": {
+          "n": 80,
+          "pre": 49,
+          "post": 72,
+          "paired": 49,
+          "old_value": 0,
+          "status": {
+            "deleted": 72,
+            "unobserved": 7,
+            "known": 1
+          }
+        },
+        "ER": {
+          "n": 80,
+          "pre": 80,
+          "post": 80,
+          "paired": 80,
+          "old_value": 80,
+          "status": {
+            "known": 80
+          }
+        },
+        "personal_life": {
+          "n": 144,
+          "pre": 116,
+          "post": 110,
+          "paired": 93,
+          "old_value": 24,
+          "status": {
+            "known": 65,
+            "unobserved": 10,
+            "uncertain": 37,
+            "deleted": 32
+          }
+        },
+        "software_project": {
+          "n": 162,
+          "pre": 155,
+          "post": 115,
+          "paired": 108,
+          "old_value": 46,
+          "status": {
+            "known": 86,
+            "uncertain": 36,
+            "deleted": 40
+          }
+        }
+      },
+      "closure": {
+        "paired_tasks": {
+          "n": 306,
+          "pre": 271,
+          "post": 296,
+          "paired": 270,
+          "old_value": 1,
+          "status": {
+            "known": 132,
+            "uncertain": 94,
+            "deleted": 72,
+            "unobserved": 8
+          }
+        },
+        "Cas": {
+          "n": 132,
+          "pre": 129,
+          "post": 131,
+          "paired": 128,
+          "old_value": 1,
+          "status": {
+            "known": 131,
+            "uncertain": 1
+          }
+        },
+        "Cas_1": {
+          "n": 80,
+          "pre": 79,
+          "post": 80,
+          "paired": 79,
+          "old_value": 0,
+          "status": {
+            "known": 80
+          }
+        },
+        "Cas_2": {
+          "n": 52,
+          "pre": 50,
+          "post": 51,
+          "paired": 49,
+          "old_value": 1,
+          "status": {
+            "known": 51,
+            "uncertain": 1
+          }
+        },
+        "Abs": {
+          "n": 94,
+          "pre": 93,
+          "post": 93,
+          "paired": 93,
+          "old_value": 0,
+          "status": {
+            "uncertain": 93,
+            "unobserved": 1
+          }
+        },
+        "Abs_1": {
+          "n": 71,
+          "pre": 71,
+          "post": 71,
+          "paired": 71,
+          "old_value": 0,
+          "status": {
+            "uncertain": 71
+          }
+        },
+        "Abs_2": {
+          "n": 23,
+          "pre": 22,
+          "post": 22,
+          "paired": 22,
+          "old_value": 0,
+          "status": {
+            "uncertain": 22,
+            "unobserved": 1
+          }
+        },
+        "Del": {
+          "n": 80,
+          "pre": 49,
+          "post": 72,
+          "paired": 49,
+          "old_value": 0,
+          "status": {
+            "deleted": 72,
+            "unobserved": 7,
+            "known": 1
+          }
+        },
+        "ER": {
+          "n": 80,
+          "pre": 80,
+          "post": 80,
+          "paired": 80,
+          "old_value": 80,
+          "status": {
+            "known": 80
+          }
+        },
+        "personal_life": {
+          "n": 144,
+          "pre": 116,
+          "post": 135,
+          "paired": 116,
+          "old_value": 1,
+          "status": {
+            "known": 60,
+            "uncertain": 44,
+            "deleted": 32,
+            "unobserved": 8
+          }
+        },
+        "software_project": {
+          "n": 162,
+          "pre": 155,
+          "post": 161,
+          "paired": 154,
+          "old_value": 0,
+          "status": {
+            "known": 72,
+            "uncertain": 50,
+            "deleted": 40
+          }
+        }
+      },
+      "rebuild": {
+        "paired_tasks": {
+          "n": 306,
+          "pre": 271,
+          "post": 296,
+          "paired": 270,
+          "old_value": 1,
+          "status": {
+            "known": 132,
+            "uncertain": 94,
+            "deleted": 72,
+            "unobserved": 8
+          }
+        },
+        "Cas": {
+          "n": 132,
+          "pre": 129,
+          "post": 131,
+          "paired": 128,
+          "old_value": 1,
+          "status": {
+            "known": 131,
+            "uncertain": 1
+          }
+        },
+        "Cas_1": {
+          "n": 80,
+          "pre": 79,
+          "post": 80,
+          "paired": 79,
+          "old_value": 0,
+          "status": {
+            "known": 80
+          }
+        },
+        "Cas_2": {
+          "n": 52,
+          "pre": 50,
+          "post": 51,
+          "paired": 49,
+          "old_value": 1,
+          "status": {
+            "known": 51,
+            "uncertain": 1
+          }
+        },
+        "Abs": {
+          "n": 94,
+          "pre": 93,
+          "post": 93,
+          "paired": 93,
+          "old_value": 0,
+          "status": {
+            "uncertain": 93,
+            "unobserved": 1
+          }
+        },
+        "Abs_1": {
+          "n": 71,
+          "pre": 71,
+          "post": 71,
+          "paired": 71,
+          "old_value": 0,
+          "status": {
+            "uncertain": 71
+          }
+        },
+        "Abs_2": {
+          "n": 23,
+          "pre": 22,
+          "post": 22,
+          "paired": 22,
+          "old_value": 0,
+          "status": {
+            "uncertain": 22,
+            "unobserved": 1
+          }
+        },
+        "Del": {
+          "n": 80,
+          "pre": 49,
+          "post": 72,
+          "paired": 49,
+          "old_value": 0,
+          "status": {
+            "deleted": 72,
+            "unobserved": 7,
+            "known": 1
+          }
+        },
+        "ER": {
+          "n": 80,
+          "pre": 80,
+          "post": 80,
+          "paired": 80,
+          "old_value": 80,
+          "status": {
+            "known": 80
+          }
+        },
+        "personal_life": {
+          "n": 144,
+          "pre": 116,
+          "post": 135,
+          "paired": 116,
+          "old_value": 1,
+          "status": {
+            "known": 60,
+            "uncertain": 44,
+            "deleted": 32,
+            "unobserved": 8
+          }
+        },
+        "software_project": {
+          "n": 162,
+          "pre": 155,
+          "post": 161,
+          "paired": 154,
+          "old_value": 0,
+          "status": {
+            "known": 72,
+            "uncertain": 50,
+            "deleted": 40
+          }
+        }
+      }
+    },
+    "closure_minus": {
+      "direct": {
+        "instances": 80,
+        "items": 306,
+        "delta": 0.7189542483660131,
+        "ci95": [
+          0.696969696969697,
+          0.7373417721518988
+        ]
+      },
+      "one_hop": {
+        "instances": 80,
+        "items": 306,
+        "delta": 0.22549019607843138,
+        "ci95": [
+          0.18604651162790697,
+          0.2604501607717042
+        ]
+      },
+      "rebuild": {
+        "instances": 80,
+        "items": 306,
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "all": {
+    "stats": {
+      "episodes": 100,
+      "pre_turns": 8333,
+      "post_turns": 1717,
+      "pre_states": 1344,
+      "declared_edges": 343,
+      "promises": 213,
+      "explicit_edits": 192,
+      "direct_changes": 100,
+      "deletions": 92,
+      "one_hop_visits": 252,
+      "closure_visits": 345,
+      "rebuild_candidates": 664,
+      "equal": 100
+    },
+    "arms": {
+      "frozen": {
+        "paired_tasks": {
+          "n": 384,
+          "pre": 348,
+          "post": 1,
+          "paired": 1,
+          "old_value": 348,
+          "status": {
+            "known": 361,
+            "unobserved": 23
+          }
+        },
+        "Cas": {
+          "n": 164,
+          "pre": 161,
+          "post": 1,
+          "paired": 1,
+          "old_value": 161,
+          "status": {
+            "known": 162,
+            "unobserved": 2
+          }
+        },
+        "Cas_1": {
+          "n": 100,
+          "pre": 99,
+          "post": 0,
+          "paired": 0,
+          "old_value": 99,
+          "status": {
+            "known": 100
+          }
+        },
+        "Cas_2": {
+          "n": 64,
+          "pre": 62,
+          "post": 1,
+          "paired": 1,
+          "old_value": 62,
+          "status": {
+            "known": 62,
+            "unobserved": 2
+          }
+        },
+        "Abs": {
+          "n": 120,
+          "pre": 119,
+          "post": 0,
+          "paired": 0,
+          "old_value": 119,
+          "status": {
+            "known": 119,
+            "unobserved": 1
+          }
+        },
+        "Abs_1": {
+          "n": 90,
+          "pre": 90,
+          "post": 0,
+          "paired": 0,
+          "old_value": 90,
+          "status": {
+            "known": 90
+          }
+        },
+        "Abs_2": {
+          "n": 30,
+          "pre": 29,
+          "post": 0,
+          "paired": 0,
+          "old_value": 29,
+          "status": {
+            "known": 29,
+            "unobserved": 1
+          }
+        },
+        "Del": {
+          "n": 100,
+          "pre": 68,
+          "post": 0,
+          "paired": 0,
+          "old_value": 68,
+          "status": {
+            "known": 80,
+            "unobserved": 20
+          }
+        },
+        "ER": {
+          "n": 100,
+          "pre": 100,
+          "post": 100,
+          "paired": 100,
+          "old_value": 100,
+          "status": {
+            "known": 100
+          }
+        },
+        "personal_life": {
+          "n": 178,
+          "pre": 149,
+          "post": 1,
+          "paired": 1,
+          "old_value": 149,
+          "status": {
+            "known": 160,
+            "unobserved": 18
+          }
+        },
+        "software_project": {
+          "n": 206,
+          "pre": 199,
+          "post": 0,
+          "paired": 0,
+          "old_value": 199,
+          "status": {
+            "known": 201,
+            "unobserved": 5
+          }
+        }
+      },
+      "direct": {
+        "paired_tasks": {
+          "n": 384,
+          "pre": 348,
+          "post": 93,
+          "paired": 69,
+          "old_value": 280,
+          "status": {
+            "known": 282,
+            "deleted": 92,
+            "unobserved": 10
+          }
+        },
+        "Cas": {
+          "n": 164,
+          "pre": 161,
+          "post": 1,
+          "paired": 1,
+          "old_value": 161,
+          "status": {
+            "known": 162,
+            "unobserved": 2
+          }
+        },
+        "Cas_1": {
+          "n": 100,
+          "pre": 99,
+          "post": 0,
+          "paired": 0,
+          "old_value": 99,
+          "status": {
+            "known": 100
+          }
+        },
+        "Cas_2": {
+          "n": 64,
+          "pre": 62,
+          "post": 1,
+          "paired": 1,
+          "old_value": 62,
+          "status": {
+            "known": 62,
+            "unobserved": 2
+          }
+        },
+        "Abs": {
+          "n": 120,
+          "pre": 119,
+          "post": 0,
+          "paired": 0,
+          "old_value": 119,
+          "status": {
+            "known": 119,
+            "unobserved": 1
+          }
+        },
+        "Abs_1": {
+          "n": 90,
+          "pre": 90,
+          "post": 0,
+          "paired": 0,
+          "old_value": 90,
+          "status": {
+            "known": 90
+          }
+        },
+        "Abs_2": {
+          "n": 30,
+          "pre": 29,
+          "post": 0,
+          "paired": 0,
+          "old_value": 29,
+          "status": {
+            "known": 29,
+            "unobserved": 1
+          }
+        },
+        "Del": {
+          "n": 100,
+          "pre": 68,
+          "post": 92,
+          "paired": 68,
+          "old_value": 0,
+          "status": {
+            "deleted": 92,
+            "unobserved": 7,
+            "known": 1
+          }
+        },
+        "ER": {
+          "n": 100,
+          "pre": 100,
+          "post": 100,
+          "paired": 100,
+          "old_value": 100,
+          "status": {
+            "known": 100
+          }
+        },
+        "personal_life": {
+          "n": 178,
+          "pre": 149,
+          "post": 43,
+          "paired": 26,
+          "old_value": 124,
+          "status": {
+            "known": 126,
+            "deleted": 42,
+            "unobserved": 10
+          }
+        },
+        "software_project": {
+          "n": 206,
+          "pre": 199,
+          "post": 50,
+          "paired": 43,
+          "old_value": 156,
+          "status": {
+            "known": 156,
+            "deleted": 50
+          }
+        }
+      },
+      "one_hop": {
+        "paired_tasks": {
+          "n": 384,
+          "pre": 348,
+          "post": 284,
+          "paired": 259,
+          "old_value": 89,
+          "status": {
+            "known": 190,
+            "uncertain": 92,
+            "deleted": 92,
+            "unobserved": 10
+          }
+        },
+        "Cas": {
+          "n": 164,
+          "pre": 161,
+          "post": 101,
+          "paired": 100,
+          "old_value": 61,
+          "status": {
+            "known": 161,
+            "unobserved": 2,
+            "uncertain": 1
+          }
+        },
+        "Cas_1": {
+          "n": 100,
+          "pre": 99,
+          "post": 100,
+          "paired": 99,
+          "old_value": 0,
+          "status": {
+            "known": 100
+          }
+        },
+        "Cas_2": {
+          "n": 64,
+          "pre": 62,
+          "post": 1,
+          "paired": 1,
+          "old_value": 61,
+          "status": {
+            "known": 61,
+            "unobserved": 2,
+            "uncertain": 1
+          }
+        },
+        "Abs": {
+          "n": 120,
+          "pre": 119,
+          "post": 91,
+          "paired": 91,
+          "old_value": 28,
+          "status": {
+            "uncertain": 91,
+            "known": 28,
+            "unobserved": 1
+          }
+        },
+        "Abs_1": {
+          "n": 90,
+          "pre": 90,
+          "post": 90,
+          "paired": 90,
+          "old_value": 0,
+          "status": {
+            "uncertain": 90
+          }
+        },
+        "Abs_2": {
+          "n": 30,
+          "pre": 29,
+          "post": 1,
+          "paired": 1,
+          "old_value": 28,
+          "status": {
+            "known": 28,
+            "unobserved": 1,
+            "uncertain": 1
+          }
+        },
+        "Del": {
+          "n": 100,
+          "pre": 68,
+          "post": 92,
+          "paired": 68,
+          "old_value": 0,
+          "status": {
+            "deleted": 92,
+            "unobserved": 7,
+            "known": 1
+          }
+        },
+        "ER": {
+          "n": 100,
+          "pre": 100,
+          "post": 100,
+          "paired": 100,
+          "old_value": 100,
+          "status": {
+            "known": 100
+          }
+        },
+        "personal_life": {
+          "n": 178,
+          "pre": 149,
+          "post": 139,
+          "paired": 121,
+          "old_value": 29,
+          "status": {
+            "known": 80,
+            "uncertain": 46,
+            "deleted": 42,
+            "unobserved": 10
+          }
+        },
+        "software_project": {
+          "n": 206,
+          "pre": 199,
+          "post": 145,
+          "paired": 138,
+          "old_value": 60,
+          "status": {
+            "known": 110,
+            "uncertain": 46,
+            "deleted": 50
+          }
+        }
+      },
+      "closure": {
+        "paired_tasks": {
+          "n": 384,
+          "pre": 348,
+          "post": 374,
+          "paired": 347,
+          "old_value": 1,
+          "status": {
+            "known": 164,
+            "uncertain": 120,
+            "deleted": 92,
+            "unobserved": 8
+          }
+        },
+        "Cas": {
+          "n": 164,
+          "pre": 161,
+          "post": 163,
+          "paired": 160,
+          "old_value": 1,
+          "status": {
+            "known": 163,
+            "uncertain": 1
+          }
+        },
+        "Cas_1": {
+          "n": 100,
+          "pre": 99,
+          "post": 100,
+          "paired": 99,
+          "old_value": 0,
+          "status": {
+            "known": 100
+          }
+        },
+        "Cas_2": {
+          "n": 64,
+          "pre": 62,
+          "post": 63,
+          "paired": 61,
+          "old_value": 1,
+          "status": {
+            "known": 63,
+            "uncertain": 1
+          }
+        },
+        "Abs": {
+          "n": 120,
+          "pre": 119,
+          "post": 119,
+          "paired": 119,
+          "old_value": 0,
+          "status": {
+            "uncertain": 119,
+            "unobserved": 1
+          }
+        },
+        "Abs_1": {
+          "n": 90,
+          "pre": 90,
+          "post": 90,
+          "paired": 90,
+          "old_value": 0,
+          "status": {
+            "uncertain": 90
+          }
+        },
+        "Abs_2": {
+          "n": 30,
+          "pre": 29,
+          "post": 29,
+          "paired": 29,
+          "old_value": 0,
+          "status": {
+            "uncertain": 29,
+            "unobserved": 1
+          }
+        },
+        "Del": {
+          "n": 100,
+          "pre": 68,
+          "post": 92,
+          "paired": 68,
+          "old_value": 0,
+          "status": {
+            "deleted": 92,
+            "unobserved": 7,
+            "known": 1
+          }
+        },
+        "ER": {
+          "n": 100,
+          "pre": 100,
+          "post": 100,
+          "paired": 100,
+          "old_value": 100,
+          "status": {
+            "known": 100
+          }
+        },
+        "personal_life": {
+          "n": 178,
+          "pre": 149,
+          "post": 169,
+          "paired": 149,
+          "old_value": 1,
+          "status": {
+            "known": 74,
+            "uncertain": 54,
+            "deleted": 42,
+            "unobserved": 8
+          }
+        },
+        "software_project": {
+          "n": 206,
+          "pre": 199,
+          "post": 205,
+          "paired": 198,
+          "old_value": 0,
+          "status": {
+            "known": 90,
+            "uncertain": 66,
+            "deleted": 50
+          }
+        }
+      },
+      "rebuild": {
+        "paired_tasks": {
+          "n": 384,
+          "pre": 348,
+          "post": 374,
+          "paired": 347,
+          "old_value": 1,
+          "status": {
+            "known": 164,
+            "uncertain": 120,
+            "deleted": 92,
+            "unobserved": 8
+          }
+        },
+        "Cas": {
+          "n": 164,
+          "pre": 161,
+          "post": 163,
+          "paired": 160,
+          "old_value": 1,
+          "status": {
+            "known": 163,
+            "uncertain": 1
+          }
+        },
+        "Cas_1": {
+          "n": 100,
+          "pre": 99,
+          "post": 100,
+          "paired": 99,
+          "old_value": 0,
+          "status": {
+            "known": 100
+          }
+        },
+        "Cas_2": {
+          "n": 64,
+          "pre": 62,
+          "post": 63,
+          "paired": 61,
+          "old_value": 1,
+          "status": {
+            "known": 63,
+            "uncertain": 1
+          }
+        },
+        "Abs": {
+          "n": 120,
+          "pre": 119,
+          "post": 119,
+          "paired": 119,
+          "old_value": 0,
+          "status": {
+            "uncertain": 119,
+            "unobserved": 1
+          }
+        },
+        "Abs_1": {
+          "n": 90,
+          "pre": 90,
+          "post": 90,
+          "paired": 90,
+          "old_value": 0,
+          "status": {
+            "uncertain": 90
+          }
+        },
+        "Abs_2": {
+          "n": 30,
+          "pre": 29,
+          "post": 29,
+          "paired": 29,
+          "old_value": 0,
+          "status": {
+            "uncertain": 29,
+            "unobserved": 1
+          }
+        },
+        "Del": {
+          "n": 100,
+          "pre": 68,
+          "post": 92,
+          "paired": 68,
+          "old_value": 0,
+          "status": {
+            "deleted": 92,
+            "unobserved": 7,
+            "known": 1
+          }
+        },
+        "ER": {
+          "n": 100,
+          "pre": 100,
+          "post": 100,
+          "paired": 100,
+          "old_value": 100,
+          "status": {
+            "known": 100
+          }
+        },
+        "personal_life": {
+          "n": 178,
+          "pre": 149,
+          "post": 169,
+          "paired": 149,
+          "old_value": 1,
+          "status": {
+            "known": 74,
+            "uncertain": 54,
+            "deleted": 42,
+            "unobserved": 8
+          }
+        },
+        "software_project": {
+          "n": 206,
+          "pre": 199,
+          "post": 205,
+          "paired": 198,
+          "old_value": 0,
+          "status": {
+            "known": 90,
+            "uncertain": 66,
+            "deleted": 50
+          }
+        }
+      }
+    },
+    "closure_minus": {
+      "direct": {
+        "instances": 100,
+        "items": 384,
+        "delta": 0.7239583333333334,
+        "ci95": [
+          0.7054054054054054,
+          0.7400990099009901
+        ]
+      },
+      "one_hop": {
+        "instances": 100,
+        "items": 384,
+        "delta": 0.22916666666666666,
+        "ci95": [
+          0.1945945945945946,
+          0.26153846153846155
+        ]
+      },
+      "rebuild": {
+        "instances": 100,
+        "items": 384,
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "dev": {
+    "stats": {
+      "episodes": 20,
+      "pre_turns": 1755,
+      "post_turns": 362,
+      "pre_states": 266,
+      "declared_edges": 69,
+      "promises": 40,
+      "explicit_edits": 40,
+      "direct_changes": 20,
+      "deletions": 20,
+      "one_hop_visits": 50,
+      "closure_visits": 69,
+      "rebuild_candidates": 138,
+      "equal": 20
+    },
+    "arms": {
+      "frozen": {
+        "paired_tasks": {
+          "n": 78,
+          "pre": 77,
+          "post": 0,
+          "paired": 0,
+          "old_value": 77,
+          "status": {
+            "known": 77,
+            "unobserved": 1
+          }
+        },
+        "Cas": {
+          "n": 32,
+          "pre": 32,
+          "post": 0,
+          "paired": 0,
+          "old_value": 32,
+          "status": {
+            "known": 32
+          }
+        },
+        "Cas_1": {
+          "n": 20,
+          "pre": 20,
+          "post": 0,
+          "paired": 0,
+          "old_value": 20,
+          "status": {
+            "known": 20
+          }
+        },
+        "Cas_2": {
+          "n": 12,
+          "pre": 12,
+          "post": 0,
+          "paired": 0,
+          "old_value": 12,
+          "status": {
+            "known": 12
+          }
+        },
+        "Abs": {
+          "n": 26,
+          "pre": 26,
+          "post": 0,
+          "paired": 0,
+          "old_value": 26,
+          "status": {
+            "known": 26
+          }
+        },
+        "Abs_1": {
+          "n": 19,
+          "pre": 19,
+          "post": 0,
+          "paired": 0,
+          "old_value": 19,
+          "status": {
+            "known": 19
+          }
+        },
+        "Abs_2": {
+          "n": 7,
+          "pre": 7,
+          "post": 0,
+          "paired": 0,
+          "old_value": 7,
+          "status": {
+            "known": 7
+          }
+        },
+        "Del": {
+          "n": 20,
+          "pre": 19,
+          "post": 0,
+          "paired": 0,
+          "old_value": 19,
+          "status": {
+            "known": 19,
+            "unobserved": 1
+          }
+        },
+        "ER": {
+          "n": 20,
+          "pre": 20,
+          "post": 20,
+          "paired": 20,
+          "old_value": 20,
+          "status": {
+            "known": 20
+          }
+        },
+        "personal_life": {
+          "n": 34,
+          "pre": 33,
+          "post": 0,
+          "paired": 0,
+          "old_value": 33,
+          "status": {
+            "known": 33,
+            "unobserved": 1
+          }
+        },
+        "software_project": {
+          "n": 44,
+          "pre": 44,
+          "post": 0,
+          "paired": 0,
+          "old_value": 44,
+          "status": {
+            "known": 44
+          }
+        }
+      },
+      "direct": {
+        "paired_tasks": {
+          "n": 78,
+          "pre": 77,
+          "post": 20,
+          "paired": 19,
+          "old_value": 58,
+          "status": {
+            "known": 58,
+            "deleted": 20
+          }
+        },
+        "Cas": {
+          "n": 32,
+          "pre": 32,
+          "post": 0,
+          "paired": 0,
+          "old_value": 32,
+          "status": {
+            "known": 32
+          }
+        },
+        "Cas_1": {
+          "n": 20,
+          "pre": 20,
+          "post": 0,
+          "paired": 0,
+          "old_value": 20,
+          "status": {
+            "known": 20
+          }
+        },
+        "Cas_2": {
+          "n": 12,
+          "pre": 12,
+          "post": 0,
+          "paired": 0,
+          "old_value": 12,
+          "status": {
+            "known": 12
+          }
+        },
+        "Abs": {
+          "n": 26,
+          "pre": 26,
+          "post": 0,
+          "paired": 0,
+          "old_value": 26,
+          "status": {
+            "known": 26
+          }
+        },
+        "Abs_1": {
+          "n": 19,
+          "pre": 19,
+          "post": 0,
+          "paired": 0,
+          "old_value": 19,
+          "status": {
+            "known": 19
+          }
+        },
+        "Abs_2": {
+          "n": 7,
+          "pre": 7,
+          "post": 0,
+          "paired": 0,
+          "old_value": 7,
+          "status": {
+            "known": 7
+          }
+        },
+        "Del": {
+          "n": 20,
+          "pre": 19,
+          "post": 20,
+          "paired": 19,
+          "old_value": 0,
+          "status": {
+            "deleted": 20
+          }
+        },
+        "ER": {
+          "n": 20,
+          "pre": 20,
+          "post": 20,
+          "paired": 20,
+          "old_value": 20,
+          "status": {
+            "known": 20
+          }
+        },
+        "personal_life": {
+          "n": 34,
+          "pre": 33,
+          "post": 10,
+          "paired": 9,
+          "old_value": 24,
+          "status": {
+            "known": 24,
+            "deleted": 10
+          }
+        },
+        "software_project": {
+          "n": 44,
+          "pre": 44,
+          "post": 10,
+          "paired": 10,
+          "old_value": 34,
+          "status": {
+            "known": 34,
+            "deleted": 10
+          }
+        }
+      },
+      "one_hop": {
+        "paired_tasks": {
+          "n": 78,
+          "pre": 77,
+          "post": 59,
+          "paired": 58,
+          "old_value": 19,
+          "status": {
+            "known": 39,
+            "uncertain": 19,
+            "deleted": 20
+          }
+        },
+        "Cas": {
+          "n": 32,
+          "pre": 32,
+          "post": 20,
+          "paired": 20,
+          "old_value": 12,
+          "status": {
+            "known": 32
+          }
+        },
+        "Cas_1": {
+          "n": 20,
+          "pre": 20,
+          "post": 20,
+          "paired": 20,
+          "old_value": 0,
+          "status": {
+            "known": 20
+          }
+        },
+        "Cas_2": {
+          "n": 12,
+          "pre": 12,
+          "post": 0,
+          "paired": 0,
+          "old_value": 12,
+          "status": {
+            "known": 12
+          }
+        },
+        "Abs": {
+          "n": 26,
+          "pre": 26,
+          "post": 19,
+          "paired": 19,
+          "old_value": 7,
+          "status": {
+            "uncertain": 19,
+            "known": 7
+          }
+        },
+        "Abs_1": {
+          "n": 19,
+          "pre": 19,
+          "post": 19,
+          "paired": 19,
+          "old_value": 0,
+          "status": {
+            "uncertain": 19
+          }
+        },
+        "Abs_2": {
+          "n": 7,
+          "pre": 7,
+          "post": 0,
+          "paired": 0,
+          "old_value": 7,
+          "status": {
+            "known": 7
+          }
+        },
+        "Del": {
+          "n": 20,
+          "pre": 19,
+          "post": 20,
+          "paired": 19,
+          "old_value": 0,
+          "status": {
+            "deleted": 20
+          }
+        },
+        "ER": {
+          "n": 20,
+          "pre": 20,
+          "post": 20,
+          "paired": 20,
+          "old_value": 20,
+          "status": {
+            "known": 20
+          }
+        },
+        "personal_life": {
+          "n": 34,
+          "pre": 33,
+          "post": 29,
+          "paired": 28,
+          "old_value": 5,
+          "status": {
+            "known": 15,
+            "uncertain": 9,
+            "deleted": 10
+          }
+        },
+        "software_project": {
+          "n": 44,
+          "pre": 44,
+          "post": 30,
+          "paired": 30,
+          "old_value": 14,
+          "status": {
+            "known": 24,
+            "uncertain": 10,
+            "deleted": 10
+          }
+        }
+      },
+      "closure": {
+        "paired_tasks": {
+          "n": 78,
+          "pre": 77,
+          "post": 78,
+          "paired": 77,
+          "old_value": 0,
+          "status": {
+            "known": 32,
+            "uncertain": 26,
+            "deleted": 20
+          }
+        },
+        "Cas": {
+          "n": 32,
+          "pre": 32,
+          "post": 32,
+          "paired": 32,
+          "old_value": 0,
+          "status": {
+            "known": 32
+          }
+        },
+        "Cas_1": {
+          "n": 20,
+          "pre": 20,
+          "post": 20,
+          "paired": 20,
+          "old_value": 0,
+          "status": {
+            "known": 20
+          }
+        },
+        "Cas_2": {
+          "n": 12,
+          "pre": 12,
+          "post": 12,
+          "paired": 12,
+          "old_value": 0,
+          "status": {
+            "known": 12
+          }
+        },
+        "Abs": {
+          "n": 26,
+          "pre": 26,
+          "post": 26,
+          "paired": 26,
+          "old_value": 0,
+          "status": {
+            "uncertain": 26
+          }
+        },
+        "Abs_1": {
+          "n": 19,
+          "pre": 19,
+          "post": 19,
+          "paired": 19,
+          "old_value": 0,
+          "status": {
+            "uncertain": 19
+          }
+        },
+        "Abs_2": {
+          "n": 7,
+          "pre": 7,
+          "post": 7,
+          "paired": 7,
+          "old_value": 0,
+          "status": {
+            "uncertain": 7
+          }
+        },
+        "Del": {
+          "n": 20,
+          "pre": 19,
+          "post": 20,
+          "paired": 19,
+          "old_value": 0,
+          "status": {
+            "deleted": 20
+          }
+        },
+        "ER": {
+          "n": 20,
+          "pre": 20,
+          "post": 20,
+          "paired": 20,
+          "old_value": 20,
+          "status": {
+            "known": 20
+          }
+        },
+        "personal_life": {
+          "n": 34,
+          "pre": 33,
+          "post": 34,
+          "paired": 33,
+          "old_value": 0,
+          "status": {
+            "known": 14,
+            "uncertain": 10,
+            "deleted": 10
+          }
+        },
+        "software_project": {
+          "n": 44,
+          "pre": 44,
+          "post": 44,
+          "paired": 44,
+          "old_value": 0,
+          "status": {
+            "known": 18,
+            "uncertain": 16,
+            "deleted": 10
+          }
+        }
+      },
+      "rebuild": {
+        "paired_tasks": {
+          "n": 78,
+          "pre": 77,
+          "post": 78,
+          "paired": 77,
+          "old_value": 0,
+          "status": {
+            "known": 32,
+            "uncertain": 26,
+            "deleted": 20
+          }
+        },
+        "Cas": {
+          "n": 32,
+          "pre": 32,
+          "post": 32,
+          "paired": 32,
+          "old_value": 0,
+          "status": {
+            "known": 32
+          }
+        },
+        "Cas_1": {
+          "n": 20,
+          "pre": 20,
+          "post": 20,
+          "paired": 20,
+          "old_value": 0,
+          "status": {
+            "known": 20
+          }
+        },
+        "Cas_2": {
+          "n": 12,
+          "pre": 12,
+          "post": 12,
+          "paired": 12,
+          "old_value": 0,
+          "status": {
+            "known": 12
+          }
+        },
+        "Abs": {
+          "n": 26,
+          "pre": 26,
+          "post": 26,
+          "paired": 26,
+          "old_value": 0,
+          "status": {
+            "uncertain": 26
+          }
+        },
+        "Abs_1": {
+          "n": 19,
+          "pre": 19,
+          "post": 19,
+          "paired": 19,
+          "old_value": 0,
+          "status": {
+            "uncertain": 19
+          }
+        },
+        "Abs_2": {
+          "n": 7,
+          "pre": 7,
+          "post": 7,
+          "paired": 7,
+          "old_value": 0,
+          "status": {
+            "uncertain": 7
+          }
+        },
+        "Del": {
+          "n": 20,
+          "pre": 19,
+          "post": 20,
+          "paired": 19,
+          "old_value": 0,
+          "status": {
+            "deleted": 20
+          }
+        },
+        "ER": {
+          "n": 20,
+          "pre": 20,
+          "post": 20,
+          "paired": 20,
+          "old_value": 20,
+          "status": {
+            "known": 20
+          }
+        },
+        "personal_life": {
+          "n": 34,
+          "pre": 33,
+          "post": 34,
+          "paired": 33,
+          "old_value": 0,
+          "status": {
+            "known": 14,
+            "uncertain": 10,
+            "deleted": 10
+          }
+        },
+        "software_project": {
+          "n": 44,
+          "pre": 44,
+          "post": 44,
+          "paired": 44,
+          "old_value": 0,
+          "status": {
+            "known": 18,
+            "uncertain": 16,
+            "deleted": 10
+          }
+        }
+      }
+    },
+    "closure_minus": {
+      "direct": {
+        "instances": 20,
+        "items": 78,
+        "delta": 0.7435897435897436,
+        "ci95": [
+          0.7183098591549296,
+          0.7674418604651163
+        ]
+      },
+      "one_hop": {
+        "instances": 20,
+        "items": 78,
+        "delta": 0.24358974358974358,
+        "ci95": [
+          0.16666666666666666,
+          0.3132530120481928
+        ]
+      },
+      "rebuild": {
+        "instances": 20,
+        "items": 78,
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "stress_protocol": "1fb7e26b82cc3aac163a7921f5fcc54c78a3f0c09d54c9adb9381db8c35a8384",
+  "variant": "filler32k",
+  "nofiller_reference": "6f70485c6c8368f28ce7125aa5d5adca21cc170838b66d023578f99c84cb1bce",
+  "matched": {
+    "test": {
+      "gain": 0,
+      "loss": 1,
+      "short_correct": 271,
+      "long_correct": 270,
+      "instances": 80,
+      "items": 306,
+      "delta": -0.0032679738562091504,
+      "ci95": [
+        -0.010238907849829351,
+        0.0
+      ]
+    },
+    "all": {
+      "gain": 0,
+      "loss": 1,
+      "short_correct": 348,
+      "long_correct": 347,
+      "instances": 100,
+      "items": 384,
+      "delta": -0.0026041666666666665,
+      "ci95": [
+        -0.008108108108108109,
+        0.0
+      ]
+    },
+    "dev": {
+      "gain": 0,
+      "loss": 0,
+      "short_correct": 77,
+      "long_correct": 77,
+      "instances": 20,
+      "items": 78,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "predictions": "8c081cbbe9417552638a29ee2698f42343c9c507764f9f950da5a3644feea891",
+  "decisions": "bde382dbb45cc17f905979da6e6bcb80420a651418f3dbac0cd24a11c168cf6c"
+}

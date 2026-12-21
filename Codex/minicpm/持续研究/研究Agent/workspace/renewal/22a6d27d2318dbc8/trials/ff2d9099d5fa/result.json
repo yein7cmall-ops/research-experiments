@@ -1,0 +1,32 @@
+{
+  "best": false,
+  "cfg": {
+    "extra": "mix",
+    "gate": 0.0,
+    "gate_action": 0.0,
+    "strength": 5.0,
+    "style": "plain",
+    "threshold": 0.95,
+    "weight": "balanced"
+  },
+  "key": "ff2d9099d5fa",
+  "metrics": {
+    "exact": 2,
+    "extra_cells": 4,
+    "good_write": 0,
+    "min_coverage": 0,
+    "missed": 71,
+    "n": 92,
+    "need": 74,
+    "omitted_cells": 191,
+    "unexpected": 1,
+    "unresolved": 77,
+    "utility": -38.25,
+    "write": 4,
+    "wrong_scope": 3,
+    "wrong_write": 4
+  },
+  "number": 9,
+  "reason": "多选或错写，检验更严格的逐格门槛",
+  "seconds": 0.016
+}

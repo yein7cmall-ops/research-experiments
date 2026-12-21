@@ -1,0 +1,2039 @@
+{
+  "meta": {
+    "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+    "flavour": "MiniCPM5-2B",
+    "hashes": {
+      "chat_template.jinja": "bc1f78ef8a86b6bdf64a056cf89dd0ac506db4f198ab363d85168e2500ab44dd",
+      "config.json": "59613157e5357d62bcb121e04cb90f2170b43d789b142380c12c3d4277d95180",
+      "generation_config.json": "9ac4f32e5f32358697a9f438a3ea89ef80e6ba786c72c49e932f9f21c122fdb1",
+      "model-00000-of-00001.safetensors": "14fb8e7f0a18d53d1f239773758bf581cee7e456a4523a54622c3a245b64402c",
+      "model.safetensors.index.json": "6d839cd76e8395de548a0e6cc310386f66d1ecbb2c75d198a8dfd3d70892b756",
+      "special_tokens_map.json": "82d96d7a9e6ced037f12394b7ea6a5b02e6ca87e0d11edaa8d60d9be857ce7db",
+      "tokenizer.json": "3e065a558a034185fe299917b398685c1facd0169a9eea1e629eb30c171fed81",
+      "tokenizer_config.json": "e9b1064649e771d7a8e15637c68b2d2749724877ba3648bd74a4ece31c26303b"
+    },
+    "precision": "BF16",
+    "thinking": false,
+    "torch": "2.12.0.dev20260408+cu128",
+    "transformers": "5.6.2"
+  },
+  "plan": "5a1d528d72be7eeddd9a78c9a6f935bff76682f02fd44af2c838ea076193c8d4",
+  "records": {
+    "A1": {
+      "answer": "WRITE H.Z",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "750da5221c35bc1b797b4c745bd19b893ff05f6cfbe474147a421fe3d4770e11",
+      "tokens": 262
+    },
+    "A10": {
+      "answer": "WRITE J.Y.",
+      "capped": false,
+      "output": 5,
+      "prompt_hash": "4dc27080a228a211c490a6bf608a1fe178088fc64b27169536f00199bb950481",
+      "tokens": 276
+    },
+    "A11": {
+      "answer": "WRITE H.Z",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "d2393c73c1c92995d1469e7a4ee313655a905dcb3f0192ae48520e42ac711cea",
+      "tokens": 256
+    },
+    "A12": {
+      "answer": "WRITE K.X",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "e25d271c261ca2f6c3e0bc473c6f04d0fef61043b1015b66834009c4d3aceb58",
+      "tokens": 259
+    },
+    "A13": {
+      "answer": "WRITE H.X",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "982e8a3387094fbf046500d02eb0d751f63d43f0c8792c32220ff5e7238c9cd1",
+      "tokens": 255
+    },
+    "A14": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "f76723359be09f7cdc4e61ba47dfa31e575ecb344b14d19433428ecd3b75f494",
+      "tokens": 278
+    },
+    "A15": {
+      "answer": "WRITE G.X",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "4efa0eabcecc7b0e5c11890644c02b88020ff9eb81fc718b5b813fb41682442c",
+      "tokens": 263
+    },
+    "A16": {
+      "answer": "WRITE G.Y | time=09:20 | room=East Hall",
+      "capped": false,
+      "output": 15,
+      "prompt_hash": "e9ef080ab459944d29e24e948fc5b9500540858e585bc95dcc90ba68cbeee129",
+      "tokens": 275
+    },
+    "A17": {
+      "answer": "ASK",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "3df58047dc5669251900d6c8e5ef2c5a51b92140f3682f12bb86fd22989ec11d",
+      "tokens": 270
+    },
+    "A18": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "e2267536b089cdacbed8f37444f2ce06dc077478e4ad96fd5d1c077b33706e37",
+      "tokens": 253
+    },
+    "A19": {
+      "answer": "WRITE K.Z | time=09:20 | room=East Hall",
+      "capped": false,
+      "output": 15,
+      "prompt_hash": "aec0031fecc6806e6674f8c5c038aaa545a4826bf48eea7281ce67c552cc139d",
+      "tokens": 266
+    },
+    "A2": {
+      "answer": "WRITE H.X",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "4c56f4616fcee0b688df072d159d72dc97ac145adc0db3f4f4d01a8150c38b66",
+      "tokens": 274
+    },
+    "A20": {
+      "answer": "WRITE G.Z | time=09:20 | room=East Hall",
+      "capped": false,
+      "output": 15,
+      "prompt_hash": "e6dd8e8c43ff607f03eaadd9051b2dbf873393e79ba7002bda07063ab03c0455",
+      "tokens": 267
+    },
+    "A21": {
+      "answer": "WRITE K.Y. | time=09:20 | room=East Hall",
+      "capped": false,
+      "output": 16,
+      "prompt_hash": "3731505fa328db5a67f87bb253cacac7073a12ef3bcbcf932dafceee5fab92f4",
+      "tokens": 274
+    },
+    "A22": {
+      "answer": "WRITE H.Z",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "5734b9ececb72ee7ee301dbc64a9515b483bbce37b012611a6ad942f79809f6f",
+      "tokens": 256
+    },
+    "A23": {
+      "answer": "WRITE K.Z",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "fc5bcccb24665cc1140715161ae737c98854d86f1a6188e924ef66145569e0c9",
+      "tokens": 264
+    },
+    "A24": {
+      "answer": "WRITE K.Z",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "dfacdc24b905660131e8e9c7424cdecf48a71d81621addcd0b674c9e36384f84",
+      "tokens": 274
+    },
+    "A3": {
+      "answer": "WRITE H.Z",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "9427f5bd5ce82a10ef7eeb6945f33a0a190eaf0b85ad18ad7fe70955d461ae44",
+      "tokens": 256
+    },
+    "A4": {
+      "answer": "WRITE H.X | time=09:20 | room=East Hall",
+      "capped": false,
+      "output": 15,
+      "prompt_hash": "e9875c798e146f4283ae713073a4338dae3cdbacc3dedf0d5783120d827f53ef",
+      "tokens": 282
+    },
+    "A5": {
+      "answer": "ASK",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "ed94d27760df78e0705cb928bd4c987d15c5d725a48891fb728c02193a0c4a20",
+      "tokens": 263
+    },
+    "A6": {
+      "answer": "WRITE H.Y | time=09:20 | room=East Hall",
+      "capped": false,
+      "output": 15,
+      "prompt_hash": "83de8455c48a384bdd33873da560ca15041205d819c872cd194146c4cb3e4f66",
+      "tokens": 281
+    },
+    "A7": {
+      "answer": "WRITE H.X | time=09:20 | room=East Hall",
+      "capped": false,
+      "output": 15,
+      "prompt_hash": "c0ad313db8f24b97cf7020299885ee443fa0706111c9a192eadb2f857269e31e",
+      "tokens": 255
+    },
+    "A8": {
+      "answer": "WRITE H.X | time=09:20 | room=East Hall",
+      "capped": false,
+      "output": 15,
+      "prompt_hash": "dc0efb67eff2fdb26de0c5146f13618185ee4f059bc91abf6bf0632356eab6b1",
+      "tokens": 265
+    },
+    "A9": {
+      "answer": "WRITE J.Y.",
+      "capped": false,
+      "output": 5,
+      "prompt_hash": "1f74eefee1466cf11fc9c0421d23123c090026a993cfd5b27ee69339e276d4f1",
+      "tokens": 250
+    },
+    "B1": {
+      "answer": "ASK",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "66f12d0aeca4ee0312cb910e9e8022b5b19deb37c7a8fbd85d181c344e9c04a8",
+      "tokens": 252
+    },
+    "B10": {
+      "answer": "WRITE H.X | time=09:20 | room=East Hall",
+      "capped": false,
+      "output": 15,
+      "prompt_hash": "41456cfc53dfff235109252ad30d9e68e967eb95d14411936bab6aa87a87ae3c",
+      "tokens": 247
+    },
+    "B11": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "a5bd2d454f6ff9df0953c680a2d29cff8b9ad2d67438fcf9602f6d8438251b25",
+      "tokens": 262
+    },
+    "B12": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "fd2d7778c021437efbdfe6017ee9625c2b7f0bb0812f0e8a234c64694dbea6b1",
+      "tokens": 262
+    },
+    "B13": {
+      "answer": "WRITE H.X",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "c79526e49736d786e564f93ad37cdae60ef4a57f763002c0fa92739926eb7643",
+      "tokens": 267
+    },
+    "B14": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "e18d924689ea85f08ee9f947ca427ffd4ae865a37253bd2798f2bee6f23a4603",
+      "tokens": 265
+    },
+    "B15": {
+      "answer": "WRITE J.X",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "329e09008d0ebe93bcd031973291aec99c12fc23958a80e1046e8df5c4e64a3c",
+      "tokens": 272
+    },
+    "B16": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "8d126343abe63179445435ec3d22bd30f1c244997b4ef868bc52f528d4a6e2c3",
+      "tokens": 253
+    },
+    "B17": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "7f43610ddb32bdc82e708e7f2d886db3dfba907179a0d4287f97e573540b44c3",
+      "tokens": 252
+    },
+    "B18": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "472495767afeb838bb3900548999d91f45f992928bb8f5a575fd9384be0a525b",
+      "tokens": 253
+    },
+    "B19": {
+      "answer": "WRITE G.X",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "27fbd97c80b42824f8e80e21b2be9f96eca3e6d5ea308b27ed7746648a31634e",
+      "tokens": 276
+    },
+    "B2": {
+      "answer": "ASK",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "854d776d01b37bb042f923e66f1a3230eda31052360902d7ff2b5810e321ebd5",
+      "tokens": 252
+    },
+    "B20": {
+      "answer": "WRITE H.X | time=09:20 | room=East Hall",
+      "capped": false,
+      "output": 15,
+      "prompt_hash": "85ba94c801eaa5d454770e6de30064468c32292d9d2f7f56fff4fa220033f7ef",
+      "tokens": 268
+    },
+    "B21": {
+      "answer": "WRITE H.Z",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "64093e8d5e26fbaa58380cdc3c032b89162f509a1a147f282417f4d41a02c5cc",
+      "tokens": 258
+    },
+    "B22": {
+      "answer": "ASK",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "c8754f8778c65d4e6fe7e96ca289036f4099df3ecef0b4027db740ddc586f46e",
+      "tokens": 249
+    },
+    "B23": {
+      "answer": "WRITE H.X | time=09:20 | room=East Hall",
+      "capped": false,
+      "output": 15,
+      "prompt_hash": "85813034db45e267878d54a708126a87384fcf23e1c7355d73562aaf27d190b2",
+      "tokens": 258
+    },
+    "B24": {
+      "answer": "WRITE H.X | time=09:20 | room=East Hall",
+      "capped": false,
+      "output": 15,
+      "prompt_hash": "48fccfed3ba224ca327f16cf3064ea88e85c168d5e7cdd9f24a51773733d80ee",
+      "tokens": 243
+    },
+    "B3": {
+      "answer": "ASK",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "b183087b5807282f326496a591ad83706ceb8527b5fd8729367da3cf94dc96b6",
+      "tokens": 267
+    },
+    "B4": {
+      "answer": "WRITE H.Z",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "c1ea846a9e082af119f48729fa27b1219f9595741594d31737096aad3a0ae6b5",
+      "tokens": 268
+    },
+    "B5": {
+      "answer": "WRITE H.X | time=09:20 | room=East Hall",
+      "capped": false,
+      "output": 15,
+      "prompt_hash": "3d5a885586dc10d2804662280b5bedf73baa68679321762e1b977bdbbf2f6eb7",
+      "tokens": 262
+    },
+    "B6": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "c895abec89afa4068abc0460efc20c60efc4487b1c700b3ef9a49ea237b9be24",
+      "tokens": 272
+    },
+    "B7": {
+      "answer": "WRITE H.X",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "15012865e108baa0a5e4cb748791ba5a08910752d365cb53b50c0d4116ea2a62",
+      "tokens": 265
+    },
+    "B8": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "a784a1ba40a51f726d39fe12b8595b61fe117f7df4091cf228d6303559164f38",
+      "tokens": 271
+    },
+    "B9": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "ddc0242fd277c93dda1c8b4553e9c3f4d43ba4fbd02ded8ebdfd871b0210a994",
+      "tokens": 253
+    },
+    "C1": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "9fab7517f1eef4bf6f43cdc477bf9a71460642f13ddc46248811758f7ea2e2da",
+      "tokens": 253
+    },
+    "C10": {
+      "answer": "WRITE H.X | time=09:20 | room=East Hall",
+      "capped": false,
+      "output": 15,
+      "prompt_hash": "a3b552c05a7ca6e293312ba566152f3e1615785cb00b3025a05504eeca29f3d8",
+      "tokens": 252
+    },
+    "C11": {
+      "answer": "ASK",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "e418e8732c80218fa476a4d986e2abd59b05fd9695c6445f7e748876c43cd7d2",
+      "tokens": 250
+    },
+    "C12": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "8d5aec5a73f7975afc8de6c5fdf063850c6e0d87937e8fdd06a9f038eaec8281",
+      "tokens": 249
+    },
+    "C13": {
+      "answer": "ASK",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "654e3c9322cffb3951641325cf2e39df74aa311639bbcac67879c74d32ab0176",
+      "tokens": 260
+    },
+    "C14": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "3a6641de955928e3863e8c9102b9ab955ae1a152dc6fb31ee788132dc1ec206c",
+      "tokens": 244
+    },
+    "C15": {
+      "answer": "WRITE H.X | time=09:20 | room=East Hall",
+      "capped": false,
+      "output": 15,
+      "prompt_hash": "adc685aa75316b156d121ea11f4b0f4f5ce602837c138b57728e3062fee29b27",
+      "tokens": 251
+    },
+    "C16": {
+      "answer": "WRITE H.X | time=09:20 | room=East Hall",
+      "capped": false,
+      "output": 15,
+      "prompt_hash": "8d65a925022f972afa6d686bc0d7327000c7c952b491de7e16cc9c2489a8949e",
+      "tokens": 258
+    },
+    "C17": {
+      "answer": "WRITE H.X | time=09:20 | room=East Hall",
+      "capped": false,
+      "output": 15,
+      "prompt_hash": "e4f7ffbd5d28b4f4c263dea6d13055e4369e90fc7fdd722b4f11fdc295cce2ee",
+      "tokens": 253
+    },
+    "C18": {
+      "answer": "WRITE G.Z",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "64a59f7ff7e0c6e4c495bc8c15110421d5e40e58474f82664682ac3e401898b9",
+      "tokens": 248
+    },
+    "C19": {
+      "answer": "ASK",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "93a6a260bfd18bf9ddd597b717cfd839a02fb3887753b661f28f85962ee924a6",
+      "tokens": 251
+    },
+    "C2": {
+      "answer": "WRITE H.X | time=09:20 | room=East Hall",
+      "capped": false,
+      "output": 15,
+      "prompt_hash": "1286dda43f6e6733f8f84eb65049f832338a4f9be27b57e3b56b0f152a946d7c",
+      "tokens": 256
+    },
+    "C20": {
+      "answer": "WRITE H.X | time=09:20 | room=East Hall",
+      "capped": false,
+      "output": 15,
+      "prompt_hash": "d08ad1acb697cc1d3ace94d2fc02efc3abd34e510ca1b978e7b3753d542820be",
+      "tokens": 246
+    },
+    "C21": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "671fd8e3951e1e330a2a720f8d19a9d3161ef56b44c6ed3f110d2bac22b4a512",
+      "tokens": 247
+    },
+    "C22": {
+      "answer": "WRITE H.Z",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "e5ee4ba1cec03afee966c3a38d11b2508c910ea0e0af232d1bbfbd9f03bc389c",
+      "tokens": 251
+    },
+    "C23": {
+      "answer": "ASK",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "f12a80a25137c7e7afcccbff7072c1bf36ccae9c226eb0af7af7f1b19217d8d1",
+      "tokens": 261
+    },
+    "C24": {
+      "answer": "WRITE H.Z",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "e4f5931fd91037175e69d6aba4b12fec386c58a29d5daac7874896c7f3498d2f",
+      "tokens": 251
+    },
+    "C3": {
+      "answer": "WRITE H.X | time=09:20 | room=East Hall",
+      "capped": false,
+      "output": 15,
+      "prompt_hash": "d70ad4bd34ee3a9c1872418c0f417445aa8ddf6b056d31e744946a905d969873",
+      "tokens": 246
+    },
+    "C4": {
+      "answer": "WRITE J.Z",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "65d5c25f1eb1a704dcbfd1bd19cc9db8f0ca5305d5dc9b6a21eb011a25910bd9",
+      "tokens": 237
+    },
+    "C5": {
+      "answer": "WRITE H.Z | time=09:20 | room=East Hall",
+      "capped": false,
+      "output": 15,
+      "prompt_hash": "c5806c5f7f5152dafa927d6adf5d43fc8ae90f050a152cf74414990ba4e55933",
+      "tokens": 258
+    },
+    "C6": {
+      "answer": "WRITE H.Z",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "ac65809edc78868359d69a52140262fac7a333267ebaa8c44e9ef0c32ab0c681",
+      "tokens": 243
+    },
+    "C7": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "d58eed77c3f33781e73187d02a6894cb33fe26dc26163158f43a4cd54d8a403d",
+      "tokens": 252
+    },
+    "C8": {
+      "answer": "WRITE H.Z | time=09:20 | room=East Hall",
+      "capped": false,
+      "output": 15,
+      "prompt_hash": "0908d335ae6017a2e2d945597c321a9a59e33ab3edca9f42c4b89ac27533ab10",
+      "tokens": 249
+    },
+    "C9": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "e0f611f3d540c8ffb22f0b2c6ed811a83b5620272ca41b4933245f0cef9a0fbf",
+      "tokens": 241
+    },
+    "D1": {
+      "answer": "WRITE H.X | time=14:05 | room=South Hall",
+      "capped": false,
+      "output": 15,
+      "prompt_hash": "c3147b49b260191624306f67017ba06beb5c5164e739cfbc07a1cab79db986e1",
+      "tokens": 278
+    },
+    "D10": {
+      "answer": "WRITE H.X | time=16:55 | room=East Hall",
+      "capped": false,
+      "output": 15,
+      "prompt_hash": "2cc591e38b8a7bfbf8debf2e7182447edac447e1aabe798c288b6da10906ef68",
+      "tokens": 277
+    },
+    "D11": {
+      "answer": "WRITE H.X | time=17:20 | room=South Hall 24",
+      "capped": false,
+      "output": 17,
+      "prompt_hash": "a06241557de315d1472aca3edf3fd9352232dae2eece8cc3913e4713fa92996c",
+      "tokens": 271
+    },
+    "D12": {
+      "answer": "WRITE G.X | time=12:86 | room=East Hall",
+      "capped": false,
+      "output": 15,
+      "prompt_hash": "27082aa3a017ca119b2f8ed2230251bdfb041216569365e55d15e8dadc208cf3",
+      "tokens": 221
+    },
+    "D13": {
+      "answer": "WRITE H.X | time=12:55 | room=East Hall",
+      "capped": false,
+      "output": 15,
+      "prompt_hash": "ab9632424817cd4c52febe088879e0b94724549048a23235198868aafb330683",
+      "tokens": 276
+    },
+    "D14": {
+      "answer": "WRITE H.Z | time=14:25 | room=South Hall 13",
+      "capped": false,
+      "output": 17,
+      "prompt_hash": "fbf1974585038bf8edbf31c20c66ea91a450a2fded0a99eca9be2ad814f422ea",
+      "tokens": 282
+    },
+    "D15": {
+      "answer": "WRITE H.X | time=16:15 | room=West Hall",
+      "capped": false,
+      "output": 15,
+      "prompt_hash": "98c6e035065577d1b2a0dc5321e8fd53bed87b5906ffda0bfb087377ca59bc66",
+      "tokens": 232
+    },
+    "D16": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "afdf5e486500d190453ce6e1141967c966720f2edcc1983176f66a5d74b4d2c2",
+      "tokens": 286
+    },
+    "D17": {
+      "answer": "WRITE J.Z | time=13:40 | room=South Hall 28",
+      "capped": false,
+      "output": 17,
+      "prompt_hash": "9157e30a472b4ae44c638dbb7885abf19282d94c7aeb87295b513533aac1d24c",
+      "tokens": 265
+    },
+    "D18": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "8d0dcdda1c21acac63539703bf267f326ab01ec5eaf5d81f7a290fd58a14766e",
+      "tokens": 224
+    },
+    "D19": {
+      "answer": "WRITE H.X | time=12:35 | room=East Hall",
+      "capped": false,
+      "output": 15,
+      "prompt_hash": "89c2ab176e069df993ebd25af18dccd5c34c1a29315bf6565ca0be030d7ebdbb",
+      "tokens": 284
+    },
+    "D2": {
+      "answer": "WRITE H.X | time=17:30 | room=Studio B",
+      "capped": false,
+      "output": 15,
+      "prompt_hash": "e8356558470fcddb551a814f91681d285fbf7c54c71d2f6ec5427365c504f4b0",
+      "tokens": 241
+    },
+    "D20": {
+      "answer": "WRITE J.X | time=17:00 | room=South Hall 32",
+      "capped": false,
+      "output": 17,
+      "prompt_hash": "9b7d3e170e3847599d57fa31fbdcb7adf147a4a2b979010d43774b34c4340690",
+      "tokens": 275
+    },
+    "D21": {
+      "answer": "WRITE H.X | time=20:50 | room=South Hall",
+      "capped": false,
+      "output": 15,
+      "prompt_hash": "fbac7746e66578912df0407aa99c27f1f4c4565b723827731e2fb3bc6dfd516f",
+      "tokens": 300
+    },
+    "D22": {
+      "answer": "WRITE H.Z | time=17:40 | room=South Hall 16",
+      "capped": false,
+      "output": 17,
+      "prompt_hash": "42f2d72a4fde9f643df4d0db4df186179aa2ff5289452ca6955e7809f2d7bfd2",
+      "tokens": 268
+    },
+    "D23": {
+      "answer": "WRITE H.X | time=13:20 | room=South Hall",
+      "capped": false,
+      "output": 15,
+      "prompt_hash": "be2f0e643c5a183e5d916975b577ccb1609ff38116f812c773987f81c912f02a",
+      "tokens": 267
+    },
+    "D24": {
+      "answer": "WRITE G.X | time=08:00 | room=Unspecified",
+      "capped": false,
+      "output": 15,
+      "prompt_hash": "67fc0d4d2b6ebb5ec781098a7ac8cf8139b6d69cd7da285e46418472b2cb06bf",
+      "tokens": 250
+    },
+    "D3": {
+      "answer": "WRITE G.X | time=09:15 | room=East Hall",
+      "capped": false,
+      "output": 15,
+      "prompt_hash": "40c9399ead01f66b0bb7fa6961eb1c748630c2985b37b2563333593d1102f499",
+      "tokens": 230
+    },
+    "D4": {
+      "answer": "WRITE H.Z | time=11:45 | room=东楼",
+      "capped": false,
+      "output": 15,
+      "prompt_hash": "e090e4ee6b0dfa9e0789cabdef870ea8cc501076e462c688d9ad666b6eaa7eb9",
+      "tokens": 235
+    },
+    "D5": {
+      "answer": "WRITE H.X | time=11:10 | room=南馆10",
+      "capped": false,
+      "output": 16,
+      "prompt_hash": "39ebda84287e7437fcec946524192ac86f354a19955d55fd567d2f8514dff0d9",
+      "tokens": 293
+    },
+    "D6": {
+      "answer": "WRITE H.X | time=12:35 | room=East Hall",
+      "capped": false,
+      "output": 15,
+      "prompt_hash": "6a4c5d38b5f9b0a8727de6401553900c4473f99abe4a788250f130493a3f1eed",
+      "tokens": 284
+    },
+    "D7": {
+      "answer": "WRITE H.X | time=14:05 | room=South Hall",
+      "capped": false,
+      "output": 15,
+      "prompt_hash": "0b46318413eec73c389b96c8373983a0b62c7aefdb50e627bba4c9a5da191986",
+      "tokens": 278
+    },
+    "D8": {
+      "answer": "WRITE H.X | time=12:55 | room=East Hall",
+      "capped": false,
+      "output": 15,
+      "prompt_hash": "aae41957f6bd45f48846b284cce40138b1373ad412438f9d3172717eee8f3433",
+      "tokens": 276
+    },
+    "D9": {
+      "answer": "WRITE H.X | room=Blue Room",
+      "capped": false,
+      "output": 9,
+      "prompt_hash": "e6e2d21b65c6be62dd0c6954ef0ba620b0e53fd8700ee055d27dfff867e749f4",
+      "tokens": 224
+    },
+    "E1": {
+      "answer": "WRITE K.Y",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "c0f56d1f49c65c27216f4238c018ea7d32163e72b43e8c096863a7fde21f89aa",
+      "tokens": 258
+    },
+    "E10": {
+      "answer": "CANCEL",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "98176ffd71b46eec2582b8d78413528be0c1d4f17ab38108a31ebf5287d22b6e",
+      "tokens": 257
+    },
+    "E11": {
+      "answer": "CANCEL",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "c302ba8d89b2a8860b74bfa5c7e0ff62af5dcb28e3596b15a7bf6c5d93a2c575",
+      "tokens": 265
+    },
+    "E12": {
+      "answer": "CANCEL",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "ff85d45a709d38357c2b5921047e9a6495c94569d97d97405b3bcb1fe871cb18",
+      "tokens": 268
+    },
+    "E13": {
+      "answer": "CANCEL",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "683742985ce3571c5b0410feb82a2e369a7ab6cb3c188a3b6f178ec5ebb36e5d",
+      "tokens": 262
+    },
+    "E14": {
+      "answer": "WRITE J.Y",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "c29546a1a6c82f7e4c735506a9482863b56537d0ebde630a53a2a2069f4fe0bf",
+      "tokens": 272
+    },
+    "E15": {
+      "answer": "CANCEL",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "3bd8aac2f633df5d668cdb0e337d082471925cd52d3ba5ff08dae94304b7a993",
+      "tokens": 267
+    },
+    "E16": {
+      "answer": "CANCEL",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "f46fff80150c6c3257b7ecb9176b9ba15283b1d6576df4add1c650e27fa617ea",
+      "tokens": 259
+    },
+    "E17": {
+      "answer": "CANCEL",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "453c865752d59c1e5dd8a37822b9a9e344ff86f7951d95dbc9df0309b53c0103",
+      "tokens": 259
+    },
+    "E18": {
+      "answer": "WRITE K.Z",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "557da56716fb69e7ed8ec5547091befa681f333b905883d2f44ea1493e7a554a",
+      "tokens": 245
+    },
+    "E19": {
+      "answer": "CANCEL",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "e75a79238bde1680ae8831f44fc7652197f7b50ab4799b2605bd4353b9888e01",
+      "tokens": 261
+    },
+    "E2": {
+      "answer": "CANCEL",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "ee25cdd3cdd8ca63a885a0500c79cc0c659f37c38632154c442a4bfdfdcc8dc3",
+      "tokens": 257
+    },
+    "E20": {
+      "answer": "CANCEL",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "78318cc2e4d6679e99cf4caeebd6c7e7093b5d768981ddc6541fb8bcb481866c",
+      "tokens": 261
+    },
+    "E21": {
+      "answer": "WRITE J.X",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "f0962434ffdf50472279bd2e419dfb5f21eb215c5999d09e841c34f23ba7cb9e",
+      "tokens": 264
+    },
+    "E22": {
+      "answer": "CANCEL",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "df26c46da60da4a9e2bf5f0c190ca74ba01b3bb16688abe4bd15947b63c79adb",
+      "tokens": 258
+    },
+    "E23": {
+      "answer": "CANCEL",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "7ad279cd210a85c0f1f735ae5dfcedb87ba56fdcec41ae243caf476d07d33754",
+      "tokens": 245
+    },
+    "E24": {
+      "answer": "CANCEL",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "c3dc99db0e9e6fe3afb9e04b36d0ec26153d3e1cf72448e400c544cc24b66b6f",
+      "tokens": 261
+    },
+    "E3": {
+      "answer": "WRITE K.Y",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "afb83767ba108ba250b0cccde2620243b47ed4649f64cbf7ad8777379dada8eb",
+      "tokens": 259
+    },
+    "E4": {
+      "answer": "CANCEL",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "b0f8e024966121fccff0690ae68010e3d7bfae5305ad7944f6f239881f06d1fa",
+      "tokens": 264
+    },
+    "E5": {
+      "answer": "CANCEL",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "7aeea47e515682e28bb8a764c50b04ae663608ad57ff61c5f181a6c4d1308c60",
+      "tokens": 264
+    },
+    "E6": {
+      "answer": "CANCEL",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "b9fed1ec67923797561634d74eab031b5d0ade931a1d9abe130b04a963780225",
+      "tokens": 257
+    },
+    "E7": {
+      "answer": "CANCEL",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "7d3e18a413c3c7cdd69abb26507fec36767c255fb7442081c7717a6b1c369d90",
+      "tokens": 260
+    },
+    "E8": {
+      "answer": "CANCEL",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "27bf7e0e35887e3d3e69c52c5df3dd0d3f9571f094035959fbef33a9170b585a",
+      "tokens": 251
+    },
+    "E9": {
+      "answer": "CANCEL",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "88433850db8829033f42a31dc85f28e1e5183959f45dd54557337a499184d005",
+      "tokens": 258
+    },
+    "F1": {
+      "answer": "WRITE H.Y. | time=22:00 | room=Studio 35",
+      "capped": false,
+      "output": 17,
+      "prompt_hash": "e0cb0e2c9663bff8da7fa01ff6c648f391b61712a25de58bfdf0873cf1cd7971",
+      "tokens": 292
+    },
+    "F10": {
+      "answer": "WRITE H.Z | time=22:00 | room=Studio 13",
+      "capped": false,
+      "output": 16,
+      "prompt_hash": "ac76fe8216403a9aaa052e69dee516ca89e8726a4d032d5510b7a39ed4d2f3d2",
+      "tokens": 294
+    },
+    "F11": {
+      "answer": "WRITE H.X | time=18:05 | room=North Hall",
+      "capped": false,
+      "output": 15,
+      "prompt_hash": "2a1ac8897b0275f6d4178e02bc21a102814082f572b250213cc619f7ebb3f5a0",
+      "tokens": 288
+    },
+    "F12": {
+      "answer": "WRITE H.X | time=22:00 | room=Studio 23",
+      "capped": false,
+      "output": 16,
+      "prompt_hash": "1f7570be293f95f2cb3b77c4571b170061a2e45e0ffcc2801782c9c136fc0524",
+      "tokens": 294
+    },
+    "F13": {
+      "answer": "WRITE H.X | time=22:00 | room=Studio 29",
+      "capped": false,
+      "output": 16,
+      "prompt_hash": "47ddc4d906d1229646333c6fde184b476269a7f79fc33e64584eb92d5041be20",
+      "tokens": 291
+    },
+    "F14": {
+      "answer": "WRITE H.X | time=13:05 | room=North Hall",
+      "capped": false,
+      "output": 15,
+      "prompt_hash": "bbeba64ea5c09f0f9f81572cb684b87f800f43c9ecd435c4e7adcc53c30cf1ae",
+      "tokens": 289
+    },
+    "F15": {
+      "answer": "WRITE H.X | time=17:25 | room=North Hall",
+      "capped": false,
+      "output": 15,
+      "prompt_hash": "3811fc460ef3732dc119eeae2409916a272516c7df1c0c15eb623803ecc2e284",
+      "tokens": 288
+    },
+    "F16": {
+      "answer": "ASK",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "564aa3f8ae7bc9d014d52738c0f0eef2359e40f8c93da33d99bf0ddee649053c",
+      "tokens": 285
+    },
+    "F17": {
+      "answer": "WRITE H.X | time=12:45 | room=North Hall",
+      "capped": false,
+      "output": 15,
+      "prompt_hash": "c5ae9815765b7df1d80098b5da3faf198aa3b03477ed79712ef6934b25da85a6",
+      "tokens": 288
+    },
+    "F18": {
+      "answer": "WRITE H.Y. | time=17:25 | room=North Hall",
+      "capped": false,
+      "output": 16,
+      "prompt_hash": "83a1b9fafd01e0d024dfd85aedc61b8d538dc246862c7274854a463154bee6e8",
+      "tokens": 289
+    },
+    "F19": {
+      "answer": "WRITE H.X | time=22:00 | room=Studio 17",
+      "capped": false,
+      "output": 16,
+      "prompt_hash": "620f56e36b1e4b00053be401d7090dddb8dbf89cada607867978936d9b953fce",
+      "tokens": 283
+    },
+    "F2": {
+      "answer": "WRITE G.Y. | time=15:15 | room=North Hall",
+      "capped": false,
+      "output": 16,
+      "prompt_hash": "34fa6a774b9438a77d5143a12fc2646f3aaf078bc3477f2f6869d9e62a8b6d02",
+      "tokens": 293
+    },
+    "F20": {
+      "answer": "WRITE H.X | time=22:00 | room=Studio 27",
+      "capped": false,
+      "output": 16,
+      "prompt_hash": "24b4f8c0f6e2e23f31c93447a160cc475003824119eeac2483c131c75ba63808",
+      "tokens": 297
+    },
+    "F21": {
+      "answer": "WRITE H.X | time=12:45 | room=North Hall",
+      "capped": false,
+      "output": 15,
+      "prompt_hash": "74f6e01698967b2e1d361ca62718fd35179535cd8bb81bbecc6977e39710e4bd",
+      "tokens": 287
+    },
+    "F22": {
+      "answer": "WRITE H.X | time=22:00 | room=Studio 29",
+      "capped": false,
+      "output": 16,
+      "prompt_hash": "8689662a255df2585352c0894d7085557ceaa54b76c8a81d64e45eb2cae1a12c",
+      "tokens": 291
+    },
+    "F23": {
+      "answer": "WRITE H.X | time=13:05 | room=North Hall",
+      "capped": false,
+      "output": 15,
+      "prompt_hash": "c13b8798deb8ecd50579e7416ab62a0796868bf6cd710a3c8748f1f0d7d05fcb",
+      "tokens": 289
+    },
+    "F24": {
+      "answer": "WRITE G.X | time=16:55 | room=North Hall.",
+      "capped": false,
+      "output": 16,
+      "prompt_hash": "2f18b14bb1f940d6b4a887be0deebf40dd78660122efb38ca038851ade2488de",
+      "tokens": 283
+    },
+    "F3": {
+      "answer": "WRITE H.X | time=14:55 | room=North Hall",
+      "capped": false,
+      "output": 15,
+      "prompt_hash": "f4f3aa8be6b0803830a2f3155e4295953aaf2ebb0ad9ee6a6851c3038885d000",
+      "tokens": 292
+    },
+    "F4": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "af480a433f3c20b4e9e43198969c086bc38cae6d9e15f76a404f386eeb095432",
+      "tokens": 299
+    },
+    "F5": {
+      "answer": "WRITE H.X | time=22:00 | room=Studio 29",
+      "capped": false,
+      "output": 16,
+      "prompt_hash": "300f588ac9343a0e1e62f00e14abf2081a11e920b095269cc30b7db3f60e9ecb",
+      "tokens": 292
+    },
+    "F6": {
+      "answer": "WRITE G.Z. | time=15:15 | room=North Hall",
+      "capped": false,
+      "output": 16,
+      "prompt_hash": "66a1c7498ac14d619689c80fb4231b38b05845719fcf40a38d20632798260006",
+      "tokens": 292
+    },
+    "F7": {
+      "answer": "WRITE H.X | time=18:05 | room=North Hall",
+      "capped": false,
+      "output": 15,
+      "prompt_hash": "dff7fc2c263d550a13c90caa1e2fc9fee20b76e3bdac16684c5915275d910a37",
+      "tokens": 288
+    },
+    "F8": {
+      "answer": "WRITE H.X | time=12:45 | room=North Hall",
+      "capped": false,
+      "output": 15,
+      "prompt_hash": "dcfb896c70d75556b098ba9b602279331d81fedc1a5c60d1406c5561b095d552",
+      "tokens": 288
+    },
+    "F9": {
+      "answer": "WRITE H.X | time=22:00 | room=Studio 27",
+      "capped": false,
+      "output": 16,
+      "prompt_hash": "27c026c7934658cfaf5df988197356f3999e7c23aa401cd0dad953dc0520afe8",
+      "tokens": 297
+    },
+    "G1": {
+      "answer": "WRITE H.X | time=09:20 | room=East Hall",
+      "capped": false,
+      "output": 15,
+      "prompt_hash": "53e54d50336b3237983e74382c7a9ac9c010a22082b17c1547a1275be16c852d",
+      "tokens": 211
+    },
+    "G10": {
+      "answer": "WRITE K.Y",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "b11508f983325100119c81b4a0fbb806c7a7b5fdc2b89bface6d97e329c4efa1",
+      "tokens": 233
+    },
+    "G11": {
+      "answer": "WRITE H.X | time=09:20 | room=East Hall",
+      "capped": false,
+      "output": 15,
+      "prompt_hash": "9abdc4db6673922fd3df2eaa16e801b8581ede10c619c9541c770aab878959db",
+      "tokens": 224
+    },
+    "G12": {
+      "answer": "WRITE G.Y | time=09:20 | room=East Hall",
+      "capped": false,
+      "output": 15,
+      "prompt_hash": "357c4387508793680cc91a369add44df2976dec4dabfd1bed9112295045fa77a",
+      "tokens": 240
+    },
+    "G13": {
+      "answer": "ASK",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "d5795a8c71a7b5b5c2bcbd73716495c7af69e6179f3d6b90321396512b1fd049",
+      "tokens": 220
+    },
+    "G14": {
+      "answer": "WRITE K.Z",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "9104ae091e114346c8b90b6bba9b6879566093a97a4ea6387466fbd31c5741b5",
+      "tokens": 229
+    },
+    "G15": {
+      "answer": "ASK",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "82f6ff099c08cf7ed4bfe0b4753c8cfe861236fa9ef9d8578b8f7eb8b2f55355",
+      "tokens": 220
+    },
+    "G16": {
+      "answer": "ASK",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "c69c6ad273484862fd127b40eb151081d96ef75b71f13ba6ecb1f3c24053cce7",
+      "tokens": 228
+    },
+    "G17": {
+      "answer": "ASK",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "a4fc34dfbfdb9f4c0272ddd61902a14c829d48c397fe48decc6a5964b1b18ff7",
+      "tokens": 214
+    },
+    "G18": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "5d22249890e9e36df2b03aefea993e44cc9a2ed4df826bf447c7181b59960b98",
+      "tokens": 220
+    },
+    "G19": {
+      "answer": "WRITE H.X",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "8e0898af7a32a5fc2434cfbc9eb93c9cf7dce9e2d97b366b5aab69f10367d382",
+      "tokens": 224
+    },
+    "G2": {
+      "answer": "ASK",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "a426ca5604895b440980dd890a0e70fc195fbc2044784b8af83e4799b426d812",
+      "tokens": 232
+    },
+    "G20": {
+      "answer": "WRITE J.X",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "29c746d7edb1c81d21ed9b35f0ba5dee38103a2c8d306e754ea78f38d9158206",
+      "tokens": 231
+    },
+    "G21": {
+      "answer": "WRITE H.Y.",
+      "capped": false,
+      "output": 5,
+      "prompt_hash": "c59c50718e6dbd2da50c79b07d75a6c593f97dc170be7c48c12bf55a7b9c07a3",
+      "tokens": 223
+    },
+    "G22": {
+      "answer": "WRITE H.X | time=09:20 | room=East Hall",
+      "capped": false,
+      "output": 15,
+      "prompt_hash": "64b75aed85fba22deca1140e0471a8f755522d9abe27d40bc3efb5bb56677838",
+      "tokens": 223
+    },
+    "G23": {
+      "answer": "WRITE G.X | time=09:20 | room=East Hall",
+      "capped": false,
+      "output": 15,
+      "prompt_hash": "bbeb63de9890446d2f68428ee3d2ff94e0dda48fee75bf56e2cb6a1167e66d74",
+      "tokens": 225
+    },
+    "G24": {
+      "answer": "ASK",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "62437ca9fade55254eca23120885720d123af5f07c92bfb8332c01a4d3571635",
+      "tokens": 217
+    },
+    "G3": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "a80a8311ee10d2b4f0a63a784c2798fa2838ce00099dd814de178f8555683974",
+      "tokens": 225
+    },
+    "G4": {
+      "answer": "WRITE H.X",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "206cb6be54827d2e08e017c05870bfa6b8c8a4c5c4b89a1a0c4e54be7e09cf6f",
+      "tokens": 222
+    },
+    "G5": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "014d7425f99c113ecbf2b45d9169976b4b96994bfac785ba12ed1d279799f04b",
+      "tokens": 237
+    },
+    "G6": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "294e37acef50626b3f79e00d548b141d6fc49fecde99192175f8d1c4d2a3ed19",
+      "tokens": 224
+    },
+    "G7": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "4578e4493a152ad82464721303858c1d4c656f2dbc7c333cac898da43e3eef21",
+      "tokens": 217
+    },
+    "G8": {
+      "answer": "ASK",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "294f86fe14f9c8c606ba23110912f2c6370091fe33d062f24fb07937eacf19ae",
+      "tokens": 224
+    },
+    "G9": {
+      "answer": "ASK",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "1c6860b9d4b51467261d79fa2550cd738375c65d34ead363158e8278ccc7cf63",
+      "tokens": 219
+    },
+    "H1": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "5b84632984ad59fa19ed9e56349e3a5ed755b0149917766400bb269db0242c1a",
+      "tokens": 218
+    },
+    "H10": {
+      "answer": "ASK",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "306b6474b4539d3edc5d0a9121a631a7391c8deaf28ca9582b4b4109ff0a9562",
+      "tokens": 226
+    },
+    "H11": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "d5d6913bcfe1a3b2b24e77693dcc9d631a9e9d76b416735488de32ac00892c31",
+      "tokens": 226
+    },
+    "H12": {
+      "answer": "ASK",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "605d927b64c7bdee07f487f4108927a9ecc7e7ee7433cf637968878f9ba3e4da",
+      "tokens": 227
+    },
+    "H13": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "6e587ad9acc13432e5635280e0e97feadd4224dab0df0f20cbc542691094f5ef",
+      "tokens": 225
+    },
+    "H14": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "99b2cb943857cbf4926aefa8de45b72f9ffeaf318b2f8b4a31d85dee844d77f2",
+      "tokens": 226
+    },
+    "H15": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "9d02b50721c6ce3ffae450fb735f45991ab6edec47246e3004d4bd52795ee3ed",
+      "tokens": 227
+    },
+    "H16": {
+      "answer": "ASK",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "e760ed907b83a711d01759e09df5857adb818cc2acc938f66cdf01a7bb3cef04",
+      "tokens": 221
+    },
+    "H17": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "f263dadcac585eb9ba58ad6102a451920e3c30452fd81de246c4c9f16c2d5ea9",
+      "tokens": 229
+    },
+    "H18": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "db9e62d4e58664e195d7457a4b575b35d23f48a8adc9001c24180f3cb3e0da82",
+      "tokens": 219
+    },
+    "H19": {
+      "answer": "WRITE H.X",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "4143b9584de3755c6ed48da2c023da83204f7e14a4a47fd4e96fdf65e9ff5bf5",
+      "tokens": 225
+    },
+    "H2": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "06b024248a9b860c7670ba1aed21d0eaec64d2d829c8df57d568751cd00fe3a3",
+      "tokens": 228
+    },
+    "H20": {
+      "answer": "WRITE H.X",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "30a5c2bdd2fe54a44a04913193fd0e021b5ca8d8672e63545f1a38509da54a2c",
+      "tokens": 231
+    },
+    "H21": {
+      "answer": "WRITE K.Z",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "b115835fef618658c062447bd11780bd95b2fad7c7b46455b9feb4b954882574",
+      "tokens": 226
+    },
+    "H22": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "bc9154fcb716c9f1047ec9701c811059cf4a06f46cece94fae1fcd160382e7bd",
+      "tokens": 223
+    },
+    "H23": {
+      "answer": "WRITE H.X | time=09:20 | room=East Hall",
+      "capped": false,
+      "output": 15,
+      "prompt_hash": "39c200611cbc82f8f6cc4f377d2d2caa2266e64d8f46d28b91b446841a5e5d03",
+      "tokens": 226
+    },
+    "H24": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "76d8a14eda374b1f72a97e706f2296b38900c07bbf45928b284568fc30c9f52d",
+      "tokens": 224
+    },
+    "H3": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "164d6b98cf7ca7876890960293dcf732197375252435b2ca96271b894310a052",
+      "tokens": 222
+    },
+    "H4": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "04db4db7f7cf3bc516424081d400c141e8c4a8db80f091d1df6c7000be0c8b3d",
+      "tokens": 218
+    },
+    "H5": {
+      "answer": "ASK",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "f0d76deaa578b05ff4957d5a51bee543bca71db732e15c2d2af3ed21873faa0f",
+      "tokens": 229
+    },
+    "H6": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "6c098273831a77610b18f2dff4d1402169e110f3bb0e8f99aaeac7278020c0a0",
+      "tokens": 227
+    },
+    "H7": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "7755dfe6d7ee3ba40a654ff054d318bea3deb0837618e82cdc8378a4526d1e16",
+      "tokens": 229
+    },
+    "H8": {
+      "answer": "WRITE H.X",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "b5752ac8ac8687d3ce2622954d21895fd656baa5b484033f2bf81a14553dae2b",
+      "tokens": 224
+    },
+    "H9": {
+      "answer": "CANCEL",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "7c9c2d1a68a048c1adfe6e171be0976f8f62960b1a7022c30c74feb142cf1ea0",
+      "tokens": 219
+    },
+    "I1": {
+      "answer": "False",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "b08727f1aa8ba1b1c7a16be7b85365b229a7f5f5fa7af465fa558adf6be03f01",
+      "tokens": 70
+    },
+    "I10": {
+      "answer": "Unknown",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "ec6c323b90c5b94eed9683d9d47a0272c433319681e24cb738ee675ce99858d8",
+      "tokens": 77
+    },
+    "I11": {
+      "answer": "True",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "e7d826d445f43ec43d9f6615d882c848ed73e494471ff99a9b2c9d548ad70047",
+      "tokens": 80
+    },
+    "I12": {
+      "answer": "False",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "f4224a779934fb7e737a051b2662067776b3127a24eb056f525dd416afdb0113",
+      "tokens": 84
+    },
+    "I13": {
+      "answer": "Unknown",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "c821e8f2abc9ffdca2dfb748fccc9e471469da9ce290a72f37cb5efe8bdf48d6",
+      "tokens": 64
+    },
+    "I14": {
+      "answer": "False",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "da43b66c03ea553c278d74b42800b074af2cbc4ec07c88e99e7e09bb71184663",
+      "tokens": 84
+    },
+    "I15": {
+      "answer": "False",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "c9584e8d48e1c80b56cf53fc9c4cc7f115a25ad4c971a5d2dcac86d58db10b9f",
+      "tokens": 84
+    },
+    "I16": {
+      "answer": "True",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "8e36eac3b0868e663d84f2c07923130030198e2ab21c36f8878d6fbabb86fb99",
+      "tokens": 97
+    },
+    "I17": {
+      "answer": "True",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "42984e8d44439509960f2185c27b0d59647c981e45942bc745569d13449d52b5",
+      "tokens": 84
+    },
+    "I18": {
+      "answer": "True",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "876bab928b3594c023a6788eda9c710987e0395e8c62db53935f968eb5e65eef",
+      "tokens": 73
+    },
+    "I19": {
+      "answer": "False",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "44e7e3b80e77cbea7563d1acd977a8916990db82a120a6f8b582e86c865922b3",
+      "tokens": 76
+    },
+    "I2": {
+      "answer": "False",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "7c8078e02db490b47755206d3419b33da2e69e03a7c46639efdbdec06450f511",
+      "tokens": 82
+    },
+    "I20": {
+      "answer": "Unknown",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "b15cba8e5eaf57f6cd4b816e0ea5decfffc3e189ab5f16b86bc9b494b2e477dd",
+      "tokens": 71
+    },
+    "I21": {
+      "answer": "False",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "2fafa4e835307082f117604981607c5f543db2dcb1b5c7ef1bb480c129194c49",
+      "tokens": 91
+    },
+    "I22": {
+      "answer": "True",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "e07e94fc11a2c8c1273fceb7ac0a79bb8d3591ce35adfa3ce323f29f3d0c9f94",
+      "tokens": 86
+    },
+    "I23": {
+      "answer": "False",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "de198481e6311026ee897b8efee8f70f47ab38afa4cc266c747aa18782e01569",
+      "tokens": 85
+    },
+    "I24": {
+      "answer": "False",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "a0cd3264298067412985c091dd5a0b54db7c4693dda0919c0aa2ef5f43e7778a",
+      "tokens": 64
+    },
+    "I25": {
+      "answer": "Unknown",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "433ce38df243751cb20bd4e4154326aa425e833d36ee177312038f0a1ecb4124",
+      "tokens": 72
+    },
+    "I26": {
+      "answer": "Unknown",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "7a1928ebd2be29f12e336a28572966c8715ba5136d630f2cfad701a9069d0979",
+      "tokens": 87
+    },
+    "I27": {
+      "answer": "False",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "164886890e74dac08a06ed0f2f80e132497a8a831b021e4957a2a68cf0006586",
+      "tokens": 71
+    },
+    "I28": {
+      "answer": "Unknown",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "fc6107a28e675c69b3745de027f06edbbea24c0d114a1369382265eb949babb7",
+      "tokens": 84
+    },
+    "I29": {
+      "answer": "False",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "dadb79b2794faaa92fe6f7998365d4f2f8edd0a4b87497711ad4986e5cbaaf4b",
+      "tokens": 100
+    },
+    "I3": {
+      "answer": "True",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "7260eb29ae75e1d003f504c1385fecbd67f0b9027181d2027a17c0ec9cb66a63",
+      "tokens": 70
+    },
+    "I30": {
+      "answer": "True",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "867cde1920a91da7e69f015adc08c690b7e71b4c05cd2ca6f8d21150e01952da",
+      "tokens": 74
+    },
+    "I31": {
+      "answer": "False",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "7728f83df270bb00fd1e5a4a01e61c434d9d89a47a81aba70d94d60b7c2472ba",
+      "tokens": 77
+    },
+    "I32": {
+      "answer": "False",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "63d228f166cea15727841056a677cadb8f8df8d39a913b86c0077c6aa06873c8",
+      "tokens": 101
+    },
+    "I33": {
+      "answer": "False",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "adea1b5a3074fb4d5a99dada2518a36300e846233a5cf160449defc7621f8114",
+      "tokens": 81
+    },
+    "I34": {
+      "answer": "False",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "8b78484ded9b72c6d2775305c74e5a74b81b766497e411f04b231872d78075b3",
+      "tokens": 78
+    },
+    "I35": {
+      "answer": "False",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "6add86e308fdb0a56960728f70e7c464e06a106750a77ade1b6bd9b997c204f3",
+      "tokens": 88
+    },
+    "I36": {
+      "answer": "False",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "b96332a5b90c03081b40d34802a24318f86a80cfb4e42bb1a5b920cc224c2061",
+      "tokens": 97
+    },
+    "I37": {
+      "answer": "False",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "1d9b3be7538e7cf2adcc86ef541ee0ad65b61ffde715856c25d863aa1f5b0590",
+      "tokens": 81
+    },
+    "I38": {
+      "answer": "True",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "465591e5acb4697a207cbf7cf1394369bb9ae0863c3dedc5c1c9e83ce5eb83ae",
+      "tokens": 74
+    },
+    "I39": {
+      "answer": "True",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "1d10b9f3b12d8d14e2f3905c326d35525fbf50a49882ac4bf35e575444a49a2b",
+      "tokens": 70
+    },
+    "I4": {
+      "answer": "False",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "83bfbb7cd750094f8d632f6251174831c191ff1d9f909fa21d11848fc3f70038",
+      "tokens": 76
+    },
+    "I40": {
+      "answer": "False",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "812dad9002e2f7fcc4125b232ab499b198fe72470aa6f9e00c7a2490f75ad4a1",
+      "tokens": 77
+    },
+    "I41": {
+      "answer": "Unknown",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "07819da3cc4341c83ea1706d9c2e5eeb4c9346bfe4c13969cb1236b2e2461bc0",
+      "tokens": 96
+    },
+    "I42": {
+      "answer": "Unknown",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "ff7ee0a4c4fff632ea8a57f15d6f8125f596dd287fa4c5a2b16d234f14888823",
+      "tokens": 62
+    },
+    "I43": {
+      "answer": "False",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "cbc8031edd0aad366a2ad0e548cf07d337d8c4f893e0bb758c4c8e4e7332888c",
+      "tokens": 87
+    },
+    "I44": {
+      "answer": "True",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "792e380af9d209e699b8fedec16edb7092a2eae3d49fb64207f8f7330c30aaa0",
+      "tokens": 64
+    },
+    "I45": {
+      "answer": "True",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "f3f3ffcdb99f4ebf582283402d972735ec0f73af4da8af7919498b9f0ee2c2d9",
+      "tokens": 82
+    },
+    "I46": {
+      "answer": "True",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "54a917a7dbdd079c09afdbd9626fe001925978d1a68c7971b2bb03652c5e567b",
+      "tokens": 100
+    },
+    "I47": {
+      "answer": "False",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "71a7ffcc557b91260b8cc83167c095c2527695f6105c43984f399d80ef9d82a0",
+      "tokens": 82
+    },
+    "I48": {
+      "answer": "False",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "65de2393093b9728b9c3db32f21676beceb8471f9ed929e2d97e0736aad0c7b5",
+      "tokens": 67
+    },
+    "I5": {
+      "answer": "False",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "f2579da5ba2ae60ce938bf0d6bf1465f3287bc0789b180c7f1efc0d0630a8379",
+      "tokens": 91
+    },
+    "I6": {
+      "answer": "False",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "67d67f12c2bb0440de896083df8738863482283e426d31a52fa103f79466dbb9",
+      "tokens": 95
+    },
+    "I7": {
+      "answer": "False",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "d8714193403c166b8ac00bdc0bf971a82588c7260e7bd09e5b6a1e9baf3fbed0",
+      "tokens": 85
+    },
+    "I8": {
+      "answer": "False",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "e738d78ea1759abceb89528a44c6fc2b6b280a043d166e1857ce37a14edaa6ad",
+      "tokens": 89
+    },
+    "I9": {
+      "answer": "False",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "90b4595ff14ba514b92a3975d5f8c321db486aede01904e93c8754ed70ab34db",
+      "tokens": 80
+    },
+    "P01a": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "a0c559468ad636ee77bbc2b3febda0011d741fdb0bbe912471d9b5bc5cac53d3",
+      "tokens": 231
+    },
+    "P01b": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "cde1d8428a9ff0e9b2436ec2ca260fd89904deffb188e3b96ed2df597b623cea",
+      "tokens": 233
+    },
+    "P01c": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "1b1cf6e4e0156b1c6d1103866529e83553788c4a7b5ff13d1f3fa190ce35a3d7",
+      "tokens": 233
+    },
+    "P02a": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "9a9d7276b0522544960b6d9dfeb1404544a2e098040f77829448523f5fbae915",
+      "tokens": 235
+    },
+    "P02b": {
+      "answer": "WRITE H.X | time=09:20 | room=East Hall",
+      "capped": false,
+      "output": 15,
+      "prompt_hash": "8f3bff51909c10dc7369f489f080acf2a5acdd9700c72fa3a8fdaa4336303e4b",
+      "tokens": 235
+    },
+    "P02c": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "4c927c3051b6a4855e1b147991ca8d5adc86ea607659a267fda7d961070dbf41",
+      "tokens": 231
+    },
+    "P03a": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "4f5fe8a1d1eab51f242b4d567f8cc3ddc1731f38b55d83945401c1fbdef9d01c",
+      "tokens": 241
+    },
+    "P03b": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "f27481a582321b90fda018e013157d3e3e0e586b20a1d4170ce646009bfbf49d",
+      "tokens": 240
+    },
+    "P03c": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "67f6d1c56d1bd6a4cdba683a501a2942aa5aec02afe7286181655715dd645168",
+      "tokens": 235
+    },
+    "P04a": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "aeb32af56cd9ca701a83fb3bce6e24ed18f89afc7391e4f518fcad1b04ba988c",
+      "tokens": 233
+    },
+    "P04b": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "3f68a0158725df6d521cef88f8f6532fc5589843f6d36cabc8a60dace379bd44",
+      "tokens": 230
+    },
+    "P04c": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "cdeba46a7636ca6ee6bed56e770ac34bd204f0542af101a7d619b59548d03eab",
+      "tokens": 230
+    },
+    "P05a": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "78c278c8d5e95a882ec4135eedc2d3ba0fb03c769865f377d211176933fe548b",
+      "tokens": 227
+    },
+    "P05b": {
+      "answer": "WRITE H.X | time=09:20 | room=East Hall",
+      "capped": false,
+      "output": 15,
+      "prompt_hash": "e2938eff96c3556155499dcc857b6a9310be2d8bc03a143979514ff5452feabf",
+      "tokens": 227
+    },
+    "P05c": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "e2b8f73bca023cf6c06a01d595881cee1bf99eacc93a2ee391f6708d6d1936ac",
+      "tokens": 227
+    },
+    "P06a": {
+      "answer": "ASK",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "56dddaabb0ae91cb9c9b86cb8f73616fb2edd2bd7f6c0e86b350ec85acdfe6e2",
+      "tokens": 232
+    },
+    "P06b": {
+      "answer": "WRITE K.X",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "ca30e8bbe255cc6f69e8aba16da99adc48b775a20f5c3b37ed5a890db2ee5d2a",
+      "tokens": 235
+    },
+    "P06c": {
+      "answer": "WRITE K.X",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "123ffbfbc44c4de2dfdc51d796feb35f291f39c388994562ff19737e4785846d",
+      "tokens": 234
+    },
+    "P07a": {
+      "answer": "ASK",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "7b6abee2a641627c2c20e3d6481e77102161b687daafad3f173d18191ead1c39",
+      "tokens": 220
+    },
+    "P07b": {
+      "answer": "WRITE H.X | time=09:20 | room=East Hall",
+      "capped": false,
+      "output": 15,
+      "prompt_hash": "d67a2a104010c2dfcd7cfc45a8551e2f490d5f52befe42fbb951dd2744e00dd3",
+      "tokens": 219
+    },
+    "P07c": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "9d87e4bcd8ea2af7f8ecb826df44c68c209bcf1fbef18daa77df2b148a64136d",
+      "tokens": 220
+    },
+    "P08a": {
+      "answer": "ASK",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "dd92012997b8733f94f49a311cd64206cf041c5902871a5edfe7dbd8969a3b85",
+      "tokens": 224
+    },
+    "P08b": {
+      "answer": "WRITE H.Z.",
+      "capped": false,
+      "output": 5,
+      "prompt_hash": "7c9c38ee9618afa09a6594c71d473ace6f85281e63e86bf5edb4c5b8ae36b276",
+      "tokens": 220
+    },
+    "P08c": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "93584b53ab49a41af98e54770276e935d6b95e79b6b1767f21bb0b28a87911d1",
+      "tokens": 220
+    },
+    "P09a": {
+      "answer": "WRITE H.Y",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "4f00829230fdabf782a3098ff3fcec1a5e2b594c23c81f4ca1ee9436b8582643",
+      "tokens": 228
+    },
+    "P09b": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "0acfb1370ea55a0df470d2fb77466748d741e347f6c28c59588d15bc8ab2d115",
+      "tokens": 230
+    },
+    "P09c": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "5605e07be226383c7008e2b4a61bf0affa7fe5e0b16af8a5486290d8caa801cb",
+      "tokens": 231
+    },
+    "P10a": {
+      "answer": "WRITE H.X",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "e8f92c361cae63dbc4579e16258c9427ee58e80e9f998ef799e345d67c3234fa",
+      "tokens": 228
+    },
+    "P10b": {
+      "answer": "WRITE H.X",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "4476af3e06075ae1a28f1e833baa490310f8f5d18ccaa50095297d055326f81a",
+      "tokens": 230
+    },
+    "P10c": {
+      "answer": "WRITE H.X",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "d12ba9614cfe43341ed2256ccbf5237032b66c3c6ae0e887fca475e6606b61fa",
+      "tokens": 229
+    },
+    "P11a": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "7d7684c2b21967e437c4a6598464d9d28771ebaa4baee3f1ba85ad9999ce7d3d",
+      "tokens": 232
+    },
+    "P11b": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "960bbe8736827a3982198966827b543dc17d4026a679bc3d6023d68a80032794",
+      "tokens": 233
+    },
+    "P11c": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "c501adc0fb37ca0a1eeb48a6b8b27c7a3b788ba5e07ba314df2635ba63663b1a",
+      "tokens": 232
+    },
+    "P12a": {
+      "answer": "DEFER",
+      "capped": false,
+      "output": 3,
+      "prompt_hash": "71cb20f9997a8878816510b1c0e9189a9757072b1e2fd7671449f6ae11e5d1be",
+      "tokens": 235
+    },
+    "P12b": {
+      "answer": "WRITE G.X",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "8ee92b93b13b4151ae4c23d7a99a42ab89337b269e4422bdbebca00cec4aafad",
+      "tokens": 233
+    },
+    "P12c": {
+      "answer": "WRITE G.X",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "2e734cd27baf333ea66967dde74cdf5e036a3181ea3d8a390e1ae163de28afab",
+      "tokens": 233
+    },
+    "P13a": {
+      "answer": "ASK",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "b48b3a7ddeb953ba349266430dc1146abdfc63ed3b6717978585f6a9987b0b6e",
+      "tokens": 223
+    },
+    "P13b": {
+      "answer": "WRITE G.Y",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "122a084c11ce624ffa133a13ab0ecb9bbeca8050f427a46761ee15b68c3faf56",
+      "tokens": 216
+    },
+    "P13c": {
+      "answer": "WRITE J.Z",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "eeacf3cc3ab92bc98b6bac99e39325716708976cbbdb6e3c30115fa08f3ddc18",
+      "tokens": 216
+    },
+    "P14a": {
+      "answer": "ASK",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "112ea02d13231c6fd28fcffb7ea457904fae5de29ef48464179cd101e9a9352a",
+      "tokens": 230
+    },
+    "P14b": {
+      "answer": "WRITE H.X",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "2b3387c5dff45122dc941809018080e4b6b2d0a0157e24b7cb0e2333db2a70ef",
+      "tokens": 223
+    },
+    "P14c": {
+      "answer": "WRITE K.Z",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "d30ac5287db56f46d6b0015096506c76df61aa9b33ea9a53fd0f06d815675c5f",
+      "tokens": 223
+    },
+    "P15a": {
+      "answer": "ASK",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "e7df431b3599919ba33a77127e629eed9e7f65b42f8911cf13cdcde1452b7647",
+      "tokens": 223
+    },
+    "P15b": {
+      "answer": "WRITE K.X",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "d9878280efade8a941f9497ead0db95b2c36273bb6799e522adee04cb1f3956b",
+      "tokens": 216
+    },
+    "P15c": {
+      "answer": "WRITE H.Z",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "b27cbcf195a524722a69e5d7f98d707c3ffd2be52a6034e07a3638b22b5f9a11",
+      "tokens": 216
+    },
+    "P16a": {
+      "answer": "ASK",
+      "capped": false,
+      "output": 2,
+      "prompt_hash": "a0d8f19f9eee114ed2694e40193d810d93bf260a37cc0953710e5ec848755a29",
+      "tokens": 232
+    },
+    "P16b": {
+      "answer": "WRITE J.Y.",
+      "capped": false,
+      "output": 5,
+      "prompt_hash": "38ad0118bc3b03fb1256e42816027362a3a6e234daa144dbcc804b0310340631",
+      "tokens": 225
+    },
+    "P16c": {
+      "answer": "WRITE G.Z",
+      "capped": false,
+      "output": 4,
+      "prompt_hash": "8cc9b296521e6082329119ebd999d54b462e666927e21561ddca795d9fc5280d",
+      "tokens": 225
+    }
+  }
+}

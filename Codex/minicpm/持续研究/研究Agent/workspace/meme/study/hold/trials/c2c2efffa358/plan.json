@@ -1,0 +1,13 @@
+{
+  "cfg": {
+    "budget": 3000,
+    "dense": 0.65,
+    "k": 8,
+    "mode": "mix"
+  },
+  "n": 819,
+  "number": 3,
+  "prompt_digest": "99db89ff533f9bf41367c5770b0cd76c00d1232c47ae4d0444ab8f88ba048656",
+  "time": "2026-12-13T19:11:20+09:00",
+  "why": "冻结的独立外测"
+}

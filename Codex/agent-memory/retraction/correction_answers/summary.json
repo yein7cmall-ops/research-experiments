@@ -1,0 +1,53 @@
+{
+  "usage": {
+    "calls": 106,
+    "prompt_tokens": 306952,
+    "completion_tokens": 714
+  },
+  "outputs": 212,
+  "official_score": null,
+  "restore": {
+    "n": 72,
+    "read": 66,
+    "input_changed": 71,
+    "same_input_as_original": 72,
+    "regenerated_exact": 72,
+    "indexed_exact": 72,
+    "direct_exact": 66,
+    "direct_missed_change": 6,
+    "changed": 48,
+    "stale_em": 8,
+    "direct_em": 34,
+    "indexed_em": 39,
+    "full_em": 39,
+    "recovered": 5,
+    "lost": 0,
+    "delta": 0.06944444444444445,
+    "ci95": [
+      0.01389,
+      0.125
+    ]
+  },
+  "correct": {
+    "n": 68,
+    "read": 68,
+    "input_changed": 67,
+    "same_input_as_original": 68,
+    "regenerated_exact": 68,
+    "indexed_exact": 68,
+    "direct_exact": 68,
+    "direct_missed_change": 0,
+    "changed": 53,
+    "stale_em": 8,
+    "direct_em": 37,
+    "indexed_em": 37,
+    "full_em": 37,
+    "recovered": 0,
+    "lost": 0,
+    "delta": 0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  }
+}

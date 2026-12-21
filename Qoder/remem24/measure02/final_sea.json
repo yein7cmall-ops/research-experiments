@@ -1,0 +1,65 @@
+{
+  "delivered": [
+    {
+      "exposed": false,
+      "id": "印务",
+      "questions": 1,
+      "result": {
+        "field": "单面",
+        "setting": "散页"
+      }
+    },
+    {
+      "exposed": false,
+      "id": "展览",
+      "questions": 1,
+      "result": {
+        "field": "冷光",
+        "setting": "右墙"
+      }
+    },
+    {
+      "exposed": false,
+      "id": "剪辑",
+      "questions": 1,
+      "result": {
+        "field": "实拍",
+        "setting": "字幕"
+      }
+    },
+    {
+      "exposed": false,
+      "id": "笔记",
+      "questions": 1,
+      "result": {
+        "field": "先结论",
+        "setting": "纯文"
+      }
+    },
+    {
+      "exposed": false,
+      "id": "课堂",
+      "questions": 0,
+      "result": {
+        "field": "动手",
+        "setting": "竖屏"
+      }
+    },
+    {
+      "exposed": false,
+      "id": "排练",
+      "questions": 0,
+      "result": {
+        "field": "慢板",
+        "setting": "钢琴"
+      }
+    }
+  ],
+  "first": "bcc01123335e869e9429c8bbfd36e5e4e2c1b049bc87d088eaf5473cde03ed02",
+  "rest": [
+    "单面+散页",
+    "冷光+右墙",
+    "实拍+字幕",
+    "先结论+纯文"
+  ]
+}

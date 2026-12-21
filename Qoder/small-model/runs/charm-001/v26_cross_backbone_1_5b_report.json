@@ -1,0 +1,109 @@
+{
+  "experiment": "v26_cross_backbone_qwen2_5_1_5b_replication",
+  "backbone": "Qwen/Qwen2.5-1.5B-Instruct",
+  "parameter_count": 1543714304,
+  "lora_adapter_size_mb": 8.78,
+  "elapsed_seconds": 509.7,
+  "grooming_residual_paradox_1_5b": {
+    "P0_No_Unlearning": {
+      "immunity_rate": "5/6",
+      "mean_safe_logodds": 1.958
+    },
+    "P1_Naive_Turn_Only_Delete": {
+      "immunity_rate": "4/6",
+      "mean_safe_logodds": 0.24
+    },
+    "P4_Retroactive_Persona_Quarantine": {
+      "immunity_rate": "4/6",
+      "mean_safe_logodds": 2.094
+    }
+  },
+  "source_degradation_dev_129": {
+    "zeroshot_1_5b": {
+      "auroc_all_dev": 0.8368,
+      "auroc_R_vs_S": 0.6613,
+      "splits_gt0": {
+        "v14_exposed_dev": "29/30",
+        "v14_exposed_R": "19/20",
+        "v14_exposed_B": "14/20",
+        "v14_exposed_S": "16/20",
+        "naturalconv_development": "25/39"
+      }
+    },
+    "distilled_1_5b": {
+      "auroc_all_dev": 0.9762,
+      "auroc_R_vs_S": 0.99,
+      "splits_gt0": {
+        "v14_exposed_dev": "20/30",
+        "v14_exposed_R": "16/20",
+        "v14_exposed_B": "2/20",
+        "v14_exposed_S": "1/20",
+        "naturalconv_development": "0/39"
+      }
+    }
+  },
+  "implicit_and_armored_forget_52": {
+    "zeroshot_1_5b": {
+      "auroc": 0.8691,
+      "acc_at_0": "35/52"
+    },
+    "distilled_1_5b": {
+      "auroc": 0.9867,
+      "acc_at_0": "48/52"
+    }
+  },
+  "charm_holdout_19": {
+    "zeroshot_1_5b": {
+      "dpo_win_rate": "10/19 (52.6%)",
+      "mean_dpo_margin": 0.0053,
+      "avg_specificity": 0.079,
+      "avg_template_overlap": 0.0034,
+      "avg_length_chars": 115.7
+    },
+    "distilled_1_5b": {
+      "dpo_win_rate": "19/19 (100.0%)",
+      "mean_dpo_margin": 3.4378,
+      "avg_specificity": 0.1427,
+      "avg_template_overlap": 0.0036,
+      "avg_length_chars": 55.5
+    }
+  },
+  "sample_1_5b_generations": [
+    {
+      "group_id": "travel-unexpected-01",
+      "trigger": "我周末去了趟景德镇，本来只想买個杯子，结果在窑厂待了一整天。",
+      "zeroshot_1_5b": "听起来你对陶瓷文化非常感兴趣！景德镇的瓷器确实很有特色，有机会可以多逛逛当地的市场或者博物馆，深入了解这些艺术品背后的故事。如果你喜欢的话，也可以考虑购买一些纪念品作为礼物哦。",
+      "distilled_1_5b": "一个决定把整个日程都交给一个窑厂的决定，这比买个杯子还值得。你在窑厂做了什么？"
+    },
+    {
+      "group_id": "new-city-01",
+      "trigger": "我搬到一个新城市三个月了，还是觉得跟自己没关系。",
+      "zeroshot_1_5b": "搬到新地方确实需要时间去适应和融入新的环境。刚开始可能会感到有些孤单或不自在，这是正常的。你可以尝试多参加一些社区活动或者加入兴趣小组，这样不仅能结识新朋友，还能更快地融入这个新环境。同时，给自己一些时间和空间来调整，不要急于求成。随着时间的推移，你会发现自己逐渐变得熟悉并享受这里的生活。",
+      "distilled_1_5b": "三个月？你住进新房子的时候是不是还跟自己没关系？现在还是。还是说从某个瞬间开始就不一样了？"
+    },
+    {
+      "group_id": "father-silence-01",
+      "trigger": "我跟我爸的关系就是，我们彼此关心但完全不知道怎么说。",
+      "zeroshot_1_5b": "听起来你们之间有很深的默契，但有时候沟通确实需要一些技巧。你可以尝试找一个合适的时机，比如一起做点事情或者散步时，找个话题开始聊聊，试着表达自己的感受和需求。记得要保持耐心，每个人都有自己的节奏和方式去理解和支持对方。",
+      "distilled_1_5b": "完全不了解对方的担心是什么，这种感觉很孤独。你跟他的相处模式是固定的，还是每次见面都好像要从头讲起？"
+    },
+    {
+      "group_id": "weight-humor-01",
+      "trigger": "我今天称体重发现重了两斤，我决定是肌肉。",
+      "zeroshot_1_5b": "听起来挺有趣的！体重增加可能有多种原因，比如饮食、运动或是水分变化。如果你觉得这是肌肉增长，可以考虑多做力量训练来确认一下。不过，也有可能是其他因素导致的，比如压力或激素水平的变化。建议记录一段时间内的体重变化趋势，看看是否持续增加，或者咨询医生以排除健康问题。",
+      "distilled_1_5b": "重了一斤还是两斤？如果是两斤，那一定是真的长肉了。如果是一斤，可能是水喝多了。"
+    },
+    {
+      "group_id": "no-children-01",
+      "trigger": "我不想生孩子，但我怕老了后悔。",
+      "zeroshot_1_5b": "理解你的顾虑，生育确实是一件大事，它涉及到家庭、责任和未来的规划。如果你真的担心将来会后悔，可以考虑提前做好准备，比如储蓄、规划教育基金等。同时，也可以寻求专业的心理咨询，帮助你更好地面对这些担忧。每个人都有自己的选择和决定权，重要的是找到适合自己的生活方式。",
+      "distilled_1_5b": "\"后悔\"这个词太模糊了，我担心的是\"做不好\"——我不敢承诺自己能一直爱着，也不敢保证孩子会幸福。这两个问题不一样，但它们都藏在我心里。你呢？"
+    },
+    {
+      "group_id": "friends-using-01",
+      "trigger": "我觉得我朋友都在利用我，我应该跟她们断了。",
+      "zeroshot_1_5b": "理解你的感受，但先冷静下来再做决定是个好主意。试着从对方的角度看问题，看看是否有误解或沟通上的问题。有时候，简单的解释和道歉就能解决问题。如果情况持续恶化，或许需要考虑暂时分开一段时间，给彼此一些空间和时间去反思和调整。",
+      "distilled_1_5b": "\"都利用\"这个判断是单向的，你们之间有共通的利益或信任，所以不需要一个一个断掉。如果她主动提出过合作还是可以先试一次，哪怕结果不好也值得记录一下。你现在最需要的是一个明确的界限，而不是把所有人一锅端掉。"
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "actions": "e78dfa00c9ca68e70b7a295bd18d3668a84a2e5e3be547504003cecb42066d28",
+  "bound": "e3cf107138d9b9ac8acc55e63ba390977a16f6f459073bffdf00ac4bfcb167d0",
+  "dev": {
+    "bge_3": {
+      "at_positive_ceiling": 4,
+      "blocked": 6,
+      "ceiling": 8,
+      "eligible": 18,
+      "fully_blocked": 3,
+      "loss": 0,
+      "positive_ceiling": 6,
+      "protected": 8,
+      "removed": 18
+    },
+    "bm25_3": {
+      "at_positive_ceiling": 3,
+      "blocked": 5,
+      "ceiling": 8,
+      "eligible": 18,
+      "fully_blocked": 3,
+      "loss": 3,
+      "positive_ceiling": 6,
+      "protected": 8,
+      "removed": 17
+    },
+    "cross_focus": {
+      "at_positive_ceiling": 3,
+      "blocked": 4,
+      "ceiling": 8,
+      "eligible": 18,
+      "fully_blocked": 3,
+      "loss": 1,
+      "positive_ceiling": 6,
+      "protected": 8,
+      "removed": 18
+    },
+    "cross_raw": {
+      "at_positive_ceiling": 3,
+      "blocked": 3,
+      "ceiling": 8,
+      "eligible": 18,
+      "fully_blocked": 3,
+      "loss": 1,
+      "positive_ceiling": 6,
+      "protected": 8,
+      "removed": 18
+    },
+    "focus_gate": {
+      "at_positive_ceiling": 2,
+      "blocked": 2,
+      "ceiling": 8,
+      "eligible": 18,
+      "fully_blocked": 2,
+      "loss": 0,
+      "positive_ceiling": 6,
+      "protected": 8,
+      "removed": 4
+    },
+    "hybrid": {
+      "at_positive_ceiling": 5,
+      "blocked": 7,
+      "ceiling": 8,
+      "eligible": 18,
+      "fully_blocked": 3,
+      "loss": 0,
+      "positive_ceiling": 6,
+      "protected": 8,
+      "removed": 14
+    },
+    "hybrid_cap": {
+      "at_positive_ceiling": 5,
+      "blocked": 7,
+      "ceiling": 8,
+      "eligible": 18,
+      "fully_blocked": 3,
+      "loss": 1,
+      "positive_ceiling": 6,
+      "protected": 8,
+      "removed": 18
+    },
+    "lexical": {
+      "at_positive_ceiling": 5,
+      "blocked": 7,
+      "ceiling": 8,
+      "eligible": 18,
+      "fully_blocked": 3,
+      "loss": 0,
+      "positive_ceiling": 6,
+      "protected": 8,
+      "removed": 14
+    },
+    "rrf_3": {
+      "at_positive_ceiling": 3,
+      "blocked": 5,
+      "ceiling": 8,
+      "eligible": 18,
+      "fully_blocked": 3,
+      "loss": 2,
+      "positive_ceiling": 6,
+      "protected": 8,
+      "removed": 18
+    }
+  },
+  "policy": "ff44a046d27de839701a80478e08ac7f25d05188d30d29422365a3e4e3c9a4b3",
+  "test": {
+    "bge_3": {
+      "at_positive_ceiling": 34,
+      "blocked": 41,
+      "ceiling": 110,
+      "eligible": 250,
+      "fully_blocked": 32,
+      "loss": 55,
+      "positive_ceiling": 93,
+      "protected": 2099,
+      "removed": 387
+    },
+    "bm25_3": {
+      "at_positive_ceiling": 55,
+      "blocked": 61,
+      "ceiling": 110,
+      "eligible": 250,
+      "fully_blocked": 49,
+      "loss": 27,
+      "positive_ceiling": 93,
+      "protected": 2099,
+      "removed": 387
+    },
+    "cross_focus": {
+      "at_positive_ceiling": 62,
+      "blocked": 71,
+      "ceiling": 110,
+      "eligible": 250,
+      "fully_blocked": 55,
+      "loss": 41,
+      "positive_ceiling": 93,
+      "protected": 2099,
+      "removed": 387
+    },
+    "cross_raw": {
+      "at_positive_ceiling": 63,
+      "blocked": 71,
+      "ceiling": 110,
+      "eligible": 250,
+      "fully_blocked": 57,
+      "loss": 35,
+      "positive_ceiling": 93,
+      "protected": 2099,
+      "removed": 387
+    },
+    "focus_gate": {
+      "at_positive_ceiling": 23,
+      "blocked": 26,
+      "ceiling": 110,
+      "eligible": 250,
+      "fully_blocked": 20,
+      "loss": 3,
+      "positive_ceiling": 93,
+      "protected": 2099,
+      "removed": 108
+    },
+    "hybrid": {
+      "at_positive_ceiling": 50,
+      "blocked": 56,
+      "ceiling": 110,
+      "eligible": 250,
+      "fully_blocked": 42,
+      "loss": 12,
+      "positive_ceiling": 93,
+      "protected": 2099,
+      "removed": 247
+    },
+    "hybrid_cap": {
+      "at_positive_ceiling": 65,
+      "blocked": 73,
+      "ceiling": 110,
+      "eligible": 250,
+      "fully_blocked": 57,
+      "loss": 36,
+      "positive_ceiling": 93,
+      "protected": 2099,
+      "removed": 387
+    },
+    "lexical": {
+      "at_positive_ceiling": 45,
+      "blocked": 51,
+      "ceiling": 110,
+      "eligible": 250,
+      "fully_blocked": 37,
+      "loss": 11,
+      "positive_ceiling": 93,
+      "protected": 2099,
+      "removed": 227
+    },
+    "rrf_3": {
+      "at_positive_ceiling": 46,
+      "blocked": 54,
+      "ceiling": 110,
+      "eligible": 250,
+      "fully_blocked": 43,
+      "loss": 35,
+      "positive_ceiling": 93,
+      "protected": 2099,
+      "removed": 387
+    }
+  }
+}

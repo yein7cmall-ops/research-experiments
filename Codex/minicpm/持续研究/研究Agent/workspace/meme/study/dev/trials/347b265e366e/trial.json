@@ -1,0 +1,98 @@
+{
+  "cfg": {
+    "budget": 3000,
+    "k": 8,
+    "mode": "dense"
+  },
+  "key": "347b265e366e",
+  "n": 238,
+  "number": 2,
+  "prediction": "054ebd1b8e2ff5e7051b2a9f5d64fbc3d7161347b8d31eead10b020529b17b2c",
+  "reused": 30,
+  "score": {
+    "cost": {
+      "capped": 2,
+      "empty": 0,
+      "input": 147748,
+      "output": 4009,
+      "requests": 238
+    },
+    "count": {
+      "Abs": {
+        "after": 1,
+        "knew_but_failed": 16,
+        "n": 25,
+        "pass_both": 0,
+        "prior": 16,
+        "rejected": 1,
+        "trivial": 1,
+        "truncated": 0
+      },
+      "Agg": {
+        "after": 0,
+        "knew_but_failed": 20,
+        "n": 20,
+        "pass_both": 0,
+        "prior": 20,
+        "rejected": 6,
+        "trivial": 0,
+        "truncated": 2
+      },
+      "Cas": {
+        "after": 10,
+        "knew_but_failed": 21,
+        "n": 34,
+        "pass_both": 1,
+        "prior": 22,
+        "rejected": 3,
+        "trivial": 9,
+        "truncated": 0
+      },
+      "Del": {
+        "after": 1,
+        "knew_but_failed": 11,
+        "n": 20,
+        "pass_both": 0,
+        "prior": 11,
+        "rejected": 1,
+        "trivial": 1,
+        "truncated": 0
+      },
+      "ER": {
+        "after": 17,
+        "knew_but_failed": 3,
+        "n": 20,
+        "pass_both": 17,
+        "prior": 20,
+        "rejected": 3,
+        "trivial": 0,
+        "truncated": 0
+      },
+      "Tr": {
+        "after": 11,
+        "knew_but_failed": 9,
+        "n": 20,
+        "pass_both": 11,
+        "prior": 20,
+        "rejected": 2,
+        "trivial": 0,
+        "truncated": 0
+      }
+    },
+    "macro": 0.23823529411764707,
+    "n_after": 139,
+    "n_episodes": 20,
+    "n_total": 238,
+    "rates": {
+      "Abs": 0.0,
+      "Agg": 0.0,
+      "Cas": 0.029411764705882353,
+      "Del": 0.0,
+      "ER": 0.85,
+      "Tr": 0.55
+    }
+  },
+  "split": "dev",
+  "when": "2026-12-13T18:13:40+09:00",
+  "why": "先完成固定基准和第一条时序方案"
+}

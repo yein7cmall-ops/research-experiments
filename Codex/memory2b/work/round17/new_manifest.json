@@ -1,0 +1,8 @@
+{
+  "arithmetic_note": "The pre-run multiplication was wrong. The planned factors 24*2*4*2*2 yield 768 direct rows. Adding 24*2*2 linked gives 864. All planned combinations are retained. Corrected before inference.",
+  "code": "c8116198d1baac01f77f358c00bc1f190c41d05c6549eac5bcf4170b77ab0439",
+  "design": "5c740365ec7ef25b8582f6639d99f7246a29c9f9c5bbe398db7a8b223e1dfef3",
+  "inputs": "8d15b7bf024af31799d80492ac851e52c027859ee2593d38af8e48914ee6d0ae",
+  "labels": "381b702adf7603adf4c991c8c2deb621f3ac82ef68924a2b80835840c18bf9a0",
+  "source": "cdc28d953c38e07ec298abc04053484c42fef581ec4e1619069fee13eb60bc14"
+}

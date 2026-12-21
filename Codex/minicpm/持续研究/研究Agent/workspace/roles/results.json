@@ -1,0 +1,396 @@
+{
+  "audit": {
+    "first": {
+      "ambiguous": 190,
+      "asked": 0,
+      "both": 190,
+      "independent_pairs": 283,
+      "langs": {
+        "en": {
+          "ambiguous": 95,
+          "asked": 0,
+          "both": 95,
+          "missed": 0,
+          "n": 661,
+          "pair_total": 283,
+          "right": 237,
+          "selected": 661,
+          "should_ask_and_did": 0,
+          "wrong": 424
+        },
+        "zh": {
+          "ambiguous": 95,
+          "asked": 0,
+          "both": 95,
+          "missed": 0,
+          "n": 661,
+          "pair_total": 283,
+          "right": 237,
+          "selected": 661,
+          "should_ask_and_did": 0,
+          "wrong": 424
+        }
+      },
+      "missed": 0,
+      "n": 1322,
+      "pair_total": 566,
+      "right": 474,
+      "selected": 1322,
+      "should_ask_and_did": 0,
+      "wrong": 848
+    },
+    "last": {
+      "ambiguous": 190,
+      "asked": 0,
+      "both": 282,
+      "independent_pairs": 283,
+      "langs": {
+        "en": {
+          "ambiguous": 95,
+          "asked": 0,
+          "both": 141,
+          "missed": 0,
+          "n": 661,
+          "pair_total": 283,
+          "right": 282,
+          "selected": 661,
+          "should_ask_and_did": 0,
+          "wrong": 379
+        },
+        "zh": {
+          "ambiguous": 95,
+          "asked": 0,
+          "both": 141,
+          "missed": 0,
+          "n": 661,
+          "pair_total": 283,
+          "right": 282,
+          "selected": 661,
+          "should_ask_and_did": 0,
+          "wrong": 379
+        }
+      },
+      "missed": 0,
+      "n": 1322,
+      "pair_total": 566,
+      "right": 564,
+      "selected": 1322,
+      "should_ask_and_did": 0,
+      "wrong": 758
+    },
+    "length": {
+      "ambiguous": 190,
+      "asked": 0,
+      "both": 12,
+      "independent_pairs": 283,
+      "langs": {
+        "en": {
+          "ambiguous": 95,
+          "asked": 0,
+          "both": 6,
+          "missed": 0,
+          "n": 661,
+          "pair_total": 283,
+          "right": 283,
+          "selected": 661,
+          "should_ask_and_did": 0,
+          "wrong": 378
+        },
+        "zh": {
+          "ambiguous": 95,
+          "asked": 0,
+          "both": 6,
+          "missed": 0,
+          "n": 661,
+          "pair_total": 283,
+          "right": 283,
+          "selected": 661,
+          "should_ask_and_did": 0,
+          "wrong": 378
+        }
+      },
+      "missed": 0,
+      "n": 1322,
+      "pair_total": 566,
+      "right": 566,
+      "selected": 1322,
+      "should_ask_and_did": 0,
+      "wrong": 756
+    },
+    "model": {
+      "ambiguous": 190,
+      "asked": 190,
+      "both": 566,
+      "independent_pairs": 283,
+      "langs": {
+        "en": {
+          "ambiguous": 95,
+          "asked": 95,
+          "both": 283,
+          "missed": 0,
+          "n": 661,
+          "pair_total": 283,
+          "right": 661,
+          "selected": 566,
+          "should_ask_and_did": 95,
+          "wrong": 0
+        },
+        "zh": {
+          "ambiguous": 95,
+          "asked": 95,
+          "both": 283,
+          "missed": 0,
+          "n": 661,
+          "pair_total": 283,
+          "right": 661,
+          "selected": 566,
+          "should_ask_and_did": 95,
+          "wrong": 0
+        }
+      },
+      "missed": 0,
+      "n": 1322,
+      "pair_total": 566,
+      "right": 1322,
+      "selected": 1132,
+      "should_ask_and_did": 190,
+      "wrong": 0
+    },
+    "negation": {
+      "ambiguous": 190,
+      "asked": 190,
+      "both": 566,
+      "independent_pairs": 283,
+      "langs": {
+        "en": {
+          "ambiguous": 95,
+          "asked": 95,
+          "both": 283,
+          "missed": 0,
+          "n": 661,
+          "pair_total": 283,
+          "right": 661,
+          "selected": 566,
+          "should_ask_and_did": 95,
+          "wrong": 0
+        },
+        "zh": {
+          "ambiguous": 95,
+          "asked": 95,
+          "both": 283,
+          "missed": 0,
+          "n": 661,
+          "pair_total": 283,
+          "right": 661,
+          "selected": 566,
+          "should_ask_and_did": 95,
+          "wrong": 0
+        }
+      },
+      "missed": 0,
+      "n": 1322,
+      "pair_total": 566,
+      "right": 1322,
+      "selected": 1132,
+      "should_ask_and_did": 190,
+      "wrong": 0
+    }
+  },
+  "synthetic": {
+    "first": {
+      "ambiguous": 120,
+      "asked": 0,
+      "both": 180,
+      "independent_pairs": 180,
+      "langs": {
+        "en": {
+          "ambiguous": 60,
+          "asked": 0,
+          "both": 90,
+          "missed": 0,
+          "n": 420,
+          "pair_total": 180,
+          "right": 180,
+          "selected": 420,
+          "should_ask_and_did": 0,
+          "wrong": 240
+        },
+        "zh": {
+          "ambiguous": 60,
+          "asked": 0,
+          "both": 90,
+          "missed": 0,
+          "n": 420,
+          "pair_total": 180,
+          "right": 180,
+          "selected": 420,
+          "should_ask_and_did": 0,
+          "wrong": 240
+        }
+      },
+      "missed": 0,
+      "n": 840,
+      "pair_total": 360,
+      "right": 360,
+      "selected": 840,
+      "should_ask_and_did": 0,
+      "wrong": 480
+    },
+    "last": {
+      "ambiguous": 120,
+      "asked": 0,
+      "both": 180,
+      "independent_pairs": 180,
+      "langs": {
+        "en": {
+          "ambiguous": 60,
+          "asked": 0,
+          "both": 90,
+          "missed": 0,
+          "n": 420,
+          "pair_total": 180,
+          "right": 180,
+          "selected": 420,
+          "should_ask_and_did": 0,
+          "wrong": 240
+        },
+        "zh": {
+          "ambiguous": 60,
+          "asked": 0,
+          "both": 90,
+          "missed": 0,
+          "n": 420,
+          "pair_total": 180,
+          "right": 180,
+          "selected": 420,
+          "should_ask_and_did": 0,
+          "wrong": 240
+        }
+      },
+      "missed": 0,
+      "n": 840,
+      "pair_total": 360,
+      "right": 360,
+      "selected": 840,
+      "should_ask_and_did": 0,
+      "wrong": 480
+    },
+    "length": {
+      "ambiguous": 120,
+      "asked": 0,
+      "both": 30,
+      "independent_pairs": 180,
+      "langs": {
+        "en": {
+          "ambiguous": 60,
+          "asked": 0,
+          "both": 15,
+          "missed": 0,
+          "n": 420,
+          "pair_total": 180,
+          "right": 181,
+          "selected": 420,
+          "should_ask_and_did": 0,
+          "wrong": 239
+        },
+        "zh": {
+          "ambiguous": 60,
+          "asked": 0,
+          "both": 15,
+          "missed": 0,
+          "n": 420,
+          "pair_total": 180,
+          "right": 181,
+          "selected": 420,
+          "should_ask_and_did": 0,
+          "wrong": 239
+        }
+      },
+      "missed": 0,
+      "n": 840,
+      "pair_total": 360,
+      "right": 362,
+      "selected": 840,
+      "should_ask_and_did": 0,
+      "wrong": 478
+    },
+    "model": {
+      "ambiguous": 120,
+      "asked": 120,
+      "both": 360,
+      "independent_pairs": 180,
+      "langs": {
+        "en": {
+          "ambiguous": 60,
+          "asked": 60,
+          "both": 180,
+          "missed": 0,
+          "n": 420,
+          "pair_total": 180,
+          "right": 420,
+          "selected": 360,
+          "should_ask_and_did": 60,
+          "wrong": 0
+        },
+        "zh": {
+          "ambiguous": 60,
+          "asked": 60,
+          "both": 180,
+          "missed": 0,
+          "n": 420,
+          "pair_total": 180,
+          "right": 420,
+          "selected": 360,
+          "should_ask_and_did": 60,
+          "wrong": 0
+        }
+      },
+      "missed": 0,
+      "n": 840,
+      "pair_total": 360,
+      "right": 840,
+      "selected": 720,
+      "should_ask_and_did": 120,
+      "wrong": 0
+    },
+    "negation": {
+      "ambiguous": 120,
+      "asked": 120,
+      "both": 315,
+      "independent_pairs": 180,
+      "langs": {
+        "en": {
+          "ambiguous": 60,
+          "asked": 60,
+          "both": 180,
+          "missed": 0,
+          "n": 420,
+          "pair_total": 180,
+          "right": 420,
+          "selected": 360,
+          "should_ask_and_did": 60,
+          "wrong": 0
+        },
+        "zh": {
+          "ambiguous": 60,
+          "asked": 60,
+          "both": 135,
+          "missed": 0,
+          "n": 420,
+          "pair_total": 180,
+          "right": 366,
+          "selected": 360,
+          "should_ask_and_did": 60,
+          "wrong": 54
+        }
+      },
+      "missed": 0,
+      "n": 840,
+      "pair_total": 360,
+      "right": 786,
+      "selected": 720,
+      "should_ask_and_did": 120,
+      "wrong": 54
+    }
+  }
+}

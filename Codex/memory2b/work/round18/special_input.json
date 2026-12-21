@@ -1,0 +1,2378 @@
+[
+  {
+    "id": "S16-8",
+    "q": {
+      "claim": "Sage has moved into the apartment",
+      "lang": "en",
+      "other": "Harper",
+      "sentences": [
+        "Harper has moved into the apartment, and Sage has moved into the apartment too."
+      ],
+      "target": "Sage"
+    }
+  },
+  {
+    "id": "S07-1",
+    "q": {
+      "claim": "常乐领了运动会奖牌",
+      "lang": "zh",
+      "other": "周扬",
+      "sentences": [
+        "常乐跟我说，周扬领了运动会奖牌。"
+      ],
+      "target": "常乐"
+    }
+  },
+  {
+    "id": "S03-7",
+    "q": {
+      "claim": "章依参加了戏剧社面试",
+      "lang": "zh",
+      "other": "苏佳",
+      "sentences": [
+        "说话的人是章依。消息里只说苏佳参加了戏剧社面试。"
+      ],
+      "target": "章依"
+    }
+  },
+  {
+    "id": "S19-2",
+    "q": {
+      "claim": "Beau has completed the tax return",
+      "lang": "en",
+      "other": "Miles",
+      "sentences": [
+        "Miles told me that Beau has completed the tax return."
+      ],
+      "target": "Beau"
+    }
+  },
+  {
+    "id": "S14-3",
+    "q": {
+      "claim": "Marta has attended the choir audition",
+      "lang": "en",
+      "other": "Rose",
+      "sentences": [
+        "Marta called Rose to say, “I have attended the choir audition.”"
+      ],
+      "target": "Marta"
+    }
+  },
+  {
+    "id": "S14-4",
+    "q": {
+      "claim": "Marta has attended the choir audition",
+      "lang": "en",
+      "other": "Rose",
+      "sentences": [
+        "In a message from Marta, Rose has attended the choir audition.",
+        "Marta did not attend the choir audition."
+      ],
+      "target": "Marta"
+    }
+  },
+  {
+    "id": "S10-8",
+    "q": {
+      "claim": "秦越退订了健身课程",
+      "lang": "zh",
+      "other": "邢文",
+      "sentences": [
+        "邢文退订了健身课程，秦越也退订了健身课程。"
+      ],
+      "target": "秦越"
+    }
+  },
+  {
+    "id": "S02-8",
+    "q": {
+      "claim": "柳航送达了邀请函",
+      "lang": "zh",
+      "other": "江凯",
+      "sentences": [
+        "江凯送达了邀请函，柳航也送达了邀请函。"
+      ],
+      "target": "柳航"
+    }
+  },
+  {
+    "id": "S08-5",
+    "q": {
+      "claim": "梁允取回了旧相册",
+      "lang": "zh",
+      "other": "苗意",
+      "sentences": [
+        "梁允回复我说，苗意取回了旧相册。",
+        "梁允找人打听旧相册放在哪。"
+      ],
+      "target": "梁允"
+    }
+  },
+  {
+    "id": "S14-7",
+    "q": {
+      "claim": "Marta has attended the choir audition",
+      "lang": "en",
+      "other": "Rose",
+      "sentences": [
+        "Marta and Rose were both there. Someone has attended the choir audition, but no one was named."
+      ],
+      "target": "Marta"
+    }
+  },
+  {
+    "id": "S11-3",
+    "q": {
+      "claim": "李卓办完了入住手续",
+      "lang": "zh",
+      "other": "高乐",
+      "sentences": [
+        "李卓对高乐说：“我办完了入住手续。”"
+      ],
+      "target": "李卓"
+    }
+  },
+  {
+    "id": "S13-2",
+    "q": {
+      "claim": "Joseph has picked up the concert passes",
+      "lang": "en",
+      "other": "Dennis",
+      "sentences": [
+        "Dennis told me that Joseph has picked up the concert passes."
+      ],
+      "target": "Joseph"
+    }
+  },
+  {
+    "id": "S22-3",
+    "q": {
+      "claim": "Maeve has checked in at the hotel",
+      "lang": "en",
+      "other": "Tess",
+      "sentences": [
+        "Maeve called Tess to say, “I have checked in at the hotel.”"
+      ],
+      "target": "Maeve"
+    }
+  },
+  {
+    "id": "S06-1",
+    "q": {
+      "claim": "钟遥订好了婚宴蛋糕",
+      "lang": "zh",
+      "other": "吴倩",
+      "sentences": [
+        "钟遥的语音里提了一句，吴倩订好了婚宴蛋糕。"
+      ],
+      "target": "钟遥"
+    }
+  },
+  {
+    "id": "S01-4",
+    "q": {
+      "claim": "叶然买到了音乐节通票",
+      "lang": "zh",
+      "other": "许凝",
+      "sentences": [
+        "叶然没能买到音乐节通票。",
+        "叶然向大家宣布，许凝买到了音乐节通票。"
+      ],
+      "target": "叶然"
+    }
+  },
+  {
+    "id": "S04-4",
+    "q": {
+      "claim": "马辰结清了水费",
+      "lang": "zh",
+      "other": "冯明",
+      "sentences": [
+        "听马辰说，冯明结清了水费。",
+        "马辰还没结清水费。"
+      ],
+      "target": "马辰"
+    }
+  },
+  {
+    "id": "S15-8",
+    "q": {
+      "claim": "John has paid the electricity bill",
+      "lang": "en",
+      "other": "Phil",
+      "sentences": [
+        "Both John and Phil have paid the electricity bill."
+      ],
+      "target": "John"
+    }
+  },
+  {
+    "id": "S19-7",
+    "q": {
+      "claim": "Beau has completed the tax return",
+      "lang": "en",
+      "other": "Miles",
+      "sentences": [
+        "Beau is our contact person. The note only says that Miles has completed the tax return."
+      ],
+      "target": "Beau"
+    }
+  },
+  {
+    "id": "S23-6",
+    "q": {
+      "claim": "Rita has submitted the project outline",
+      "lang": "en",
+      "other": "June",
+      "sentences": [
+        "Rita was the source of this update: June has submitted the project outline.",
+        "Rita has submitted the project outline."
+      ],
+      "target": "Rita"
+    }
+  },
+  {
+    "id": "S09-6",
+    "q": {
+      "claim": "文雯拿到了潜水证",
+      "lang": "zh",
+      "other": "季兰",
+      "sentences": [
+        "文雯私下透露，季兰拿到了潜水证。",
+        "文雯拿到了潜水证。"
+      ],
+      "target": "文雯"
+    }
+  },
+  {
+    "id": "S19-5",
+    "q": {
+      "claim": "Beau has completed the tax return",
+      "lang": "en",
+      "other": "Miles",
+      "sentences": [
+        "Beau downloaded a tax return form.",
+        "Beau wrote: “Miles has completed the tax return.”"
+      ],
+      "target": "Beau"
+    }
+  },
+  {
+    "id": "S19-3",
+    "q": {
+      "claim": "Beau has completed the tax return",
+      "lang": "en",
+      "other": "Miles",
+      "sentences": [
+        "Beau said to Miles, “I have completed the tax return.”"
+      ],
+      "target": "Beau"
+    }
+  },
+  {
+    "id": "S08-2",
+    "q": {
+      "claim": "梁允取回了旧相册",
+      "lang": "zh",
+      "other": "苗意",
+      "sentences": [
+        "据苗意的消息，梁允取回了旧相册。"
+      ],
+      "target": "梁允"
+    }
+  },
+  {
+    "id": "S09-2",
+    "q": {
+      "claim": "文雯拿到了潜水证",
+      "lang": "zh",
+      "other": "季兰",
+      "sentences": [
+        "季兰刚刚来电说，文雯拿到了潜水证。"
+      ],
+      "target": "文雯"
+    }
+  },
+  {
+    "id": "S05-5",
+    "q": {
+      "claim": "方然搬进了新公寓",
+      "lang": "zh",
+      "other": "关科",
+      "sentences": [
+        "方然去看了新公寓。",
+        "方然把这句话贴在门上：关科搬进了新公寓。"
+      ],
+      "target": "方然"
+    }
+  },
+  {
+    "id": "S20-7",
+    "q": {
+      "claim": "Molly has obtained a driving license",
+      "lang": "en",
+      "other": "Vivian",
+      "sentences": [
+        "Molly was speaking for Vivian. No further details were given."
+      ],
+      "target": "Molly"
+    }
+  },
+  {
+    "id": "S21-8",
+    "q": {
+      "claim": "Arun has cancelled the dance lessons",
+      "lang": "en",
+      "other": "Wade",
+      "sentences": [
+        "Both Arun and Wade have cancelled the dance lessons."
+      ],
+      "target": "Arun"
+    }
+  },
+  {
+    "id": "S24-3",
+    "q": {
+      "claim": "Dylan has sent the parcel",
+      "lang": "en",
+      "other": "Grant",
+      "sentences": [
+        "In a note for Grant, Dylan wrote, “I have sent the parcel.”"
+      ],
+      "target": "Dylan"
+    }
+  },
+  {
+    "id": "S18-8",
+    "q": {
+      "claim": "Priya has collected the race medal",
+      "lang": "en",
+      "other": "Megan",
+      "sentences": [
+        "Megan has collected the race medal, and Priya has collected the race medal too."
+      ],
+      "target": "Priya"
+    }
+  },
+  {
+    "id": "S02-1",
+    "q": {
+      "claim": "柳航送达了邀请函",
+      "lang": "zh",
+      "other": "江凯",
+      "sentences": [
+        "据柳航的消息，江凯送达了邀请函。"
+      ],
+      "target": "柳航"
+    }
+  },
+  {
+    "id": "S18-2",
+    "q": {
+      "claim": "Priya has collected the race medal",
+      "lang": "en",
+      "other": "Megan",
+      "sentences": [
+        "The note signed by Megan reads as follows: Priya has collected the race medal."
+      ],
+      "target": "Priya"
+    }
+  },
+  {
+    "id": "S24-6",
+    "q": {
+      "claim": "Dylan has sent the parcel",
+      "lang": "en",
+      "other": "Grant",
+      "sentences": [
+        "Dylan has sent the parcel.",
+        "A voice note from Dylan had these words: Grant has sent the parcel."
+      ],
+      "target": "Dylan"
+    }
+  },
+  {
+    "id": "S08-1",
+    "q": {
+      "claim": "梁允取回了旧相册",
+      "lang": "zh",
+      "other": "苗意",
+      "sentences": [
+        "据梁允的消息，苗意取回了旧相册。"
+      ],
+      "target": "梁允"
+    }
+  },
+  {
+    "id": "S14-6",
+    "q": {
+      "claim": "Marta has attended the choir audition",
+      "lang": "en",
+      "other": "Rose",
+      "sentences": [
+        "Marta has attended the choir audition.",
+        "In a message from Marta, Rose has attended the choir audition."
+      ],
+      "target": "Marta"
+    }
+  },
+  {
+    "id": "S17-6",
+    "q": {
+      "claim": "Victor has ordered the birthday cake",
+      "lang": "en",
+      "other": "Leon",
+      "sentences": [
+        "Victor was the source of this update: Leon has ordered the birthday cake.",
+        "Victor has ordered the birthday cake."
+      ],
+      "target": "Victor"
+    }
+  },
+  {
+    "id": "S24-5",
+    "q": {
+      "claim": "Dylan has sent the parcel",
+      "lang": "en",
+      "other": "Grant",
+      "sentences": [
+        "A voice note from Dylan had these words: Grant has sent the parcel.",
+        "Dylan wrote the address label."
+      ],
+      "target": "Dylan"
+    }
+  },
+  {
+    "id": "S21-3",
+    "q": {
+      "claim": "Arun has cancelled the dance lessons",
+      "lang": "en",
+      "other": "Wade",
+      "sentences": [
+        "Arun told Wade, “I have cancelled the dance lessons.”"
+      ],
+      "target": "Arun"
+    }
+  },
+  {
+    "id": "S11-2",
+    "q": {
+      "claim": "李卓办完了入住手续",
+      "lang": "zh",
+      "other": "高乐",
+      "sentences": [
+        "我从高乐那里得知，李卓办完了入住手续。"
+      ],
+      "target": "李卓"
+    }
+  },
+  {
+    "id": "S09-8",
+    "q": {
+      "claim": "文雯拿到了潜水证",
+      "lang": "zh",
+      "other": "季兰",
+      "sentences": [
+        "文雯和季兰两人都拿到了潜水证。"
+      ],
+      "target": "文雯"
+    }
+  },
+  {
+    "id": "S07-6",
+    "q": {
+      "claim": "常乐领了运动会奖牌",
+      "lang": "zh",
+      "other": "周扬",
+      "sentences": [
+        "常乐向大家宣布，周扬领了运动会奖牌。",
+        "常乐领了运动会奖牌。"
+      ],
+      "target": "常乐"
+    }
+  },
+  {
+    "id": "S02-7",
+    "q": {
+      "claim": "柳航送达了邀请函",
+      "lang": "zh",
+      "other": "江凯",
+      "sentences": [
+        "江凯跟柳航在一起。那个人送达了邀请函，但看不出指的是谁。"
+      ],
+      "target": "柳航"
+    }
+  },
+  {
+    "id": "S03-2",
+    "q": {
+      "claim": "章依参加了戏剧社面试",
+      "lang": "zh",
+      "other": "苏佳",
+      "sentences": [
+        "苏佳刚刚来电说，章依参加了戏剧社面试。"
+      ],
+      "target": "章依"
+    }
+  },
+  {
+    "id": "S05-3",
+    "q": {
+      "claim": "方然搬进了新公寓",
+      "lang": "zh",
+      "other": "关科",
+      "sentences": [
+        "方然告诉关科，自己搬进了新公寓。"
+      ],
+      "target": "方然"
+    }
+  },
+  {
+    "id": "S15-6",
+    "q": {
+      "claim": "John has paid the electricity bill",
+      "lang": "en",
+      "other": "Phil",
+      "sentences": [
+        "John said Phil has paid the electricity bill.",
+        "John has paid the electricity bill."
+      ],
+      "target": "John"
+    }
+  },
+  {
+    "id": "S02-3",
+    "q": {
+      "claim": "柳航送达了邀请函",
+      "lang": "zh",
+      "other": "江凯",
+      "sentences": [
+        "柳航向江凯说起自己送达了邀请函的事。"
+      ],
+      "target": "柳航"
+    }
+  },
+  {
+    "id": "S24-7",
+    "q": {
+      "claim": "Dylan has sent the parcel",
+      "lang": "en",
+      "other": "Grant",
+      "sentences": [
+        "Dylan was speaking for Grant. No further details were given."
+      ],
+      "target": "Dylan"
+    }
+  },
+  {
+    "id": "S11-6",
+    "q": {
+      "claim": "李卓办完了入住手续",
+      "lang": "zh",
+      "other": "高乐",
+      "sentences": [
+        "李卓把这句话贴在门上：高乐办完了入住手续。",
+        "李卓办完了入住手续。"
+      ],
+      "target": "李卓"
+    }
+  },
+  {
+    "id": "S15-1",
+    "q": {
+      "claim": "John has paid the electricity bill",
+      "lang": "en",
+      "other": "Phil",
+      "sentences": [
+        "John mentioned that Phil has paid the electricity bill."
+      ],
+      "target": "John"
+    }
+  },
+  {
+    "id": "S03-1",
+    "q": {
+      "claim": "章依参加了戏剧社面试",
+      "lang": "zh",
+      "other": "苏佳",
+      "sentences": [
+        "章依刚刚来电说，苏佳参加了戏剧社面试。"
+      ],
+      "target": "章依"
+    }
+  },
+  {
+    "id": "S15-2",
+    "q": {
+      "claim": "John has paid the electricity bill",
+      "lang": "en",
+      "other": "Phil",
+      "sentences": [
+        "Phil mentioned that John has paid the electricity bill."
+      ],
+      "target": "John"
+    }
+  },
+  {
+    "id": "S05-2",
+    "q": {
+      "claim": "方然搬进了新公寓",
+      "lang": "zh",
+      "other": "关科",
+      "sentences": [
+        "我从关科那里得知，方然搬进了新公寓。"
+      ],
+      "target": "方然"
+    }
+  },
+  {
+    "id": "S06-8",
+    "q": {
+      "claim": "钟遥订好了婚宴蛋糕",
+      "lang": "zh",
+      "other": "吴倩",
+      "sentences": [
+        "吴倩订好了婚宴蛋糕，钟遥也订好了婚宴蛋糕。"
+      ],
+      "target": "钟遥"
+    }
+  },
+  {
+    "id": "S10-7",
+    "q": {
+      "claim": "秦越退订了健身课程",
+      "lang": "zh",
+      "other": "邢文",
+      "sentences": [
+        "邢文跟秦越在一起。那个人退订了健身课程，但看不出指的是谁。"
+      ],
+      "target": "秦越"
+    }
+  },
+  {
+    "id": "S07-8",
+    "q": {
+      "claim": "常乐领了运动会奖牌",
+      "lang": "zh",
+      "other": "周扬",
+      "sentences": [
+        "常乐和周扬两人都领了运动会奖牌。"
+      ],
+      "target": "常乐"
+    }
+  },
+  {
+    "id": "S20-5",
+    "q": {
+      "claim": "Molly has obtained a driving license",
+      "lang": "en",
+      "other": "Vivian",
+      "sentences": [
+        "In a message from Molly, Vivian has obtained a driving license.",
+        "Molly started taking driving lessons."
+      ],
+      "target": "Molly"
+    }
+  },
+  {
+    "id": "S10-2",
+    "q": {
+      "claim": "秦越退订了健身课程",
+      "lang": "zh",
+      "other": "邢文",
+      "sentences": [
+        "邢文在群里写道：“秦越退订了健身课程。”"
+      ],
+      "target": "秦越"
+    }
+  },
+  {
+    "id": "S05-1",
+    "q": {
+      "claim": "方然搬进了新公寓",
+      "lang": "zh",
+      "other": "关科",
+      "sentences": [
+        "我从方然那里得知，关科搬进了新公寓。"
+      ],
+      "target": "方然"
+    }
+  },
+  {
+    "id": "S23-5",
+    "q": {
+      "claim": "Rita has submitted the project outline",
+      "lang": "en",
+      "other": "June",
+      "sentences": [
+        "Rita asked the teacher for the deadline.",
+        "Rita was the source of this update: June has submitted the project outline."
+      ],
+      "target": "Rita"
+    }
+  },
+  {
+    "id": "S14-5",
+    "q": {
+      "claim": "Marta has attended the choir audition",
+      "lang": "en",
+      "other": "Rose",
+      "sentences": [
+        "In a message from Marta, Rose has attended the choir audition.",
+        "Marta read the choir audition notice."
+      ],
+      "target": "Marta"
+    }
+  },
+  {
+    "id": "S12-2",
+    "q": {
+      "claim": "孟舟交稿了",
+      "lang": "zh",
+      "other": "汪泉",
+      "sentences": [
+        "汪泉的语音里提了一句，孟舟交稿了。"
+      ],
+      "target": "孟舟"
+    }
+  },
+  {
+    "id": "S15-4",
+    "q": {
+      "claim": "John has paid the electricity bill",
+      "lang": "en",
+      "other": "Phil",
+      "sentences": [
+        "John has not paid the electricity bill.",
+        "John said Phil has paid the electricity bill."
+      ],
+      "target": "John"
+    }
+  },
+  {
+    "id": "S20-4",
+    "q": {
+      "claim": "Molly has obtained a driving license",
+      "lang": "en",
+      "other": "Vivian",
+      "sentences": [
+        "In a message from Molly, Vivian has obtained a driving license.",
+        "Molly has not obtained a driving license."
+      ],
+      "target": "Molly"
+    }
+  },
+  {
+    "id": "S03-6",
+    "q": {
+      "claim": "章依参加了戏剧社面试",
+      "lang": "zh",
+      "other": "苏佳",
+      "sentences": [
+        "章依私下透露，苏佳参加了戏剧社面试。",
+        "章依参加了戏剧社面试。"
+      ],
+      "target": "章依"
+    }
+  },
+  {
+    "id": "S01-8",
+    "q": {
+      "claim": "叶然买到了音乐节通票",
+      "lang": "zh",
+      "other": "许凝",
+      "sentences": [
+        "叶然和许凝两人都买到了音乐节通票。"
+      ],
+      "target": "叶然"
+    }
+  },
+  {
+    "id": "S24-4",
+    "q": {
+      "claim": "Dylan has sent the parcel",
+      "lang": "en",
+      "other": "Grant",
+      "sentences": [
+        "A voice note from Dylan had these words: Grant has sent the parcel.",
+        "Dylan did not send the parcel."
+      ],
+      "target": "Dylan"
+    }
+  },
+  {
+    "id": "S01-3",
+    "q": {
+      "claim": "叶然买到了音乐节通票",
+      "lang": "zh",
+      "other": "许凝",
+      "sentences": [
+        "叶然告诉许凝，自己买到了音乐节通票。"
+      ],
+      "target": "叶然"
+    }
+  },
+  {
+    "id": "S05-8",
+    "q": {
+      "claim": "方然搬进了新公寓",
+      "lang": "zh",
+      "other": "关科",
+      "sentences": [
+        "方然和关科两人都搬进了新公寓。"
+      ],
+      "target": "方然"
+    }
+  },
+  {
+    "id": "S11-5",
+    "q": {
+      "claim": "李卓办完了入住手续",
+      "lang": "zh",
+      "other": "高乐",
+      "sentences": [
+        "李卓询问了入住时间。",
+        "李卓把这句话贴在门上：高乐办完了入住手续。"
+      ],
+      "target": "李卓"
+    }
+  },
+  {
+    "id": "S21-5",
+    "q": {
+      "claim": "Arun has cancelled the dance lessons",
+      "lang": "en",
+      "other": "Wade",
+      "sentences": [
+        "Arun read about the cancellation policy.",
+        "Arun said Wade has cancelled the dance lessons."
+      ],
+      "target": "Arun"
+    }
+  },
+  {
+    "id": "S07-7",
+    "q": {
+      "claim": "常乐领了运动会奖牌",
+      "lang": "zh",
+      "other": "周扬",
+      "sentences": [
+        "说话的人是常乐。消息里只说周扬领了运动会奖牌。"
+      ],
+      "target": "常乐"
+    }
+  },
+  {
+    "id": "S22-8",
+    "q": {
+      "claim": "Maeve has checked in at the hotel",
+      "lang": "en",
+      "other": "Tess",
+      "sentences": [
+        "Tess has checked in at the hotel, and Maeve has checked in at the hotel too."
+      ],
+      "target": "Maeve"
+    }
+  },
+  {
+    "id": "S20-8",
+    "q": {
+      "claim": "Molly has obtained a driving license",
+      "lang": "en",
+      "other": "Vivian",
+      "sentences": [
+        "Vivian has obtained a driving license, and Molly has obtained a driving license too."
+      ],
+      "target": "Molly"
+    }
+  },
+  {
+    "id": "S16-7",
+    "q": {
+      "claim": "Sage has moved into the apartment",
+      "lang": "en",
+      "other": "Harper",
+      "sentences": [
+        "Sage was speaking for Harper. No further details were given."
+      ],
+      "target": "Sage"
+    }
+  },
+  {
+    "id": "S21-4",
+    "q": {
+      "claim": "Arun has cancelled the dance lessons",
+      "lang": "en",
+      "other": "Wade",
+      "sentences": [
+        "Arun has not cancelled the dance lessons.",
+        "Arun said Wade has cancelled the dance lessons."
+      ],
+      "target": "Arun"
+    }
+  },
+  {
+    "id": "S05-7",
+    "q": {
+      "claim": "方然搬进了新公寓",
+      "lang": "zh",
+      "other": "关科",
+      "sentences": [
+        "方然和关科中有一个人搬进了新公寓，没有写明是哪位。"
+      ],
+      "target": "方然"
+    }
+  },
+  {
+    "id": "S21-7",
+    "q": {
+      "claim": "Arun has cancelled the dance lessons",
+      "lang": "en",
+      "other": "Wade",
+      "sentences": [
+        "Either Arun or Wade has cancelled the dance lessons. Nobody knows which one."
+      ],
+      "target": "Arun"
+    }
+  },
+  {
+    "id": "S12-3",
+    "q": {
+      "claim": "孟舟交稿了",
+      "lang": "zh",
+      "other": "汪泉",
+      "sentences": [
+        "孟舟跟汪泉确认，自己交稿了。"
+      ],
+      "target": "孟舟"
+    }
+  },
+  {
+    "id": "S12-6",
+    "q": {
+      "claim": "孟舟交稿了",
+      "lang": "zh",
+      "other": "汪泉",
+      "sentences": [
+        "孟舟交稿了。",
+        "今天的简报出自孟舟之手，原文为“汪泉交稿了。”"
+      ],
+      "target": "孟舟"
+    }
+  },
+  {
+    "id": "S12-5",
+    "q": {
+      "claim": "孟舟交稿了",
+      "lang": "zh",
+      "other": "汪泉",
+      "sentences": [
+        "今天的简报出自孟舟之手，原文为“汪泉交稿了。”",
+        "孟舟向编辑问了截稿日期。"
+      ],
+      "target": "孟舟"
+    }
+  },
+  {
+    "id": "S03-8",
+    "q": {
+      "claim": "章依参加了戏剧社面试",
+      "lang": "zh",
+      "other": "苏佳",
+      "sentences": [
+        "章依和苏佳两人都参加了戏剧社面试。"
+      ],
+      "target": "章依"
+    }
+  },
+  {
+    "id": "S08-3",
+    "q": {
+      "claim": "梁允取回了旧相册",
+      "lang": "zh",
+      "other": "苗意",
+      "sentences": [
+        "梁允跟苗意确认，自己取回了旧相册。"
+      ],
+      "target": "梁允"
+    }
+  },
+  {
+    "id": "S23-2",
+    "q": {
+      "claim": "Rita has submitted the project outline",
+      "lang": "en",
+      "other": "June",
+      "sentences": [
+        "I heard from June that Rita has submitted the project outline."
+      ],
+      "target": "Rita"
+    }
+  },
+  {
+    "id": "S16-5",
+    "q": {
+      "claim": "Sage has moved into the apartment",
+      "lang": "en",
+      "other": "Harper",
+      "sentences": [
+        "Sage informed everyone that Harper has moved into the apartment.",
+        "Sage visited the new apartment."
+      ],
+      "target": "Sage"
+    }
+  },
+  {
+    "id": "S11-7",
+    "q": {
+      "claim": "李卓办完了入住手续",
+      "lang": "zh",
+      "other": "高乐",
+      "sentences": [
+        "说话的人是李卓。消息里只说高乐办完了入住手续。"
+      ],
+      "target": "李卓"
+    }
+  },
+  {
+    "id": "S10-5",
+    "q": {
+      "claim": "秦越退订了健身课程",
+      "lang": "zh",
+      "other": "邢文",
+      "sentences": [
+        "听秦越说，邢文退订了健身课程。",
+        "秦越查了退课规定。"
+      ],
+      "target": "秦越"
+    }
+  },
+  {
+    "id": "S09-3",
+    "q": {
+      "claim": "文雯拿到了潜水证",
+      "lang": "zh",
+      "other": "季兰",
+      "sentences": [
+        "文雯告诉季兰，自己拿到了潜水证。"
+      ],
+      "target": "文雯"
+    }
+  },
+  {
+    "id": "S20-3",
+    "q": {
+      "claim": "Molly has obtained a driving license",
+      "lang": "en",
+      "other": "Vivian",
+      "sentences": [
+        "In a note for Vivian, Molly wrote, “I have obtained a driving license.”"
+      ],
+      "target": "Molly"
+    }
+  },
+  {
+    "id": "S04-1",
+    "q": {
+      "claim": "马辰结清了水费",
+      "lang": "zh",
+      "other": "冯明",
+      "sentences": [
+        "马辰在群里写道：“冯明结清了水费。”"
+      ],
+      "target": "马辰"
+    }
+  },
+  {
+    "id": "S18-1",
+    "q": {
+      "claim": "Priya has collected the race medal",
+      "lang": "en",
+      "other": "Megan",
+      "sentences": [
+        "The note signed by Priya reads as follows: Megan has collected the race medal."
+      ],
+      "target": "Priya"
+    }
+  },
+  {
+    "id": "S13-3",
+    "q": {
+      "claim": "Joseph has picked up the concert passes",
+      "lang": "en",
+      "other": "Dennis",
+      "sentences": [
+        "Joseph told Dennis, “I have picked up the concert passes.”"
+      ],
+      "target": "Joseph"
+    }
+  },
+  {
+    "id": "S02-2",
+    "q": {
+      "claim": "柳航送达了邀请函",
+      "lang": "zh",
+      "other": "江凯",
+      "sentences": [
+        "据江凯的消息，柳航送达了邀请函。"
+      ],
+      "target": "柳航"
+    }
+  },
+  {
+    "id": "S12-1",
+    "q": {
+      "claim": "孟舟交稿了",
+      "lang": "zh",
+      "other": "汪泉",
+      "sentences": [
+        "孟舟的语音里提了一句，汪泉交稿了。"
+      ],
+      "target": "孟舟"
+    }
+  },
+  {
+    "id": "S03-4",
+    "q": {
+      "claim": "章依参加了戏剧社面试",
+      "lang": "zh",
+      "other": "苏佳",
+      "sentences": [
+        "章依没有参加戏剧社面试。",
+        "章依私下透露，苏佳参加了戏剧社面试。"
+      ],
+      "target": "章依"
+    }
+  },
+  {
+    "id": "S16-4",
+    "q": {
+      "claim": "Sage has moved into the apartment",
+      "lang": "en",
+      "other": "Harper",
+      "sentences": [
+        "Sage informed everyone that Harper has moved into the apartment.",
+        "Sage has not moved into the apartment."
+      ],
+      "target": "Sage"
+    }
+  },
+  {
+    "id": "S21-1",
+    "q": {
+      "claim": "Arun has cancelled the dance lessons",
+      "lang": "en",
+      "other": "Wade",
+      "sentences": [
+        "Arun mentioned that Wade has cancelled the dance lessons."
+      ],
+      "target": "Arun"
+    }
+  },
+  {
+    "id": "S16-3",
+    "q": {
+      "claim": "Sage has moved into the apartment",
+      "lang": "en",
+      "other": "Harper",
+      "sentences": [
+        "In a note for Harper, Sage wrote, “I have moved into the apartment.”"
+      ],
+      "target": "Sage"
+    }
+  },
+  {
+    "id": "S21-2",
+    "q": {
+      "claim": "Arun has cancelled the dance lessons",
+      "lang": "en",
+      "other": "Wade",
+      "sentences": [
+        "Wade mentioned that Arun has cancelled the dance lessons."
+      ],
+      "target": "Arun"
+    }
+  },
+  {
+    "id": "S06-6",
+    "q": {
+      "claim": "钟遥订好了婚宴蛋糕",
+      "lang": "zh",
+      "other": "吴倩",
+      "sentences": [
+        "钟遥订好了婚宴蛋糕。",
+        "今天的简报出自钟遥之手，原文为“吴倩订好了婚宴蛋糕。”"
+      ],
+      "target": "钟遥"
+    }
+  },
+  {
+    "id": "S08-6",
+    "q": {
+      "claim": "梁允取回了旧相册",
+      "lang": "zh",
+      "other": "苗意",
+      "sentences": [
+        "梁允取回了旧相册。",
+        "梁允回复我说，苗意取回了旧相册。"
+      ],
+      "target": "梁允"
+    }
+  },
+  {
+    "id": "S22-5",
+    "q": {
+      "claim": "Maeve has checked in at the hotel",
+      "lang": "en",
+      "other": "Tess",
+      "sentences": [
+        "Maeve informed everyone that Tess has checked in at the hotel.",
+        "Maeve checked the arrival time."
+      ],
+      "target": "Maeve"
+    }
+  },
+  {
+    "id": "S19-6",
+    "q": {
+      "claim": "Beau has completed the tax return",
+      "lang": "en",
+      "other": "Miles",
+      "sentences": [
+        "Beau wrote: “Miles has completed the tax return.”",
+        "Beau has completed the tax return."
+      ],
+      "target": "Beau"
+    }
+  },
+  {
+    "id": "S23-7",
+    "q": {
+      "claim": "Rita has submitted the project outline",
+      "lang": "en",
+      "other": "June",
+      "sentences": [
+        "Rita is our contact person. The note only says that June has submitted the project outline."
+      ],
+      "target": "Rita"
+    }
+  },
+  {
+    "id": "S20-6",
+    "q": {
+      "claim": "Molly has obtained a driving license",
+      "lang": "en",
+      "other": "Vivian",
+      "sentences": [
+        "Molly has obtained a driving license.",
+        "In a message from Molly, Vivian has obtained a driving license."
+      ],
+      "target": "Molly"
+    }
+  },
+  {
+    "id": "S07-3",
+    "q": {
+      "claim": "常乐领了运动会奖牌",
+      "lang": "zh",
+      "other": "周扬",
+      "sentences": [
+        "常乐对周扬说：“我领了运动会奖牌。”"
+      ],
+      "target": "常乐"
+    }
+  },
+  {
+    "id": "S19-4",
+    "q": {
+      "claim": "Beau has completed the tax return",
+      "lang": "en",
+      "other": "Miles",
+      "sentences": [
+        "Beau has not completed the tax return.",
+        "Beau wrote: “Miles has completed the tax return.”"
+      ],
+      "target": "Beau"
+    }
+  },
+  {
+    "id": "S01-6",
+    "q": {
+      "claim": "叶然买到了音乐节通票",
+      "lang": "zh",
+      "other": "许凝",
+      "sentences": [
+        "叶然向大家宣布，许凝买到了音乐节通票。",
+        "叶然买到了音乐节通票。"
+      ],
+      "target": "叶然"
+    }
+  },
+  {
+    "id": "S21-6",
+    "q": {
+      "claim": "Arun has cancelled the dance lessons",
+      "lang": "en",
+      "other": "Wade",
+      "sentences": [
+        "Arun said Wade has cancelled the dance lessons.",
+        "Arun has cancelled the dance lessons."
+      ],
+      "target": "Arun"
+    }
+  },
+  {
+    "id": "S13-4",
+    "q": {
+      "claim": "Joseph has picked up the concert passes",
+      "lang": "en",
+      "other": "Dennis",
+      "sentences": [
+        "Joseph has not picked up the concert passes.",
+        "Joseph wrote: “Dennis has picked up the concert passes.”"
+      ],
+      "target": "Joseph"
+    }
+  },
+  {
+    "id": "S22-1",
+    "q": {
+      "claim": "Maeve has checked in at the hotel",
+      "lang": "en",
+      "other": "Tess",
+      "sentences": [
+        "Maeve sent word that Tess has checked in at the hotel."
+      ],
+      "target": "Maeve"
+    }
+  },
+  {
+    "id": "S16-2",
+    "q": {
+      "claim": "Sage has moved into the apartment",
+      "lang": "en",
+      "other": "Harper",
+      "sentences": [
+        "Harper sent word that Sage has moved into the apartment."
+      ],
+      "target": "Sage"
+    }
+  },
+  {
+    "id": "S01-1",
+    "q": {
+      "claim": "叶然买到了音乐节通票",
+      "lang": "zh",
+      "other": "许凝",
+      "sentences": [
+        "叶然跟我说，许凝买到了音乐节通票。"
+      ],
+      "target": "叶然"
+    }
+  },
+  {
+    "id": "S04-8",
+    "q": {
+      "claim": "马辰结清了水费",
+      "lang": "zh",
+      "other": "冯明",
+      "sentences": [
+        "冯明结清了水费，马辰也结清了水费。"
+      ],
+      "target": "马辰"
+    }
+  },
+  {
+    "id": "S07-4",
+    "q": {
+      "claim": "常乐领了运动会奖牌",
+      "lang": "zh",
+      "other": "周扬",
+      "sentences": [
+        "常乐还没领运动会奖牌。",
+        "常乐向大家宣布，周扬领了运动会奖牌。"
+      ],
+      "target": "常乐"
+    }
+  },
+  {
+    "id": "S13-6",
+    "q": {
+      "claim": "Joseph has picked up the concert passes",
+      "lang": "en",
+      "other": "Dennis",
+      "sentences": [
+        "Joseph wrote: “Dennis has picked up the concert passes.”",
+        "Joseph has picked up the concert passes."
+      ],
+      "target": "Joseph"
+    }
+  },
+  {
+    "id": "S04-7",
+    "q": {
+      "claim": "马辰结清了水费",
+      "lang": "zh",
+      "other": "冯明",
+      "sentences": [
+        "马辰替冯明捎了句话。具体情况没有说明。"
+      ],
+      "target": "马辰"
+    }
+  },
+  {
+    "id": "S18-3",
+    "q": {
+      "claim": "Priya has collected the race medal",
+      "lang": "en",
+      "other": "Megan",
+      "sentences": [
+        "Priya called Megan to say, “I have collected the race medal.”"
+      ],
+      "target": "Priya"
+    }
+  },
+  {
+    "id": "S04-6",
+    "q": {
+      "claim": "马辰结清了水费",
+      "lang": "zh",
+      "other": "冯明",
+      "sentences": [
+        "马辰结清了水费。",
+        "听马辰说，冯明结清了水费。"
+      ],
+      "target": "马辰"
+    }
+  },
+  {
+    "id": "S10-6",
+    "q": {
+      "claim": "秦越退订了健身课程",
+      "lang": "zh",
+      "other": "邢文",
+      "sentences": [
+        "秦越退订了健身课程。",
+        "听秦越说，邢文退订了健身课程。"
+      ],
+      "target": "秦越"
+    }
+  },
+  {
+    "id": "S02-4",
+    "q": {
+      "claim": "柳航送达了邀请函",
+      "lang": "zh",
+      "other": "江凯",
+      "sentences": [
+        "柳航回复我说，江凯送达了邀请函。",
+        "柳航没有送达邀请函。"
+      ],
+      "target": "柳航"
+    }
+  },
+  {
+    "id": "S16-1",
+    "q": {
+      "claim": "Sage has moved into the apartment",
+      "lang": "en",
+      "other": "Harper",
+      "sentences": [
+        "Sage sent word that Harper has moved into the apartment."
+      ],
+      "target": "Sage"
+    }
+  },
+  {
+    "id": "S19-1",
+    "q": {
+      "claim": "Beau has completed the tax return",
+      "lang": "en",
+      "other": "Miles",
+      "sentences": [
+        "Beau told me that Miles has completed the tax return."
+      ],
+      "target": "Beau"
+    }
+  },
+  {
+    "id": "S17-2",
+    "q": {
+      "claim": "Victor has ordered the birthday cake",
+      "lang": "en",
+      "other": "Leon",
+      "sentences": [
+        "I heard from Leon that Victor has ordered the birthday cake."
+      ],
+      "target": "Victor"
+    }
+  },
+  {
+    "id": "S01-2",
+    "q": {
+      "claim": "叶然买到了音乐节通票",
+      "lang": "zh",
+      "other": "许凝",
+      "sentences": [
+        "许凝跟我说，叶然买到了音乐节通票。"
+      ],
+      "target": "叶然"
+    }
+  },
+  {
+    "id": "S04-2",
+    "q": {
+      "claim": "马辰结清了水费",
+      "lang": "zh",
+      "other": "冯明",
+      "sentences": [
+        "冯明在群里写道：“马辰结清了水费。”"
+      ],
+      "target": "马辰"
+    }
+  },
+  {
+    "id": "S17-4",
+    "q": {
+      "claim": "Victor has ordered the birthday cake",
+      "lang": "en",
+      "other": "Leon",
+      "sentences": [
+        "Victor did not order the birthday cake.",
+        "Victor was the source of this update: Leon has ordered the birthday cake."
+      ],
+      "target": "Victor"
+    }
+  },
+  {
+    "id": "S06-4",
+    "q": {
+      "claim": "钟遥订好了婚宴蛋糕",
+      "lang": "zh",
+      "other": "吴倩",
+      "sentences": [
+        "今天的简报出自钟遥之手，原文为“吴倩订好了婚宴蛋糕。”",
+        "钟遥没有订婚宴蛋糕。"
+      ],
+      "target": "钟遥"
+    }
+  },
+  {
+    "id": "S12-7",
+    "q": {
+      "claim": "孟舟交稿了",
+      "lang": "zh",
+      "other": "汪泉",
+      "sentences": [
+        "孟舟替汪泉捎了句话。具体情况没有说明。"
+      ],
+      "target": "孟舟"
+    }
+  },
+  {
+    "id": "S05-4",
+    "q": {
+      "claim": "方然搬进了新公寓",
+      "lang": "zh",
+      "other": "关科",
+      "sentences": [
+        "方然没有搬进新公寓。",
+        "方然把这句话贴在门上：关科搬进了新公寓。"
+      ],
+      "target": "方然"
+    }
+  },
+  {
+    "id": "S19-8",
+    "q": {
+      "claim": "Beau has completed the tax return",
+      "lang": "en",
+      "other": "Miles",
+      "sentences": [
+        "Both Beau and Miles have completed the tax return."
+      ],
+      "target": "Beau"
+    }
+  },
+  {
+    "id": "S02-5",
+    "q": {
+      "claim": "柳航送达了邀请函",
+      "lang": "zh",
+      "other": "江凯",
+      "sentences": [
+        "柳航回复我说，江凯送达了邀请函。",
+        "柳航把邀请函装入信封。"
+      ],
+      "target": "柳航"
+    }
+  },
+  {
+    "id": "S15-5",
+    "q": {
+      "claim": "John has paid the electricity bill",
+      "lang": "en",
+      "other": "Phil",
+      "sentences": [
+        "John checked the balance on the power account.",
+        "John said Phil has paid the electricity bill."
+      ],
+      "target": "John"
+    }
+  },
+  {
+    "id": "S17-1",
+    "q": {
+      "claim": "Victor has ordered the birthday cake",
+      "lang": "en",
+      "other": "Leon",
+      "sentences": [
+        "I heard from Victor that Leon has ordered the birthday cake."
+      ],
+      "target": "Victor"
+    }
+  },
+  {
+    "id": "S10-4",
+    "q": {
+      "claim": "秦越退订了健身课程",
+      "lang": "zh",
+      "other": "邢文",
+      "sentences": [
+        "听秦越说，邢文退订了健身课程。",
+        "秦越没有退订健身课程。"
+      ],
+      "target": "秦越"
+    }
+  },
+  {
+    "id": "S07-2",
+    "q": {
+      "claim": "常乐领了运动会奖牌",
+      "lang": "zh",
+      "other": "周扬",
+      "sentences": [
+        "周扬跟我说，常乐领了运动会奖牌。"
+      ],
+      "target": "常乐"
+    }
+  },
+  {
+    "id": "S12-4",
+    "q": {
+      "claim": "孟舟交稿了",
+      "lang": "zh",
+      "other": "汪泉",
+      "sentences": [
+        "今天的简报出自孟舟之手，原文为“汪泉交稿了。”",
+        "孟舟还没有交稿。"
+      ],
+      "target": "孟舟"
+    }
+  },
+  {
+    "id": "S23-1",
+    "q": {
+      "claim": "Rita has submitted the project outline",
+      "lang": "en",
+      "other": "June",
+      "sentences": [
+        "I heard from Rita that June has submitted the project outline."
+      ],
+      "target": "Rita"
+    }
+  },
+  {
+    "id": "S04-3",
+    "q": {
+      "claim": "马辰结清了水费",
+      "lang": "zh",
+      "other": "冯明",
+      "sentences": [
+        "马辰跟冯明确认，自己结清了水费。"
+      ],
+      "target": "马辰"
+    }
+  },
+  {
+    "id": "S06-7",
+    "q": {
+      "claim": "钟遥订好了婚宴蛋糕",
+      "lang": "zh",
+      "other": "吴倩",
+      "sentences": [
+        "吴倩跟钟遥在一起。那个人订好了婚宴蛋糕，但看不出指的是谁。"
+      ],
+      "target": "钟遥"
+    }
+  },
+  {
+    "id": "S03-3",
+    "q": {
+      "claim": "章依参加了戏剧社面试",
+      "lang": "zh",
+      "other": "苏佳",
+      "sentences": [
+        "章依对苏佳说：“我参加了戏剧社面试。”"
+      ],
+      "target": "章依"
+    }
+  },
+  {
+    "id": "S22-6",
+    "q": {
+      "claim": "Maeve has checked in at the hotel",
+      "lang": "en",
+      "other": "Tess",
+      "sentences": [
+        "Maeve has checked in at the hotel.",
+        "Maeve informed everyone that Tess has checked in at the hotel."
+      ],
+      "target": "Maeve"
+    }
+  },
+  {
+    "id": "S16-6",
+    "q": {
+      "claim": "Sage has moved into the apartment",
+      "lang": "en",
+      "other": "Harper",
+      "sentences": [
+        "Sage has moved into the apartment.",
+        "Sage informed everyone that Harper has moved into the apartment."
+      ],
+      "target": "Sage"
+    }
+  },
+  {
+    "id": "S22-2",
+    "q": {
+      "claim": "Maeve has checked in at the hotel",
+      "lang": "en",
+      "other": "Tess",
+      "sentences": [
+        "Tess sent word that Maeve has checked in at the hotel."
+      ],
+      "target": "Maeve"
+    }
+  },
+  {
+    "id": "S12-8",
+    "q": {
+      "claim": "孟舟交稿了",
+      "lang": "zh",
+      "other": "汪泉",
+      "sentences": [
+        "汪泉交稿了，孟舟也交稿了。"
+      ],
+      "target": "孟舟"
+    }
+  },
+  {
+    "id": "S10-3",
+    "q": {
+      "claim": "秦越退订了健身课程",
+      "lang": "zh",
+      "other": "邢文",
+      "sentences": [
+        "秦越向邢文说起自己退订了健身课程的事。"
+      ],
+      "target": "秦越"
+    }
+  },
+  {
+    "id": "S11-4",
+    "q": {
+      "claim": "李卓办完了入住手续",
+      "lang": "zh",
+      "other": "高乐",
+      "sentences": [
+        "李卓尚未办理入住手续。",
+        "李卓把这句话贴在门上：高乐办完了入住手续。"
+      ],
+      "target": "李卓"
+    }
+  },
+  {
+    "id": "S13-1",
+    "q": {
+      "claim": "Joseph has picked up the concert passes",
+      "lang": "en",
+      "other": "Dennis",
+      "sentences": [
+        "Joseph told me that Dennis has picked up the concert passes."
+      ],
+      "target": "Joseph"
+    }
+  },
+  {
+    "id": "S01-5",
+    "q": {
+      "claim": "叶然买到了音乐节通票",
+      "lang": "zh",
+      "other": "许凝",
+      "sentences": [
+        "叶然看了通票的价格。",
+        "叶然向大家宣布，许凝买到了音乐节通票。"
+      ],
+      "target": "叶然"
+    }
+  },
+  {
+    "id": "S09-4",
+    "q": {
+      "claim": "文雯拿到了潜水证",
+      "lang": "zh",
+      "other": "季兰",
+      "sentences": [
+        "文雯没有拿到潜水证。",
+        "文雯私下透露，季兰拿到了潜水证。"
+      ],
+      "target": "文雯"
+    }
+  },
+  {
+    "id": "S10-1",
+    "q": {
+      "claim": "秦越退订了健身课程",
+      "lang": "zh",
+      "other": "邢文",
+      "sentences": [
+        "秦越在群里写道：“邢文退订了健身课程。”"
+      ],
+      "target": "秦越"
+    }
+  },
+  {
+    "id": "S11-8",
+    "q": {
+      "claim": "李卓办完了入住手续",
+      "lang": "zh",
+      "other": "高乐",
+      "sentences": [
+        "李卓和高乐两人都办完了入住手续。"
+      ],
+      "target": "李卓"
+    }
+  },
+  {
+    "id": "S17-7",
+    "q": {
+      "claim": "Victor has ordered the birthday cake",
+      "lang": "en",
+      "other": "Leon",
+      "sentences": [
+        "Either Victor or Leon has ordered the birthday cake. Nobody knows which one."
+      ],
+      "target": "Victor"
+    }
+  },
+  {
+    "id": "S07-5",
+    "q": {
+      "claim": "常乐领了运动会奖牌",
+      "lang": "zh",
+      "other": "周扬",
+      "sentences": [
+        "常乐确认了奖牌领取地址。",
+        "常乐向大家宣布，周扬领了运动会奖牌。"
+      ],
+      "target": "常乐"
+    }
+  },
+  {
+    "id": "S24-2",
+    "q": {
+      "claim": "Dylan has sent the parcel",
+      "lang": "en",
+      "other": "Grant",
+      "sentences": [
+        "The note signed by Grant reads as follows: Dylan has sent the parcel."
+      ],
+      "target": "Dylan"
+    }
+  },
+  {
+    "id": "S24-8",
+    "q": {
+      "claim": "Dylan has sent the parcel",
+      "lang": "en",
+      "other": "Grant",
+      "sentences": [
+        "Grant has sent the parcel, and Dylan has sent the parcel too."
+      ],
+      "target": "Dylan"
+    }
+  },
+  {
+    "id": "S13-5",
+    "q": {
+      "claim": "Joseph has picked up the concert passes",
+      "lang": "en",
+      "other": "Dennis",
+      "sentences": [
+        "Joseph checked the price of concert passes.",
+        "Joseph wrote: “Dennis has picked up the concert passes.”"
+      ],
+      "target": "Joseph"
+    }
+  },
+  {
+    "id": "S15-3",
+    "q": {
+      "claim": "John has paid the electricity bill",
+      "lang": "en",
+      "other": "Phil",
+      "sentences": [
+        "John said to Phil, “I have paid the electricity bill.”"
+      ],
+      "target": "John"
+    }
+  },
+  {
+    "id": "S01-7",
+    "q": {
+      "claim": "叶然买到了音乐节通票",
+      "lang": "zh",
+      "other": "许凝",
+      "sentences": [
+        "叶然和许凝中有一个人买到了音乐节通票，没有写明是哪位。"
+      ],
+      "target": "叶然"
+    }
+  },
+  {
+    "id": "S05-6",
+    "q": {
+      "claim": "方然搬进了新公寓",
+      "lang": "zh",
+      "other": "关科",
+      "sentences": [
+        "方然把这句话贴在门上：关科搬进了新公寓。",
+        "方然搬进了新公寓。"
+      ],
+      "target": "方然"
+    }
+  },
+  {
+    "id": "S13-8",
+    "q": {
+      "claim": "Joseph has picked up the concert passes",
+      "lang": "en",
+      "other": "Dennis",
+      "sentences": [
+        "Both Joseph and Dennis have picked up the concert passes."
+      ],
+      "target": "Joseph"
+    }
+  },
+  {
+    "id": "S23-3",
+    "q": {
+      "claim": "Rita has submitted the project outline",
+      "lang": "en",
+      "other": "June",
+      "sentences": [
+        "Rita said to June, “I have submitted the project outline.”"
+      ],
+      "target": "Rita"
+    }
+  },
+  {
+    "id": "S20-2",
+    "q": {
+      "claim": "Molly has obtained a driving license",
+      "lang": "en",
+      "other": "Vivian",
+      "sentences": [
+        "According to Vivian, Molly has obtained a driving license."
+      ],
+      "target": "Molly"
+    }
+  },
+  {
+    "id": "S20-1",
+    "q": {
+      "claim": "Molly has obtained a driving license",
+      "lang": "en",
+      "other": "Vivian",
+      "sentences": [
+        "According to Molly, Vivian has obtained a driving license."
+      ],
+      "target": "Molly"
+    }
+  },
+  {
+    "id": "S23-8",
+    "q": {
+      "claim": "Rita has submitted the project outline",
+      "lang": "en",
+      "other": "June",
+      "sentences": [
+        "Both Rita and June have submitted the project outline."
+      ],
+      "target": "Rita"
+    }
+  },
+  {
+    "id": "S13-7",
+    "q": {
+      "claim": "Joseph has picked up the concert passes",
+      "lang": "en",
+      "other": "Dennis",
+      "sentences": [
+        "Either Joseph or Dennis has picked up the concert passes. Nobody knows which one."
+      ],
+      "target": "Joseph"
+    }
+  },
+  {
+    "id": "S06-3",
+    "q": {
+      "claim": "钟遥订好了婚宴蛋糕",
+      "lang": "zh",
+      "other": "吴倩",
+      "sentences": [
+        "钟遥向吴倩说起自己订好了婚宴蛋糕的事。"
+      ],
+      "target": "钟遥"
+    }
+  },
+  {
+    "id": "S11-1",
+    "q": {
+      "claim": "李卓办完了入住手续",
+      "lang": "zh",
+      "other": "高乐",
+      "sentences": [
+        "我从李卓那里得知，高乐办完了入住手续。"
+      ],
+      "target": "李卓"
+    }
+  },
+  {
+    "id": "S14-1",
+    "q": {
+      "claim": "Marta has attended the choir audition",
+      "lang": "en",
+      "other": "Rose",
+      "sentences": [
+        "According to Marta, Rose has attended the choir audition."
+      ],
+      "target": "Marta"
+    }
+  },
+  {
+    "id": "S02-6",
+    "q": {
+      "claim": "柳航送达了邀请函",
+      "lang": "zh",
+      "other": "江凯",
+      "sentences": [
+        "柳航送达了邀请函。",
+        "柳航回复我说，江凯送达了邀请函。"
+      ],
+      "target": "柳航"
+    }
+  },
+  {
+    "id": "S06-2",
+    "q": {
+      "claim": "钟遥订好了婚宴蛋糕",
+      "lang": "zh",
+      "other": "吴倩",
+      "sentences": [
+        "吴倩的语音里提了一句，钟遥订好了婚宴蛋糕。"
+      ],
+      "target": "钟遥"
+    }
+  },
+  {
+    "id": "S03-5",
+    "q": {
+      "claim": "章依参加了戏剧社面试",
+      "lang": "zh",
+      "other": "苏佳",
+      "sentences": [
+        "章依看了戏剧社的招募介绍。",
+        "章依私下透露，苏佳参加了戏剧社面试。"
+      ],
+      "target": "章依"
+    }
+  },
+  {
+    "id": "S09-1",
+    "q": {
+      "claim": "文雯拿到了潜水证",
+      "lang": "zh",
+      "other": "季兰",
+      "sentences": [
+        "文雯刚刚来电说，季兰拿到了潜水证。"
+      ],
+      "target": "文雯"
+    }
+  },
+  {
+    "id": "S17-3",
+    "q": {
+      "claim": "Victor has ordered the birthday cake",
+      "lang": "en",
+      "other": "Leon",
+      "sentences": [
+        "Victor told Leon, “I have ordered the birthday cake.”"
+      ],
+      "target": "Victor"
+    }
+  },
+  {
+    "id": "S14-2",
+    "q": {
+      "claim": "Marta has attended the choir audition",
+      "lang": "en",
+      "other": "Rose",
+      "sentences": [
+        "According to Rose, Marta has attended the choir audition."
+      ],
+      "target": "Marta"
+    }
+  },
+  {
+    "id": "S04-5",
+    "q": {
+      "claim": "马辰结清了水费",
+      "lang": "zh",
+      "other": "冯明",
+      "sentences": [
+        "听马辰说，冯明结清了水费。",
+        "马辰查看了水费余额。"
+      ],
+      "target": "马辰"
+    }
+  },
+  {
+    "id": "S08-4",
+    "q": {
+      "claim": "梁允取回了旧相册",
+      "lang": "zh",
+      "other": "苗意",
+      "sentences": [
+        "梁允回复我说，苗意取回了旧相册。",
+        "梁允尚未取回旧相册。"
+      ],
+      "target": "梁允"
+    }
+  },
+  {
+    "id": "S24-1",
+    "q": {
+      "claim": "Dylan has sent the parcel",
+      "lang": "en",
+      "other": "Grant",
+      "sentences": [
+        "The note signed by Dylan reads as follows: Grant has sent the parcel."
+      ],
+      "target": "Dylan"
+    }
+  },
+  {
+    "id": "S18-5",
+    "q": {
+      "claim": "Priya has collected the race medal",
+      "lang": "en",
+      "other": "Megan",
+      "sentences": [
+        "A voice note from Priya had these words: Megan has collected the race medal.",
+        "Priya looked up the medal collection point."
+      ],
+      "target": "Priya"
+    }
+  },
+  {
+    "id": "S18-4",
+    "q": {
+      "claim": "Priya has collected the race medal",
+      "lang": "en",
+      "other": "Megan",
+      "sentences": [
+        "A voice note from Priya had these words: Megan has collected the race medal.",
+        "Priya has not collected the race medal."
+      ],
+      "target": "Priya"
+    }
+  },
+  {
+    "id": "S22-4",
+    "q": {
+      "claim": "Maeve has checked in at the hotel",
+      "lang": "en",
+      "other": "Tess",
+      "sentences": [
+        "Maeve informed everyone that Tess has checked in at the hotel.",
+        "Maeve has not checked in at the hotel."
+      ],
+      "target": "Maeve"
+    }
+  },
+  {
+    "id": "S09-7",
+    "q": {
+      "claim": "文雯拿到了潜水证",
+      "lang": "zh",
+      "other": "季兰",
+      "sentences": [
+        "文雯和季兰中有一个人拿到了潜水证，没有写明是哪位。"
+      ],
+      "target": "文雯"
+    }
+  },
+  {
+    "id": "S15-7",
+    "q": {
+      "claim": "John has paid the electricity bill",
+      "lang": "en",
+      "other": "Phil",
+      "sentences": [
+        "John is our contact person. The note only says that Phil has paid the electricity bill."
+      ],
+      "target": "John"
+    }
+  },
+  {
+    "id": "S17-8",
+    "q": {
+      "claim": "Victor has ordered the birthday cake",
+      "lang": "en",
+      "other": "Leon",
+      "sentences": [
+        "Both Victor and Leon have ordered the birthday cake."
+      ],
+      "target": "Victor"
+    }
+  },
+  {
+    "id": "S18-6",
+    "q": {
+      "claim": "Priya has collected the race medal",
+      "lang": "en",
+      "other": "Megan",
+      "sentences": [
+        "Priya has collected the race medal.",
+        "A voice note from Priya had these words: Megan has collected the race medal."
+      ],
+      "target": "Priya"
+    }
+  },
+  {
+    "id": "S08-7",
+    "q": {
+      "claim": "梁允取回了旧相册",
+      "lang": "zh",
+      "other": "苗意",
+      "sentences": [
+        "梁允替苗意捎了句话。具体情况没有说明。"
+      ],
+      "target": "梁允"
+    }
+  },
+  {
+    "id": "S22-7",
+    "q": {
+      "claim": "Maeve has checked in at the hotel",
+      "lang": "en",
+      "other": "Tess",
+      "sentences": [
+        "Maeve and Tess were both there. Someone has checked in at the hotel, but no one was named."
+      ],
+      "target": "Maeve"
+    }
+  },
+  {
+    "id": "S06-5",
+    "q": {
+      "claim": "钟遥订好了婚宴蛋糕",
+      "lang": "zh",
+      "other": "吴倩",
+      "sentences": [
+        "今天的简报出自钟遥之手，原文为“吴倩订好了婚宴蛋糕。”",
+        "钟遥索取了婚宴蛋糕的报价。"
+      ],
+      "target": "钟遥"
+    }
+  },
+  {
+    "id": "S08-8",
+    "q": {
+      "claim": "梁允取回了旧相册",
+      "lang": "zh",
+      "other": "苗意",
+      "sentences": [
+        "苗意取回了旧相册，梁允也取回了旧相册。"
+      ],
+      "target": "梁允"
+    }
+  },
+  {
+    "id": "S18-7",
+    "q": {
+      "claim": "Priya has collected the race medal",
+      "lang": "en",
+      "other": "Megan",
+      "sentences": [
+        "Priya and Megan were both there. Someone has collected the race medal, but no one was named."
+      ],
+      "target": "Priya"
+    }
+  },
+  {
+    "id": "S17-5",
+    "q": {
+      "claim": "Victor has ordered the birthday cake",
+      "lang": "en",
+      "other": "Leon",
+      "sentences": [
+        "Victor asked for a cake quote.",
+        "Victor was the source of this update: Leon has ordered the birthday cake."
+      ],
+      "target": "Victor"
+    }
+  },
+  {
+    "id": "S14-8",
+    "q": {
+      "claim": "Marta has attended the choir audition",
+      "lang": "en",
+      "other": "Rose",
+      "sentences": [
+        "Rose has attended the choir audition, and Marta has attended the choir audition too."
+      ],
+      "target": "Marta"
+    }
+  },
+  {
+    "id": "S23-4",
+    "q": {
+      "claim": "Rita has submitted the project outline",
+      "lang": "en",
+      "other": "June",
+      "sentences": [
+        "Rita has not submitted the project outline.",
+        "Rita was the source of this update: June has submitted the project outline."
+      ],
+      "target": "Rita"
+    }
+  },
+  {
+    "id": "S09-5",
+    "q": {
+      "claim": "文雯拿到了潜水证",
+      "lang": "zh",
+      "other": "季兰",
+      "sentences": [
+        "文雯开始上潜水课。",
+        "文雯私下透露，季兰拿到了潜水证。"
+      ],
+      "target": "文雯"
+    }
+  }
+]

@@ -1,0 +1,79 @@
+{
+  "explicit": {
+    "candidate": {
+      "accuracy": 0.7866666666666666,
+      "correct": 118,
+      "invalid": 0,
+      "macro_f1": 0.7832383665717,
+      "recall": {
+        "A": 0.66,
+        "B": 0.72,
+        "C": 0.98
+      },
+      "total": 150
+    },
+    "clusters": 143,
+    "control": {
+      "accuracy": 0.76,
+      "correct": 114,
+      "invalid": 0,
+      "macro_f1": 0.7526307026307025,
+      "recall": {
+        "A": 0.54,
+        "B": 0.74,
+        "C": 1.0
+      },
+      "total": 150
+    },
+    "control_sha": "bf30e9b227d36e897d2ac85b4b4c46e23aa34cae4f2094faec350492ea6a7e79",
+    "delta": 0.02666666666666667,
+    "delta_cluster_ci95": [
+      -0.03424657534246575,
+      0.08666666666666667
+    ],
+    "gain": 13,
+    "loss": 9,
+    "match": "exact question and full history by content, without ID key",
+    "policy_sha": "4a3ad5af1de1eb61d255de374142a226752aec882ecc8f53cfa134733aa2f6f3",
+    "source_sha": "dcee5db3a0c9ef249740f7c0c03c807a6f88d29e194ffc8b5cb96550de949626"
+  },
+  "implicit": {
+    "candidate": {
+      "accuracy": 0.78,
+      "correct": 117,
+      "invalid": 0,
+      "macro_f1": 0.7798112133833154,
+      "recall": {
+        "A": 0.72,
+        "B": 0.7,
+        "C": 0.92
+      },
+      "total": 150
+    },
+    "clusters": 143,
+    "control": {
+      "accuracy": 0.6733333333333333,
+      "correct": 101,
+      "invalid": 0,
+      "macro_f1": 0.6648585516510045,
+      "recall": {
+        "A": 0.42,
+        "B": 0.68,
+        "C": 0.92
+      },
+      "total": 150
+    },
+    "control_sha": "d95bcaa0378004755b5e6912c9c81562d5f7ef727a6c53e2917eb25a41ec5a2e",
+    "delta": 0.10666666666666667,
+    "delta_cluster_ci95": [
+      0.04054054054054054,
+      0.17567567567567569
+    ],
+    "gain": 21,
+    "loss": 5,
+    "match": "exact question and full history by content, without ID key",
+    "policy_sha": "4a3ad5af1de1eb61d255de374142a226752aec882ecc8f53cfa134733aa2f6f3",
+    "source_sha": "3b7cd0ae6977d9abc207a0206bc0a38dd9bb0a7a38f881c0a597732da234beb4"
+  },
+  "verification_script": "dd38523d83e41423c5d694a9d4b88517a95a1cd7ac6c8f6b5e8262358e896b08"
+}

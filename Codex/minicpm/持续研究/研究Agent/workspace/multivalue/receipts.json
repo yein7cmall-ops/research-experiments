@@ -1,0 +1,26 @@
+{
+  "hashes": {
+    "scale": {
+      "all_versions": "bef5e297c654e6c1ecc847e40329bda91783b806b6c4708700d86b85ea22fb62",
+      "baseline": "832eae1a221ea9cf15cda17803a4a0077c6fc2ca491de59320bd21b9b2ca0ee3",
+      "best_top": "8dd88af30ec803ec6de887dda051cf466c8bc8db377f09b439938ff02415cfb7",
+      "bm": "2182d5af6402b45fa56c4aa0110ae8ac28c4da587ead03c3c6cfd5bfd2cc8b5b",
+      "main": "2ffdb479df877839cef3e4b2859ded3fe1d2d9707cc62efc232f8d7d64a1eeec",
+      "same_year": "e4c11ef109bf8a67cd5a56365c042f36d0a34759193256fa58173335153c80b1",
+      "single": "f3034f37f1da7ec2cb1333c73aabd8d9330d24f146946d317dbd886b831d8b2f",
+      "time": "d10aa5ec6845cd487f8e2475e4a034e7ae5a6014828fac6df117181666447c0e"
+    },
+    "scale_anchor_free": {
+      "all_versions": "af71f26876e21fad61fe29c35da81038df5cd2c14a324d48b8f880450bd0b735",
+      "baseline": "78f4b04191145ee2fc5f1b03a8ca5423401d42b9f66d575a49784f24b8ee9f53",
+      "best_top": "597bf91dca5e685d20239d3cb239a7be8bb7693d8ba702816621e637bd388e54",
+      "bm": "07fc1ee755b288c9638cf5a1be2060ff070066149bcc3ec528e465d85132aead",
+      "main": "b5260a391c20a46e3009e971df3c364062ac8fee0043eb1b990ed61c95db7d19",
+      "same_year": "8352db03a817e9fc722fb1699c48bbf81c1b14e01a018b7733fc0434b0b11fb8",
+      "single": "006ffa913c3703bb99fa19e6cb37c2ea89d88e19f30e6276c14325b0977f2612",
+      "time": "85202a6c5f30220c5ba548f63b0ff3d155feb23cdd0756932b779020efd7c301"
+    }
+  },
+  "sealed": "866853235a6977081bcb483d816eedd87c8917806ffc8466b8ce0d6ab7e6d55b",
+  "when": "2026-12-13T17:56:01+09:00"
+}

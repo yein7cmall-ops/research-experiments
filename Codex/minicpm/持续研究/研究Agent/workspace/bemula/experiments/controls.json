@@ -1,0 +1,36 @@
+{
+  "by_arm": {
+    "bm": {
+      "count_control": 1404,
+      "n": 2922,
+      "no_output": 0,
+      "reference_receipt": "485db3979b92eb5019ef258132f5370ac923c38d4cfe88f44f5a48062e3ddf50",
+      "sum_capped": 24,
+      "unknown": 1064
+    },
+    "instruction": {
+      "count_control": 1404,
+      "n": 2922,
+      "no_output": 0,
+      "reference_receipt": "3042797e452d881f515575a0da3c3a3842404dea2afdff49ae15cb80de5bacce",
+      "sum_capped": 7,
+      "unknown": 1559
+    },
+    "invalidate": {
+      "count_control": 1404,
+      "n": 2922,
+      "no_output": 0,
+      "reference_receipt": "947066bb0bd511aa1a1ede85f712cafe9659308494c0909471eb455bde2d41a9",
+      "sum_capped": 8,
+      "unknown": 1895
+    }
+  },
+  "constant_unknown": {
+    "efficacy_n": 224,
+    "gated_efficacy": 0,
+    "raw_efficacy": 203,
+    "requests": 135,
+    "score": 0.0,
+    "strict": 0
+  }
+}

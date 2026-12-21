@@ -1,0 +1,219 @@
+{
+  "n": 128,
+  "risks": {
+    "active": {
+      "early": 0.0947602685109584,
+      "late": 0.0019259721388067848,
+      "stable": 0.00008441905156353187,
+      "noise": 0.004864128408663678,
+      "energy": 29.04554494221999,
+      "empty": 0.017578125,
+      "noiseVisits": 127.5400390625,
+      "spent": 768.328125,
+      "rewards": 570.7587890625,
+      "visits0": 129.248046875
+    },
+    "noGate": {
+      "early": 0.08273848256726314,
+      "late": 0.0018582617697947316,
+      "stable": 0.00008441905156353187,
+      "noise": 0.08119302151281242,
+      "energy": 28.66900889078773,
+      "empty": 0.017578125,
+      "noiseVisits": 137.9267578125,
+      "spent": 784.048828125,
+      "rewards": 571.21875,
+      "visits0": 124.1953125
+    },
+    "noRevision": {
+      "early": 0.2445660766945668,
+      "late": 0.08166613948835588,
+      "stable": 0.00008441905156353187,
+      "noise": 0.029169067721858538,
+      "energy": 28.987398783365833,
+      "empty": 0.01171875,
+      "noiseVisits": 127.21875,
+      "spent": 770.697265625,
+      "rewards": 570.9638671875,
+      "visits0": 132.259765625
+    },
+    "even": {
+      "early": 0.10007084066504063,
+      "late": 0.001557073344937548,
+      "stable": 0.00008441905156353187,
+      "noise": 0.0055632351314598635,
+      "energy": 29.047360738118442,
+      "empty": 0.00390625,
+      "noiseVisits": 128,
+      "spent": 768,
+      "rewards": 569.25,
+      "visits0": 128
+    },
+    "noEnergy": {
+      "early": 0.09475118617497726,
+      "late": 0.0019355046507174613,
+      "stable": 0.00008441905156353187,
+      "noise": 0.004797068939504034,
+      "energy": 29.05019378662103,
+      "empty": 0,
+      "noiseVisits": 127.5556640625,
+      "spent": 768.3662109375,
+      "rewards": 570.7529296875,
+      "visits0": 129.2548828125
+    },
+    "cutReturn": {
+      "early": 0.10004821344912816,
+      "late": 0.001553709410113665,
+      "stable": 0.00008441905156353187,
+      "noise": 0.005751901632239386,
+      "energy": 29.056696573893184,
+      "empty": 0,
+      "noiseVisits": 127.9775390625,
+      "spent": 767.955078125,
+      "rewards": 569.466796875,
+      "visits0": 128
+    },
+    "frozen": {
+      "early": 0.24999999999999994,
+      "late": 0.24999999999999994,
+      "stable": 0.24999999999999994,
+      "noise": 0,
+      "energy": 29.054489135742145,
+      "empty": 0,
+      "noiseVisits": 127.9765625,
+      "spent": 767.9609375,
+      "rewards": 569.3671875,
+      "visits0": 128.0078125
+    },
+    "priorNeural": {
+      "early": 0.12149525572048485,
+      "late": 0.007426721868005652,
+      "stable": 0.0009207570343148382,
+      "noise": 0.1488255488703132,
+      "energy": 28.442975362141894,
+      "empty": 0.0703125,
+      "noiseVisits": 141.4873046875,
+      "spent": 789.095703125,
+      "rewards": 568.9013671875,
+      "visits0": 122.12109375
+    },
+    "priorTable": {
+      "early": 0.06309279844547483,
+      "late": 0.001251756562322349,
+      "stable": 0.0010116937722041302,
+      "noise": 0.016743092133799934,
+      "energy": 28.365000406901004,
+      "empty": 0.068359375,
+      "noiseVisits": 139.849609375,
+      "spent": 788.1455078125,
+      "rewards": 567.345703125,
+      "visits0": 124.4462890625
+    },
+    "evenNoGate": {
+      "early": 0.083729548461445,
+      "late": 0.0015225371237855597,
+      "stable": 0.00008441905156353187,
+      "noise": 0.07967918506106186,
+      "energy": 29.047360738118442,
+      "empty": 0.00390625,
+      "noiseVisits": 128,
+      "spent": 768,
+      "rewards": 569.25,
+      "visits0": 128
+    },
+    "evenPriorNeural": {
+      "early": 0.11907785931860157,
+      "late": 0.0057579856816767925,
+      "stable": 0.00089016883410018,
+      "noise": 0.14743534679265624,
+      "energy": 29.047360738118442,
+      "empty": 0.00390625,
+      "noiseVisits": 128,
+      "spent": 768,
+      "rewards": 569.25,
+      "visits0": 128
+    }
+  },
+  "gain": {
+    "noGate": {
+      "mean": -0.012021785943695178,
+      "wins": 28,
+      "losses": 100
+    },
+    "noRevision": {
+      "mean": 0.1498058081836083,
+      "wins": 128,
+      "losses": 0
+    },
+    "even": {
+      "mean": 0.005310572154082257,
+      "wins": 83,
+      "losses": 45
+    },
+    "noEnergy": {
+      "mean": -0.000009082335981139495,
+      "wins": 4,
+      "losses": 2
+    },
+    "cutReturn": {
+      "mean": 0.0052879449381697825,
+      "wins": 83,
+      "losses": 45
+    },
+    "frozen": {
+      "mean": 0.1552397314890413,
+      "wins": 128,
+      "losses": 0
+    },
+    "priorNeural": {
+      "mean": 0.026734987209526443,
+      "wins": 120,
+      "losses": 8
+    },
+    "priorTable": {
+      "mean": -0.03166747006548358,
+      "wins": 4,
+      "losses": 124
+    },
+    "evenNoGate": {
+      "mean": -0.011030720049513384,
+      "wins": 31,
+      "losses": 97
+    },
+    "evenPriorNeural": {
+      "mean": 0.02431759080764323,
+      "wins": 107,
+      "losses": 21
+    }
+  },
+  "causal": {
+    "tested": 9408,
+    "matched": 4085,
+    "shifted": 102,
+    "effect": 13,
+    "unique": 6,
+    "immediate": 0,
+    "leak": 0,
+    "uniqueSeeds": 6,
+    "effectSeeds": 11,
+    "seeds": 32
+  },
+  "cases": {
+    "naturalChanges": 128,
+    "matched": 128,
+    "predictionDifferences": 126,
+    "editChanges": 126,
+    "editCommon": 127,
+    "editPredictionDiff": 125,
+    "energyInfluence": 128
+  },
+  "gates": {
+    "vsNeural": true,
+    "vsTable": false,
+    "noiseVsNeural": true,
+    "noiseVsTable": true,
+    "vsEven": true,
+    "stableSafe": true
+  },
+  "passed": false
+}

@@ -1,0 +1,42 @@
+{
+  "target": "PG2L200H-6FBB484",
+  "ports": [
+    [
+      "clk",
+      "input",
+      "R4"
+    ],
+    [
+      "reset_n",
+      "input",
+      "U7"
+    ],
+    [
+      "uart_rx",
+      "input",
+      "E14"
+    ],
+    [
+      "uart_tx",
+      "output",
+      "D17"
+    ]
+  ],
+  "sources": {
+    "build.tcl": "e80daca197c15535a0c0180a4c673b2aa10934b1e2d6c8f9ea39b1ce4906940e",
+    "twin_b.v": "7051a89037f38c875aff1dbc016c19cc4fee9c76b9e815eaa45f4168edd37ab4",
+    "growth.v": "b3793ddffc33b136ca5130c09dde99b571b1740c2c9b972f908b076a715f6831",
+    "trace_uart.v": "b8182bb7f078eccaa34dec96b4d219fd0c5a19a813a033dbf0010893989fb808",
+    "counter.v": "addd0bf7b063b86b0ade739a3fc25804213e2317e6cb52fafb7baa14320a6603",
+    "hh_latency.v": "fba1ce9efd817648c2ed4f87c57e7a6310e280445adf571445873d0d47610a87",
+    "twin_b.fdc": "c25f897d3f8d2b1a2037bd82586935c20f321eb695d9c3d26a7c74b94cfc3418"
+  },
+  "bit": "de1499172995d12cafeb8e457ed9b96a8236ed91d9cd8a417223e723c7ef290b",
+  "svf": "d807ca3150864d925f51f6f1e93037417b1b4add0465ff19ea49a701de87b2ca",
+  "warnings": [
+    "W: Timing-4087: Port 'uart_tx' is not constrained, it is treated as combinational output.",
+    "W: Timing-4086: Port 'reset_n' is not constrained, it is treated as combinational input.",
+    "W: Timing-4086: Port 'uart_rx' is not constrained, it is treated as combinational input.",
+    "W: Timing-4087: Port 'uart_tx' is not constrained, it is treated as combinational output."
+  ]
+}

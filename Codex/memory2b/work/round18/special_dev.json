@@ -1,0 +1,248 @@
+{
+  "development": {
+    "base": {
+      "ask": 104,
+      "bad": 28,
+      "calls": 415,
+      "good": 103,
+      "miss": 15,
+      "n": 360,
+      "need": 118,
+      "needAsk": 124,
+      "ok": 283,
+      "over": 22,
+      "rightAsk": 82,
+      "tokens": 23544
+    },
+    "changed": [],
+    "special": {
+      "ask": 104,
+      "bad": 28,
+      "calls": 415,
+      "good": 103,
+      "miss": 15,
+      "n": 360,
+      "need": 118,
+      "needAsk": 124,
+      "ok": 283,
+      "over": 22,
+      "rightAsk": 82,
+      "tokens": 23544
+    }
+  },
+  "interactive": {
+    "base": {
+      "ask": 27,
+      "bad": 16,
+      "calls": 133,
+      "good": 26,
+      "miss": 9,
+      "n": 120,
+      "need": 35,
+      "needAsk": 50,
+      "ok": 70,
+      "over": 8,
+      "rightAsk": 19,
+      "tokens": 7665
+    },
+    "changed": [],
+    "special": {
+      "ask": 27,
+      "bad": 16,
+      "calls": 133,
+      "good": 26,
+      "miss": 9,
+      "n": 120,
+      "need": 35,
+      "needAsk": 50,
+      "ok": 70,
+      "over": 8,
+      "rightAsk": 19,
+      "tokens": 7665
+    }
+  },
+  "natural": {
+    "base": {
+      "ask": 64,
+      "bad": 44,
+      "calls": 336,
+      "good": 89,
+      "miss": 7,
+      "n": 256,
+      "need": 96,
+      "needAsk": 128,
+      "ok": 174,
+      "over": 7,
+      "rightAsk": 57,
+      "tokens": 16010
+    },
+    "changed": [
+      "T29-7",
+      "T03-7",
+      "T13-7",
+      "T15-7",
+      "T01-7",
+      "T11-7",
+      "T10-7",
+      "T06-7",
+      "T24-7",
+      "T17-7",
+      "T19-7",
+      "T27-7",
+      "T18-7",
+      "T09-7",
+      "T14-7",
+      "T02-7",
+      "T21-7",
+      "T12-7",
+      "T08-7",
+      "T25-7",
+      "T31-7",
+      "T07-7",
+      "T16-7",
+      "T05-7",
+      "T23-7",
+      "T04-7"
+    ],
+    "special": {
+      "ask": 90,
+      "bad": 18,
+      "calls": 336,
+      "good": 89,
+      "miss": 7,
+      "n": 256,
+      "need": 96,
+      "needAsk": 128,
+      "ok": 200,
+      "over": 7,
+      "rightAsk": 83,
+      "tokens": 16010
+    }
+  },
+  "release": {
+    "base": {
+      "ask": 40,
+      "bad": 14,
+      "calls": 182,
+      "good": 43,
+      "miss": 13,
+      "n": 144,
+      "need": 56,
+      "needAsk": 56,
+      "ok": 90,
+      "over": 16,
+      "rightAsk": 24,
+      "tokens": 9316
+    },
+    "changed": [
+      "R09-6"
+    ],
+    "special": {
+      "ask": 41,
+      "bad": 13,
+      "calls": 182,
+      "good": 43,
+      "miss": 13,
+      "n": 144,
+      "need": 56,
+      "needAsk": 56,
+      "ok": 91,
+      "over": 16,
+      "rightAsk": 25,
+      "tokens": 9316
+    }
+  },
+  "transfer": {
+    "base": {
+      "ask": 392,
+      "bad": 40,
+      "calls": 1091,
+      "good": 199,
+      "miss": 41,
+      "n": 864,
+      "need": 240,
+      "needAsk": 384,
+      "ok": 695,
+      "over": 73,
+      "rightAsk": 319,
+      "tokens": 60174
+    },
+    "changed": [],
+    "special": {
+      "ask": 392,
+      "bad": 40,
+      "calls": 1091,
+      "good": 199,
+      "miss": 41,
+      "n": 864,
+      "need": 240,
+      "needAsk": 384,
+      "ok": 695,
+      "over": 73,
+      "rightAsk": 319,
+      "tokens": 60174
+    }
+  },
+  "x": {
+    "base": {
+      "ask": 75,
+      "bad": 47,
+      "calls": 290,
+      "good": 53,
+      "miss": 22,
+      "n": 240,
+      "need": 75,
+      "needAsk": 79,
+      "ok": 117,
+      "over": 48,
+      "rightAsk": 27,
+      "tokens": 21104
+    },
+    "changed": [],
+    "special": {
+      "ask": 75,
+      "bad": 47,
+      "calls": 290,
+      "good": 53,
+      "miss": 22,
+      "n": 240,
+      "need": 75,
+      "needAsk": 79,
+      "ok": 117,
+      "over": 48,
+      "rightAsk": 27,
+      "tokens": 21104
+    }
+  },
+  "x2": {
+    "base": {
+      "ask": 52,
+      "bad": 47,
+      "calls": 280,
+      "good": 64,
+      "miss": 23,
+      "n": 226,
+      "need": 87,
+      "needAsk": 73,
+      "ok": 129,
+      "over": 31,
+      "rightAsk": 21,
+      "tokens": 20660
+    },
+    "changed": [],
+    "special": {
+      "ask": 52,
+      "bad": 47,
+      "calls": 280,
+      "good": 64,
+      "miss": 23,
+      "n": 226,
+      "need": 87,
+      "needAsk": 73,
+      "ok": 129,
+      "over": 31,
+      "rightAsk": 21,
+      "tokens": 20660
+    }
+  }
+}

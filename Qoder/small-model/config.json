@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "project": "rsi-baseline-0.1b",
+  "seed": 20261112,
+  "paths": {
+    "root": "D:/rsi",
+    "data": "D:/rsi/data",
+    "tokenizer": "D:/rsi/tokenizer",
+    "runs": "D:/rsi/runs"
+  },
+  "dataset": {
+    "repo": "wikimedia/wikipedia",
+    "config": "20231101.zh",
+    "revision": "b04c8d1ceb2f5cd4588862100d08de323dccfbaa",
+    "licenses": ["cc-by-sa-3.0", "gfdl"],
+    "max_raw_bytes": 1073741824,
+    "max_total_bytes": 5368709120,
+    "min_train_tokens": 120000000,
+    "synthetic_token_fraction": 0.2,
+    "split_fractions": {"train": 0.98, "dev": 0.01, "holdout": 0.01},
+    "max_repeats": 1
+  },
+  "tokenizer": {
+    "vocab_size": 32000,
+    "min_frequency": 2,
+    "special_tokens": ["<pad>", "<bos>", "<eos>", "<unk>"]
+  },
+  "model": {
+    "architecture": "gpt2-baseline",
+    "vocab_size": 32000,
+    "n_positions": 4096,
+    "n_embd": 768,
+    "n_layer": 10,
+    "n_head": 12,
+    "n_inner": 3072,
+    "activation_function": "gelu",
+    "resid_pdrop": 0.0,
+    "embd_pdrop": 0.0,
+    "attn_pdrop": 0.0,
+    "layer_norm_epsilon": 1e-5,
+    "initializer_range": 0.02,
+    "tie_word_embeddings": true,
+    "bos_token_id": 1,
+    "eos_token_id": 2,
+    "pad_token_id": 0,
+    "attn_implementation": "sdpa"
+  },
+  "training": {
+    "sequence_length": 2048,
+    "micro_batch_size": 4,
+    "gradient_accumulation_steps": 4,
+    "loss_chunks": 8,
+    "learning_rate": 0.0003,
+    "min_learning_rate": 0.00003,
+    "warmup_target_tokens": 3000000,
+    "schedule_horizon_target_tokens": 120000000,
+    "weight_decay": 0.1,
+    "beta1": 0.9,
+    "beta2": 0.95,
+    "gradient_clip": 1.0,
+    "budget_seconds": 3600,
+    "checkpoint_interval_seconds": 300,
+    "dev_interval_seconds": 900,
+    "log_interval_steps": 10,
+    "preflight_seconds": 75
+  },
+  "evaluation": {
+    "dev_batches": 8,
+    "holdout_batches": 8,
+    "mechanism_examples": 64,
+    "generation": {
+      "max_new_tokens": 96,
+      "num_return_sequences": 3,
+      "temperature": 0.8,
+      "top_p": 0.95,
+      "do_sample": true,
+      "max_prompt_tokens": 256
+    },
+    "human_review_fields": ["author_identification", "reader_preference_distribution", "expression_quality"]
+  },
+  "experience": {
+    "families": 64,
+    "examples_per_family": 256,
+    "holdout_families": 8,
+    "max_steps": 8
+  },
+  "checkpoints": {
+    "retain": ["last", "prev", "best"],
+    "max_bytes": 8589934592,
+    "weights_only": true
+  },
+  "state": {
+    "mode": "baseline",
+    "writable_memory": false,
+    "teacher_in_student_eval": false,
+    "automatic_retraining": false
+  }
+}

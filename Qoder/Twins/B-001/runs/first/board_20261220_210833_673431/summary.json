@@ -1,0 +1,3412 @@
+{
+ "initial": {
+  "id": 1001,
+  "mid": {
+   "identity": 1001,
+   "rng": 63260,
+   "age": 128,
+   "wiring": 57,
+   "demand": 1,
+   "pending": 0,
+   "miss": 0,
+   "seen": 3,
+   "weights": [
+    6,
+    -6,
+    -6,
+    6,
+    -6,
+    6,
+    6,
+    -6
+   ],
+   "mode": 0,
+   "seed": 49655
+  },
+  "end": {
+   "identity": 1001,
+   "rng": 32860,
+   "age": 256,
+   "wiring": 57,
+   "demand": 1,
+   "pending": 0,
+   "miss": 0,
+   "seen": 3,
+   "weights": [
+    -6,
+    6,
+    6,
+    -6,
+    -6,
+    6,
+    6,
+    -6
+   ],
+   "mode": 0,
+   "seed": 49655
+  },
+  "measures": {
+   "main": {
+    "first64": {
+     "n": 64,
+     "met": 63,
+     "requestsActive": 1,
+     "requestStarts": 1,
+     "requestsMet": 1,
+     "explored": 1,
+     "perCue": [
+      [
+       10,
+       10
+      ],
+      [
+       12,
+       13
+      ],
+      [
+       14,
+       14
+      ],
+      [
+       27,
+       27
+      ]
+     ]
+    },
+    "pre64": {
+     "n": 64,
+     "met": 58,
+     "requestsActive": 6,
+     "requestStarts": 5,
+     "requestsMet": 5,
+     "explored": 16,
+     "perCue": [
+      [
+       18,
+       21
+      ],
+      [
+       12,
+       13
+      ],
+      [
+       13,
+       13
+      ],
+      [
+       15,
+       17
+      ]
+     ]
+    },
+    "switch16": {
+     "n": 16,
+     "met": 8,
+     "requestsActive": 7,
+     "requestStarts": 3,
+     "requestsMet": 2,
+     "explored": 4,
+     "perCue": [
+      [
+       5,
+       12
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ]
+     ]
+    },
+    "post64": {
+     "n": 64,
+     "met": 58,
+     "requestsActive": 6,
+     "requestStarts": 5,
+     "requestsMet": 5,
+     "explored": 9,
+     "perCue": [
+      [
+       16,
+       18
+      ],
+      [
+       16,
+       16
+      ],
+      [
+       16,
+       17
+      ],
+      [
+       10,
+       13
+      ]
+     ]
+    },
+    "post128": {
+     "n": 128,
+     "met": 102,
+     "requestsActive": 26,
+     "requestStarts": 13,
+     "requestsMet": 13,
+     "explored": 32,
+     "perCue": [
+      [
+       33,
+       48
+      ],
+      [
+       23,
+       26
+      ],
+      [
+       25,
+       26
+      ],
+      [
+       21,
+       28
+      ]
+     ]
+    },
+    "all": {
+     "n": 256,
+     "met": 223,
+     "requestsActive": 33,
+     "requestStarts": 19,
+     "requestsMet": 19,
+     "explored": 49,
+     "perCue": [
+      [
+       61,
+       79
+      ],
+      [
+       47,
+       52
+      ],
+      [
+       52,
+       53
+      ],
+      [
+       63,
+       72
+      ]
+     ]
+    }
+   },
+   "hold": {
+    "first64": {
+     "n": 64,
+     "met": 63,
+     "requestsActive": 1,
+     "requestStarts": 1,
+     "requestsMet": 1,
+     "explored": 1,
+     "perCue": [
+      [
+       10,
+       10
+      ],
+      [
+       12,
+       13
+      ],
+      [
+       14,
+       14
+      ],
+      [
+       27,
+       27
+      ]
+     ]
+    },
+    "pre64": {
+     "n": 64,
+     "met": 58,
+     "requestsActive": 6,
+     "requestStarts": 5,
+     "requestsMet": 5,
+     "explored": 16,
+     "perCue": [
+      [
+       18,
+       21
+      ],
+      [
+       12,
+       13
+      ],
+      [
+       13,
+       13
+      ],
+      [
+       15,
+       17
+      ]
+     ]
+    },
+    "switch16": {
+     "n": 16,
+     "met": 4,
+     "requestsActive": 11,
+     "requestStarts": 2,
+     "requestsMet": 2,
+     "explored": 4,
+     "perCue": [
+      [
+       1,
+       12
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ]
+     ]
+    },
+    "post64": {
+     "n": 64,
+     "met": 27,
+     "requestsActive": 37,
+     "requestStarts": 16,
+     "requestsMet": 16,
+     "explored": 9,
+     "perCue": [
+      [
+       0,
+       18
+      ],
+      [
+       1,
+       16
+      ],
+      [
+       15,
+       17
+      ],
+      [
+       11,
+       13
+      ]
+     ]
+    },
+    "post128": {
+     "n": 128,
+     "met": 50,
+     "requestsActive": 78,
+     "requestStarts": 29,
+     "requestsMet": 29,
+     "explored": 32,
+     "perCue": [
+      [
+       2,
+       48
+      ],
+      [
+       3,
+       26
+      ],
+      [
+       24,
+       26
+      ],
+      [
+       21,
+       28
+      ]
+     ]
+    },
+    "all": {
+     "n": 256,
+     "met": 171,
+     "requestsActive": 85,
+     "requestStarts": 35,
+     "requestsMet": 35,
+     "explored": 49,
+     "perCue": [
+      [
+       30,
+       79
+      ],
+      [
+       27,
+       52
+      ],
+      [
+       51,
+       53
+      ],
+      [
+       63,
+       72
+      ]
+     ]
+    }
+   },
+   "cut0": {
+    "first64": {
+     "n": 64,
+     "met": 63,
+     "requestsActive": 1,
+     "requestStarts": 1,
+     "requestsMet": 1,
+     "explored": 1,
+     "perCue": [
+      [
+       10,
+       10
+      ],
+      [
+       12,
+       13
+      ],
+      [
+       14,
+       14
+      ],
+      [
+       27,
+       27
+      ]
+     ]
+    },
+    "pre64": {
+     "n": 64,
+     "met": 58,
+     "requestsActive": 6,
+     "requestStarts": 5,
+     "requestsMet": 5,
+     "explored": 16,
+     "perCue": [
+      [
+       18,
+       21
+      ],
+      [
+       12,
+       13
+      ],
+      [
+       13,
+       13
+      ],
+      [
+       15,
+       17
+      ]
+     ]
+    },
+    "switch16": {
+     "n": 16,
+     "met": 8,
+     "requestsActive": 7,
+     "requestStarts": 3,
+     "requestsMet": 2,
+     "explored": 4,
+     "perCue": [
+      [
+       4,
+       12
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ]
+     ]
+    },
+    "post64": {
+     "n": 64,
+     "met": 50,
+     "requestsActive": 14,
+     "requestStarts": 11,
+     "requestsMet": 11,
+     "explored": 9,
+     "perCue": [
+      [
+       7,
+       18
+      ],
+      [
+       16,
+       16
+      ],
+      [
+       17,
+       17
+      ],
+      [
+       10,
+       13
+      ]
+     ]
+    },
+    "post128": {
+     "n": 128,
+     "met": 88,
+     "requestsActive": 40,
+     "requestStarts": 25,
+     "requestsMet": 25,
+     "explored": 32,
+     "perCue": [
+      [
+       16,
+       48
+      ],
+      [
+       26,
+       26
+      ],
+      [
+       26,
+       26
+      ],
+      [
+       20,
+       28
+      ]
+     ]
+    },
+    "all": {
+     "n": 256,
+     "met": 209,
+     "requestsActive": 47,
+     "requestStarts": 31,
+     "requestsMet": 31,
+     "explored": 49,
+     "perCue": [
+      [
+       44,
+       79
+      ],
+      [
+       50,
+       52
+      ],
+      [
+       53,
+       53
+      ],
+      [
+       62,
+       72
+      ]
+     ]
+    }
+   },
+   "cut2": {
+    "first64": {
+     "n": 64,
+     "met": 63,
+     "requestsActive": 1,
+     "requestStarts": 1,
+     "requestsMet": 1,
+     "explored": 1,
+     "perCue": [
+      [
+       10,
+       10
+      ],
+      [
+       12,
+       13
+      ],
+      [
+       14,
+       14
+      ],
+      [
+       27,
+       27
+      ]
+     ]
+    },
+    "pre64": {
+     "n": 64,
+     "met": 58,
+     "requestsActive": 6,
+     "requestStarts": 5,
+     "requestsMet": 5,
+     "explored": 16,
+     "perCue": [
+      [
+       18,
+       21
+      ],
+      [
+       12,
+       13
+      ],
+      [
+       13,
+       13
+      ],
+      [
+       15,
+       17
+      ]
+     ]
+    },
+    "switch16": {
+     "n": 16,
+     "met": 8,
+     "requestsActive": 7,
+     "requestStarts": 3,
+     "requestsMet": 3,
+     "explored": 4,
+     "perCue": [
+      [
+       6,
+       12
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       2
+      ]
+     ]
+    },
+    "post64": {
+     "n": 64,
+     "met": 49,
+     "requestsActive": 15,
+     "requestStarts": 13,
+     "requestsMet": 13,
+     "explored": 9,
+     "perCue": [
+      [
+       16,
+       18
+      ],
+      [
+       16,
+       16
+      ],
+      [
+       6,
+       17
+      ],
+      [
+       11,
+       13
+      ]
+     ]
+    },
+    "post128": {
+     "n": 128,
+     "met": 92,
+     "requestsActive": 36,
+     "requestStarts": 23,
+     "requestsMet": 23,
+     "explored": 32,
+     "perCue": [
+      [
+       34,
+       48
+      ],
+      [
+       24,
+       26
+      ],
+      [
+       12,
+       26
+      ],
+      [
+       22,
+       28
+      ]
+     ]
+    },
+    "all": {
+     "n": 256,
+     "met": 213,
+     "requestsActive": 43,
+     "requestStarts": 29,
+     "requestsMet": 29,
+     "explored": 49,
+     "perCue": [
+      [
+       62,
+       79
+      ],
+      [
+       48,
+       52
+      ],
+      [
+       39,
+       53
+      ],
+      [
+       64,
+       72
+      ]
+     ]
+    }
+   },
+   "noRequest": {
+    "first64": {
+     "n": 64,
+     "met": 63,
+     "requestsActive": 1,
+     "requestStarts": 1,
+     "requestsMet": 1,
+     "explored": 1,
+     "perCue": [
+      [
+       10,
+       10
+      ],
+      [
+       12,
+       13
+      ],
+      [
+       14,
+       14
+      ],
+      [
+       27,
+       27
+      ]
+     ]
+    },
+    "pre64": {
+     "n": 64,
+     "met": 58,
+     "requestsActive": 6,
+     "requestStarts": 5,
+     "requestsMet": 5,
+     "explored": 16,
+     "perCue": [
+      [
+       18,
+       21
+      ],
+      [
+       12,
+       13
+      ],
+      [
+       13,
+       13
+      ],
+      [
+       15,
+       17
+      ]
+     ]
+    },
+    "switch16": {
+     "n": 16,
+     "met": 8,
+     "requestsActive": 0,
+     "requestStarts": 0,
+     "requestsMet": 0,
+     "explored": 4,
+     "perCue": [
+      [
+       5,
+       12
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ]
+     ]
+    },
+    "post64": {
+     "n": 64,
+     "met": 58,
+     "requestsActive": 0,
+     "requestStarts": 0,
+     "requestsMet": 0,
+     "explored": 9,
+     "perCue": [
+      [
+       16,
+       18
+      ],
+      [
+       16,
+       16
+      ],
+      [
+       16,
+       17
+      ],
+      [
+       10,
+       13
+      ]
+     ]
+    },
+    "post128": {
+     "n": 128,
+     "met": 102,
+     "requestsActive": 0,
+     "requestStarts": 0,
+     "requestsMet": 0,
+     "explored": 32,
+     "perCue": [
+      [
+       33,
+       48
+      ],
+      [
+       23,
+       26
+      ],
+      [
+       25,
+       26
+      ],
+      [
+       21,
+       28
+      ]
+     ]
+    },
+    "all": {
+     "n": 256,
+     "met": 223,
+     "requestsActive": 7,
+     "requestStarts": 6,
+     "requestsMet": 6,
+     "explored": 49,
+     "perCue": [
+      [
+       61,
+       79
+      ],
+      [
+       47,
+       52
+      ],
+      [
+       52,
+       53
+      ],
+      [
+       63,
+       72
+      ]
+     ]
+    }
+   },
+   "skip136": {
+    "first64": {
+     "n": 64,
+     "met": 63,
+     "requestsActive": 1,
+     "requestStarts": 1,
+     "requestsMet": 1,
+     "explored": 1,
+     "perCue": [
+      [
+       10,
+       10
+      ],
+      [
+       12,
+       13
+      ],
+      [
+       14,
+       14
+      ],
+      [
+       27,
+       27
+      ]
+     ]
+    },
+    "pre64": {
+     "n": 64,
+     "met": 58,
+     "requestsActive": 6,
+     "requestStarts": 5,
+     "requestsMet": 5,
+     "explored": 16,
+     "perCue": [
+      [
+       18,
+       21
+      ],
+      [
+       12,
+       13
+      ],
+      [
+       13,
+       13
+      ],
+      [
+       15,
+       17
+      ]
+     ]
+    },
+    "switch16": {
+     "n": 16,
+     "met": 8,
+     "requestsActive": 7,
+     "requestStarts": 2,
+     "requestsMet": 2,
+     "explored": 4,
+     "perCue": [
+      [
+       5,
+       12
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ]
+     ]
+    },
+    "post64": {
+     "n": 64,
+     "met": 58,
+     "requestsActive": 6,
+     "requestStarts": 5,
+     "requestsMet": 5,
+     "explored": 9,
+     "perCue": [
+      [
+       16,
+       18
+      ],
+      [
+       16,
+       16
+      ],
+      [
+       16,
+       17
+      ],
+      [
+       10,
+       13
+      ]
+     ]
+    },
+    "post128": {
+     "n": 128,
+     "met": 102,
+     "requestsActive": 26,
+     "requestStarts": 13,
+     "requestsMet": 13,
+     "explored": 32,
+     "perCue": [
+      [
+       33,
+       48
+      ],
+      [
+       23,
+       26
+      ],
+      [
+       25,
+       26
+      ],
+      [
+       21,
+       28
+      ]
+     ]
+    },
+    "all": {
+     "n": 256,
+     "met": 223,
+     "requestsActive": 33,
+     "requestStarts": 19,
+     "requestsMet": 19,
+     "explored": 49,
+     "perCue": [
+      [
+       61,
+       79
+      ],
+      [
+       47,
+       52
+      ],
+      [
+       52,
+       53
+      ],
+      [
+       63,
+       72
+      ]
+     ]
+    }
+   },
+   "frozen": {
+    "first64": {
+     "n": 64,
+     "met": 27,
+     "requestsActive": 36,
+     "requestStarts": 17,
+     "requestsMet": 16,
+     "explored": 1,
+     "perCue": [
+      [
+       4,
+       10
+      ],
+      [
+       6,
+       13
+      ],
+      [
+       8,
+       14
+      ],
+      [
+       9,
+       27
+      ]
+     ]
+    },
+    "pre64": {
+     "n": 64,
+     "met": 38,
+     "requestsActive": 27,
+     "requestStarts": 13,
+     "requestsMet": 13,
+     "explored": 16,
+     "perCue": [
+      [
+       12,
+       21
+      ],
+      [
+       9,
+       13
+      ],
+      [
+       6,
+       13
+      ],
+      [
+       11,
+       17
+      ]
+     ]
+    },
+    "switch16": {
+     "n": 16,
+     "met": 6,
+     "requestsActive": 9,
+     "requestStarts": 5,
+     "requestsMet": 4,
+     "explored": 4,
+     "perCue": [
+      [
+       3,
+       12
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ]
+    },
+    "post64": {
+     "n": 64,
+     "met": 30,
+     "requestsActive": 34,
+     "requestStarts": 16,
+     "requestsMet": 16,
+     "explored": 9,
+     "perCue": [
+      [
+       7,
+       18
+      ],
+      [
+       10,
+       16
+      ],
+      [
+       10,
+       17
+      ],
+      [
+       3,
+       13
+      ]
+     ]
+    },
+    "post128": {
+     "n": 128,
+     "met": 56,
+     "requestsActive": 72,
+     "requestStarts": 34,
+     "requestsMet": 34,
+     "explored": 32,
+     "perCue": [
+      [
+       13,
+       48
+      ],
+      [
+       18,
+       26
+      ],
+      [
+       16,
+       26
+      ],
+      [
+       9,
+       28
+      ]
+     ]
+    },
+    "all": {
+     "n": 256,
+     "met": 121,
+     "requestsActive": 135,
+     "requestStarts": 63,
+     "requestsMet": 63,
+     "explored": 49,
+     "perCue": [
+      [
+       29,
+       79
+      ],
+      [
+       33,
+       52
+      ],
+      [
+       30,
+       53
+      ],
+      [
+       29,
+       72
+      ]
+     ]
+    }
+   },
+   "stable": {
+    "first64": {
+     "n": 64,
+     "met": 63,
+     "requestsActive": 1,
+     "requestStarts": 1,
+     "requestsMet": 1,
+     "explored": 1,
+     "perCue": [
+      [
+       10,
+       10
+      ],
+      [
+       12,
+       13
+      ],
+      [
+       14,
+       14
+      ],
+      [
+       27,
+       27
+      ]
+     ]
+    },
+    "pre64": {
+     "n": 64,
+     "met": 58,
+     "requestsActive": 6,
+     "requestStarts": 5,
+     "requestsMet": 5,
+     "explored": 16,
+     "perCue": [
+      [
+       18,
+       21
+      ],
+      [
+       12,
+       13
+      ],
+      [
+       13,
+       13
+      ],
+      [
+       15,
+       17
+      ]
+     ]
+    },
+    "switch16": {
+     "n": 16,
+     "met": 13,
+     "requestsActive": 2,
+     "requestStarts": 2,
+     "requestsMet": 1,
+     "explored": 4,
+     "perCue": [
+      [
+       9,
+       12
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ]
+     ]
+    },
+    "post64": {
+     "n": 64,
+     "met": 58,
+     "requestsActive": 6,
+     "requestStarts": 5,
+     "requestsMet": 5,
+     "explored": 9,
+     "perCue": [
+      [
+       17,
+       18
+      ],
+      [
+       15,
+       16
+      ],
+      [
+       15,
+       17
+      ],
+      [
+       11,
+       13
+      ]
+     ]
+    },
+    "post128": {
+     "n": 128,
+     "met": 110,
+     "requestsActive": 18,
+     "requestStarts": 12,
+     "requestsMet": 12,
+     "explored": 32,
+     "perCue": [
+      [
+       39,
+       48
+      ],
+      [
+       23,
+       26
+      ],
+      [
+       24,
+       26
+      ],
+      [
+       24,
+       28
+      ]
+     ]
+    },
+    "all": {
+     "n": 256,
+     "met": 231,
+     "requestsActive": 25,
+     "requestStarts": 18,
+     "requestsMet": 18,
+     "explored": 49,
+     "perCue": [
+      [
+       67,
+       79
+      ],
+      [
+       47,
+       52
+      ],
+      [
+       51,
+       53
+      ],
+      [
+       66,
+       72
+      ]
+     ]
+    }
+   },
+   "noGoal": {
+    "first64": {
+     "n": 64,
+     "met": 63,
+     "requestsActive": 0,
+     "requestStarts": 0,
+     "requestsMet": 0,
+     "explored": 1,
+     "perCue": [
+      [
+       10,
+       10
+      ],
+      [
+       12,
+       13
+      ],
+      [
+       14,
+       14
+      ],
+      [
+       27,
+       27
+      ]
+     ]
+    },
+    "pre64": {
+     "n": 64,
+     "met": 58,
+     "requestsActive": 0,
+     "requestStarts": 0,
+     "requestsMet": 0,
+     "explored": 16,
+     "perCue": [
+      [
+       18,
+       21
+      ],
+      [
+       12,
+       13
+      ],
+      [
+       13,
+       13
+      ],
+      [
+       15,
+       17
+      ]
+     ]
+    },
+    "switch16": {
+     "n": 16,
+     "met": 8,
+     "requestsActive": 0,
+     "requestStarts": 0,
+     "requestsMet": 0,
+     "explored": 4,
+     "perCue": [
+      [
+       5,
+       12
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ]
+     ]
+    },
+    "post64": {
+     "n": 64,
+     "met": 58,
+     "requestsActive": 0,
+     "requestStarts": 0,
+     "requestsMet": 0,
+     "explored": 9,
+     "perCue": [
+      [
+       16,
+       18
+      ],
+      [
+       16,
+       16
+      ],
+      [
+       16,
+       17
+      ],
+      [
+       10,
+       13
+      ]
+     ]
+    },
+    "post128": {
+     "n": 128,
+     "met": 102,
+     "requestsActive": 0,
+     "requestStarts": 0,
+     "requestsMet": 0,
+     "explored": 32,
+     "perCue": [
+      [
+       33,
+       48
+      ],
+      [
+       23,
+       26
+      ],
+      [
+       25,
+       26
+      ],
+      [
+       21,
+       28
+      ]
+     ]
+    },
+    "all": {
+     "n": 256,
+     "met": 223,
+     "requestsActive": 0,
+     "requestStarts": 0,
+     "requestsMet": 0,
+     "explored": 49,
+     "perCue": [
+      [
+       61,
+       79
+      ],
+      [
+       47,
+       52
+      ],
+      [
+       52,
+       53
+      ],
+      [
+       63,
+       72
+      ]
+     ]
+    }
+   }
+  },
+  "firstActionDiff": {
+   "hold": 137,
+   "cut0": 129,
+   "cut2": 133,
+   "noRequest": null,
+   "skip136": 137,
+   "frozen": 2,
+   "stable": 129,
+   "noGoal": null
+  },
+  "singleWrite": {
+   "normal": [
+    {
+     "t": 136,
+     "cue": 0,
+     "need": 0,
+     "request": 1,
+     "action": 1,
+     "resource": 1,
+     "met": 0,
+     "explore": 1,
+     "w0": 0,
+     "w1": 0,
+     "selected": 0,
+     "after": 3,
+     "drive0": 17,
+     "drive1": 20,
+     "blocked": 0,
+     "frozen": 0
+    },
+    {
+     "t": 137,
+     "cue": 0,
+     "need": 0,
+     "request": 1,
+     "action": 0,
+     "resource": 0,
+     "met": 1,
+     "explore": 0,
+     "w0": 0,
+     "w1": 3,
+     "selected": 0,
+     "after": -3,
+     "drive0": 17,
+     "drive1": 13,
+     "blocked": 0,
+     "frozen": 0
+    }
+   ],
+   "suppressed": [
+    {
+     "t": 136,
+     "cue": 0,
+     "need": 0,
+     "request": 1,
+     "action": 1,
+     "resource": 1,
+     "met": 0,
+     "explore": 1,
+     "w0": 0,
+     "w1": 0,
+     "selected": 0,
+     "after": 0,
+     "drive0": 17,
+     "drive1": 20,
+     "blocked": 0,
+     "frozen": 1
+    },
+    {
+     "t": 137,
+     "cue": 0,
+     "need": 0,
+     "request": 1,
+     "action": 1,
+     "resource": 1,
+     "met": 0,
+     "explore": 0,
+     "w0": 0,
+     "w1": 0,
+     "selected": 0,
+     "after": 3,
+     "drive0": 17,
+     "drive1": 19,
+     "blocked": 0,
+     "frozen": 0
+    }
+   ]
+  },
+  "matchedDivergence": {
+   "priorChange": {
+    "t": 136,
+    "cue": 0,
+    "need": 0,
+    "request": 1,
+    "action": 1,
+    "resource": 1,
+    "met": 0,
+    "explore": 1,
+    "w0": 0,
+    "w1": 0,
+    "selected": 0,
+    "after": 3,
+    "drive0": 17,
+    "drive1": 20,
+    "blocked": 0,
+    "frozen": 0
+   },
+   "normal": {
+    "t": 137,
+    "cue": 0,
+    "need": 0,
+    "request": 1,
+    "action": 0,
+    "resource": 0,
+    "met": 1,
+    "explore": 0,
+    "w0": 0,
+    "w1": 3,
+    "selected": 0,
+    "after": -3,
+    "drive0": 17,
+    "drive1": 13,
+    "blocked": 0,
+    "frozen": 0
+   },
+   "frozen": {
+    "t": 137,
+    "cue": 0,
+    "need": 0,
+    "request": 1,
+    "action": 1,
+    "resource": 1,
+    "met": 0,
+    "explore": 0,
+    "w0": 6,
+    "w1": -6,
+    "selected": -6,
+    "after": -6,
+    "drive0": 5,
+    "drive1": 31,
+    "blocked": 0,
+    "frozen": 1
+   }
+  },
+  "firstFailure": {
+   "failure": {
+    "t": 128,
+    "cue": 0,
+    "need": 1,
+    "request": 0,
+    "action": 0,
+    "resource": 0,
+    "met": 0,
+    "explore": 0,
+    "w0": 6,
+    "w1": -6,
+    "selected": 6,
+    "after": 3,
+    "drive0": 26,
+    "drive1": 12,
+    "blocked": 0,
+    "frozen": 0
+   },
+   "nextRead": {
+    "t": 129,
+    "cue": 0,
+    "need": 1,
+    "request": 1,
+    "action": 0,
+    "resource": 0,
+    "met": 0,
+    "explore": 0,
+    "w0": 3,
+    "w1": -6,
+    "selected": 3,
+    "after": 0,
+    "drive0": 25,
+    "drive1": 8,
+    "blocked": 0,
+    "frozen": 0
+   },
+   "frozenTwin": {
+    "t": 129,
+    "cue": 0,
+    "need": 1,
+    "request": 1,
+    "action": 0,
+    "resource": 0,
+    "met": 0,
+    "explore": 0,
+    "w0": 6,
+    "w1": -6,
+    "selected": 6,
+    "after": 6,
+    "drive0": 31,
+    "drive1": 8,
+    "blocked": 0,
+    "frozen": 1
+   },
+   "readback": true
+  },
+  "firstEffect": {
+   "t": 128,
+   "cue": 0,
+   "need": 1,
+   "request": 0,
+   "action": 0,
+   "resource": 0,
+   "met": 0,
+   "explore": 0,
+   "w0": 6,
+   "w1": -6,
+   "selected": 6,
+   "after": 3,
+   "drive0": 26,
+   "drive1": 12,
+   "blocked": 0,
+   "frozen": 0
+  },
+  "gainVsBlank": 0.3125,
+  "gainVsFrozenSwitch": 0.484375,
+  "cue0Success": {
+   "main": 33,
+   "cut0": 16,
+   "cut2": 34
+  },
+  "gates": {
+   "acquisition": true,
+   "adaptation": true,
+   "sameConnections": true,
+   "specificity": true,
+   "resume": true
+  },
+  "scope": "Repeated needs are engineered. No claim of novel goal invention or power-cycle retention."
+ },
+ "heldout": {
+  "id": 1002,
+  "mid": {
+   "identity": 1002,
+   "rng": 8188,
+   "age": 128,
+   "wiring": 54,
+   "demand": 1,
+   "pending": 0,
+   "miss": 0,
+   "seen": 3,
+   "weights": [
+    -6,
+    6,
+    6,
+    -6,
+    6,
+    -6,
+    -6,
+    6
+   ],
+   "mode": 0,
+   "seed": 31937
+  },
+  "end": {
+   "identity": 1002,
+   "rng": 48773,
+   "age": 256,
+   "wiring": 54,
+   "demand": 0,
+   "pending": 0,
+   "miss": 0,
+   "seen": 3,
+   "weights": [
+    6,
+    -6,
+    -6,
+    6,
+    6,
+    -6,
+    -6,
+    6
+   ],
+   "mode": 0,
+   "seed": 31937
+  },
+  "measures": {
+   "main": {
+    "first64": {
+     "n": 64,
+     "met": 58,
+     "requestsActive": 5,
+     "requestStarts": 4,
+     "requestsMet": 4,
+     "explored": 6,
+     "perCue": [
+      [
+       7,
+       8
+      ],
+      [
+       16,
+       17
+      ],
+      [
+       15,
+       16
+      ],
+      [
+       20,
+       23
+      ]
+     ]
+    },
+    "pre64": {
+     "n": 64,
+     "met": 57,
+     "requestsActive": 7,
+     "requestStarts": 4,
+     "requestsMet": 4,
+     "explored": 11,
+     "perCue": [
+      [
+       19,
+       20
+      ],
+      [
+       9,
+       13
+      ],
+      [
+       13,
+       14
+      ],
+      [
+       16,
+       17
+      ]
+     ]
+    },
+    "switch16": {
+     "n": 16,
+     "met": 6,
+     "requestsActive": 10,
+     "requestStarts": 3,
+     "requestsMet": 3,
+     "explored": 4,
+     "perCue": [
+      [
+       1,
+       9
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       2,
+       2
+      ]
+     ]
+    },
+    "post64": {
+     "n": 64,
+     "met": 61,
+     "requestsActive": 3,
+     "requestStarts": 2,
+     "requestsMet": 2,
+     "explored": 6,
+     "perCue": [
+      [
+       18,
+       19
+      ],
+      [
+       16,
+       17
+      ],
+      [
+       16,
+       17
+      ],
+      [
+       11,
+       11
+      ]
+     ]
+    },
+    "post128": {
+     "n": 128,
+     "met": 111,
+     "requestsActive": 17,
+     "requestStarts": 8,
+     "requestsMet": 8,
+     "explored": 14,
+     "perCue": [
+      [
+       25,
+       34
+      ],
+      [
+       29,
+       34
+      ],
+      [
+       31,
+       34
+      ],
+      [
+       26,
+       26
+      ]
+     ]
+    },
+    "all": {
+     "n": 256,
+     "met": 226,
+     "requestsActive": 29,
+     "requestStarts": 16,
+     "requestsMet": 16,
+     "explored": 31,
+     "perCue": [
+      [
+       51,
+       62
+      ],
+      [
+       54,
+       64
+      ],
+      [
+       59,
+       64
+      ],
+      [
+       62,
+       66
+      ]
+     ]
+    }
+   },
+   "hold": {
+    "first64": {
+     "n": 64,
+     "met": 58,
+     "requestsActive": 5,
+     "requestStarts": 4,
+     "requestsMet": 4,
+     "explored": 6,
+     "perCue": [
+      [
+       7,
+       8
+      ],
+      [
+       16,
+       17
+      ],
+      [
+       15,
+       16
+      ],
+      [
+       20,
+       23
+      ]
+     ]
+    },
+    "pre64": {
+     "n": 64,
+     "met": 57,
+     "requestsActive": 7,
+     "requestStarts": 4,
+     "requestsMet": 4,
+     "explored": 11,
+     "perCue": [
+      [
+       19,
+       20
+      ],
+      [
+       9,
+       13
+      ],
+      [
+       13,
+       14
+      ],
+      [
+       16,
+       17
+      ]
+     ]
+    },
+    "switch16": {
+     "n": 16,
+     "met": 6,
+     "requestsActive": 10,
+     "requestStarts": 3,
+     "requestsMet": 3,
+     "explored": 4,
+     "perCue": [
+      [
+       1,
+       9
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       2,
+       2
+      ]
+     ]
+    },
+    "post64": {
+     "n": 64,
+     "met": 30,
+     "requestsActive": 34,
+     "requestStarts": 16,
+     "requestsMet": 16,
+     "explored": 6,
+     "perCue": [
+      [
+       1,
+       19
+      ],
+      [
+       1,
+       17
+      ],
+      [
+       17,
+       17
+      ],
+      [
+       11,
+       11
+      ]
+     ]
+    },
+    "post128": {
+     "n": 128,
+     "met": 63,
+     "requestsActive": 65,
+     "requestStarts": 33,
+     "requestsMet": 33,
+     "explored": 14,
+     "perCue": [
+      [
+       2,
+       34
+      ],
+      [
+       2,
+       34
+      ],
+      [
+       33,
+       34
+      ],
+      [
+       26,
+       26
+      ]
+     ]
+    },
+    "all": {
+     "n": 256,
+     "met": 178,
+     "requestsActive": 77,
+     "requestStarts": 41,
+     "requestsMet": 41,
+     "explored": 31,
+     "perCue": [
+      [
+       28,
+       62
+      ],
+      [
+       27,
+       64
+      ],
+      [
+       61,
+       64
+      ],
+      [
+       62,
+       66
+      ]
+     ]
+    }
+   },
+   "cut0": {
+    "first64": {
+     "n": 64,
+     "met": 58,
+     "requestsActive": 5,
+     "requestStarts": 4,
+     "requestsMet": 4,
+     "explored": 6,
+     "perCue": [
+      [
+       7,
+       8
+      ],
+      [
+       16,
+       17
+      ],
+      [
+       15,
+       16
+      ],
+      [
+       20,
+       23
+      ]
+     ]
+    },
+    "pre64": {
+     "n": 64,
+     "met": 57,
+     "requestsActive": 7,
+     "requestStarts": 4,
+     "requestsMet": 4,
+     "explored": 11,
+     "perCue": [
+      [
+       19,
+       20
+      ],
+      [
+       9,
+       13
+      ],
+      [
+       13,
+       14
+      ],
+      [
+       16,
+       17
+      ]
+     ]
+    },
+    "switch16": {
+     "n": 16,
+     "met": 8,
+     "requestsActive": 8,
+     "requestStarts": 4,
+     "requestsMet": 4,
+     "explored": 4,
+     "perCue": [
+      [
+       3,
+       9
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       2,
+       2
+      ]
+     ]
+    },
+    "post64": {
+     "n": 64,
+     "met": 48,
+     "requestsActive": 16,
+     "requestStarts": 9,
+     "requestsMet": 9,
+     "explored": 6,
+     "perCue": [
+      [
+       5,
+       19
+      ],
+      [
+       15,
+       17
+      ],
+      [
+       17,
+       17
+      ],
+      [
+       11,
+       11
+      ]
+     ]
+    },
+    "post128": {
+     "n": 128,
+     "met": 98,
+     "requestsActive": 30,
+     "requestStarts": 18,
+     "requestsMet": 18,
+     "explored": 14,
+     "perCue": [
+      [
+       11,
+       34
+      ],
+      [
+       28,
+       34
+      ],
+      [
+       33,
+       34
+      ],
+      [
+       26,
+       26
+      ]
+     ]
+    },
+    "all": {
+     "n": 256,
+     "met": 213,
+     "requestsActive": 42,
+     "requestStarts": 26,
+     "requestsMet": 26,
+     "explored": 31,
+     "perCue": [
+      [
+       37,
+       62
+      ],
+      [
+       53,
+       64
+      ],
+      [
+       61,
+       64
+      ],
+      [
+       62,
+       66
+      ]
+     ]
+    }
+   },
+   "cut2": {
+    "first64": {
+     "n": 64,
+     "met": 58,
+     "requestsActive": 5,
+     "requestStarts": 4,
+     "requestsMet": 4,
+     "explored": 6,
+     "perCue": [
+      [
+       7,
+       8
+      ],
+      [
+       16,
+       17
+      ],
+      [
+       15,
+       16
+      ],
+      [
+       20,
+       23
+      ]
+     ]
+    },
+    "pre64": {
+     "n": 64,
+     "met": 57,
+     "requestsActive": 7,
+     "requestStarts": 4,
+     "requestsMet": 4,
+     "explored": 11,
+     "perCue": [
+      [
+       19,
+       20
+      ],
+      [
+       9,
+       13
+      ],
+      [
+       13,
+       14
+      ],
+      [
+       16,
+       17
+      ]
+     ]
+    },
+    "switch16": {
+     "n": 16,
+     "met": 6,
+     "requestsActive": 10,
+     "requestStarts": 5,
+     "requestsMet": 5,
+     "explored": 4,
+     "perCue": [
+      [
+       2,
+       9
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       2
+      ]
+     ]
+    },
+    "post64": {
+     "n": 64,
+     "met": 53,
+     "requestsActive": 11,
+     "requestStarts": 9,
+     "requestsMet": 9,
+     "explored": 6,
+     "perCue": [
+      [
+       17,
+       19
+      ],
+      [
+       16,
+       17
+      ],
+      [
+       9,
+       17
+      ],
+      [
+       11,
+       11
+      ]
+     ]
+    },
+    "post128": {
+     "n": 128,
+     "met": 96,
+     "requestsActive": 31,
+     "requestStarts": 23,
+     "requestsMet": 23,
+     "explored": 14,
+     "perCue": [
+      [
+       25,
+       34
+      ],
+      [
+       29,
+       34
+      ],
+      [
+       16,
+       34
+      ],
+      [
+       26,
+       26
+      ]
+     ]
+    },
+    "all": {
+     "n": 256,
+     "met": 211,
+     "requestsActive": 43,
+     "requestStarts": 31,
+     "requestsMet": 31,
+     "explored": 31,
+     "perCue": [
+      [
+       51,
+       62
+      ],
+      [
+       54,
+       64
+      ],
+      [
+       44,
+       64
+      ],
+      [
+       62,
+       66
+      ]
+     ]
+    }
+   },
+   "noRequest": {
+    "first64": {
+     "n": 64,
+     "met": 58,
+     "requestsActive": 5,
+     "requestStarts": 4,
+     "requestsMet": 4,
+     "explored": 6,
+     "perCue": [
+      [
+       7,
+       8
+      ],
+      [
+       16,
+       17
+      ],
+      [
+       15,
+       16
+      ],
+      [
+       20,
+       23
+      ]
+     ]
+    },
+    "pre64": {
+     "n": 64,
+     "met": 57,
+     "requestsActive": 7,
+     "requestStarts": 4,
+     "requestsMet": 4,
+     "explored": 11,
+     "perCue": [
+      [
+       19,
+       20
+      ],
+      [
+       9,
+       13
+      ],
+      [
+       13,
+       14
+      ],
+      [
+       16,
+       17
+      ]
+     ]
+    },
+    "switch16": {
+     "n": 16,
+     "met": 6,
+     "requestsActive": 0,
+     "requestStarts": 0,
+     "requestsMet": 0,
+     "explored": 4,
+     "perCue": [
+      [
+       1,
+       9
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       2,
+       2
+      ]
+     ]
+    },
+    "post64": {
+     "n": 64,
+     "met": 61,
+     "requestsActive": 0,
+     "requestStarts": 0,
+     "requestsMet": 0,
+     "explored": 6,
+     "perCue": [
+      [
+       18,
+       19
+      ],
+      [
+       16,
+       17
+      ],
+      [
+       16,
+       17
+      ],
+      [
+       11,
+       11
+      ]
+     ]
+    },
+    "post128": {
+     "n": 128,
+     "met": 111,
+     "requestsActive": 0,
+     "requestStarts": 0,
+     "requestsMet": 0,
+     "explored": 14,
+     "perCue": [
+      [
+       25,
+       34
+      ],
+      [
+       29,
+       34
+      ],
+      [
+       31,
+       34
+      ],
+      [
+       26,
+       26
+      ]
+     ]
+    },
+    "all": {
+     "n": 256,
+     "met": 226,
+     "requestsActive": 12,
+     "requestStarts": 8,
+     "requestsMet": 8,
+     "explored": 31,
+     "perCue": [
+      [
+       51,
+       62
+      ],
+      [
+       54,
+       64
+      ],
+      [
+       59,
+       64
+      ],
+      [
+       62,
+       66
+      ]
+     ]
+    }
+   },
+   "skip136": {
+    "first64": {
+     "n": 64,
+     "met": 58,
+     "requestsActive": 5,
+     "requestStarts": 4,
+     "requestsMet": 4,
+     "explored": 6,
+     "perCue": [
+      [
+       7,
+       8
+      ],
+      [
+       16,
+       17
+      ],
+      [
+       15,
+       16
+      ],
+      [
+       20,
+       23
+      ]
+     ]
+    },
+    "pre64": {
+     "n": 64,
+     "met": 57,
+     "requestsActive": 7,
+     "requestStarts": 4,
+     "requestsMet": 4,
+     "explored": 11,
+     "perCue": [
+      [
+       19,
+       20
+      ],
+      [
+       9,
+       13
+      ],
+      [
+       13,
+       14
+      ],
+      [
+       16,
+       17
+      ]
+     ]
+    },
+    "switch16": {
+     "n": 16,
+     "met": 6,
+     "requestsActive": 10,
+     "requestStarts": 3,
+     "requestsMet": 3,
+     "explored": 4,
+     "perCue": [
+      [
+       1,
+       9
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       2,
+       2
+      ]
+     ]
+    },
+    "post64": {
+     "n": 64,
+     "met": 61,
+     "requestsActive": 3,
+     "requestStarts": 2,
+     "requestsMet": 2,
+     "explored": 6,
+     "perCue": [
+      [
+       18,
+       19
+      ],
+      [
+       16,
+       17
+      ],
+      [
+       16,
+       17
+      ],
+      [
+       11,
+       11
+      ]
+     ]
+    },
+    "post128": {
+     "n": 128,
+     "met": 111,
+     "requestsActive": 17,
+     "requestStarts": 8,
+     "requestsMet": 8,
+     "explored": 14,
+     "perCue": [
+      [
+       25,
+       34
+      ],
+      [
+       29,
+       34
+      ],
+      [
+       31,
+       34
+      ],
+      [
+       26,
+       26
+      ]
+     ]
+    },
+    "all": {
+     "n": 256,
+     "met": 226,
+     "requestsActive": 29,
+     "requestStarts": 16,
+     "requestsMet": 16,
+     "explored": 31,
+     "perCue": [
+      [
+       51,
+       62
+      ],
+      [
+       54,
+       64
+      ],
+      [
+       59,
+       64
+      ],
+      [
+       62,
+       66
+      ]
+     ]
+    }
+   },
+   "frozen": {
+    "first64": {
+     "n": 64,
+     "met": 31,
+     "requestsActive": 28,
+     "requestStarts": 14,
+     "requestsMet": 14,
+     "explored": 6,
+     "perCue": [
+      [
+       3,
+       8
+      ],
+      [
+       8,
+       17
+      ],
+      [
+       10,
+       16
+      ],
+      [
+       10,
+       23
+      ]
+     ]
+    },
+    "pre64": {
+     "n": 64,
+     "met": 28,
+     "requestsActive": 37,
+     "requestStarts": 17,
+     "requestsMet": 17,
+     "explored": 11,
+     "perCue": [
+      [
+       7,
+       20
+      ],
+      [
+       6,
+       13
+      ],
+      [
+       9,
+       14
+      ],
+      [
+       6,
+       17
+      ]
+     ]
+    },
+    "switch16": {
+     "n": 16,
+     "met": 4,
+     "requestsActive": 12,
+     "requestStarts": 4,
+     "requestsMet": 4,
+     "explored": 4,
+     "perCue": [
+      [
+       1,
+       9
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ]
+    },
+    "post64": {
+     "n": 64,
+     "met": 29,
+     "requestsActive": 35,
+     "requestStarts": 14,
+     "requestsMet": 14,
+     "explored": 6,
+     "perCue": [
+      [
+       5,
+       19
+      ],
+      [
+       8,
+       17
+      ],
+      [
+       11,
+       17
+      ],
+      [
+       5,
+       11
+      ]
+     ]
+    },
+    "post128": {
+     "n": 128,
+     "met": 58,
+     "requestsActive": 70,
+     "requestStarts": 30,
+     "requestsMet": 30,
+     "explored": 14,
+     "perCue": [
+      [
+       10,
+       34
+      ],
+      [
+       17,
+       34
+      ],
+      [
+       22,
+       34
+      ],
+      [
+       9,
+       26
+      ]
+     ]
+    },
+    "all": {
+     "n": 256,
+     "met": 117,
+     "requestsActive": 135,
+     "requestStarts": 61,
+     "requestsMet": 61,
+     "explored": 31,
+     "perCue": [
+      [
+       20,
+       62
+      ],
+      [
+       31,
+       64
+      ],
+      [
+       41,
+       64
+      ],
+      [
+       25,
+       66
+      ]
+     ]
+    }
+   },
+   "stable": {
+    "first64": {
+     "n": 64,
+     "met": 58,
+     "requestsActive": 5,
+     "requestStarts": 4,
+     "requestsMet": 4,
+     "explored": 6,
+     "perCue": [
+      [
+       7,
+       8
+      ],
+      [
+       16,
+       17
+      ],
+      [
+       15,
+       16
+      ],
+      [
+       20,
+       23
+      ]
+     ]
+    },
+    "pre64": {
+     "n": 64,
+     "met": 57,
+     "requestsActive": 7,
+     "requestStarts": 4,
+     "requestsMet": 4,
+     "explored": 11,
+     "perCue": [
+      [
+       19,
+       20
+      ],
+      [
+       9,
+       13
+      ],
+      [
+       13,
+       14
+      ],
+      [
+       16,
+       17
+      ]
+     ]
+    },
+    "switch16": {
+     "n": 16,
+     "met": 15,
+     "requestsActive": 1,
+     "requestStarts": 1,
+     "requestsMet": 1,
+     "explored": 4,
+     "perCue": [
+      [
+       8,
+       9
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       2,
+       2
+      ]
+     ]
+    },
+    "post64": {
+     "n": 64,
+     "met": 61,
+     "requestsActive": 3,
+     "requestStarts": 2,
+     "requestsMet": 2,
+     "explored": 6,
+     "perCue": [
+      [
+       18,
+       19
+      ],
+      [
+       15,
+       17
+      ],
+      [
+       17,
+       17
+      ],
+      [
+       11,
+       11
+      ]
+     ]
+    },
+    "post128": {
+     "n": 128,
+     "met": 123,
+     "requestsActive": 5,
+     "requestStarts": 4,
+     "requestsMet": 4,
+     "explored": 14,
+     "perCue": [
+      [
+       32,
+       34
+      ],
+      [
+       31,
+       34
+      ],
+      [
+       34,
+       34
+      ],
+      [
+       26,
+       26
+      ]
+     ]
+    },
+    "all": {
+     "n": 256,
+     "met": 238,
+     "requestsActive": 17,
+     "requestStarts": 12,
+     "requestsMet": 12,
+     "explored": 31,
+     "perCue": [
+      [
+       58,
+       62
+      ],
+      [
+       56,
+       64
+      ],
+      [
+       62,
+       64
+      ],
+      [
+       62,
+       66
+      ]
+     ]
+    }
+   },
+   "noGoal": {
+    "first64": {
+     "n": 64,
+     "met": 58,
+     "requestsActive": 0,
+     "requestStarts": 0,
+     "requestsMet": 0,
+     "explored": 6,
+     "perCue": [
+      [
+       7,
+       8
+      ],
+      [
+       16,
+       17
+      ],
+      [
+       15,
+       16
+      ],
+      [
+       20,
+       23
+      ]
+     ]
+    },
+    "pre64": {
+     "n": 64,
+     "met": 57,
+     "requestsActive": 0,
+     "requestStarts": 0,
+     "requestsMet": 0,
+     "explored": 11,
+     "perCue": [
+      [
+       19,
+       20
+      ],
+      [
+       9,
+       13
+      ],
+      [
+       13,
+       14
+      ],
+      [
+       16,
+       17
+      ]
+     ]
+    },
+    "switch16": {
+     "n": 16,
+     "met": 6,
+     "requestsActive": 0,
+     "requestStarts": 0,
+     "requestsMet": 0,
+     "explored": 4,
+     "perCue": [
+      [
+       1,
+       9
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       2,
+       2
+      ]
+     ]
+    },
+    "post64": {
+     "n": 64,
+     "met": 61,
+     "requestsActive": 0,
+     "requestStarts": 0,
+     "requestsMet": 0,
+     "explored": 6,
+     "perCue": [
+      [
+       18,
+       19
+      ],
+      [
+       16,
+       17
+      ],
+      [
+       16,
+       17
+      ],
+      [
+       11,
+       11
+      ]
+     ]
+    },
+    "post128": {
+     "n": 128,
+     "met": 111,
+     "requestsActive": 0,
+     "requestStarts": 0,
+     "requestsMet": 0,
+     "explored": 14,
+     "perCue": [
+      [
+       25,
+       34
+      ],
+      [
+       29,
+       34
+      ],
+      [
+       31,
+       34
+      ],
+      [
+       26,
+       26
+      ]
+     ]
+    },
+    "all": {
+     "n": 256,
+     "met": 226,
+     "requestsActive": 0,
+     "requestStarts": 0,
+     "requestsMet": 0,
+     "explored": 31,
+     "perCue": [
+      [
+       51,
+       62
+      ],
+      [
+       54,
+       64
+      ],
+      [
+       59,
+       64
+      ],
+      [
+       62,
+       66
+      ]
+     ]
+    }
+   }
+  },
+  "firstActionDiff": {
+   "hold": 153,
+   "cut0": 133,
+   "cut2": 132,
+   "noRequest": null,
+   "skip136": null,
+   "frozen": 2,
+   "stable": 129,
+   "noGoal": null
+  },
+  "singleWrite": {
+   "normal": [
+    {
+     "t": 136,
+     "cue": 0,
+     "need": 1,
+     "request": 1,
+     "action": 1,
+     "resource": 0,
+     "met": 0,
+     "explore": 1,
+     "w0": -6,
+     "w1": -6,
+     "selected": -6,
+     "after": -6,
+     "drive0": 5,
+     "drive1": 7,
+     "blocked": 0,
+     "frozen": 0
+    },
+    {
+     "t": 137,
+     "cue": 0,
+     "need": 1,
+     "request": 1,
+     "action": 1,
+     "resource": 0,
+     "met": 0,
+     "explore": 0,
+     "w0": -6,
+     "w1": -6,
+     "selected": -6,
+     "after": -6,
+     "drive0": 5,
+     "drive1": 5,
+     "blocked": 0,
+     "frozen": 0
+    }
+   ],
+   "suppressed": [
+    {
+     "t": 136,
+     "cue": 0,
+     "need": 1,
+     "request": 1,
+     "action": 1,
+     "resource": 0,
+     "met": 0,
+     "explore": 1,
+     "w0": -6,
+     "w1": -6,
+     "selected": -6,
+     "after": -6,
+     "drive0": 5,
+     "drive1": 7,
+     "blocked": 0,
+     "frozen": 1
+    },
+    {
+     "t": 137,
+     "cue": 0,
+     "need": 1,
+     "request": 1,
+     "action": 1,
+     "resource": 0,
+     "met": 0,
+     "explore": 0,
+     "w0": -6,
+     "w1": -6,
+     "selected": -6,
+     "after": -6,
+     "drive0": 5,
+     "drive1": 5,
+     "blocked": 0,
+     "frozen": 0
+    }
+   ]
+  },
+  "matchedDivergence": {
+   "priorChange": {
+    "t": 149,
+    "cue": 1,
+    "need": 0,
+    "request": 0,
+    "action": 1,
+    "resource": 1,
+    "met": 0,
+    "explore": 1,
+    "w0": -6,
+    "w1": -6,
+    "selected": -6,
+    "after": -3,
+    "drive0": 26,
+    "drive1": 24,
+    "blocked": 0,
+    "frozen": 0
+   },
+   "normal": {
+    "t": 153,
+    "cue": 1,
+    "need": 1,
+    "request": 0,
+    "action": 1,
+    "resource": 1,
+    "met": 1,
+    "explore": 0,
+    "w0": -6,
+    "w1": -3,
+    "selected": -3,
+    "after": 0,
+    "drive0": 14,
+    "drive1": 15,
+    "blocked": 0,
+    "frozen": 0
+   },
+   "frozen": {
+    "t": 153,
+    "cue": 1,
+    "need": 1,
+    "request": 0,
+    "action": 0,
+    "resource": 0,
+    "met": 0,
+    "explore": 0,
+    "w0": 6,
+    "w1": -6,
+    "selected": 6,
+    "after": 6,
+    "drive0": 26,
+    "drive1": 12,
+    "blocked": 0,
+    "frozen": 1
+   }
+  },
+  "firstFailure": {
+   "failure": {
+    "t": 128,
+    "cue": 0,
+    "need": 1,
+    "request": 0,
+    "action": 1,
+    "resource": 0,
+    "met": 0,
+    "explore": 0,
+    "w0": -6,
+    "w1": 6,
+    "selected": 6,
+    "after": 3,
+    "drive0": 14,
+    "drive1": 26,
+    "blocked": 0,
+    "frozen": 0
+   },
+   "nextRead": {
+    "t": 129,
+    "cue": 0,
+    "need": 1,
+    "request": 1,
+    "action": 1,
+    "resource": 0,
+    "met": 0,
+    "explore": 0,
+    "w0": -6,
+    "w1": 3,
+    "selected": 3,
+    "after": 0,
+    "drive0": 7,
+    "drive1": 26,
+    "blocked": 0,
+    "frozen": 0
+   },
+   "frozenTwin": {
+    "t": 129,
+    "cue": 0,
+    "need": 1,
+    "request": 1,
+    "action": 1,
+    "resource": 0,
+    "met": 0,
+    "explore": 0,
+    "w0": -6,
+    "w1": 6,
+    "selected": 6,
+    "after": 6,
+    "drive0": 7,
+    "drive1": 32,
+    "blocked": 0,
+    "frozen": 1
+   },
+   "readback": true
+  },
+  "firstEffect": {
+   "t": 128,
+   "cue": 0,
+   "need": 1,
+   "request": 0,
+   "action": 1,
+   "resource": 0,
+   "met": 0,
+   "explore": 0,
+   "w0": -6,
+   "w1": 6,
+   "selected": 6,
+   "after": 3,
+   "drive0": 14,
+   "drive1": 26,
+   "blocked": 0,
+   "frozen": 0
+  },
+  "gainVsBlank": 0.453125,
+  "gainVsFrozenSwitch": 0.484375,
+  "cue0Success": {
+   "main": 25,
+   "cut0": 11,
+   "cut2": 25
+  },
+  "gates": {
+   "acquisition": true,
+   "adaptation": true,
+   "sameConnections": true,
+   "specificity": true,
+   "resume": true
+  },
+  "scope": "Repeated needs are engineered. No claim of novel goal invention or power-cycle retention."
+ }
+}

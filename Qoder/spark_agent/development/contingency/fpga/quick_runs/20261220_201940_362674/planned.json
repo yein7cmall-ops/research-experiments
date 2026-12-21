@@ -1,0 +1,164 @@
+[
+ {
+  "seed": 811001,
+  "start": 0,
+  "count": 4,
+  "gain": 1,
+  "confidence": 2,
+  "attempts": 3,
+  "cooldown": 3
+ },
+ {
+  "seed": 811001,
+  "start": 0,
+  "count": 4,
+  "gain": 0,
+  "confidence": 2,
+  "attempts": 3,
+  "cooldown": 3
+ },
+ {
+  "seed": 811001,
+  "start": 0,
+  "count": 1,
+  "gain": 1,
+  "confidence": 2,
+  "attempts": 1,
+  "cooldown": 3
+ },
+ {
+  "seed": 811001,
+  "start": 0,
+  "count": 1,
+  "gain": 1,
+  "confidence": 8,
+  "attempts": 3,
+  "cooldown": 3
+ },
+ {
+  "seed": 811001,
+  "start": 0,
+  "count": 1,
+  "gain": 1,
+  "confidence": 2,
+  "attempts": 3,
+  "cooldown": 0
+ },
+ {
+  "seed": 811001,
+  "start": 0,
+  "count": 4,
+  "gain": 1,
+  "confidence": 2,
+  "attempts": 3,
+  "cooldown": 3
+ },
+ {
+  "seed": 811001,
+  "start": 4,
+  "count": 4,
+  "gain": 0,
+  "confidence": 2,
+  "attempts": 3,
+  "cooldown": 3
+ },
+ {
+  "seed": 811001,
+  "start": 8,
+  "count": 4,
+  "gain": 1,
+  "confidence": 2,
+  "attempts": 3,
+  "cooldown": 3
+ },
+ {
+  "seed": 811001,
+  "start": 0,
+  "count": 4,
+  "gain": 1,
+  "confidence": 2,
+  "attempts": 3,
+  "cooldown": 3
+ },
+ {
+  "seed": 821001,
+  "start": 0,
+  "count": 4,
+  "gain": 1,
+  "confidence": 2,
+  "attempts": 3,
+  "cooldown": 3
+ },
+ {
+  "seed": 821001,
+  "start": 0,
+  "count": 4,
+  "gain": 0,
+  "confidence": 2,
+  "attempts": 3,
+  "cooldown": 3
+ },
+ {
+  "seed": 821001,
+  "start": 0,
+  "count": 1,
+  "gain": 1,
+  "confidence": 2,
+  "attempts": 1,
+  "cooldown": 3
+ },
+ {
+  "seed": 821001,
+  "start": 0,
+  "count": 1,
+  "gain": 1,
+  "confidence": 8,
+  "attempts": 3,
+  "cooldown": 3
+ },
+ {
+  "seed": 821001,
+  "start": 0,
+  "count": 1,
+  "gain": 1,
+  "confidence": 2,
+  "attempts": 3,
+  "cooldown": 0
+ },
+ {
+  "seed": 821001,
+  "start": 0,
+  "count": 4,
+  "gain": 1,
+  "confidence": 2,
+  "attempts": 3,
+  "cooldown": 3
+ },
+ {
+  "seed": 821001,
+  "start": 4,
+  "count": 4,
+  "gain": 0,
+  "confidence": 2,
+  "attempts": 3,
+  "cooldown": 3
+ },
+ {
+  "seed": 821001,
+  "start": 8,
+  "count": 4,
+  "gain": 1,
+  "confidence": 2,
+  "attempts": 3,
+  "cooldown": 3
+ },
+ {
+  "seed": 821001,
+  "start": 0,
+  "count": 4,
+  "gain": 1,
+  "confidence": 2,
+  "attempts": 3,
+  "cooldown": 3
+ }
+]

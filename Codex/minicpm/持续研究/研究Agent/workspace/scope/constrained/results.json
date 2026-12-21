@@ -1,0 +1,142 @@
+{
+  "regression": {
+    "matched": {
+      "n": 21,
+      "p_random_at_most": 0.17021650465090038,
+      "random_expected": 10.818181818181818,
+      "risk_bad": 8
+    },
+    "methods": {
+      "direct": {
+        "bad_write": 17,
+        "capped": 0,
+        "correct": 25,
+        "extra_cells": 45,
+        "good_write": 16,
+        "held": 3,
+        "input": 8463,
+        "missed": 2,
+        "n": 48,
+        "omitted_cells": 23,
+        "output": 318,
+        "penalized": -30.23675,
+        "review": 0,
+        "should_write": 28,
+        "utility": -29.75,
+        "writes": 33,
+        "wrong_action": 7,
+        "wrong_scope": 10
+      },
+      "exclude.direct.replace.0.5": {
+        "bad_write": 12,
+        "capped": 1,
+        "correct": 23,
+        "extra_cells": 39,
+        "good_write": 13,
+        "held": 3,
+        "input": 13784,
+        "missed": 7,
+        "n": 48,
+        "omitted_cells": 34,
+        "output": 437,
+        "penalized": -25.726599999999998,
+        "review": 24,
+        "should_write": 28,
+        "utility": -23.75,
+        "writes": 25,
+        "wrong_action": 4,
+        "wrong_scope": 8
+      },
+      "match_20": {
+        "bad_write": 9,
+        "capped": 0,
+        "correct": 21,
+        "extra_cells": 20,
+        "good_write": 12,
+        "held": 15,
+        "input": 8463,
+        "missed": 10,
+        "n": 48,
+        "omitted_cells": 42,
+        "output": 318,
+        "penalized": -13.23675,
+        "review": 0,
+        "should_write": 28,
+        "utility": -12.75,
+        "writes": 21,
+        "wrong_action": 3,
+        "wrong_scope": 6
+      }
+    }
+  },
+  "transfer": {
+    "matched": {
+      "n": 19,
+      "p_random_at_most": 0.009521544213230627,
+      "random_expected": 8.972222222222221,
+      "risk_bad": 8
+    },
+    "methods": {
+      "direct": {
+        "bad_write": 17,
+        "capped": 0,
+        "correct": 35,
+        "extra_cells": 27,
+        "good_write": 19,
+        "held": 5,
+        "input": 10759,
+        "missed": 6,
+        "n": 64,
+        "omitted_cells": 19,
+        "output": 346,
+        "penalized": -24.85715,
+        "review": 0,
+        "should_write": 36,
+        "utility": -24.25,
+        "writes": 36,
+        "wrong_action": 6,
+        "wrong_scope": 11
+      },
+      "exclude.direct.replace.0.5": {
+        "bad_write": 17,
+        "capped": 0,
+        "correct": 30,
+        "extra_cells": 52,
+        "good_write": 14,
+        "held": 8,
+        "input": 17591,
+        "missed": 10,
+        "n": 64,
+        "omitted_cells": 28,
+        "output": 507,
+        "penalized": -34.58095,
+        "review": 32,
+        "should_write": 36,
+        "utility": -32.0,
+        "writes": 31,
+        "wrong_action": 5,
+        "wrong_scope": 12
+      },
+      "match_20": {
+        "bad_write": 5,
+        "capped": 0,
+        "correct": 30,
+        "extra_cells": 7,
+        "good_write": 14,
+        "held": 22,
+        "input": 10759,
+        "missed": 19,
+        "n": 64,
+        "omitted_cells": 54,
+        "output": 346,
+        "penalized": 1.89285,
+        "review": 0,
+        "should_write": 36,
+        "utility": 2.5,
+        "writes": 19,
+        "wrong_action": 2,
+        "wrong_scope": 3
+      }
+    }
+  }
+}

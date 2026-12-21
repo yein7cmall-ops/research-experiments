@@ -1,0 +1,19 @@
+{
+  "cfg": {
+    "bridge": 0.6,
+    "budget": 3000,
+    "dedup": true,
+    "dense": 0.65,
+    "k": 8,
+    "mode": "temporal",
+    "order": "chronological",
+    "prompt": "check",
+    "rule": 1,
+    "time": 0.18
+  },
+  "n": 886,
+  "number": 4,
+  "prompt_digest": "9bc4a5f867277e2ada9aaafb4afce17229753e19add18f9900d1a8ed47d26f87",
+  "time": "2026-12-13T19:28:21+09:00",
+  "why": "冻结的独立外测"
+}

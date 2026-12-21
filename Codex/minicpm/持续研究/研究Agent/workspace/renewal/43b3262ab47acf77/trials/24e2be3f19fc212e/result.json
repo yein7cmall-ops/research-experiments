@@ -1,0 +1,32 @@
+{
+  "best": true,
+  "cfg": {
+    "c": 5.0,
+    "floor": 0.0,
+    "method": "relative",
+    "model": "linear",
+    "pool": "mix",
+    "word": false
+  },
+  "key": "24e2be3f19fc212e",
+  "metrics": {
+    "exact": 18,
+    "extra_cells": 3,
+    "good_write": 8,
+    "min_coverage": 1,
+    "missed": 1,
+    "n": 22,
+    "need": 12,
+    "omitted_cells": 4,
+    "unexpected": 0,
+    "unresolved": 0,
+    "utility": 8.0,
+    "write": 11,
+    "wrong_scope": 3,
+    "wrong_write": 3
+  },
+  "number": 2,
+  "predictions": "c70bc431ca08812e9824fda46512a0278db20e8eddb62d9fa2aa3f0260988822",
+  "reason": "联合学习操作及相对位置，减少不完整的组合",
+  "seconds": 0.515
+}

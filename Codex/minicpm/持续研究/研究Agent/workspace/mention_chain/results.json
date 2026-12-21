@@ -1,0 +1,181 @@
+{
+  "exclusions": {
+    "collision": 7,
+    "odd": 3,
+    "pairs": 1447
+  },
+  "metrics": {
+    "joint": {
+      "all": {
+        "both": 72,
+        "n": 5788,
+        "pair_n": 2894,
+        "right": 2702,
+        "stale": 43
+      },
+      "case0": {
+        "both": 36,
+        "n": 1496,
+        "pair_n": 748,
+        "right": 736,
+        "stale": 9
+      },
+      "case1": {
+        "both": 0,
+        "n": 1420,
+        "pair_n": 710,
+        "right": 660,
+        "stale": 2
+      },
+      "case2": {
+        "both": 36,
+        "n": 1392,
+        "pair_n": 696,
+        "right": 672,
+        "stale": 12
+      },
+      "case3": {
+        "both": 0,
+        "n": 1480,
+        "pair_n": 740,
+        "right": 634,
+        "stale": 20
+      },
+      "en": {
+        "both": 36,
+        "n": 2894,
+        "pair_n": 1447,
+        "right": 1353,
+        "stale": 22
+      },
+      "zh": {
+        "both": 36,
+        "n": 2894,
+        "pair_n": 1447,
+        "right": 1349,
+        "stale": 21
+      }
+    },
+    "model": {
+      "all": {
+        "both": 1281,
+        "n": 5788,
+        "pair_n": 2894,
+        "right": 4033,
+        "stale": 61
+      },
+      "case0": {
+        "both": 644,
+        "n": 1496,
+        "pair_n": 748,
+        "right": 1382,
+        "stale": 14
+      },
+      "case1": {
+        "both": 0,
+        "n": 1420,
+        "pair_n": 710,
+        "right": 665,
+        "stale": 4
+      },
+      "case2": {
+        "both": 316,
+        "n": 1392,
+        "pair_n": 696,
+        "right": 981,
+        "stale": 21
+      },
+      "case3": {
+        "both": 321,
+        "n": 1480,
+        "pair_n": 740,
+        "right": 1005,
+        "stale": 22
+      },
+      "en": {
+        "both": 329,
+        "n": 2894,
+        "pair_n": 1447,
+        "right": 1665,
+        "stale": 25
+      },
+      "zh": {
+        "both": 952,
+        "n": 2894,
+        "pair_n": 1447,
+        "right": 2368,
+        "stale": 36
+      }
+    },
+    "negation": {
+      "all": {
+        "both": 684,
+        "n": 5788,
+        "pair_n": 2894,
+        "right": 3354,
+        "stale": 47
+      },
+      "case0": {
+        "both": 644,
+        "n": 1496,
+        "pair_n": 748,
+        "right": 1382,
+        "stale": 14
+      },
+      "case1": {
+        "both": 0,
+        "n": 1420,
+        "pair_n": 710,
+        "right": 660,
+        "stale": 2
+      },
+      "case2": {
+        "both": 39,
+        "n": 1392,
+        "pair_n": 696,
+        "right": 676,
+        "stale": 12
+      },
+      "case3": {
+        "both": 1,
+        "n": 1480,
+        "pair_n": 740,
+        "right": 636,
+        "stale": 19
+      },
+      "en": {
+        "both": 329,
+        "n": 2894,
+        "pair_n": 1447,
+        "right": 1663,
+        "stale": 24
+      },
+      "zh": {
+        "both": 355,
+        "n": 2894,
+        "pair_n": 1447,
+        "right": 1691,
+        "stale": 23
+      }
+    }
+  },
+  "paired": {
+    "joint": {
+      "ci": [
+        0.22028334485141673,
+        0.23998358673116787
+      ],
+      "delta": 0.22995853489979268,
+      "n": 1447
+    },
+    "negation": {
+      "ci": [
+        0.10970974429854873,
+        0.12491361437456808
+      ],
+      "delta": 0.1173116793365584,
+      "n": 1447
+    }
+  },
+  "sealed": "35dba391daaf663ee2fe737150b674b315c6c0e77ec014323320b1c62488b77c"
+}

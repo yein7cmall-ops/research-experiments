@@ -1,0 +1,36 @@
+{
+  "best": true,
+  "cfg": {
+    "method": "cells",
+    "options": {
+      "extra": "seed",
+      "gate": 0.0,
+      "gate_action": 0.0,
+      "strength": 5.0,
+      "style": "plain",
+      "threshold": 0.5,
+      "weight": "balanced"
+    }
+  },
+  "key": "3b09cc29ad8d5e10",
+  "metrics": {
+    "exact": 4,
+    "extra_cells": 32,
+    "good_write": 4,
+    "min_coverage": 1,
+    "missed": 1,
+    "n": 24,
+    "need": 16,
+    "omitted_cells": 8,
+    "unexpected": 8,
+    "unresolved": 1,
+    "utility": -53.25,
+    "write": 23,
+    "wrong_scope": 11,
+    "wrong_write": 19
+  },
+  "number": 1,
+  "predictions": "18b53f4d1f5b9f9beaef55244e92b37f5a0bd412edeb01617b133d877b53ac7f",
+  "reason": "以此前通过验收的结构或最初种子为对照",
+  "seconds": 0.75
+}

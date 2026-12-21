@@ -1,0 +1,149 @@
+{
+  "episodes": 18,
+  "requests": 72,
+  "state": {
+    "overall": {
+      "sketch": 0.33211900749140316,
+      "independent": 0.3997746277600527,
+      "recency": 0.359515695211788,
+      "random": 0.36532507681598264
+    },
+    "by_omission_count": {
+      "3": {
+        "sketch": 0.27078577917483115,
+        "independent": 0.28042326329482925,
+        "recency": 0.24401575761536756,
+        "random": 0.24396195780071947
+      },
+      "5": {
+        "sketch": 0.3934522358079751,
+        "independent": 0.5191259922252761,
+        "recency": 0.47501563280820847,
+        "random": 0.48668819583124584
+      }
+    }
+  },
+  "primary_comparison": {
+    "sketch_minus_recency": -0.027396687720384862,
+    "ci95_episode_bootstrap": [
+      -0.046119370381347835,
+      -0.009289540278001017
+    ],
+    "episode_wins": 14,
+    "relative_improvement_over_recency": 0.07620442747081092
+  },
+  "paired_by_omission_count": {
+    "3": {
+      "sketch_minus_recency": 0.026770021559463605,
+      "ci95_episode_bootstrap": [
+        0.007235101274111205,
+        0.04732663205100426
+      ],
+      "episode_wins": 4
+    },
+    "5": {
+      "sketch_minus_recency": -0.08156339700023334,
+      "ci95_episode_bootstrap": [
+        -0.1166675735782418,
+        -0.048573449098815544
+      ],
+      "episode_wins": 15
+    }
+  },
+  "probes": {
+    "retained": {
+      "replay": {
+        "next_token_kl": 0.0,
+        "mean_answer_nll": 7.615971371994561,
+        "forced_choice_correct": 15
+      },
+      "sketch": {
+        "next_token_kl": 0.008175549891294997,
+        "mean_answer_nll": 7.729653468813002,
+        "forced_choice_correct": 14
+      },
+      "independent": {
+        "next_token_kl": 0.013925017043392848,
+        "mean_answer_nll": 7.814276061583008,
+        "forced_choice_correct": 12
+      },
+      "recency": {
+        "next_token_kl": 0.011556693677606535,
+        "mean_answer_nll": 7.77911568689368,
+        "forced_choice_correct": 10
+      },
+      "random": {
+        "next_token_kl": 0.011684075619159646,
+        "mean_answer_nll": 7.769295354106658,
+        "forced_choice_correct": 10
+      }
+    },
+    "withdrawn": {
+      "replay": {
+        "next_token_kl": 0.0,
+        "mean_answer_nll": 9.507279507546194,
+        "forced_choice_correct": 6
+      },
+      "sketch": {
+        "next_token_kl": 0.007379663808672502,
+        "mean_answer_nll": 9.241136953423542,
+        "forced_choice_correct": 10
+      },
+      "independent": {
+        "next_token_kl": 0.013583049967053106,
+        "mean_answer_nll": 9.165025865609506,
+        "forced_choice_correct": 10
+      },
+      "recency": {
+        "next_token_kl": 0.010598189243399921,
+        "mean_answer_nll": 9.219000484132037,
+        "forced_choice_correct": 9
+      },
+      "random": {
+        "next_token_kl": 0.011366266074535662,
+        "mean_answer_nll": 9.181079045232929,
+        "forced_choice_correct": 10
+      }
+    }
+  },
+  "median_costs": {
+    "checkpoint": {
+      "write_ms": 733.4776999996393,
+      "write_token_rows": 146,
+      "persistent_cache_bytes": 237109248,
+      "edit_ms_median": 120.55334999968181
+    },
+    "random": {
+      "write_ms": 984.791300004872,
+      "write_token_rows": 1325,
+      "persistent_cache_bytes": 342491136,
+      "edit_ms_median": 12.76884999970207
+    },
+    "sketch": {
+      "write_ms": 802.2160999971675,
+      "write_token_rows": 1389,
+      "persistent_cache_bytes": 342491136,
+      "edit_ms_median": 23.687499997322448
+    },
+    "recency": {
+      "write_ms": 827.9553000029409,
+      "write_token_rows": 1325,
+      "persistent_cache_bytes": 342491136,
+      "edit_ms_median": 11.074149999330984
+    },
+    "independent": {
+      "write_ms": 765.4083999950672,
+      "write_token_rows": 961,
+      "persistent_cache_bytes": 237109248,
+      "edit_ms_median": 13.593699997727526
+    }
+  },
+  "gate": {
+    "at_least_5_percent_relative_reduction": true,
+    "episode_bootstrap_ci_below_zero": true,
+    "equal_logical_persistent_state_bytes": true,
+    "no_observed_retained_choice_loss": true
+  },
+  "gate_passed": true,
+  "max_shadow_equivalence_abs": 0.0004975795745849609
+}

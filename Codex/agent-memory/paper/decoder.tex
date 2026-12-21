@@ -1,0 +1,23 @@
+\paragraph{Decoder reuse after revalidation.}
+Prefix caching is an established technique \cite{sglang}. We ask how much work it can save once the controller has determined the correct input. For each case, we first generate the old answer. We then run fresh decoding and two cache policies in seeded random order, with batch size one, greedy decoding and a 48-token cap. We copy only the matching causal prefix of each layer's key and value tensors. One policy rounds down to a multiple of 16 tokens. The other keeps every shared token up to the final required input position. Unchanged prompts reuse the old answer. A forward hook records the input length and preceding cache length at every step.
+
+\begin{table}[ht]
+\centering\small
+\caption{Post-edit model positions actually processed and cumulative inference seconds. Positions include prefill and autoregressive inputs. The answer-cache row replays the observed fresh call on a miss and assigns zero model time to a hit.}
+\label{tab:decoder}
+\smallskip
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{Restoration ($n=72$)} & \multicolumn{2}{c}{Replacement ($n=68$)}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Policy & Positions & Seconds & Positions & Seconds\\
+\midrule
+Fresh generation & 105,022 & 281.169 & 99,597 & 272.673\\
+Whole-answer cache & 103,411 & 275.103 & 97,986 & 265.829\\
+16-token blocks & 36,467 & 199.366 & 32,610 & 193.409\\
+Exact token prefix & 35,961 & 195.589 & 32,128 & 204.692\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+Both prefix policies matched all 140 fresh output token sequences (138 independent regenerations per policy and two whole-answer hits). On the primary restoration group, token-level reuse reduced positions by 65.23\% against the answer cache (95\% interval 59.78--70.14\%) and by 1.39\% against 16-token blocks (1.08--1.74\%). Relative to blocks, cumulative elapsed time decreased by 1.89\% (interval $-16.08$ to $17.11$\%) on restorations and increased by 5.83\% on replacements. We find no clear time advantage over blocks. Time includes copying reused tensors and generation, excluding tokenization and cache creation. Background workloads varied. These position counts measure executed inputs, not billed tokens or floating-point operations. Maintaining the old cache for comparison also precludes a physical erasure claim.

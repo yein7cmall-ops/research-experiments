@@ -1,0 +1,256 @@
+{
+  "episodes": 40,
+  "confirmatory": true,
+  "after_gap": {
+    "1": {
+      "rank32_every64": {
+        "signed_residual_pct": 1.0789219349669656,
+        "signed_residual_ci95": [
+          0.9130370488177355,
+          1.2689996716170007
+        ],
+        "difference_vs_baseline_pp": 0.0,
+        "paired_difference_ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "absolute_target_error_pct": 1.0796987562223195,
+        "retained_answer_nll": 1.6322884872555732,
+        "retained_answer_nll_diff": 0.0,
+        "retained_answer_nll_diff_ci95": [
+          0.0,
+          0.0
+        ],
+        "other_four_retained_nll_diff": 0.0,
+        "other_four_retained_nll_diff_ci95": [
+          0.0,
+          0.0
+        ],
+        "retained_answer_absolute_nll_gap_to_replay": 0.01204216554760933
+      },
+      "rebased_0.060": {
+        "signed_residual_pct": 1.0789219349669656,
+        "signed_residual_ci95": [
+          0.9130370488177355,
+          1.2689996716170007
+        ],
+        "difference_vs_baseline_pp": 0.0,
+        "paired_difference_ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "absolute_target_error_pct": 1.0796987562223195,
+        "retained_answer_nll": 1.6322884872555732,
+        "retained_answer_nll_diff": 0.0,
+        "retained_answer_nll_diff_ci95": [
+          0.0,
+          0.0
+        ],
+        "other_four_retained_nll_diff": 0.0,
+        "other_four_retained_nll_diff_ci95": [
+          0.0,
+          0.0
+        ],
+        "retained_answer_absolute_nll_gap_to_replay": 0.01204216554760933
+      }
+    },
+    "2": {
+      "rank32_every64": {
+        "signed_residual_pct": 2.5368280808469863,
+        "signed_residual_ci95": [
+          2.14570951818564,
+          2.98312029746343
+        ],
+        "difference_vs_baseline_pp": 0.0,
+        "paired_difference_ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "absolute_target_error_pct": 2.5979840574964004,
+        "retained_answer_nll": 1.7284170970320702,
+        "retained_answer_nll_diff": 0.0,
+        "retained_answer_nll_diff_ci95": [
+          0.0,
+          0.0
+        ],
+        "other_four_retained_nll_diff": 0.0,
+        "other_four_retained_nll_diff_ci95": [
+          0.0,
+          0.0
+        ],
+        "retained_answer_absolute_nll_gap_to_replay": 0.01672348827123642
+      },
+      "rebased_0.060": {
+        "signed_residual_pct": 2.03910025510513,
+        "signed_residual_ci95": [
+          1.6576225830410025,
+          2.4843281057397824
+        ],
+        "difference_vs_baseline_pp": -0.4977278257418565,
+        "paired_difference_ci95_pp": [
+          -0.5485355855121496,
+          -0.45034308572476567
+        ],
+        "absolute_target_error_pct": 2.195584168261289,
+        "retained_answer_nll": 1.7282462954521178,
+        "retained_answer_nll_diff": -0.00017080157995223998,
+        "retained_answer_nll_diff_ci95": [
+          -0.00022695224732160568,
+          -0.00011599741876125341
+        ],
+        "other_four_retained_nll_diff": -7.042456418275833e-05,
+        "other_four_retained_nll_diff_ci95": [
+          -8.827646961435675e-05,
+          -5.2429216448217635e-05
+        ],
+        "retained_answer_absolute_nll_gap_to_replay": 0.016556675732135772
+      }
+    },
+    "3": {
+      "rank32_every64": {
+        "signed_residual_pct": 3.4544069335060934,
+        "signed_residual_ci95": [
+          2.9644074164277328,
+          3.996955719438607
+        ],
+        "difference_vs_baseline_pp": 0.0,
+        "paired_difference_ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "absolute_target_error_pct": 3.5556373802428825,
+        "retained_answer_nll": 1.7990064010024072,
+        "retained_answer_nll_diff": 0.0,
+        "retained_answer_nll_diff_ci95": [
+          0.0,
+          0.0
+        ],
+        "other_four_retained_nll_diff": 0.0,
+        "other_four_retained_nll_diff_ci95": [
+          0.0,
+          0.0
+        ],
+        "retained_answer_absolute_nll_gap_to_replay": 0.018716983497142792
+      },
+      "rebased_0.060": {
+        "signed_residual_pct": 2.4174630471724257,
+        "signed_residual_ci95": [
+          1.9549406506768612,
+          2.9215375552722764
+        ],
+        "difference_vs_baseline_pp": -1.0369438863336677,
+        "paired_difference_ci95_pp": [
+          -1.153565122201844,
+          -0.9314398267110903
+        ],
+        "absolute_target_error_pct": 2.802374217446413,
+        "retained_answer_nll": 1.7986314088106155,
+        "retained_answer_nll_diff": -0.0003749921917915344,
+        "retained_answer_nll_diff_ci95": [
+          -0.0005109236761927605,
+          -0.00024767346680164336
+        ],
+        "other_four_retained_nll_diff": -0.00013865847140550613,
+        "other_four_retained_nll_diff_ci95": [
+          -0.0001838333159685135,
+          -9.368551895022397e-05
+        ],
+        "retained_answer_absolute_nll_gap_to_replay": 0.018347057700157165
+      }
+    },
+    "4": {
+      "rank32_every64": {
+        "signed_residual_pct": 4.803576470356572,
+        "signed_residual_ci95": [
+          4.1005985765356145,
+          5.6125711781691825
+        ],
+        "difference_vs_baseline_pp": 0.0,
+        "paired_difference_ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "absolute_target_error_pct": 4.9338791473717905,
+        "retained_answer_nll": 1.842721451818943,
+        "retained_answer_nll_diff": 0.0,
+        "retained_answer_nll_diff_ci95": [
+          0.0,
+          0.0
+        ],
+        "other_four_retained_nll_diff": 0.0,
+        "other_four_retained_nll_diff_ci95": [
+          0.0,
+          0.0
+        ],
+        "retained_answer_absolute_nll_gap_to_replay": 0.02061680853366852
+      },
+      "rebased_0.060": {
+        "signed_residual_pct": 3.1993600794833803,
+        "signed_residual_ci95": [
+          2.5449294415121315,
+          3.9343241724072984
+        ],
+        "difference_vs_baseline_pp": -1.6042163908731917,
+        "paired_difference_ci95_pp": [
+          -1.7768585751911217,
+          -1.4591997688528584
+        ],
+        "absolute_target_error_pct": 3.768966763687737,
+        "retained_answer_nll": 1.842191217839718,
+        "retained_answer_nll_diff": -0.0005302339792251587,
+        "retained_answer_nll_diff_ci95": [
+          -0.0007910165190696715,
+          -0.000314817950129509
+        ],
+        "other_four_retained_nll_diff": -0.000251990370452404,
+        "other_four_retained_nll_diff_ci95": [
+          -0.0003177500865422189,
+          -0.00019622745225206028
+        ],
+        "retained_answer_absolute_nll_gap_to_replay": 0.02008657455444336
+      }
+    }
+  },
+  "tracking_and_latency": {
+    "rank32_every64": {
+      "matched_rank_and_interval": [
+        32,
+        64
+      ],
+      "identical_token_rows_to_baseline": true,
+      "no_more_token_rows_than_baseline": true,
+      "identical_dense_cache_bytes_to_baseline": true,
+      "peak_dense_cache_bytes": 131727360,
+      "median_token_rows": 9904.0,
+      "median_write_ms": 15757.990649985004,
+      "median_delete_ms": 194.75375000183703
+    },
+    "rebased_0.060": {
+      "matched_rank_and_interval": [
+        32,
+        64
+      ],
+      "identical_token_rows_to_baseline": true,
+      "no_more_token_rows_than_baseline": true,
+      "identical_dense_cache_bytes_to_baseline": true,
+      "peak_dense_cache_bytes": 131727360,
+      "median_token_rows": 9904.0,
+      "median_write_ms": 16404.715500008024,
+      "median_delete_ms": 205.16724999833968
+    }
+  },
+  "gate": {
+    "rebased_0.060": {
+      "rules": {
+        "local_baseline_within_0_3_points_of_public": true,
+        "point_between_zero_and_published_threshold": true,
+        "paired_residual_improves": true,
+        "no_increase_in_uncancelled_absolute_target_error": true,
+        "official_kept_probe_noninferior": true,
+        "extra_kept_probes_noninferior": true,
+        "matched_tracking_budget": true
+      },
+      "passed": true
+    }
+  }
+}

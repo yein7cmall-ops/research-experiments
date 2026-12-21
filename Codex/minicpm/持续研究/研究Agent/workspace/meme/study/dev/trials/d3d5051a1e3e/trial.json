@@ -1,0 +1,105 @@
+{
+  "cfg": {
+    "bridge": 0.28,
+    "budget": 3000,
+    "dedup": true,
+    "dense": 0.82,
+    "k": 10,
+    "mode": "temporal",
+    "order": "relevance",
+    "prompt": "check",
+    "rule": 0.4,
+    "time": 0.06
+  },
+  "key": "d3d5051a1e3e",
+  "n": 238,
+  "number": 5,
+  "prediction": "c58324005ce17b166200c8c0a83091a65fac41978bcc117f1b2df5cf1291e324",
+  "reused": 16,
+  "score": {
+    "cost": {
+      "capped": 1,
+      "empty": 0,
+      "input": 192584,
+      "output": 4274,
+      "requests": 238
+    },
+    "count": {
+      "Abs": {
+        "after": 1,
+        "knew_but_failed": 18,
+        "n": 25,
+        "pass_both": 0,
+        "prior": 18,
+        "rejected": 1,
+        "trivial": 1,
+        "truncated": 0
+      },
+      "Agg": {
+        "after": 0,
+        "knew_but_failed": 20,
+        "n": 20,
+        "pass_both": 0,
+        "prior": 20,
+        "rejected": 7,
+        "trivial": 0,
+        "truncated": 1
+      },
+      "Cas": {
+        "after": 10,
+        "knew_but_failed": 16,
+        "n": 34,
+        "pass_both": 4,
+        "prior": 20,
+        "rejected": 8,
+        "trivial": 6,
+        "truncated": 0
+      },
+      "Del": {
+        "after": 4,
+        "knew_but_failed": 11,
+        "n": 20,
+        "pass_both": 1,
+        "prior": 12,
+        "rejected": 4,
+        "trivial": 3,
+        "truncated": 0
+      },
+      "ER": {
+        "after": 19,
+        "knew_but_failed": 1,
+        "n": 20,
+        "pass_both": 19,
+        "prior": 20,
+        "rejected": 1,
+        "trivial": 0,
+        "truncated": 0
+      },
+      "Tr": {
+        "after": 13,
+        "knew_but_failed": 7,
+        "n": 20,
+        "pass_both": 13,
+        "prior": 20,
+        "rejected": 0,
+        "trivial": 0,
+        "truncated": 0
+      }
+    },
+    "macro": 0.2946078431372549,
+    "n_after": 139,
+    "n_episodes": 20,
+    "n_total": 238,
+    "rates": {
+      "Abs": 0.0,
+      "Agg": 0.0,
+      "Cas": 0.11764705882352941,
+      "Del": 0.05,
+      "ER": 0.95,
+      "Tr": 0.65
+    }
+  },
+  "split": "dev",
+  "when": "2026-12-13T18:27:06+09:00",
+  "why": "多条汇总仍有 20 题未过，增加语义检索并按相关性排列"
+}

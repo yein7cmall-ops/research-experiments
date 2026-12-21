@@ -1,0 +1,322 @@
+{
+  "basis": "762a45ca13441ab8bfe6aced7ed8531500a84c57a2dfdc7d75e5ed70ca861c3e",
+  "extra_saving": 0.007004428448335931,
+  "groups": {
+    "all": {
+      "global": {
+        "answer_changed": 0,
+        "calls": 72907,
+        "hits": 52133,
+        "input": 12516922,
+        "output": 438889,
+        "peak": 8,
+        "reads": 144000,
+        "revoked": 18960,
+        "unauthorized": 0,
+        "weighted": 14272478
+      },
+      "none": {
+        "answer_changed": 0,
+        "calls": 125040,
+        "hits": 0,
+        "input": 21478432,
+        "output": 759917,
+        "peak": 0,
+        "reads": 144000,
+        "revoked": 18960,
+        "unauthorized": 0,
+        "weighted": 24518100
+      },
+      "policy": {
+        "answer_changed": 0,
+        "calls": 40372,
+        "hits": 84668,
+        "input": 6913699,
+        "output": 237633,
+        "peak": 8,
+        "reads": 144000,
+        "revoked": 18960,
+        "unauthorized": 0,
+        "weighted": 7864231
+      },
+      "text": {
+        "answer_changed": 0,
+        "calls": 37145,
+        "hits": 87895,
+        "input": 6368672,
+        "output": 224450,
+        "peak": 8,
+        "reads": 144000,
+        "revoked": 18960,
+        "unauthorized": 28693,
+        "weighted": 7266472
+      },
+      "version": {
+        "answer_changed": 0,
+        "calls": 40481,
+        "hits": 84559,
+        "input": 6942180,
+        "output": 244381,
+        "peak": 8,
+        "reads": 144000,
+        "revoked": 18960,
+        "unauthorized": 0,
+        "weighted": 7919704
+      }
+    },
+    "changes": {
+      "global": {
+        "answer_changed": 0,
+        "calls": 25126,
+        "hits": 5364,
+        "input": 4316619,
+        "output": 145009,
+        "peak": 8,
+        "reads": 36000,
+        "revoked": 5510,
+        "unauthorized": 0,
+        "weighted": 4896655
+      },
+      "none": {
+        "answer_changed": 0,
+        "calls": 30490,
+        "hits": 0,
+        "input": 5238079,
+        "output": 176295,
+        "peak": 0,
+        "reads": 36000,
+        "revoked": 5510,
+        "unauthorized": 0,
+        "weighted": 5943259
+      },
+      "policy": {
+        "answer_changed": 0,
+        "calls": 9941,
+        "hits": 20549,
+        "input": 1707408,
+        "output": 57866,
+        "peak": 8,
+        "reads": 36000,
+        "revoked": 5510,
+        "unauthorized": 0,
+        "weighted": 1938872
+      },
+      "text": {
+        "answer_changed": 0,
+        "calls": 8136,
+        "hits": 22354,
+        "input": 1398537,
+        "output": 47875,
+        "peak": 8,
+        "reads": 36000,
+        "revoked": 5510,
+        "unauthorized": 8460,
+        "weighted": 1590037
+      },
+      "version": {
+        "answer_changed": 0,
+        "calls": 9957,
+        "hits": 20533,
+        "input": 1711047,
+        "output": 58248,
+        "peak": 8,
+        "reads": 36000,
+        "revoked": 5510,
+        "unauthorized": 0,
+        "weighted": 1944039
+      }
+    },
+    "flat": {
+      "global": {
+        "answer_changed": 0,
+        "calls": 25614,
+        "hits": 6021,
+        "input": 4394535,
+        "output": 156510,
+        "peak": 8,
+        "reads": 36000,
+        "revoked": 4365,
+        "unauthorized": 0,
+        "weighted": 5020575
+      },
+      "none": {
+        "answer_changed": 0,
+        "calls": 31635,
+        "hits": 0,
+        "input": 5432854,
+        "output": 193220,
+        "peak": 0,
+        "reads": 36000,
+        "revoked": 4365,
+        "unauthorized": 0,
+        "weighted": 6205734
+      },
+      "policy": {
+        "answer_changed": 0,
+        "calls": 21401,
+        "hits": 10234,
+        "input": 3660559,
+        "output": 125172,
+        "peak": 8,
+        "reads": 36000,
+        "revoked": 4365,
+        "unauthorized": 0,
+        "weighted": 4161247
+      },
+      "text": {
+        "answer_changed": 0,
+        "calls": 21361,
+        "hits": 10274,
+        "input": 3661368,
+        "output": 129991,
+        "peak": 8,
+        "reads": 36000,
+        "revoked": 4365,
+        "unauthorized": 295,
+        "weighted": 4181332
+      },
+      "version": {
+        "answer_changed": 0,
+        "calls": 21431,
+        "hits": 10204,
+        "input": 3673659,
+        "output": 130371,
+        "peak": 8,
+        "reads": 36000,
+        "revoked": 4365,
+        "unauthorized": 0,
+        "weighted": 4195143
+      }
+    },
+    "stable": {
+      "global": {
+        "answer_changed": 0,
+        "calls": 8618,
+        "hits": 22725,
+        "input": 1476266,
+        "output": 54385,
+        "peak": 8,
+        "reads": 36000,
+        "revoked": 4657,
+        "unauthorized": 0,
+        "weighted": 1693806
+      },
+      "none": {
+        "answer_changed": 0,
+        "calls": 31343,
+        "hits": 0,
+        "input": 5378744,
+        "output": 196086,
+        "peak": 0,
+        "reads": 36000,
+        "revoked": 4657,
+        "unauthorized": 0,
+        "weighted": 6163088
+      },
+      "policy": {
+        "answer_changed": 0,
+        "calls": 3817,
+        "hits": 27526,
+        "input": 651905,
+        "output": 23476,
+        "peak": 8,
+        "reads": 36000,
+        "revoked": 4657,
+        "unauthorized": 0,
+        "weighted": 745809
+      },
+      "text": {
+        "answer_changed": 0,
+        "calls": 3330,
+        "hits": 28013,
+        "input": 568461,
+        "output": 20572,
+        "peak": 8,
+        "reads": 36000,
+        "revoked": 4657,
+        "unauthorized": 12850,
+        "weighted": 650749
+      },
+      "version": {
+        "answer_changed": 0,
+        "calls": 3895,
+        "hits": 27448,
+        "input": 665728,
+        "output": 24270,
+        "peak": 8,
+        "reads": 36000,
+        "revoked": 4657,
+        "unauthorized": 0,
+        "weighted": 762808
+      }
+    },
+    "switch": {
+      "global": {
+        "answer_changed": 0,
+        "calls": 13549,
+        "hits": 18023,
+        "input": 2329502,
+        "output": 82985,
+        "peak": 8,
+        "reads": 36000,
+        "revoked": 4428,
+        "unauthorized": 0,
+        "weighted": 2661442
+      },
+      "none": {
+        "answer_changed": 0,
+        "calls": 31572,
+        "hits": 0,
+        "input": 5428755,
+        "output": 194316,
+        "peak": 0,
+        "reads": 36000,
+        "revoked": 4428,
+        "unauthorized": 0,
+        "weighted": 6206019
+      },
+      "policy": {
+        "answer_changed": 0,
+        "calls": 5213,
+        "hits": 26359,
+        "input": 893827,
+        "output": 31119,
+        "peak": 8,
+        "reads": 36000,
+        "revoked": 4428,
+        "unauthorized": 0,
+        "weighted": 1018303
+      },
+      "text": {
+        "answer_changed": 0,
+        "calls": 4318,
+        "hits": 27254,
+        "input": 740306,
+        "output": 26012,
+        "peak": 8,
+        "reads": 36000,
+        "revoked": 4428,
+        "unauthorized": 7088,
+        "weighted": 844354
+      },
+      "version": {
+        "answer_changed": 0,
+        "calls": 5198,
+        "hits": 26374,
+        "input": 891746,
+        "output": 31492,
+        "peak": 8,
+        "reads": 36000,
+        "revoked": 4428,
+        "unauthorized": 0,
+        "weighted": 1017714
+      }
+    }
+  },
+  "paired_interval": [
+    0.004788004309500068,
+    0.009244783645749483
+  ],
+  "replicates": 5000,
+  "sequences": 96
+}

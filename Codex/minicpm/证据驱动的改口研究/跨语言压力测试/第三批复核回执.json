@@ -1,0 +1,137 @@
+{
+  "bytes": 32009068,
+  "completed": "2026-12-15T00:18:21+09:00",
+  "count": 253,
+  "model_id": "MiniCPM5-2B",
+  "model_preview": {
+    "differences": {
+      "J.X": [
+        {
+          "room": "Room 106",
+          "time": "14:30"
+        },
+        {
+          "room": "北门外",
+          "time": "14:30"
+        }
+      ]
+    },
+    "external_writes": 0,
+    "fields": {
+      "fields": {
+        "room": "北门外"
+      },
+      "invalid": [],
+      "reason": null,
+      "source": {
+        "room": 3
+      }
+    },
+    "judgment": {
+      "allowed": true,
+      "gap": 0.4692096788017586,
+      "method": "contrast_1214",
+      "relation": "YES",
+      "scores": [
+        1.508020043373108,
+        -2.484856605529785,
+        0.47346633672714233
+      ],
+      "tokens": 32,
+      "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+    },
+    "preview": {
+      "action": "WRITE",
+      "target": "J.X",
+      "values": {
+        "room": "北门外"
+      }
+    },
+    "preview_only": true,
+    "source": {
+      "evidence": 2,
+      "permission": null,
+      "rule": [
+        1
+      ],
+      "target": 0
+    },
+    "verified_rollback": true
+  },
+  "offline_score": "PASS",
+  "sha": "25ec0b9f2e99d70f04feb72ff3461aa8d963a622e4c71523ccc342bd43fce588",
+  "smoke_case": "5112f15090060e80a82c",
+  "split_preview": {
+    "action": {
+      "action": "WRITE",
+      "target": "G.Y",
+      "values": {
+        "room": "Studio 16",
+        "time": "15:15"
+      }
+    },
+    "assessment": {
+      "allowed": true,
+      "gap": 0.9935721890701621,
+      "method": "contrast_1214",
+      "relation": "YES",
+      "scores": [
+        4.017014503479004,
+        -3.318753719329834,
+        -1.8262310028076172
+      ],
+      "tokens": 43,
+      "weights": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+    },
+    "changes": {
+      "G.Y": [
+        {
+          "room": "Room 101",
+          "time": "09:05"
+        },
+        {
+          "room": "Studio 16",
+          "time": "15:15"
+        }
+      ]
+    },
+    "external_writes": 0,
+    "fields": {
+      "fields": {
+        "room": "Studio 16",
+        "time": "15:15"
+      },
+      "invalid": [],
+      "reason": null,
+      "source": {
+        "room": 4,
+        "time": 3
+      }
+    },
+    "preview_only": true,
+    "routing": {
+      "catalogue_revision": "c256cae6531c84398bde9b4da64806d20574de512ed1ea8293e7af3e3881256f",
+      "claim": "Black Tea Group handed in the poster",
+      "evidence_revision": "44d00e48c700394e5e79a8aff43cad24a89ebe397c7eca29d456062bb72604b6",
+      "factual_source": 2,
+      "key": "ef3411a40d9645fad4c4",
+      "mode": "selected",
+      "span": [
+        0,
+        12
+      ],
+      "used": "红茶组的海报交到我手上了"
+    },
+    "sources": {
+      "evidence": 2,
+      "permission": null,
+      "rule": [
+        1
+      ],
+      "target": 0
+    },
+    "verified_rollback": true
+  },
+  "verified_in_new_directory": true,
+  "zip": "第三批复核与预览.zip"
+}

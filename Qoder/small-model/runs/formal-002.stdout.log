@@ -1,0 +1,45 @@
+{"step": 10, "elapsed_seconds": 9.734, "loss": 9.580269813537598, "learning_rate": 3.2751999999999994e-05, "grad_norm": 2.2670464515686035, "input_tokens": 327680, "target_tokens": 327520, "tokens_per_second": 33663.4, "cuda_max_memory_gib": 4.323}
+{"step": 20, "elapsed_seconds": 24.813, "loss": 9.226409912109375, "learning_rate": 6.550399999999999e-05, "grad_norm": 1.4298005104064941, "input_tokens": 655360, "target_tokens": 655040, "tokens_per_second": 26412.0, "cuda_max_memory_gib": 4.323}
+{"step": 30, "elapsed_seconds": 49.016, "loss": 8.239503860473633, "learning_rate": 9.825599999999999e-05, "grad_norm": 1.4586485624313354, "input_tokens": 983040, "target_tokens": 982560, "tokens_per_second": 20055.5, "cuda_max_memory_gib": 4.323}
+{"step": 40, "elapsed_seconds": 69.359, "loss": 8.253684043884277, "learning_rate": 0.00013100799999999998, "grad_norm": 2.5856494903564453, "input_tokens": 1310720, "target_tokens": 1310080, "tokens_per_second": 18897.6, "cuda_max_memory_gib": 4.323}
+{"step": 50, "elapsed_seconds": 88.391, "loss": 7.232251167297363, "learning_rate": 0.00016375999999999996, "grad_norm": 2.5553994178771973, "input_tokens": 1638400, "target_tokens": 1637600, "tokens_per_second": 18535.8, "cuda_max_memory_gib": 4.323}
+{"step": 60, "elapsed_seconds": 112.203, "loss": 6.893075942993164, "learning_rate": 0.00019651199999999998, "grad_norm": 4.156219005584717, "input_tokens": 1966080, "target_tokens": 1965120, "tokens_per_second": 17522.5, "cuda_max_memory_gib": 4.323}
+{"step": 70, "elapsed_seconds": 133.234, "loss": 6.548762321472168, "learning_rate": 0.00022926399999999997, "grad_norm": 1.6054267883300781, "input_tokens": 2293760, "target_tokens": 2292640, "tokens_per_second": 17216.0, "cuda_max_memory_gib": 4.323}
+{"step": 80, "elapsed_seconds": 157.547, "loss": 8.423130989074707, "learning_rate": 0.00026201599999999995, "grad_norm": 0.8784559369087219, "input_tokens": 2621440, "target_tokens": 2620160, "tokens_per_second": 16639.1, "cuda_max_memory_gib": 4.323}
+{"step": 90, "elapsed_seconds": 181.969, "loss": 7.531373023986816, "learning_rate": 0.000294768, "grad_norm": 1.5483105182647705, "input_tokens": 2949120, "target_tokens": 2947680, "tokens_per_second": 16206.7, "cuda_max_memory_gib": 4.323}
+{"step": 100, "elapsed_seconds": 205.656, "loss": 8.218511581420898, "learning_rate": 0.00029999631424318125, "grad_norm": 0.9084485173225403, "input_tokens": 3276800, "target_tokens": 3275200, "tokens_per_second": 15933.4, "cuda_max_memory_gib": 4.323}
+{"step": 110, "elapsed_seconds": 229.734, "loss": 6.877040863037109, "learning_rate": 0.00029998232116992753, "grad_norm": 1.1318050622940063, "input_tokens": 3604480, "target_tokens": 3602720, "tokens_per_second": 15689.8, "cuda_max_memory_gib": 4.323}
+{"step": 120, "elapsed_seconds": 253.844, "loss": 7.376183986663818, "learning_rate": 0.0002999578886431407, "grad_norm": 1.2556827068328857, "input_tokens": 3932160, "target_tokens": 3930240, "tokens_per_second": 15490.5, "cuda_max_memory_gib": 4.323}
+{"step": 130, "elapsed_seconds": 277.922, "loss": 4.926209449768066, "learning_rate": 0.00029992301855241797, "grad_norm": 1.2193676233291626, "input_tokens": 4259840, "target_tokens": 4257760, "tokens_per_second": 15327.5, "cuda_max_memory_gib": 4.323}
+{"step": 140, "elapsed_seconds": 307.766, "loss": 8.2564115524292, "learning_rate": 0.00029987771359459177, "grad_norm": 0.9084214568138123, "input_tokens": 4587520, "target_tokens": 4585280, "tokens_per_second": 14905.9, "cuda_max_memory_gib": 4.323}
+{"step": 150, "elapsed_seconds": 322.141, "loss": 8.233901977539062, "learning_rate": 0.0002998219772735209, "grad_norm": 0.7983347773551941, "input_tokens": 4915200, "target_tokens": 4912800, "tokens_per_second": 15257.9, "cuda_max_memory_gib": 4.323}
+{"step": 160, "elapsed_seconds": 346.766, "loss": 8.269075393676758, "learning_rate": 0.0002997558138998198, "grad_norm": 0.7942935228347778, "input_tokens": 5242880, "target_tokens": 5240320, "tokens_per_second": 15119.4, "cuda_max_memory_gib": 4.323}
+{"step": 170, "elapsed_seconds": 371.453, "loss": 6.612297058105469, "learning_rate": 0.00029967922859052494, "grad_norm": 1.1022827625274658, "input_tokens": 5570560, "target_tokens": 5567840, "tokens_per_second": 14996.7, "cuda_max_memory_gib": 4.323}
+{"step": 180, "elapsed_seconds": 395.859, "loss": 7.96679162979126, "learning_rate": 0.0002995922272686992, "grad_norm": 1.2610549926757812, "input_tokens": 5898240, "target_tokens": 5895360, "tokens_per_second": 14899.9, "cuda_max_memory_gib": 4.323}
+{"step": 190, "elapsed_seconds": 419.813, "loss": 5.6919965744018555, "learning_rate": 0.00029949481666297377, "grad_norm": 1.150024652481079, "input_tokens": 6225920, "target_tokens": 6222880, "tokens_per_second": 14830.2, "cuda_max_memory_gib": 4.323}
+{"step": 200, "elapsed_seconds": 442.813, "loss": 6.917769432067871, "learning_rate": 0.0002993870043070278, "grad_norm": 1.2454299926757812, "input_tokens": 6553600, "target_tokens": 6550400, "tokens_per_second": 14799.9, "cuda_max_memory_gib": 4.323}
+{"step": 210, "elapsed_seconds": 468.328, "loss": 6.643814563751221, "learning_rate": 0.00029926879853900564, "grad_norm": 0.8611277937889099, "input_tokens": 6881280, "target_tokens": 6877920, "tokens_per_second": 14693.3, "cuda_max_memory_gib": 4.323}
+{"step": 220, "elapsed_seconds": 493.422, "loss": 7.401561260223389, "learning_rate": 0.000299140208500872, "grad_norm": 0.6821818351745605, "input_tokens": 7208960, "target_tokens": 7205440, "tokens_per_second": 14610.1, "cuda_max_memory_gib": 4.323}
+{"step": 230, "elapsed_seconds": 518.078, "loss": 7.809957981109619, "learning_rate": 0.0002990012441377049, "grad_norm": 0.9716083407402039, "input_tokens": 7536640, "target_tokens": 7532960, "tokens_per_second": 14547.3, "cuda_max_memory_gib": 4.323}
+{"step": 240, "elapsed_seconds": 542.953, "loss": 7.491079330444336, "learning_rate": 0.0002988519161969269, "grad_norm": 0.8949377536773682, "input_tokens": 7864320, "target_tokens": 7860480, "tokens_per_second": 14484.3, "cuda_max_memory_gib": 4.323}
+{"step": 250, "elapsed_seconds": 567.641, "loss": 7.866881370544434, "learning_rate": 0.0002986922362274732, "grad_norm": 0.8966946005821228, "input_tokens": 8192000, "target_tokens": 8188000, "tokens_per_second": 14431.7, "cuda_max_memory_gib": 4.323}
+{"step": 260, "elapsed_seconds": 592.906, "loss": 6.437664031982422, "learning_rate": 0.000298522216578899, "grad_norm": 1.0986196994781494, "input_tokens": 8519680, "target_tokens": 8515520, "tokens_per_second": 14369.4, "cuda_max_memory_gib": 4.323}
+{"step": 270, "elapsed_seconds": 614.766, "loss": 6.736055374145508, "learning_rate": 0.00029834187040042413, "grad_norm": 1.5421619415283203, "input_tokens": 8847360, "target_tokens": 8843040, "tokens_per_second": 14391.4, "cuda_max_memory_gib": 4.323}
+{"step": 280, "elapsed_seconds": 636.625, "loss": 3.609243392944336, "learning_rate": 0.0002981512116399163, "grad_norm": 1.0900083780288696, "input_tokens": 9175040, "target_tokens": 9170560, "tokens_per_second": 14412.0, "cuda_max_memory_gib": 4.323}
+{"step": 290, "elapsed_seconds": 660.109, "loss": 4.775363922119141, "learning_rate": 0.0002979502550428121, "grad_norm": 0.9832674860954285, "input_tokens": 9502720, "target_tokens": 9498080, "tokens_per_second": 14395.7, "cuda_max_memory_gib": 4.323}
+{"step": 300, "elapsed_seconds": 683.672, "loss": 7.894914627075195, "learning_rate": 0.000297739016150977, "grad_norm": 0.9116030335426331, "input_tokens": 9830400, "target_tokens": 9825600, "tokens_per_second": 14378.8, "cuda_max_memory_gib": 4.323}
+{
+  "run_id": "formal-002",
+  "preflight": false,
+  "stop_reason": "data_exhausted",
+  "elapsed_seconds": 698.234,
+  "budget_seconds": 3600.0,
+  "input_tokens": 10035200,
+  "target_tokens": 10030300,
+  "optimizer_steps": 306,
+  "micro_steps": 1225,
+  "unique_parameters": 98601984,
+  "final_checkpoint": "D:\\rsi\\runs\\formal-002\\step_000000306.pt",
+  "resumed_from": null,
+  "final_evaluation": "D:\\rsi\\runs\\formal-002\\evaluation_final.json"
+}

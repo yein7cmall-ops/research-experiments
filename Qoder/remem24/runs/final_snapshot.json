@@ -1,0 +1,83 @@
+{
+  "as_of_utc": "2026-12-18T04:29:00Z",
+  "reference": {
+    "paper_single_all": {
+      "explicit": 0.77,
+      "implicit": 0.77
+    },
+    "status": "论文表格参考值，不是已核实的全球实时排行榜"
+  },
+  "best_blind_qoder_pass": {
+    "method": "single semantic decision per item; explicit and implicit runs separated; no voting",
+    "explicit": {
+      "correct": 118,
+      "total": 150,
+      "accuracy": 0.7866666666666667,
+      "macro_f1": 0.7832383665717,
+      "accuracy_ci95": [0.7218, 0.8497],
+      "paper_gap_percentage_points": 1.666666666666668
+    },
+    "implicit": {
+      "correct": 117,
+      "total": 150,
+      "accuracy": 0.78,
+      "macro_f1": 0.7798112133833154,
+      "accuracy_ci95": [0.7133, 0.8435],
+      "paper_gap_percentage_points": 1.0
+    },
+    "limitations": [
+      "置信区间包含论文参考值",
+      "Qoder 批次推理不是固定可复现的公开模型运行",
+      "正式题在前序实验中已查看过聚合分数，因此不能称为未触碰测试",
+      "没有证明优于论文中的 GPT-4.1/GPT-5，也没有实时排行榜"
+    ]
+  },
+  "frozen_direct_control": {
+    "explicit": {"correct": 114, "total": 150},
+    "implicit": {"correct": 101, "total": 150},
+    "candidate_minus_control": {
+      "explicit_gain": 4,
+      "implicit_gain": 16,
+      "implicit_cluster_bootstrap_ci95_percentage_points": [4.054, 17.568],
+      "explicit_cluster_bootstrap_ci95_percentage_points": [-3.425, 8.667]
+    }
+  },
+  "independent_qoder_holdout": {
+    "topics": 24,
+    "explicit": {"correct": 72, "total": 72, "all_three_topic_groups": 24},
+    "implicit": {"correct": 71, "total": 72, "all_three_topic_groups": 23},
+    "status": "独立作者生成，诊断性迁移证据，不是 RPEval 官方测试"
+  },
+  "model_candidates": {
+    "R03_end216": {
+      "dev_explicit": "58/108",
+      "dev_implicit": "58/108",
+      "formal_explicit": "73/150",
+      "formal_implicit": "86/150"
+    },
+    "R04_end516": {
+      "dev_explicit": "50/108",
+      "dev_implicit": "53/108",
+      "formal_explicit": "72/150",
+      "formal_implicit": "53/150"
+    },
+    "R07_matched_intervention": {
+      "dev_explicit": "42/108",
+      "dev_implicit": "39/108",
+      "status": "按预注册门槛淘汰"
+    },
+    "R10_blocked_attention_readout": {
+      "dev_explicit": "36/108",
+      "dev_implicit": "33/108",
+      "status": "按预注册门槛淘汰"
+    }
+  },
+  "verification": {
+    "public_score_kit": "runs/R08-scorekit.zip",
+    "public_score_kit_sha256": "a11525d0e8ddb54f3c3eef3a8a400ac5e8106b347127c15fc39bf20a6be4e266",
+    "tests": "31 passed",
+    "raw_source_recheck": "passed",
+    "formal_invalid_outputs": 0,
+    "cloud_status": "192G ModelScope 实例重启停在安全验证；48G Jupyter 页面返回 403；未上传私钥或私人历史"
+  }
+}

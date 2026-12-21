@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "pins": {
+    "study.cjs": "3672e99bc74d0903f633eff9b943021995b050aa9102f846287d429f7a02f456",
+    "field.js": "2e650c50f185c524b02d2ebb0131ecbaeefa929287444f18b95963181752c69a",
+    "organism.js": "3bcd2343f35155065cb779425c9c0ec3d525a251ec0b23de074dc8a6d3f8990f",
+    "life.js": "7e9cc331edbf86126c87a4a3a7b607c8d679db012b0b570984e8f36b57824190",
+    "../growth/brain.js": "927eb01de20f5c415e3c2a59c7f14ea8fc19a522ab9e6041706978e8be9957e2",
+    "../neuro/circuit.js": "efe10f442771173594a117e6ec53ce84328a48a84e0f528c65d87bf38c76c79d",
+    "../growth/exam.js": "2a2a10237700e6238b3686a4f8bf91edcbe1fafdf79896629ab9714908a957a0"
+  },
+  "arms": [
+    "active",
+    "noGate",
+    "noRevision",
+    "even",
+    "noEnergy",
+    "cutReturn",
+    "frozen",
+    "priorNeural",
+    "priorTable",
+    "evenNoGate",
+    "evenPriorNeural"
+  ],
+  "seeds": [
+    13101,
+    13228
+  ],
+  "domains": [
+    [
+      "b",
+      "a^b"
+    ],
+    [
+      "!a",
+      "a^b"
+    ],
+    [
+      "b",
+      "a"
+    ],
+    [
+      "!a",
+      "a"
+    ]
+  ],
+  "steps": 384,
+  "prefix": 72,
+  "sharedAgain": 192,
+  "interventions": [
+    73,
+    366
+  ],
+  "primary": "Site 0 pre-update all-eight-state mean Brier during 193..288, same field seeds, both histories then 4 contexts averaged per seed; lower better. Stable task site 1 and excess over 0.25 at noise site 2 in 289..384. Each arm runs alone. CPU; no LLM. Energy is a soft cost signal, not survival. Legacy agents do not use energy. Round-robin arms see identical trajectories of actions, inputs, feedback and rewards.",
+  "gate": "Do not call the new system a general improvement unless all 128-seed mean risks on primary and noise beat both priorNeural and priorTable, primary beats even, stable damage vs priorNeural <=0.01. Report each failure. No win claims from the diagnostic tests.",
+  "causal": "First 32 seeds, first context, B only. Full 73..366 inclusive. For each event: both feedback alternatives, exchange only signed weights in both recipient backgrounds. No new writes; require identical action sequences up to natural revisit within 12 steps, tick/site/observation/target equal. Then no new action feedback in next six steps. Count increased prediction in both and changed action within each pair. Cut feedback on revisit only too: within-pair action effect must disappear while prediction stays. Report timing ties separately; windows dependent.",
+  "intervention": "First context, first visit to site 0 on or after step 73, regardless of result. Replay full normal future versus one feedback flipped. Distinct from isolated weight exchange. Score natural twins on common site/input, paired differences vs non-intervened prefix control. No cherry picking.",
+  "limits": "Shared synthetic rule family, no claim of personality, consciousness, self-created goals, broad transfer or FPGA evidence. Branch-specific resource balance is an additional causal path. Fixed cost prior, not cost discovery."
+}

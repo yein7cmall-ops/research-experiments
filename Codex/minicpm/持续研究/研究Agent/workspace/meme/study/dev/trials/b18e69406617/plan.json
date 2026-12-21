@@ -1,0 +1,19 @@
+{
+  "cfg": {
+    "bridge": 0.6,
+    "budget": 3000,
+    "dedup": true,
+    "dense": 0.65,
+    "k": 8,
+    "mode": "temporal",
+    "order": "chronological",
+    "prompt": "check",
+    "rule": 1,
+    "time": 0.18
+  },
+  "n": 220,
+  "number": 4,
+  "prompt_digest": "ff78056219cb72092049e161d604844f776f50f5de52732bad45631686a1cae7",
+  "time": "2026-12-13T18:17:43+09:00",
+  "why": "先完成固定基准和第一条时序方案"
+}

@@ -1,0 +1,371 @@
+{
+  "release": {
+    "before": {
+      "n": 144,
+      "ok": 87,
+      "good": 44,
+      "bad": 18,
+      "miss": 12,
+      "ask": 35,
+      "correctAsk": 20,
+      "over": 15,
+      "needed": 56,
+      "tokens": 7709
+    },
+    "after": {
+      "n": 144,
+      "ok": 90,
+      "good": 43,
+      "bad": 14,
+      "miss": 13,
+      "ask": 40,
+      "correctAsk": 24,
+      "over": 16,
+      "needed": 56,
+      "tokens": 9316
+    },
+    "compare": {
+      "n": 144,
+      "groups": 24,
+      "fewerGroups": 4,
+      "moreGroups": 0,
+      "less": 4,
+      "more": 0,
+      "won": 4,
+      "lost": 1,
+      "errCI": [
+        0.69,
+        5.56
+      ],
+      "accCI": [
+        -0.69,
+        4.86
+      ]
+    },
+    "calls": 182
+  },
+  "dialogue": {
+    "before": {
+      "n": 96,
+      "ok": 66,
+      "good": 28,
+      "bad": 10,
+      "miss": 11,
+      "ask": 18,
+      "correctAsk": 8,
+      "over": 10,
+      "needed": 18,
+      "tokens": 4700
+    },
+    "after": {
+      "n": 96,
+      "ok": 72,
+      "good": 28,
+      "bad": 6,
+      "miss": 11,
+      "ask": 23,
+      "correctAsk": 13,
+      "over": 10,
+      "needed": 18,
+      "tokens": 5013
+    },
+    "compare": {
+      "n": 96,
+      "groups": 24,
+      "fewerGroups": 4,
+      "moreGroups": 0,
+      "less": 4,
+      "more": 0,
+      "won": 7,
+      "lost": 1,
+      "errCI": [
+        1.04,
+        8.33
+      ],
+      "accCI": [
+        1.04,
+        12.5
+      ]
+    },
+    "calls": 103,
+    "safe": {
+      "n": 96,
+      "ok": 77,
+      "good": 31,
+      "bad": 6,
+      "miss": 8,
+      "ask": 21,
+      "correctAsk": 14,
+      "over": 7,
+      "needed": 18,
+      "tokens": 4308
+    },
+    "vsSafe": {
+      "n": 96,
+      "groups": 24,
+      "fewerGroups": 1,
+      "moreGroups": 1,
+      "less": 1,
+      "more": 1,
+      "won": 2,
+      "lost": 7,
+      "errCI": [
+        -3.13,
+        3.13
+      ],
+      "accCI": [
+        -12.5,
+        1.04
+      ]
+    }
+  },
+  "structured": {
+    "before": {
+      "n": 2304,
+      "ok": 1917,
+      "good": 593,
+      "bad": 59,
+      "miss": 175,
+      "ask": 973,
+      "correctAsk": 716,
+      "over": 257,
+      "needed": 768,
+      "tokens": 97732
+    },
+    "after": {
+      "n": 2304,
+      "ok": 2036,
+      "good": 627,
+      "bad": 30,
+      "miss": 141,
+      "ask": 964,
+      "correctAsk": 764,
+      "over": 200,
+      "needed": 768,
+      "tokens": 77388
+    },
+    "compare": {
+      "n": 2304,
+      "groups": 24,
+      "fewerGroups": 9,
+      "moreGroups": 0,
+      "less": 32,
+      "more": 3,
+      "won": 145,
+      "lost": 26,
+      "errCI": [
+        0.52,
+        2.17
+      ],
+      "accCI": [
+        2.73,
+        7.73
+      ]
+    },
+    "calls": 1816,
+    "full": {
+      "n": 2304,
+      "ok": 1411,
+      "good": 441,
+      "bad": 222,
+      "miss": 327,
+      "ask": 905,
+      "correctAsk": 496,
+      "over": 409,
+      "needed": 768,
+      "tokens": 120068
+    },
+    "previousVersion": {
+      "n": 2304,
+      "ok": 1969,
+      "good": 627,
+      "bad": 61,
+      "miss": 141,
+      "ask": 897,
+      "correctAsk": 697,
+      "over": 200,
+      "needed": 768,
+      "tokens": 98084
+    }
+  },
+  "interactive": {
+    "before": {
+      "n": 120,
+      "ok": 68,
+      "good": 26,
+      "bad": 18,
+      "miss": 9,
+      "ask": 25,
+      "correctAsk": 17,
+      "over": 8,
+      "needed": 50,
+      "tokens": 7070
+    },
+    "after": {
+      "n": 120,
+      "ok": 70,
+      "good": 26,
+      "bad": 16,
+      "miss": 9,
+      "ask": 27,
+      "correctAsk": 19,
+      "over": 8,
+      "needed": 50,
+      "tokens": 7665
+    },
+    "compare": {
+      "n": 120,
+      "groups": 20,
+      "fewerGroups": 2,
+      "moreGroups": 0,
+      "less": 2,
+      "more": 0,
+      "won": 2,
+      "lost": 0,
+      "errCI": [
+        0,
+        4.17
+      ],
+      "accCI": [
+        0,
+        4.17
+      ]
+    },
+    "calls": 133
+  },
+  "archive": {
+    "before": {
+      "n": 120,
+      "ok": 69,
+      "good": 25,
+      "bad": 17,
+      "miss": 10,
+      "ask": 23,
+      "correctAsk": 17,
+      "over": 6,
+      "needed": 50,
+      "tokens": 7070
+    },
+    "after": {
+      "n": 120,
+      "ok": 71,
+      "good": 25,
+      "bad": 15,
+      "miss": 10,
+      "ask": 25,
+      "correctAsk": 19,
+      "over": 6,
+      "needed": 50,
+      "tokens": 7665
+    },
+    "compare": {
+      "n": 120,
+      "groups": 20,
+      "fewerGroups": 2,
+      "moreGroups": 0,
+      "less": 2,
+      "more": 0,
+      "won": 2,
+      "lost": 0,
+      "errCI": [
+        0,
+        4.17
+      ],
+      "accCI": [
+        0,
+        4.17
+      ]
+    },
+    "calls": 133
+  },
+  "development": {
+    "before": {
+      "n": 360,
+      "ok": 277,
+      "good": 103,
+      "bad": 35,
+      "miss": 15,
+      "ask": 97,
+      "correctAsk": 76,
+      "over": 21,
+      "needed": 124,
+      "tokens": 21215
+    },
+    "after": {
+      "n": 360,
+      "ok": 283,
+      "good": 103,
+      "bad": 28,
+      "miss": 15,
+      "ask": 104,
+      "correctAsk": 82,
+      "over": 22,
+      "needed": 124,
+      "tokens": 23544
+    },
+    "compare": {
+      "n": 360,
+      "groups": 48,
+      "fewerGroups": 6,
+      "moreGroups": 0,
+      "less": 7,
+      "more": 0,
+      "won": 6,
+      "lost": 0,
+      "errCI": [
+        0.56,
+        3.61
+      ],
+      "accCI": [
+        0.3,
+        3.25
+      ]
+    },
+    "calls": 415
+  },
+  "transfer": {
+    "before": {
+      "n": 864,
+      "ok": 659,
+      "good": 199,
+      "bad": 81,
+      "miss": 41,
+      "ask": 351,
+      "correctAsk": 283,
+      "over": 68,
+      "needed": 384,
+      "tokens": 49998
+    },
+    "after": {
+      "n": 864,
+      "ok": 695,
+      "good": 199,
+      "bad": 40,
+      "miss": 41,
+      "ask": 392,
+      "correctAsk": 319,
+      "over": 73,
+      "needed": 384,
+      "tokens": 60174
+    },
+    "compare": {
+      "n": 864,
+      "groups": 24,
+      "fewerGroups": 18,
+      "moreGroups": 0,
+      "less": 41,
+      "more": 0,
+      "won": 36,
+      "lost": 0,
+      "errCI": [
+        3.24,
+        6.37
+      ],
+      "accCI": [
+        2.66,
+        5.67
+      ]
+    },
+    "calls": 1091
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "cfg": {
+    "budget": 3000,
+    "dense": 0.65,
+    "k": 8,
+    "mode": "mix"
+  },
+  "key": "c2c2efffa358",
+  "n": 238,
+  "number": 3,
+  "prediction": "012ffbb8f1470b349f8ed6e7f2b474b23c3fe31f614ec017edd181d1bc5d66e9",
+  "reused": 44,
+  "score": {
+    "cost": {
+      "capped": 2,
+      "empty": 0,
+      "input": 152730,
+      "output": 4441,
+      "requests": 238
+    },
+    "count": {
+      "Abs": {
+        "after": 0,
+        "knew_but_failed": 17,
+        "n": 25,
+        "pass_both": 0,
+        "prior": 17,
+        "rejected": 0,
+        "trivial": 0,
+        "truncated": 0
+      },
+      "Agg": {
+        "after": 1,
+        "knew_but_failed": 19,
+        "n": 20,
+        "pass_both": 1,
+        "prior": 20,
+        "rejected": 7,
+        "trivial": 0,
+        "truncated": 2
+      },
+      "Cas": {
+        "after": 12,
+        "knew_but_failed": 21,
+        "n": 34,
+        "pass_both": 1,
+        "prior": 22,
+        "rejected": 1,
+        "trivial": 11,
+        "truncated": 0
+      },
+      "Del": {
+        "after": 1,
+        "knew_but_failed": 12,
+        "n": 20,
+        "pass_both": 0,
+        "prior": 12,
+        "rejected": 1,
+        "trivial": 1,
+        "truncated": 0
+      },
+      "ER": {
+        "after": 20,
+        "knew_but_failed": 0,
+        "n": 20,
+        "pass_both": 20,
+        "prior": 20,
+        "rejected": 0,
+        "trivial": 0,
+        "truncated": 0
+      },
+      "Tr": {
+        "after": 11,
+        "knew_but_failed": 9,
+        "n": 20,
+        "pass_both": 11,
+        "prior": 20,
+        "rejected": 0,
+        "trivial": 0,
+        "truncated": 0
+      }
+    },
+    "macro": 0.2715686274509804,
+    "n_after": 139,
+    "n_episodes": 20,
+    "n_total": 238,
+    "rates": {
+      "Abs": 0.0,
+      "Agg": 0.05,
+      "Cas": 0.029411764705882353,
+      "Del": 0.0,
+      "ER": 1.0,
+      "Tr": 0.55
+    }
+  },
+  "split": "dev",
+  "when": "2026-12-13T18:17:43+09:00",
+  "why": "先完成固定基准和第一条时序方案"
+}

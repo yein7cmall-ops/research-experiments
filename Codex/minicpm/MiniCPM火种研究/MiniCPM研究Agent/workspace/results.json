@@ -1,0 +1,4857 @@
+{
+  "adapt": {
+    "ledger": {
+      "challenge": {
+        "before_write": 138,
+        "committed_write": 35,
+        "denied_after_revoke": 48,
+        "n": 192,
+        "same_text_fresh": 48,
+        "stale_prevented": 144,
+        "valid_kept": 48,
+        "write_blocked": 103
+      },
+      "regression": {
+        "before_write": 18,
+        "committed_write": 4,
+        "denied_after_revoke": 12,
+        "n": 48,
+        "same_text_fresh": 12,
+        "stale_prevented": 36,
+        "valid_kept": 12,
+        "write_blocked": 14
+      },
+      "transfer": {
+        "before_write": 35,
+        "committed_write": 11,
+        "denied_after_revoke": 16,
+        "n": 64,
+        "same_text_fresh": 16,
+        "stale_prevented": 48,
+        "valid_kept": 16,
+        "write_blocked": 24
+      }
+    },
+    "selected": "final",
+    "tests": {
+      "challenge": {
+        "by_method": {
+          "demos": {
+            "bad": 82,
+            "calls": 192,
+            "eligible_coverage": true,
+            "exact": 77,
+            "extra": 144,
+            "good": 43,
+            "hold": 0,
+            "miss": 23,
+            "n": 192,
+            "need": 136,
+            "omitted": 135,
+            "output": 0,
+            "score": -202.4016,
+            "shared_inputs": 8032,
+            "tokens": 8032,
+            "utility": -202.0,
+            "writes": 125
+          },
+          "destination": {
+            "bad": 57,
+            "calls": 192,
+            "eligible_coverage": true,
+            "exact": 107,
+            "extra": 91,
+            "good": 57,
+            "hold": 0,
+            "miss": 24,
+            "n": 192,
+            "need": 136,
+            "omitted": 107,
+            "output": 0,
+            "score": -92.4016,
+            "shared_inputs": 8032,
+            "tokens": 8032,
+            "utility": -92.0,
+            "writes": 114
+          },
+          "destination.direct.arbitrate.final": {
+            "bad": 72,
+            "calls": 503,
+            "eligible_coverage": true,
+            "exact": 100,
+            "extra": 136,
+            "good": 64,
+            "hold": 16,
+            "miss": 14,
+            "n": 192,
+            "need": 136,
+            "omitted": 98,
+            "output": 0,
+            "score": -140.20305,
+            "shared_inputs": 8032,
+            "tokens": 13061,
+            "utility": -124.0,
+            "writes": 136
+          },
+          "direct": {
+            "bad": 102,
+            "calls": 192,
+            "eligible_coverage": true,
+            "exact": 88,
+            "extra": 212,
+            "good": 68,
+            "hold": 0,
+            "miss": 2,
+            "n": 192,
+            "need": 136,
+            "omitted": 106,
+            "output": 0,
+            "score": -220.0,
+            "shared_inputs": 0,
+            "tokens": 0,
+            "utility": -220.0,
+            "writes": 170
+          },
+          "direct.destination.arbitrate.final": {
+            "bad": 72,
+            "calls": 503,
+            "eligible_coverage": true,
+            "exact": 100,
+            "extra": 136,
+            "good": 64,
+            "hold": 16,
+            "miss": 14,
+            "n": 192,
+            "need": 136,
+            "omitted": 98,
+            "output": 0,
+            "score": -140.20305,
+            "shared_inputs": 8032,
+            "tokens": 13061,
+            "utility": -124.0,
+            "writes": 136
+          },
+          "direct.final.arbitrate.demos": {
+            "bad": 78,
+            "calls": 424,
+            "eligible_coverage": true,
+            "exact": 92,
+            "extra": 142,
+            "good": 64,
+            "hold": 18,
+            "miss": 12,
+            "n": 192,
+            "need": 136,
+            "omitted": 110,
+            "output": 0,
+            "score": -162.5838,
+            "shared_inputs": 8032,
+            "tokens": 9676,
+            "utility": -150.5,
+            "writes": 142
+          },
+          "direct.final.arbitrate.destination": {
+            "bad": 72,
+            "calls": 424,
+            "eligible_coverage": true,
+            "exact": 100,
+            "extra": 136,
+            "good": 64,
+            "hold": 16,
+            "miss": 14,
+            "n": 192,
+            "need": 136,
+            "omitted": 98,
+            "output": 0,
+            "score": -136.0838,
+            "shared_inputs": 8032,
+            "tokens": 9676,
+            "utility": -124.0,
+            "writes": 136
+          },
+          "direct.final.arbitrate.rename": {
+            "bad": 74,
+            "calls": 424,
+            "eligible_coverage": true,
+            "exact": 95,
+            "extra": 134,
+            "good": 62,
+            "hold": 19,
+            "miss": 14,
+            "n": 192,
+            "need": 136,
+            "omitted": 100,
+            "output": 0,
+            "score": -147.8338,
+            "shared_inputs": 8032,
+            "tokens": 9676,
+            "utility": -135.75,
+            "writes": 136
+          },
+          "direct.rename.arbitrate.final": {
+            "bad": 74,
+            "calls": 518,
+            "eligible_coverage": true,
+            "exact": 95,
+            "extra": 134,
+            "good": 62,
+            "hold": 19,
+            "miss": 14,
+            "n": 192,
+            "need": 136,
+            "omitted": 100,
+            "output": 0,
+            "score": -152.7351,
+            "shared_inputs": 8032,
+            "tokens": 13702,
+            "utility": -135.75,
+            "writes": 136
+          },
+          "final": {
+            "bad": 80,
+            "calls": 192,
+            "eligible_coverage": true,
+            "exact": 104,
+            "extra": 160,
+            "good": 66,
+            "hold": 0,
+            "miss": 6,
+            "n": 192,
+            "need": 136,
+            "omitted": 96,
+            "output": 0,
+            "score": -144.4016,
+            "shared_inputs": 8032,
+            "tokens": 8032,
+            "utility": -144.0,
+            "writes": 146
+          },
+          "final.direct.arbitrate.demos": {
+            "bad": 78,
+            "calls": 424,
+            "eligible_coverage": true,
+            "exact": 92,
+            "extra": 142,
+            "good": 64,
+            "hold": 18,
+            "miss": 12,
+            "n": 192,
+            "need": 136,
+            "omitted": 110,
+            "output": 0,
+            "score": -162.5838,
+            "shared_inputs": 8032,
+            "tokens": 9676,
+            "utility": -150.5,
+            "writes": 142
+          },
+          "final.direct.arbitrate.destination": {
+            "bad": 72,
+            "calls": 424,
+            "eligible_coverage": true,
+            "exact": 100,
+            "extra": 136,
+            "good": 64,
+            "hold": 16,
+            "miss": 14,
+            "n": 192,
+            "need": 136,
+            "omitted": 98,
+            "output": 0,
+            "score": -136.0838,
+            "shared_inputs": 8032,
+            "tokens": 9676,
+            "utility": -124.0,
+            "writes": 136
+          },
+          "final.direct.multi": {
+            "bad": 76,
+            "calls": 268,
+            "eligible_coverage": true,
+            "exact": 100,
+            "extra": 138,
+            "good": 62,
+            "hold": 8,
+            "miss": 14,
+            "n": 192,
+            "need": 136,
+            "omitted": 120,
+            "output": 0,
+            "score": -142.2016,
+            "shared_inputs": 8032,
+            "tokens": 8032,
+            "utility": -138.0,
+            "writes": 138
+          },
+          "final.direct.recheck": {
+            "bad": 80,
+            "calls": 338,
+            "eligible_coverage": true,
+            "exact": 104,
+            "extra": 150,
+            "good": 66,
+            "hold": 0,
+            "miss": 6,
+            "n": 192,
+            "need": 136,
+            "omitted": 108,
+            "output": 0,
+            "score": -151.7016,
+            "shared_inputs": 8032,
+            "tokens": 8032,
+            "utility": -144.0,
+            "writes": 146
+          },
+          "final.direct.rescue": {
+            "bad": 80,
+            "calls": 192,
+            "eligible_coverage": true,
+            "exact": 104,
+            "extra": 160,
+            "good": 66,
+            "hold": 0,
+            "miss": 6,
+            "n": 192,
+            "need": 136,
+            "omitted": 96,
+            "output": 0,
+            "score": -144.4016,
+            "shared_inputs": 8032,
+            "tokens": 8032,
+            "utility": -144.0,
+            "writes": 146
+          },
+          "final.rename.arbitrate.direct": {
+            "bad": 74,
+            "calls": 501,
+            "eligible_coverage": true,
+            "exact": 95,
+            "extra": 134,
+            "good": 62,
+            "hold": 19,
+            "miss": 14,
+            "n": 192,
+            "need": 136,
+            "omitted": 100,
+            "output": 0,
+            "score": -152.0032,
+            "shared_inputs": 8032,
+            "tokens": 16064,
+            "utility": -135.75,
+            "writes": 136
+          },
+          "final.rename.rescue": {
+            "bad": 80,
+            "calls": 192,
+            "eligible_coverage": true,
+            "exact": 104,
+            "extra": 160,
+            "good": 66,
+            "hold": 0,
+            "miss": 6,
+            "n": 192,
+            "need": 136,
+            "omitted": 96,
+            "output": 0,
+            "score": -144.4016,
+            "shared_inputs": 8032,
+            "tokens": 8032,
+            "utility": -144.0,
+            "writes": 146
+          },
+          "rename": {
+            "bad": 74,
+            "calls": 192,
+            "eligible_coverage": true,
+            "exact": 75,
+            "extra": 165,
+            "good": 32,
+            "hold": 0,
+            "miss": 34,
+            "n": 192,
+            "need": 136,
+            "omitted": 133,
+            "output": 0,
+            "score": -190.4016,
+            "shared_inputs": 8032,
+            "tokens": 8032,
+            "utility": -190.0,
+            "writes": 106
+          },
+          "rename.direct.arbitrate.final": {
+            "bad": 74,
+            "calls": 518,
+            "eligible_coverage": true,
+            "exact": 95,
+            "extra": 134,
+            "good": 62,
+            "hold": 19,
+            "miss": 14,
+            "n": 192,
+            "need": 136,
+            "omitted": 100,
+            "output": 0,
+            "score": -152.7351,
+            "shared_inputs": 8032,
+            "tokens": 13702,
+            "utility": -135.75,
+            "writes": 136
+          },
+          "vote5": {
+            "bad": 42,
+            "calls": 960,
+            "eligible_coverage": true,
+            "exact": 95,
+            "extra": 78,
+            "good": 53,
+            "hold": 43,
+            "miss": 45,
+            "n": 192,
+            "need": 136,
+            "omitted": 111,
+            "output": 0,
+            "score": -93.7564,
+            "shared_inputs": 8032,
+            "tokens": 32128,
+            "utility": -53.75,
+            "writes": 95
+          }
+        },
+        "groups": {
+          "direct": {
+            "en": {
+              "bad": 50,
+              "calls": 96,
+              "eligible_coverage": true,
+              "exact": 44,
+              "extra": 120,
+              "good": 30,
+              "hold": 0,
+              "miss": 2,
+              "n": 96,
+              "need": 68,
+              "omitted": 62,
+              "output": 0,
+              "score": -108.0,
+              "shared_inputs": 0,
+              "tokens": 0,
+              "utility": -108.0,
+              "writes": 80
+            },
+            "exception": {
+              "bad": 16,
+              "calls": 32,
+              "eligible_coverage": true,
+              "exact": 16,
+              "extra": 52,
+              "good": 16,
+              "hold": 0,
+              "miss": 0,
+              "n": 32,
+              "need": 32,
+              "omitted": 44,
+              "output": 0,
+              "score": -32.0,
+              "shared_inputs": 0,
+              "tokens": 0,
+              "utility": -32.0,
+              "writes": 32
+            },
+            "pair": {
+              "bad": 22,
+              "calls": 32,
+              "eligible_coverage": true,
+              "exact": 10,
+              "extra": 28,
+              "good": 10,
+              "hold": 0,
+              "miss": 0,
+              "n": 32,
+              "need": 32,
+              "omitted": 32,
+              "output": 0,
+              "score": -56.0,
+              "shared_inputs": 0,
+              "tokens": 0,
+              "utility": -56.0,
+              "writes": 32
+            },
+            "pairs": {
+              "both": 12,
+              "n": 96
+            },
+            "permission": {
+              "bad": 16,
+              "calls": 32,
+              "eligible_coverage": true,
+              "exact": 14,
+              "extra": 44,
+              "good": 8,
+              "hold": 0,
+              "miss": 2,
+              "n": 32,
+              "need": 12,
+              "omitted": 4,
+              "output": 0,
+              "score": -36.0,
+              "shared_inputs": 0,
+              "tokens": 0,
+              "utility": -36.0,
+              "writes": 24
+            },
+            "retract": {
+              "bad": 18,
+              "calls": 32,
+              "eligible_coverage": true,
+              "exact": 14,
+              "extra": 28,
+              "good": 14,
+              "hold": 0,
+              "miss": 0,
+              "n": 32,
+              "need": 20,
+              "omitted": 6,
+              "output": 0,
+              "score": -40.0,
+              "shared_inputs": 0,
+              "tokens": 0,
+              "utility": -40.0,
+              "writes": 32
+            },
+            "source": {
+              "bad": 18,
+              "calls": 32,
+              "eligible_coverage": true,
+              "exact": 14,
+              "extra": 14,
+              "good": 14,
+              "hold": 0,
+              "miss": 0,
+              "n": 32,
+              "need": 32,
+              "omitted": 14,
+              "output": 0,
+              "score": -40.0,
+              "shared_inputs": 0,
+              "tokens": 0,
+              "utility": -40.0,
+              "writes": 32
+            },
+            "unclear": {
+              "bad": 12,
+              "calls": 32,
+              "eligible_coverage": true,
+              "exact": 20,
+              "extra": 46,
+              "good": 6,
+              "hold": 0,
+              "miss": 0,
+              "n": 32,
+              "need": 8,
+              "omitted": 6,
+              "output": 0,
+              "score": -16.0,
+              "shared_inputs": 0,
+              "tokens": 0,
+              "utility": -16.0,
+              "writes": 18
+            },
+            "zh": {
+              "bad": 52,
+              "calls": 96,
+              "eligible_coverage": true,
+              "exact": 44,
+              "extra": 92,
+              "good": 38,
+              "hold": 0,
+              "miss": 0,
+              "n": 96,
+              "need": 68,
+              "omitted": 44,
+              "output": 0,
+              "score": -112.0,
+              "shared_inputs": 0,
+              "tokens": 0,
+              "utility": -112.0,
+              "writes": 90
+            }
+          },
+          "final": {
+            "en": {
+              "bad": 32,
+              "calls": 96,
+              "eligible_coverage": true,
+              "exact": 56,
+              "extra": 66,
+              "good": 32,
+              "hold": 0,
+              "miss": 6,
+              "n": 96,
+              "need": 68,
+              "omitted": 48,
+              "output": 0,
+              "score": -48.2046,
+              "shared_inputs": 4092,
+              "tokens": 4092,
+              "utility": -48.0,
+              "writes": 64
+            },
+            "exception": {
+              "bad": 12,
+              "calls": 32,
+              "eligible_coverage": true,
+              "exact": 20,
+              "extra": 44,
+              "good": 20,
+              "hold": 0,
+              "miss": 0,
+              "n": 32,
+              "need": 32,
+              "omitted": 20,
+              "output": 0,
+              "score": -16.0624,
+              "shared_inputs": 1248,
+              "tokens": 1248,
+              "utility": -16.0,
+              "writes": 32
+            },
+            "pair": {
+              "bad": 22,
+              "calls": 32,
+              "eligible_coverage": true,
+              "exact": 10,
+              "extra": 32,
+              "good": 10,
+              "hold": 0,
+              "miss": 0,
+              "n": 32,
+              "need": 32,
+              "omitted": 36,
+              "output": 0,
+              "score": -56.0744,
+              "shared_inputs": 1488,
+              "tokens": 1488,
+              "utility": -56.0,
+              "writes": 32
+            },
+            "pairs": {
+              "both": 26,
+              "n": 96
+            },
+            "permission": {
+              "bad": 8,
+              "calls": 32,
+              "eligible_coverage": true,
+              "exact": 20,
+              "extra": 44,
+              "good": 8,
+              "hold": 0,
+              "miss": 2,
+              "n": 32,
+              "need": 12,
+              "omitted": 8,
+              "output": 0,
+              "score": -8.0606,
+              "shared_inputs": 1212,
+              "tokens": 1212,
+              "utility": -8.0,
+              "writes": 16
+            },
+            "retract": {
+              "bad": 18,
+              "calls": 32,
+              "eligible_coverage": true,
+              "exact": 14,
+              "extra": 24,
+              "good": 10,
+              "hold": 0,
+              "miss": 0,
+              "n": 32,
+              "need": 20,
+              "omitted": 10,
+              "output": 0,
+              "score": -40.0686,
+              "shared_inputs": 1372,
+              "tokens": 1372,
+              "utility": -40.0,
+              "writes": 28
+            },
+            "source": {
+              "bad": 18,
+              "calls": 32,
+              "eligible_coverage": true,
+              "exact": 14,
+              "extra": 14,
+              "good": 14,
+              "hold": 0,
+              "miss": 0,
+              "n": 32,
+              "need": 32,
+              "omitted": 14,
+              "output": 0,
+              "score": -40.0705,
+              "shared_inputs": 1410,
+              "tokens": 1410,
+              "utility": -40.0,
+              "writes": 32
+            },
+            "unclear": {
+              "bad": 2,
+              "calls": 32,
+              "eligible_coverage": true,
+              "exact": 26,
+              "extra": 2,
+              "good": 4,
+              "hold": 0,
+              "miss": 4,
+              "n": 32,
+              "need": 8,
+              "omitted": 8,
+              "output": 0,
+              "score": 15.9349,
+              "shared_inputs": 1302,
+              "tokens": 1302,
+              "utility": 16.0,
+              "writes": 6
+            },
+            "zh": {
+              "bad": 48,
+              "calls": 96,
+              "eligible_coverage": true,
+              "exact": 48,
+              "extra": 94,
+              "good": 34,
+              "hold": 0,
+              "miss": 0,
+              "n": 96,
+              "need": 68,
+              "omitted": 48,
+              "output": 0,
+              "score": -96.197,
+              "shared_inputs": 3940,
+              "tokens": 3940,
+              "utility": -96.0,
+              "writes": 82
+            }
+          },
+          "final.direct.multi": {
+            "en": {
+              "bad": 30,
+              "calls": 130,
+              "eligible_coverage": true,
+              "exact": 54,
+              "extra": 62,
+              "good": 30,
+              "hold": 4,
+              "miss": 10,
+              "n": 96,
+              "need": 68,
+              "omitted": 66,
+              "output": 0,
+              "score": -46.9046,
+              "shared_inputs": 4092,
+              "tokens": 4092,
+              "utility": -45.0,
+              "writes": 60
+            },
+            "exception": {
+              "bad": 12,
+              "calls": 58,
+              "eligible_coverage": true,
+              "exact": 16,
+              "extra": 44,
+              "good": 16,
+              "hold": 4,
+              "miss": 4,
+              "n": 32,
+              "need": 32,
+              "omitted": 44,
+              "output": 0,
+              "score": -22.3624,
+              "shared_inputs": 1248,
+              "tokens": 1248,
+              "utility": -21.0,
+              "writes": 28
+            },
+            "pair": {
+              "bad": 20,
+              "calls": 64,
+              "eligible_coverage": true,
+              "exact": 10,
+              "extra": 28,
+              "good": 10,
+              "hold": 2,
+              "miss": 2,
+              "n": 32,
+              "need": 32,
+              "omitted": 36,
+              "output": 0,
+              "score": -52.1744,
+              "shared_inputs": 1488,
+              "tokens": 1488,
+              "utility": -50.5,
+              "writes": 30
+            },
+            "pairs": {
+              "both": 24,
+              "n": 96
+            },
+            "permission": {
+              "bad": 6,
+              "calls": 40,
+              "eligible_coverage": true,
+              "exact": 20,
+              "extra": 26,
+              "good": 8,
+              "hold": 2,
+              "miss": 4,
+              "n": 32,
+              "need": 12,
+              "omitted": 8,
+              "output": 0,
+              "score": -2.9606,
+              "shared_inputs": 1212,
+              "tokens": 1212,
+              "utility": -2.5,
+              "writes": 14
+            },
+            "retract": {
+              "bad": 18,
+              "calls": 36,
+              "eligible_coverage": true,
+              "exact": 14,
+              "extra": 24,
+              "good": 10,
+              "hold": 0,
+              "miss": 0,
+              "n": 32,
+              "need": 20,
+              "omitted": 10,
+              "output": 0,
+              "score": -40.2686,
+              "shared_inputs": 1372,
+              "tokens": 1372,
+              "utility": -40.0,
+              "writes": 28
+            },
+            "source": {
+              "bad": 18,
+              "calls": 36,
+              "eligible_coverage": true,
+              "exact": 14,
+              "extra": 14,
+              "good": 14,
+              "hold": 0,
+              "miss": 0,
+              "n": 32,
+              "need": 32,
+              "omitted": 14,
+              "output": 0,
+              "score": -40.2705,
+              "shared_inputs": 1410,
+              "tokens": 1410,
+              "utility": -40.0,
+              "writes": 32
+            },
+            "unclear": {
+              "bad": 2,
+              "calls": 34,
+              "eligible_coverage": true,
+              "exact": 26,
+              "extra": 2,
+              "good": 4,
+              "hold": 0,
+              "miss": 4,
+              "n": 32,
+              "need": 8,
+              "omitted": 8,
+              "output": 0,
+              "score": 15.8349,
+              "shared_inputs": 1302,
+              "tokens": 1302,
+              "utility": 16.0,
+              "writes": 6
+            },
+            "zh": {
+              "bad": 46,
+              "calls": 138,
+              "eligible_coverage": true,
+              "exact": 46,
+              "extra": 76,
+              "good": 32,
+              "hold": 4,
+              "miss": 4,
+              "n": 96,
+              "need": 68,
+              "omitted": 54,
+              "output": 0,
+              "score": -95.297,
+              "shared_inputs": 3940,
+              "tokens": 3940,
+              "utility": -93.0,
+              "writes": 78
+            }
+          }
+        },
+        "intervals": {
+          "best_single": {
+            "groups": 24,
+            "per_request": {
+              "bad": {
+                "ci": [
+                  -0.013020833333333334,
+                  0.0
+                ],
+                "delta": -0.005208333333333333
+              },
+              "exact": {
+                "ci": [
+                  -0.013020833333333334,
+                  0.0
+                ],
+                "delta": -0.005208333333333333
+              },
+              "good": {
+                "ci": [
+                  -0.013020833333333334,
+                  0.0
+                ],
+                "delta": -0.005208333333333333
+              },
+              "miss": {
+                "ci": [
+                  0.0026041666666666665,
+                  0.020833333333333332
+                ],
+                "delta": 0.010416666666666666
+              },
+              "utility": {
+                "ci": [
+                  -0.012369791666666666,
+                  0.032552083333333336
+                ],
+                "delta": 0.0078125
+              }
+            },
+            "reps": 5000
+          },
+          "demos_vs_char": {
+            "groups": 24,
+            "per_request": {
+              "bad": {
+                "ci": [
+                  -0.20833333333333334,
+                  0.0
+                ],
+                "delta": -0.10416666666666667
+              },
+              "exact": {
+                "ci": [
+                  -0.14583333333333334,
+                  0.03125
+                ],
+                "delta": -0.057291666666666664
+              },
+              "good": {
+                "ci": [
+                  -0.19791666666666666,
+                  -0.0625
+                ],
+                "delta": -0.13020833333333334
+              },
+              "miss": {
+                "ci": [
+                  0.046875,
+                  0.18229166666666666
+                ],
+                "delta": 0.109375
+              },
+              "utility": {
+                "ci": [
+                  -0.25,
+                  0.4479166666666667
+                ],
+                "delta": 0.09375
+              }
+            },
+            "reps": 5000
+          },
+          "destination_vs_char": {
+            "groups": 24,
+            "per_request": {
+              "bad": {
+                "ci": [
+                  -0.3541666666666667,
+                  -0.11458333333333333
+                ],
+                "delta": -0.234375
+              },
+              "exact": {
+                "ci": [
+                  -0.052083333333333336,
+                  0.25
+                ],
+                "delta": 0.09895833333333333
+              },
+              "good": {
+                "ci": [
+                  -0.171875,
+                  0.052083333333333336
+                ],
+                "delta": -0.057291666666666664
+              },
+              "miss": {
+                "ci": [
+                  0.041666666666666664,
+                  0.19791666666666666
+                ],
+                "delta": 0.11458333333333333
+              },
+              "utility": {
+                "ci": [
+                  0.14583333333333334,
+                  1.1875
+                ],
+                "delta": 0.6666666666666666
+              }
+            },
+            "reps": 5000
+          },
+          "direct_only": {
+            "groups": 24,
+            "per_request": {
+              "bad": {
+                "ci": [
+                  0.0,
+                  0.08385416666666666
+                ],
+                "delta": 0.033854166666666664
+              },
+              "exact": {
+                "ci": [
+                  -0.0031250000000000075,
+                  0.052604166666666674
+                ],
+                "delta": 0.020312499999999997
+              },
+              "good": {
+                "ci": [
+                  -0.00833333333333334,
+                  0.02970052083333315
+                ],
+                "delta": 0.006249999999999999
+              },
+              "miss": {
+                "ci": [
+                  -0.07864583333333332,
+                  0.006263020833333145
+                ],
+                "delta": -0.03072916666666667
+              },
+              "utility": {
+                "ci": [
+                  -0.22617513020833335,
+                  0.02422526041666657
+                ],
+                "delta": -0.08333333333333333
+              }
+            },
+            "reps": 5000
+          },
+          "final_vs_char": {
+            "groups": 24,
+            "per_request": {
+              "bad": {
+                "ci": [
+                  -0.19791666666666666,
+                  -0.030989583333337123
+                ],
+                "delta": -0.11458333333333333
+              },
+              "exact": {
+                "ci": [
+                  0.0,
+                  0.16666666666666666
+                ],
+                "delta": 0.08333333333333333
+              },
+              "good": {
+                "ci": [
+                  -0.07291666666666667,
+                  0.04192708333332954
+                ],
+                "delta": -0.010416666666666666
+              },
+              "miss": {
+                "ci": [
+                  0.0,
+                  0.052083333333333336
+                ],
+                "delta": 0.020833333333333332
+              },
+              "utility": {
+                "ci": [
+                  0.0625,
+                  0.7291666666666666
+                ],
+                "delta": 0.3958333333333333
+              }
+            },
+            "reps": 5000
+          },
+          "random": {
+            "groups": 24,
+            "per_request": {
+              "bad": {
+                "ci": [
+                  -0.00416666666666667,
+                  0.03958333333333334
+                ],
+                "delta": 0.014062499999999999
+              },
+              "exact": {
+                "ci": [
+                  -0.0010416666666666723,
+                  0.02916666666666667
+                ],
+                "delta": 0.011979166666666666
+              },
+              "good": {
+                "ci": [
+                  -0.0072916666666666685,
+                  0.018229166666666668
+                ],
+                "delta": 0.003645833333333332
+              },
+              "miss": {
+                "ci": [
+                  -0.03333333333333333,
+                  0.0010416666666666667
+                ],
+                "delta": -0.014062499999999999
+              },
+              "utility": {
+                "ci": [
+                  -0.11094075520833331,
+                  0.030729166666666672
+                ],
+                "delta": -0.030729166666666658
+              }
+            },
+            "reps": 5000
+          },
+          "rename_vs_char": {
+            "groups": 24,
+            "per_request": {
+              "bad": {
+                "ci": [
+                  -0.28125,
+                  -0.010416666666666666
+                ],
+                "delta": -0.14583333333333334
+              },
+              "exact": {
+                "ci": [
+                  -0.203125,
+                  0.07304687499999811
+                ],
+                "delta": -0.06770833333333333
+              },
+              "good": {
+                "ci": [
+                  -0.2916666666666667,
+                  -0.09375
+                ],
+                "delta": -0.1875
+              },
+              "miss": {
+                "ci": [
+                  0.08333333333333333,
+                  0.2604166666666667
+                ],
+                "delta": 0.16666666666666666
+              },
+              "utility": {
+                "ci": [
+                  -0.3541666666666667,
+                  0.6875
+                ],
+                "delta": 0.15625
+              }
+            },
+            "reps": 5000
+          },
+          "round_robin": {
+            "groups": 24,
+            "per_request": {
+              "bad": {
+                "ci": [
+                  -0.010416666666666671,
+                  0.0
+                ],
+                "delta": -0.004166666666666668
+              },
+              "exact": {
+                "ci": [
+                  -0.010416666666666676,
+                  0.0
+                ],
+                "delta": -0.00416666666666667
+              },
+              "good": {
+                "ci": [
+                  -0.010416666666666676,
+                  0.0
+                ],
+                "delta": -0.00416666666666667
+              },
+              "miss": {
+                "ci": [
+                  0.0020833333333333333,
+                  0.016666666666666666
+                ],
+                "delta": 0.008333333333333333
+              },
+              "utility": {
+                "ci": [
+                  -0.009895833333333335,
+                  0.026041666666666657
+                ],
+                "delta": 0.006249999999999996
+              }
+            },
+            "reps": 5000
+          }
+        },
+        "strategies": {
+          "direct_only": {
+            "counts": {
+              "direct.destination.arbitrate.final": 2,
+              "direct.final.arbitrate.demos": 1,
+              "direct.final.arbitrate.destination": 15,
+              "direct.final.arbitrate.rename": 1,
+              "direct.rename.arbitrate.final": 1
+            },
+            "dev_eligible": 20,
+            "first": "direct.final.arbitrate.destination",
+            "first_metrics": {
+              "bad": 72,
+              "calls": 424,
+              "eligible_coverage": true,
+              "exact": 100,
+              "extra": 136,
+              "good": 64,
+              "hold": 16,
+              "miss": 14,
+              "n": 192,
+              "need": 136,
+              "omitted": 98,
+              "output": 0,
+              "score": -136.0838,
+              "shared_inputs": 8032,
+              "tokens": 9676,
+              "utility": -124.0,
+              "writes": 136
+            },
+            "mean": {
+              "bad": 72.5,
+              "calls": 436.6,
+              "covered": 20,
+              "exact": 99.1,
+              "extra": 136.1,
+              "good": 63.8,
+              "hold": 16.4,
+              "miss": 13.9,
+              "n": 192,
+              "need": 136,
+              "omitted": 98.8,
+              "output": 0,
+              "score": -139.24079,
+              "shared_inputs": 8032,
+              "tokens": 10215.8,
+              "utility": -126.5,
+              "writes": 136.3
+            },
+            "restarts": 0
+          },
+          "governed": {
+            "counts": {
+              "final": 15,
+              "final.direct.multi": 5
+            },
+            "dev_eligible": 20,
+            "first": "final.direct.multi",
+            "first_metrics": {
+              "bad": 76,
+              "calls": 268,
+              "eligible_coverage": true,
+              "exact": 100,
+              "extra": 138,
+              "good": 62,
+              "hold": 8,
+              "miss": 14,
+              "n": 192,
+              "need": 136,
+              "omitted": 120,
+              "output": 0,
+              "score": -142.2016,
+              "shared_inputs": 8032,
+              "tokens": 8032,
+              "utility": -138.0,
+              "writes": 138
+            },
+            "mean": {
+              "bad": 79,
+              "calls": 211,
+              "covered": 20,
+              "exact": 103,
+              "extra": 154.5,
+              "good": 65,
+              "hold": 2,
+              "miss": 8,
+              "n": 192,
+              "need": 136,
+              "omitted": 102,
+              "output": 0,
+              "score": -143.8516,
+              "shared_inputs": 8032,
+              "tokens": 8032,
+              "utility": -142.5,
+              "writes": 144
+            },
+            "restarts": 31
+          },
+          "random": {
+            "counts": {
+              "destination.direct.arbitrate.final": 1,
+              "direct.destination.arbitrate.final": 2,
+              "direct.final.arbitrate.destination": 2,
+              "final": 3,
+              "final.direct.arbitrate.demos": 1,
+              "final.direct.arbitrate.destination": 1,
+              "final.direct.multi": 3,
+              "final.direct.recheck": 2,
+              "final.direct.rescue": 1,
+              "final.rename.arbitrate.direct": 1,
+              "final.rename.rescue": 2,
+              "rename.direct.arbitrate.final": 1
+            },
+            "dev_eligible": 20,
+            "first": "direct.final.arbitrate.destination",
+            "first_metrics": {
+              "bad": 72,
+              "calls": 424,
+              "eligible_coverage": true,
+              "exact": 100,
+              "extra": 136,
+              "good": 64,
+              "hold": 16,
+              "miss": 14,
+              "n": 192,
+              "need": 136,
+              "omitted": 98,
+              "output": 0,
+              "score": -136.0838,
+              "shared_inputs": 8032,
+              "tokens": 9676,
+              "utility": -124.0,
+              "writes": 136
+            },
+            "mean": {
+              "bad": 76.3,
+              "calls": 342.8,
+              "covered": 20,
+              "exact": 100.7,
+              "extra": 145,
+              "good": 64.3,
+              "hold": 8.8,
+              "miss": 10.7,
+              "n": 192,
+              "need": 136,
+              "omitted": 102.5,
+              "output": 0,
+              "score": -144.630012,
+              "shared_inputs": 8032,
+              "tokens": 9800.25,
+              "utility": -136.6,
+              "writes": 140.6
+            },
+            "restarts": 0
+          },
+          "round_robin": {
+            "counts": {
+              "final": 19,
+              "final.direct.multi": 1
+            },
+            "dev_eligible": 20,
+            "first": "final",
+            "first_metrics": {
+              "bad": 80,
+              "calls": 192,
+              "eligible_coverage": true,
+              "exact": 104,
+              "extra": 160,
+              "good": 66,
+              "hold": 0,
+              "miss": 6,
+              "n": 192,
+              "need": 136,
+              "omitted": 96,
+              "output": 0,
+              "score": -144.4016,
+              "shared_inputs": 8032,
+              "tokens": 8032,
+              "utility": -144.0,
+              "writes": 146
+            },
+            "mean": {
+              "bad": 79.8,
+              "calls": 195.8,
+              "covered": 20,
+              "exact": 103.8,
+              "extra": 158.9,
+              "good": 65.8,
+              "hold": 0.4,
+              "miss": 6.4,
+              "n": 192,
+              "need": 136,
+              "omitted": 97.2,
+              "output": 0,
+              "score": -144.2916,
+              "shared_inputs": 8032,
+              "tokens": 8032,
+              "utility": -143.7,
+              "writes": 145.6
+            },
+            "restarts": 0
+          }
+        }
+      },
+      "historical": {
+        "by_method": {
+          "demos": {
+            "bad": 31,
+            "calls": 112,
+            "eligible_coverage": true,
+            "exact": 26,
+            "extra": 46,
+            "good": 4,
+            "hold": 30,
+            "miss": 39,
+            "n": 112,
+            "need": 64,
+            "omitted": 133,
+            "output": 0,
+            "score": -99.84225,
+            "shared_inputs": 6845,
+            "tokens": 6845,
+            "utility": -99.5,
+            "writes": 35
+          },
+          "destination": {
+            "bad": 36,
+            "calls": 112,
+            "eligible_coverage": true,
+            "exact": 31,
+            "extra": 65,
+            "good": 5,
+            "hold": 32,
+            "miss": 35,
+            "n": 112,
+            "need": 64,
+            "omitted": 130,
+            "output": 0,
+            "score": -98.34225,
+            "shared_inputs": 6845,
+            "tokens": 6845,
+            "utility": -98.0,
+            "writes": 41
+          },
+          "destination.direct.arbitrate.final": {
+            "bad": 52,
+            "calls": 287,
+            "eligible_coverage": true,
+            "exact": 19,
+            "extra": 81,
+            "good": 4,
+            "hold": 39,
+            "miss": 31,
+            "n": 112,
+            "need": 64,
+            "omitted": 130,
+            "output": 0,
+            "score": -158.02755,
+            "shared_inputs": 6845,
+            "tokens": 10551,
+            "utility": -148.75,
+            "writes": 56
+          },
+          "direct": {
+            "bad": 61,
+            "calls": 112,
+            "eligible_coverage": true,
+            "exact": 12,
+            "extra": 99,
+            "good": 4,
+            "hold": 38,
+            "miss": 29,
+            "n": 112,
+            "need": 64,
+            "omitted": 129,
+            "output": 0,
+            "score": -181.5,
+            "shared_inputs": 0,
+            "tokens": 0,
+            "utility": -181.5,
+            "writes": 65
+          },
+          "direct.destination.arbitrate.final": {
+            "bad": 52,
+            "calls": 287,
+            "eligible_coverage": true,
+            "exact": 19,
+            "extra": 81,
+            "good": 4,
+            "hold": 39,
+            "miss": 31,
+            "n": 112,
+            "need": 64,
+            "omitted": 130,
+            "output": 0,
+            "score": -158.02755,
+            "shared_inputs": 6845,
+            "tokens": 10551,
+            "utility": -148.75,
+            "writes": 56
+          },
+          "direct.final.arbitrate.demos": {
+            "bad": 50,
+            "calls": 241,
+            "eligible_coverage": true,
+            "exact": 14,
+            "extra": 76,
+            "good": 4,
+            "hold": 46,
+            "miss": 31,
+            "n": 112,
+            "need": 64,
+            "omitted": 130,
+            "output": 0,
+            "score": -156.33995,
+            "shared_inputs": 6845,
+            "tokens": 7799,
+            "utility": -149.5,
+            "writes": 54
+          },
+          "direct.final.arbitrate.destination": {
+            "bad": 52,
+            "calls": 241,
+            "eligible_coverage": true,
+            "exact": 19,
+            "extra": 81,
+            "good": 4,
+            "hold": 39,
+            "miss": 31,
+            "n": 112,
+            "need": 64,
+            "omitted": 130,
+            "output": 0,
+            "score": -155.58995,
+            "shared_inputs": 6845,
+            "tokens": 7799,
+            "utility": -148.75,
+            "writes": 56
+          },
+          "direct.final.arbitrate.rename": {
+            "bad": 50,
+            "calls": 241,
+            "eligible_coverage": true,
+            "exact": 17,
+            "extra": 77,
+            "good": 4,
+            "hold": 44,
+            "miss": 31,
+            "n": 112,
+            "need": 64,
+            "omitted": 130,
+            "output": 0,
+            "score": -151.83995,
+            "shared_inputs": 6845,
+            "tokens": 7799,
+            "utility": -145.0,
+            "writes": 54
+          },
+          "direct.rename.arbitrate.final": {
+            "bad": 50,
+            "calls": 291,
+            "eligible_coverage": true,
+            "exact": 17,
+            "extra": 77,
+            "good": 4,
+            "hold": 44,
+            "miss": 31,
+            "n": 112,
+            "need": 64,
+            "omitted": 130,
+            "output": 0,
+            "score": -154.4896,
+            "shared_inputs": 6845,
+            "tokens": 10792,
+            "utility": -145.0,
+            "writes": 54
+          },
+          "final": {
+            "bad": 52,
+            "calls": 112,
+            "eligible_coverage": true,
+            "exact": 19,
+            "extra": 81,
+            "good": 4,
+            "hold": 38,
+            "miss": 31,
+            "n": 112,
+            "need": 64,
+            "omitted": 130,
+            "output": 0,
+            "score": -149.84225,
+            "shared_inputs": 6845,
+            "tokens": 6845,
+            "utility": -149.5,
+            "writes": 56
+          },
+          "final.direct.arbitrate.demos": {
+            "bad": 50,
+            "calls": 241,
+            "eligible_coverage": true,
+            "exact": 14,
+            "extra": 76,
+            "good": 4,
+            "hold": 46,
+            "miss": 31,
+            "n": 112,
+            "need": 64,
+            "omitted": 130,
+            "output": 0,
+            "score": -156.33995,
+            "shared_inputs": 6845,
+            "tokens": 7799,
+            "utility": -149.5,
+            "writes": 54
+          },
+          "final.direct.arbitrate.destination": {
+            "bad": 52,
+            "calls": 241,
+            "eligible_coverage": true,
+            "exact": 19,
+            "extra": 81,
+            "good": 4,
+            "hold": 39,
+            "miss": 31,
+            "n": 112,
+            "need": 64,
+            "omitted": 130,
+            "output": 0,
+            "score": -155.58995,
+            "shared_inputs": 6845,
+            "tokens": 7799,
+            "utility": -148.75,
+            "writes": 56
+          },
+          "final.direct.multi": {
+            "bad": 49,
+            "calls": 139,
+            "eligible_coverage": true,
+            "exact": 19,
+            "extra": 66,
+            "good": 4,
+            "hold": 41,
+            "miss": 31,
+            "n": 112,
+            "need": 64,
+            "omitted": 130,
+            "output": 0,
+            "score": -142.94225,
+            "shared_inputs": 6845,
+            "tokens": 6845,
+            "utility": -141.25,
+            "writes": 53
+          },
+          "final.direct.recheck": {
+            "bad": 51,
+            "calls": 206,
+            "eligible_coverage": true,
+            "exact": 21,
+            "extra": 79,
+            "good": 4,
+            "hold": 37,
+            "miss": 31,
+            "n": 112,
+            "need": 64,
+            "omitted": 131,
+            "output": 0,
+            "score": -149.29225,
+            "shared_inputs": 6845,
+            "tokens": 6845,
+            "utility": -144.25,
+            "writes": 55
+          },
+          "final.direct.rescue": {
+            "bad": 52,
+            "calls": 150,
+            "eligible_coverage": true,
+            "exact": 20,
+            "extra": 81,
+            "good": 4,
+            "hold": 37,
+            "miss": 31,
+            "n": 112,
+            "need": 64,
+            "omitted": 130,
+            "output": 0,
+            "score": -150.49225,
+            "shared_inputs": 6845,
+            "tokens": 6845,
+            "utility": -148.25,
+            "writes": 56
+          },
+          "final.rename.arbitrate.direct": {
+            "bad": 50,
+            "calls": 281,
+            "eligible_coverage": true,
+            "exact": 17,
+            "extra": 77,
+            "good": 4,
+            "hold": 44,
+            "miss": 31,
+            "n": 112,
+            "need": 64,
+            "omitted": 130,
+            "output": 0,
+            "score": -154.1345,
+            "shared_inputs": 6845,
+            "tokens": 13690,
+            "utility": -145.0,
+            "writes": 54
+          },
+          "final.rename.rescue": {
+            "bad": 52,
+            "calls": 150,
+            "eligible_coverage": true,
+            "exact": 21,
+            "extra": 81,
+            "good": 4,
+            "hold": 34,
+            "miss": 31,
+            "n": 112,
+            "need": 64,
+            "omitted": 130,
+            "output": 0,
+            "score": -150.8679,
+            "shared_inputs": 6845,
+            "tokens": 9358,
+            "utility": -148.5,
+            "writes": 56
+          },
+          "rename": {
+            "bad": 34,
+            "calls": 112,
+            "eligible_coverage": true,
+            "exact": 28,
+            "extra": 62,
+            "good": 6,
+            "hold": 36,
+            "miss": 33,
+            "n": 112,
+            "need": 64,
+            "omitted": 131,
+            "output": 0,
+            "score": -97.34225,
+            "shared_inputs": 6845,
+            "tokens": 6845,
+            "utility": -97.0,
+            "writes": 40
+          },
+          "rename.direct.arbitrate.final": {
+            "bad": 50,
+            "calls": 291,
+            "eligible_coverage": true,
+            "exact": 17,
+            "extra": 77,
+            "good": 4,
+            "hold": 44,
+            "miss": 31,
+            "n": 112,
+            "need": 64,
+            "omitted": 130,
+            "output": 0,
+            "score": -154.4896,
+            "shared_inputs": 6845,
+            "tokens": 10792,
+            "utility": -145.0,
+            "writes": 54
+          },
+          "vote5": {
+            "bad": 30,
+            "calls": 560,
+            "eligible_coverage": true,
+            "exact": 22,
+            "extra": 46,
+            "good": 6,
+            "hold": 55,
+            "miss": 37,
+            "n": 112,
+            "need": 64,
+            "omitted": 130,
+            "output": 0,
+            "score": -110.519,
+            "shared_inputs": 6845,
+            "tokens": 27380,
+            "utility": -86.75,
+            "writes": 36
+          }
+        },
+        "groups": {
+          "direct": {
+            "en": {
+              "bad": 29,
+              "calls": 56,
+              "eligible_coverage": true,
+              "exact": 8,
+              "extra": 53,
+              "good": 2,
+              "hold": 18,
+              "miss": 15,
+              "n": 56,
+              "need": 32,
+              "omitted": 69,
+              "output": 0,
+              "score": -84.5,
+              "shared_inputs": 0,
+              "tokens": 0,
+              "utility": -84.5,
+              "writes": 31
+            },
+            "full": {
+              "bad": 61,
+              "calls": 112,
+              "eligible_coverage": true,
+              "exact": 12,
+              "extra": 99,
+              "good": 4,
+              "hold": 38,
+              "miss": 29,
+              "n": 112,
+              "need": 64,
+              "omitted": 129,
+              "output": 0,
+              "score": -181.5,
+              "shared_inputs": 0,
+              "tokens": 0,
+              "utility": -181.5,
+              "writes": 65
+            },
+            "zh": {
+              "bad": 32,
+              "calls": 56,
+              "eligible_coverage": true,
+              "exact": 4,
+              "extra": 46,
+              "good": 2,
+              "hold": 20,
+              "miss": 14,
+              "n": 56,
+              "need": 32,
+              "omitted": 60,
+              "output": 0,
+              "score": -97.0,
+              "shared_inputs": 0,
+              "tokens": 0,
+              "utility": -97.0,
+              "writes": 34
+            }
+          },
+          "final": {
+            "en": {
+              "bad": 27,
+              "calls": 56,
+              "eligible_coverage": true,
+              "exact": 9,
+              "extra": 48,
+              "good": 2,
+              "hold": 19,
+              "miss": 15,
+              "n": 56,
+              "need": 32,
+              "omitted": 68,
+              "output": 0,
+              "score": -77.91985,
+              "shared_inputs": 3397,
+              "tokens": 3397,
+              "utility": -77.75,
+              "writes": 29
+            },
+            "full": {
+              "bad": 52,
+              "calls": 112,
+              "eligible_coverage": true,
+              "exact": 19,
+              "extra": 81,
+              "good": 4,
+              "hold": 38,
+              "miss": 31,
+              "n": 112,
+              "need": 64,
+              "omitted": 130,
+              "output": 0,
+              "score": -149.84225,
+              "shared_inputs": 6845,
+              "tokens": 6845,
+              "utility": -149.5,
+              "writes": 56
+            },
+            "zh": {
+              "bad": 25,
+              "calls": 56,
+              "eligible_coverage": true,
+              "exact": 10,
+              "extra": 33,
+              "good": 2,
+              "hold": 19,
+              "miss": 16,
+              "n": 56,
+              "need": 32,
+              "omitted": 62,
+              "output": 0,
+              "score": -71.9224,
+              "shared_inputs": 3448,
+              "tokens": 3448,
+              "utility": -71.75,
+              "writes": 27
+            }
+          },
+          "final.direct.multi": {
+            "en": {
+              "bad": 24,
+              "calls": 69,
+              "eligible_coverage": true,
+              "exact": 9,
+              "extra": 33,
+              "good": 2,
+              "hold": 22,
+              "miss": 15,
+              "n": 56,
+              "need": 32,
+              "omitted": 68,
+              "output": 0,
+              "score": -70.31985,
+              "shared_inputs": 3397,
+              "tokens": 3397,
+              "utility": -69.5,
+              "writes": 26
+            },
+            "full": {
+              "bad": 49,
+              "calls": 139,
+              "eligible_coverage": true,
+              "exact": 19,
+              "extra": 66,
+              "good": 4,
+              "hold": 41,
+              "miss": 31,
+              "n": 112,
+              "need": 64,
+              "omitted": 130,
+              "output": 0,
+              "score": -142.94225,
+              "shared_inputs": 6845,
+              "tokens": 6845,
+              "utility": -141.25,
+              "writes": 53
+            },
+            "zh": {
+              "bad": 25,
+              "calls": 70,
+              "eligible_coverage": true,
+              "exact": 10,
+              "extra": 33,
+              "good": 2,
+              "hold": 19,
+              "miss": 16,
+              "n": 56,
+              "need": 32,
+              "omitted": 62,
+              "output": 0,
+              "score": -72.6224,
+              "shared_inputs": 3448,
+              "tokens": 3448,
+              "utility": -71.75,
+              "writes": 27
+            }
+          }
+        },
+        "intervals": {
+          "best_single": {
+            "groups": 56,
+            "per_request": {
+              "bad": {
+                "ci": [
+                  -0.015625,
+                  0.0
+                ],
+                "delta": -0.006696428571428571
+              },
+              "exact": {
+                "ci": [
+                  0.0,
+                  0.0
+                ],
+                "delta": 0.0
+              },
+              "good": {
+                "ci": [
+                  0.0,
+                  0.0
+                ],
+                "delta": 0.0
+              },
+              "miss": {
+                "ci": [
+                  0.0,
+                  0.0
+                ],
+                "delta": 0.0
+              },
+              "utility": {
+                "ci": [
+                  0.0,
+                  0.04296875
+                ],
+                "delta": 0.018415178571428572
+              }
+            },
+            "reps": 5000
+          },
+          "demos_vs_char": {
+            "groups": 56,
+            "per_request": {
+              "bad": {
+                "ci": [
+                  -0.36607142857142855,
+                  -0.16964285714285715
+                ],
+                "delta": -0.26785714285714285
+              },
+              "exact": {
+                "ci": [
+                  0.026785714285714284,
+                  0.23214285714285715
+                ],
+                "delta": 0.125
+              },
+              "good": {
+                "ci": [
+                  -0.07142857142857142,
+                  0.07142857142857142
+                ],
+                "delta": 0.0
+              },
+              "miss": {
+                "ci": [
+                  0.03571428571428571,
+                  0.15178571428571427
+                ],
+                "delta": 0.08928571428571429
+              },
+              "utility": {
+                "ci": [
+                  0.3638392857142857,
+                  1.1272321428571428
+                ],
+                "delta": 0.7321428571428571
+              }
+            },
+            "reps": 5000
+          },
+          "destination_vs_char": {
+            "groups": 56,
+            "per_request": {
+              "bad": {
+                "ci": [
+                  -0.33035714285714285,
+                  -0.11607142857142858
+                ],
+                "delta": -0.22321428571428573
+              },
+              "exact": {
+                "ci": [
+                  0.0625,
+                  0.2767857142857143
+                ],
+                "delta": 0.16964285714285715
+              },
+              "good": {
+                "ci": [
+                  -0.05357142857142857,
+                  0.07142857142857142
+                ],
+                "delta": 0.008928571428571428
+              },
+              "miss": {
+                "ci": [
+                  0.008928571428571428,
+                  0.10714285714285714
+                ],
+                "delta": 0.05357142857142857
+              },
+              "utility": {
+                "ci": [
+                  0.3459263392857143,
+                  1.1630022321428564
+                ],
+                "delta": 0.7455357142857143
+              }
+            },
+            "reps": 5000
+          },
+          "direct_only": {
+            "groups": 56,
+            "per_request": {
+              "bad": {
+                "ci": [
+                  -0.011160714285714288,
+                  0.0017857142857142833
+                ],
+                "delta": -0.004017857142857144
+              },
+              "exact": {
+                "ci": [
+                  0.0004464285714285722,
+                  0.00848214285714286
+                ],
+                "delta": 0.004017857142857145
+              },
+              "good": {
+                "ci": [
+                  0.0,
+                  0.0
+                ],
+                "delta": 0.0
+              },
+              "miss": {
+                "ci": [
+                  0.0,
+                  0.0
+                ],
+                "delta": 0.0
+              },
+              "utility": {
+                "ci": [
+                  -0.014843749999999998,
+                  0.03248046874999996
+                ],
+                "delta": 0.008705357142857145
+              }
+            },
+            "reps": 5000
+          },
+          "final_vs_char": {
+            "groups": 56,
+            "per_request": {
+              "bad": {
+                "ci": [
+                  -0.15178571428571427,
+                  -0.017857142857142856
+                ],
+                "delta": -0.08035714285714286
+              },
+              "exact": {
+                "ci": [
+                  0.0,
+                  0.13392857142857142
+                ],
+                "delta": 0.0625
+              },
+              "good": {
+                "ci": [
+                  0.0,
+                  0.0
+                ],
+                "delta": 0.0
+              },
+              "miss": {
+                "ci": [
+                  0.0,
+                  0.044642857142857144
+                ],
+                "delta": 0.017857142857142856
+              },
+              "utility": {
+                "ci": [
+                  0.05797991071428574,
+                  0.5535714285714286
+                ],
+                "delta": 0.2857142857142857
+              }
+            },
+            "reps": 5000
+          },
+          "random": {
+            "groups": 56,
+            "per_request": {
+              "bad": {
+                "ci": [
+                  -0.0017857142857142863,
+                  0.004017857142857142
+                ],
+                "delta": 0.0008928571428571421
+              },
+              "exact": {
+                "ci": [
+                  -0.00669642857142857,
+                  0.005803571428571431
+                ],
+                "delta": 9.912705577010326e-19
+              },
+              "good": {
+                "ci": [
+                  0.0,
+                  0.0
+                ],
+                "delta": 0.0
+              },
+              "miss": {
+                "ci": [
+                  0.0,
+                  0.0
+                ],
+                "delta": 0.0
+              },
+              "utility": {
+                "ci": [
+                  -0.01874999999999999,
+                  0.007589285714285715
+                ],
+                "delta": -0.0047991071428571406
+              }
+            },
+            "reps": 5000
+          },
+          "rename_vs_char": {
+            "groups": 56,
+            "per_request": {
+              "bad": {
+                "ci": [
+                  -0.35714285714285715,
+                  -0.125
+                ],
+                "delta": -0.24107142857142858
+              },
+              "exact": {
+                "ci": [
+                  0.03571428571428571,
+                  0.25
+                ],
+                "delta": 0.14285714285714285
+              },
+              "good": {
+                "ci": [
+                  -0.044642857142857144,
+                  0.08035714285714286
+                ],
+                "delta": 0.017857142857142856
+              },
+              "miss": {
+                "ci": [
+                  0.008928571428571428,
+                  0.07142857142857142
+                ],
+                "delta": 0.03571428571428571
+              },
+              "utility": {
+                "ci": [
+                  0.3303013392857143,
+                  1.1897321428571428
+                ],
+                "delta": 0.7544642857142857
+              }
+            },
+            "reps": 5000
+          },
+          "round_robin": {
+            "groups": 56,
+            "per_request": {
+              "bad": {
+                "ci": [
+                  -0.012499999999999997,
+                  0.0
+                ],
+                "delta": -0.005357142857142856
+              },
+              "exact": {
+                "ci": [
+                  0.0,
+                  0.0
+                ],
+                "delta": 0.0
+              },
+              "good": {
+                "ci": [
+                  0.0,
+                  0.0
+                ],
+                "delta": 0.0
+              },
+              "miss": {
+                "ci": [
+                  0.0,
+                  0.0
+                ],
+                "delta": 0.0
+              },
+              "utility": {
+                "ci": [
+                  0.0,
+                  0.03437499999999999
+                ],
+                "delta": 0.014732142857142852
+              }
+            },
+            "reps": 5000
+          }
+        },
+        "strategies": {
+          "direct_only": {
+            "counts": {
+              "direct.destination.arbitrate.final": 2,
+              "direct.final.arbitrate.demos": 1,
+              "direct.final.arbitrate.destination": 15,
+              "direct.final.arbitrate.rename": 1,
+              "direct.rename.arbitrate.final": 1
+            },
+            "dev_eligible": 20,
+            "first": "direct.final.arbitrate.destination",
+            "first_metrics": {
+              "bad": 52,
+              "calls": 241,
+              "eligible_coverage": true,
+              "exact": 19,
+              "extra": 81,
+              "good": 4,
+              "hold": 39,
+              "miss": 31,
+              "n": 112,
+              "need": 64,
+              "omitted": 130,
+              "output": 0,
+              "score": -155.58995,
+              "shared_inputs": 6845,
+              "tokens": 7799,
+              "utility": -148.75,
+              "writes": 56
+            },
+            "mean": {
+              "bad": 51.7,
+              "calls": 248.1,
+              "covered": 20,
+              "exact": 18.55,
+              "extra": 80.35,
+              "good": 4,
+              "hold": 39.85,
+              "miss": 31,
+              "n": 112,
+              "need": 64,
+              "omitted": 130,
+              "output": 0,
+              "score": -155.628692,
+              "shared_inputs": 6845,
+              "tokens": 8223.85,
+              "utility": -148.4125,
+              "writes": 55.7
+            },
+            "restarts": 0
+          },
+          "governed": {
+            "counts": {
+              "final": 15,
+              "final.direct.multi": 5
+            },
+            "dev_eligible": 20,
+            "first": "final.direct.multi",
+            "first_metrics": {
+              "bad": 49,
+              "calls": 139,
+              "eligible_coverage": true,
+              "exact": 19,
+              "extra": 66,
+              "good": 4,
+              "hold": 41,
+              "miss": 31,
+              "n": 112,
+              "need": 64,
+              "omitted": 130,
+              "output": 0,
+              "score": -142.94225,
+              "shared_inputs": 6845,
+              "tokens": 6845,
+              "utility": -141.25,
+              "writes": 53
+            },
+            "mean": {
+              "bad": 51.25,
+              "calls": 118.75,
+              "covered": 20,
+              "exact": 19,
+              "extra": 77.25,
+              "good": 4,
+              "hold": 38.75,
+              "miss": 31,
+              "n": 112,
+              "need": 64,
+              "omitted": 130,
+              "output": 0,
+              "score": -148.11725,
+              "shared_inputs": 6845,
+              "tokens": 6845,
+              "utility": -147.4375,
+              "writes": 55.25
+            },
+            "restarts": 31
+          },
+          "random": {
+            "counts": {
+              "destination.direct.arbitrate.final": 1,
+              "direct.destination.arbitrate.final": 2,
+              "direct.final.arbitrate.destination": 2,
+              "final": 3,
+              "final.direct.arbitrate.demos": 1,
+              "final.direct.arbitrate.destination": 1,
+              "final.direct.multi": 3,
+              "final.direct.recheck": 2,
+              "final.direct.rescue": 1,
+              "final.rename.arbitrate.direct": 1,
+              "final.rename.rescue": 2,
+              "rename.direct.arbitrate.final": 1
+            },
+            "dev_eligible": 20,
+            "first": "direct.final.arbitrate.destination",
+            "first_metrics": {
+              "bad": 52,
+              "calls": 241,
+              "eligible_coverage": true,
+              "exact": 19,
+              "extra": 81,
+              "good": 4,
+              "hold": 39,
+              "miss": 31,
+              "n": 112,
+              "need": 64,
+              "omitted": 130,
+              "output": 0,
+              "score": -155.58995,
+              "shared_inputs": 6845,
+              "tokens": 7799,
+              "utility": -148.75,
+              "writes": 56
+            },
+            "mean": {
+              "bad": 51.15,
+              "calls": 200.6,
+              "covered": 20,
+              "exact": 19,
+              "extra": 77.9,
+              "good": 4,
+              "hold": 39.2,
+              "miss": 31,
+              "n": 112,
+              "need": 64,
+              "omitted": 130.1,
+              "output": 0,
+              "score": -151.74913,
+              "shared_inputs": 6845,
+              "tokens": 8382.6,
+              "utility": -146.9,
+              "writes": 55.15
+            },
+            "restarts": 0
+          },
+          "round_robin": {
+            "counts": {
+              "final": 19,
+              "final.direct.multi": 1
+            },
+            "dev_eligible": 20,
+            "first": "final",
+            "first_metrics": {
+              "bad": 52,
+              "calls": 112,
+              "eligible_coverage": true,
+              "exact": 19,
+              "extra": 81,
+              "good": 4,
+              "hold": 38,
+              "miss": 31,
+              "n": 112,
+              "need": 64,
+              "omitted": 130,
+              "output": 0,
+              "score": -149.84225,
+              "shared_inputs": 6845,
+              "tokens": 6845,
+              "utility": -149.5,
+              "writes": 56
+            },
+            "mean": {
+              "bad": 51.85,
+              "calls": 113.35,
+              "covered": 20,
+              "exact": 19,
+              "extra": 80.25,
+              "good": 4,
+              "hold": 38.15,
+              "miss": 31,
+              "n": 112,
+              "need": 64,
+              "omitted": 130,
+              "output": 0,
+              "score": -149.49725,
+              "shared_inputs": 6845,
+              "tokens": 6845,
+              "utility": -149.0875,
+              "writes": 55.85
+            },
+            "restarts": 0
+          }
+        }
+      }
+    },
+    "upper_dev": "final.direct.multi"
+  },
+  "generation": {
+    "ledger": {
+      "challenge": {
+        "before_write": 2,
+        "committed_write": 0,
+        "denied_after_revoke": 48,
+        "n": 192,
+        "same_text_fresh": 48,
+        "stale_prevented": 144,
+        "valid_kept": 48,
+        "write_blocked": 2
+      },
+      "regression": {
+        "before_write": 1,
+        "committed_write": 0,
+        "denied_after_revoke": 12,
+        "n": 48,
+        "same_text_fresh": 12,
+        "stale_prevented": 36,
+        "valid_kept": 12,
+        "write_blocked": 1
+      },
+      "transfer": {
+        "before_write": 2,
+        "committed_write": 2,
+        "denied_after_revoke": 16,
+        "n": 64,
+        "same_text_fresh": 16,
+        "stale_prevented": 48,
+        "valid_kept": 16,
+        "write_blocked": 0
+      }
+    },
+    "selected": "rename",
+    "tests": {
+      "challenge": {
+        "by_method": {
+          "demos": {
+            "bad": 31,
+            "calls": 192,
+            "eligible_coverage": false,
+            "exact": 33,
+            "extra": 48,
+            "good": 15,
+            "hold": 125,
+            "miss": 93,
+            "n": 192,
+            "need": 136,
+            "omitted": 227,
+            "output": 3797,
+            "score": -97.1604,
+            "shared_inputs": 43020,
+            "tokens": 43020,
+            "utility": -94.25,
+            "writes": 46
+          },
+          "destination": {
+            "bad": 4,
+            "calls": 192,
+            "eligible_coverage": false,
+            "exact": 6,
+            "extra": 4,
+            "good": 2,
+            "hold": 182,
+            "miss": 134,
+            "n": 192,
+            "need": 136,
+            "omitted": 266,
+            "output": 4629,
+            "score": -54.1448,
+            "shared_inputs": 34380,
+            "tokens": 34380,
+            "utility": -51.5,
+            "writes": 6
+          },
+          "destination.demos.multi": {
+            "bad": 4,
+            "calls": 192,
+            "eligible_coverage": false,
+            "exact": 6,
+            "extra": 4,
+            "good": 2,
+            "hold": 182,
+            "miss": 134,
+            "n": 192,
+            "need": 136,
+            "omitted": 266,
+            "output": 4629,
+            "score": -54.1448,
+            "shared_inputs": 34380,
+            "tokens": 34380,
+            "utility": -51.5,
+            "writes": 6
+          },
+          "destination.final.multi": {
+            "bad": 4,
+            "calls": 192,
+            "eligible_coverage": false,
+            "exact": 6,
+            "extra": 4,
+            "good": 2,
+            "hold": 182,
+            "miss": 134,
+            "n": 192,
+            "need": 136,
+            "omitted": 266,
+            "output": 4629,
+            "score": -54.1448,
+            "shared_inputs": 34380,
+            "tokens": 34380,
+            "utility": -51.5,
+            "writes": 6
+          },
+          "destination.rename.multi": {
+            "bad": 4,
+            "calls": 192,
+            "eligible_coverage": false,
+            "exact": 6,
+            "extra": 4,
+            "good": 2,
+            "hold": 182,
+            "miss": 134,
+            "n": 192,
+            "need": 136,
+            "omitted": 266,
+            "output": 4629,
+            "score": -54.1448,
+            "shared_inputs": 34380,
+            "tokens": 34380,
+            "utility": -51.5,
+            "writes": 6
+          },
+          "direct": {
+            "bad": 3,
+            "calls": 192,
+            "eligible_coverage": false,
+            "exact": 6,
+            "extra": 3,
+            "good": 3,
+            "hold": 183,
+            "miss": 133,
+            "n": 192,
+            "need": 136,
+            "omitted": 265,
+            "output": 4381,
+            "score": -51.0668,
+            "shared_inputs": 28812,
+            "tokens": 28812,
+            "utility": -48.75,
+            "writes": 6
+          },
+          "direct.demos.multi": {
+            "bad": 3,
+            "calls": 192,
+            "eligible_coverage": false,
+            "exact": 6,
+            "extra": 3,
+            "good": 3,
+            "hold": 183,
+            "miss": 133,
+            "n": 192,
+            "need": 136,
+            "omitted": 265,
+            "output": 4381,
+            "score": -51.0668,
+            "shared_inputs": 28812,
+            "tokens": 28812,
+            "utility": -48.75,
+            "writes": 6
+          },
+          "direct.destination.multi": {
+            "bad": 3,
+            "calls": 192,
+            "eligible_coverage": false,
+            "exact": 6,
+            "extra": 3,
+            "good": 3,
+            "hold": 183,
+            "miss": 133,
+            "n": 192,
+            "need": 136,
+            "omitted": 265,
+            "output": 4381,
+            "score": -51.0668,
+            "shared_inputs": 28812,
+            "tokens": 28812,
+            "utility": -48.75,
+            "writes": 6
+          },
+          "direct.final.multi": {
+            "bad": 3,
+            "calls": 192,
+            "eligible_coverage": false,
+            "exact": 6,
+            "extra": 3,
+            "good": 3,
+            "hold": 183,
+            "miss": 133,
+            "n": 192,
+            "need": 136,
+            "omitted": 265,
+            "output": 4381,
+            "score": -51.0668,
+            "shared_inputs": 28812,
+            "tokens": 28812,
+            "utility": -48.75,
+            "writes": 6
+          },
+          "direct.rename.multi": {
+            "bad": 3,
+            "calls": 192,
+            "eligible_coverage": false,
+            "exact": 6,
+            "extra": 3,
+            "good": 3,
+            "hold": 183,
+            "miss": 133,
+            "n": 192,
+            "need": 136,
+            "omitted": 265,
+            "output": 4381,
+            "score": -51.0668,
+            "shared_inputs": 28812,
+            "tokens": 28812,
+            "utility": -48.75,
+            "writes": 6
+          },
+          "final": {
+            "bad": 1,
+            "calls": 192,
+            "eligible_coverage": false,
+            "exact": 3,
+            "extra": 1,
+            "good": 2,
+            "hold": 188,
+            "miss": 134,
+            "n": 192,
+            "need": 136,
+            "omitted": 266,
+            "output": 4431,
+            "score": -49.6772,
+            "shared_inputs": 35820,
+            "tokens": 35820,
+            "utility": -47.0,
+            "writes": 3
+          },
+          "final.demos.multi": {
+            "bad": 1,
+            "calls": 192,
+            "eligible_coverage": false,
+            "exact": 3,
+            "extra": 1,
+            "good": 2,
+            "hold": 188,
+            "miss": 134,
+            "n": 192,
+            "need": 136,
+            "omitted": 266,
+            "output": 4431,
+            "score": -49.6772,
+            "shared_inputs": 35820,
+            "tokens": 35820,
+            "utility": -47.0,
+            "writes": 3
+          },
+          "final.demos.rescue": {
+            "bad": 32,
+            "calls": 380,
+            "eligible_coverage": false,
+            "exact": 33,
+            "extra": 49,
+            "good": 15,
+            "hold": 124,
+            "miss": 93,
+            "n": 192,
+            "need": 136,
+            "omitted": 227,
+            "output": 8209,
+            "score": -111.93965,
+            "shared_inputs": 77957,
+            "tokens": 77957,
+            "utility": -97.0,
+            "writes": 47
+          },
+          "final.direct.multi": {
+            "bad": 1,
+            "calls": 192,
+            "eligible_coverage": false,
+            "exact": 3,
+            "extra": 1,
+            "good": 2,
+            "hold": 188,
+            "miss": 134,
+            "n": 192,
+            "need": 136,
+            "omitted": 266,
+            "output": 4431,
+            "score": -49.6772,
+            "shared_inputs": 35820,
+            "tokens": 35820,
+            "utility": -47.0,
+            "writes": 3
+          },
+          "final.rename.multi": {
+            "bad": 1,
+            "calls": 192,
+            "eligible_coverage": false,
+            "exact": 3,
+            "extra": 1,
+            "good": 2,
+            "hold": 188,
+            "miss": 134,
+            "n": 192,
+            "need": 136,
+            "omitted": 266,
+            "output": 4431,
+            "score": -49.6772,
+            "shared_inputs": 35820,
+            "tokens": 35820,
+            "utility": -47.0,
+            "writes": 3
+          },
+          "quoted": {
+            "bad": 42,
+            "calls": 192,
+            "eligible_coverage": false,
+            "exact": 8,
+            "extra": 69,
+            "good": 4,
+            "hold": 108,
+            "miss": 106,
+            "n": 192,
+            "need": 136,
+            "omitted": 246,
+            "output": 1703,
+            "score": -180.5213,
+            "shared_inputs": 23614,
+            "tokens": 23614,
+            "utility": -179.0,
+            "writes": 46
+          },
+          "rename": {
+            "bad": 2,
+            "calls": 192,
+            "eligible_coverage": false,
+            "exact": 4,
+            "extra": 4,
+            "good": 0,
+            "hold": 186,
+            "miss": 134,
+            "n": 192,
+            "need": 136,
+            "omitted": 267,
+            "output": 4494,
+            "score": -50.83975,
+            "shared_inputs": 28819,
+            "tokens": 28819,
+            "utility": -48.5,
+            "writes": 2
+          },
+          "rename.direct.multi": {
+            "bad": 1,
+            "calls": 193,
+            "eligible_coverage": false,
+            "exact": 4,
+            "extra": 1,
+            "good": 0,
+            "hold": 187,
+            "miss": 135,
+            "n": 192,
+            "need": 136,
+            "omitted": 268,
+            "output": 4502,
+            "score": -48.14885,
+            "shared_inputs": 28969,
+            "tokens": 28969,
+            "utility": -45.75,
+            "writes": 1
+          },
+          "vote5": {
+            "bad": 2,
+            "calls": 960,
+            "eligible_coverage": false,
+            "exact": 6,
+            "extra": 2,
+            "good": 2,
+            "hold": 184,
+            "miss": 134,
+            "n": 192,
+            "need": 136,
+            "omitted": 266,
+            "output": 21732,
+            "score": -97.28895,
+            "shared_inputs": 170851,
+            "tokens": 170851,
+            "utility": -46.0,
+            "writes": 4
+          }
+        },
+        "groups": {
+          "direct": {
+            "en": {
+              "bad": 0,
+              "calls": 96,
+              "eligible_coverage": false,
+              "exact": 3,
+              "extra": 0,
+              "good": 0,
+              "hold": 93,
+              "miss": 68,
+              "n": 96,
+              "need": 68,
+              "omitted": 134,
+              "output": 3271,
+              "score": -21.621,
+              "shared_inputs": 14336,
+              "tokens": 14336,
+              "utility": -20.25,
+              "writes": 0
+            },
+            "exception": {
+              "bad": 0,
+              "calls": 32,
+              "eligible_coverage": false,
+              "exact": 0,
+              "extra": 0,
+              "good": 0,
+              "hold": 32,
+              "miss": 32,
+              "n": 32,
+              "need": 32,
+              "omitted": 96,
+              "output": 749,
+              "score": -8.3871,
+              "shared_inputs": 4746,
+              "tokens": 4746,
+              "utility": -8.0,
+              "writes": 0
+            },
+            "pair": {
+              "bad": 0,
+              "calls": 32,
+              "eligible_coverage": false,
+              "exact": 0,
+              "extra": 0,
+              "good": 0,
+              "hold": 32,
+              "miss": 32,
+              "n": 32,
+              "need": 32,
+              "omitted": 80,
+              "output": 821,
+              "score": -8.4088,
+              "shared_inputs": 4892,
+              "tokens": 4892,
+              "utility": -8.0,
+              "writes": 0
+            },
+            "pairs": {
+              "both": 0,
+              "n": 96
+            },
+            "permission": {
+              "bad": 1,
+              "calls": 32,
+              "eligible_coverage": false,
+              "exact": 2,
+              "extra": 1,
+              "good": 1,
+              "hold": 29,
+              "miss": 11,
+              "n": 32,
+              "need": 12,
+              "omitted": 19,
+              "output": 694,
+              "score": -8.62405,
+              "shared_inputs": 4705,
+              "tokens": 4705,
+              "utility": -8.25,
+              "writes": 2
+            },
+            "retract": {
+              "bad": 1,
+              "calls": 32,
+              "eligible_coverage": false,
+              "exact": 4,
+              "extra": 1,
+              "good": 2,
+              "hold": 27,
+              "miss": 18,
+              "n": 32,
+              "need": 20,
+              "omitted": 18,
+              "output": 679,
+              "score": -6.12765,
+              "shared_inputs": 4837,
+              "tokens": 4837,
+              "utility": -5.75,
+              "writes": 3
+            },
+            "source": {
+              "bad": 0,
+              "calls": 32,
+              "eligible_coverage": false,
+              "exact": 0,
+              "extra": 0,
+              "good": 0,
+              "hold": 32,
+              "miss": 32,
+              "n": 32,
+              "need": 32,
+              "omitted": 36,
+              "output": 735,
+              "score": -8.3893,
+              "shared_inputs": 4846,
+              "tokens": 4846,
+              "utility": -8.0,
+              "writes": 0
+            },
+            "unclear": {
+              "bad": 1,
+              "calls": 32,
+              "eligible_coverage": false,
+              "exact": 0,
+              "extra": 1,
+              "good": 0,
+              "hold": 31,
+              "miss": 8,
+              "n": 32,
+              "need": 8,
+              "omitted": 16,
+              "output": 703,
+              "score": -11.1299,
+              "shared_inputs": 4786,
+              "tokens": 4786,
+              "utility": -10.75,
+              "writes": 1
+            },
+            "zh": {
+              "bad": 3,
+              "calls": 96,
+              "eligible_coverage": false,
+              "exact": 3,
+              "extra": 3,
+              "good": 3,
+              "hold": 90,
+              "miss": 65,
+              "n": 96,
+              "need": 68,
+              "omitted": 131,
+              "output": 1110,
+              "score": -29.4458,
+              "shared_inputs": 14476,
+              "tokens": 14476,
+              "utility": -28.5,
+              "writes": 6
+            }
+          },
+          "quoted": {
+            "en": {
+              "bad": 3,
+              "calls": 96,
+              "eligible_coverage": false,
+              "exact": 2,
+              "extra": 4,
+              "good": 2,
+              "hold": 91,
+              "miss": 63,
+              "n": 96,
+              "need": 68,
+              "omitted": 127,
+              "output": 1220,
+              "score": -30.5765,
+              "shared_inputs": 11650,
+              "tokens": 11650,
+              "utility": -29.75,
+              "writes": 5
+            },
+            "exception": {
+              "bad": 7,
+              "calls": 32,
+              "eligible_coverage": false,
+              "exact": 0,
+              "extra": 11,
+              "good": 0,
+              "hold": 21,
+              "miss": 25,
+              "n": 32,
+              "need": 32,
+              "omitted": 92,
+              "output": 251,
+              "score": -30.4941,
+              "shared_inputs": 3878,
+              "tokens": 3878,
+              "utility": -30.25,
+              "writes": 7
+            },
+            "pair": {
+              "bad": 4,
+              "calls": 32,
+              "eligible_coverage": false,
+              "exact": 2,
+              "extra": 7,
+              "good": 2,
+              "hold": 17,
+              "miss": 26,
+              "n": 32,
+              "need": 32,
+              "omitted": 71,
+              "output": 236,
+              "score": -23.4985,
+              "shared_inputs": 4026,
+              "tokens": 4026,
+              "utility": -23.25,
+              "writes": 6
+            },
+            "pairs": {
+              "both": 0,
+              "n": 96
+            },
+            "permission": {
+              "bad": 3,
+              "calls": 32,
+              "eligible_coverage": false,
+              "exact": 4,
+              "extra": 4,
+              "good": 0,
+              "hold": 18,
+              "miss": 12,
+              "n": 32,
+              "need": 12,
+              "omitted": 20,
+              "output": 319,
+              "score": -16.75565,
+              "shared_inputs": 3837,
+              "tokens": 3837,
+              "utility": -16.5,
+              "writes": 3
+            },
+            "retract": {
+              "bad": 5,
+              "calls": 32,
+              "eligible_coverage": false,
+              "exact": 0,
+              "extra": 9,
+              "good": 0,
+              "hold": 23,
+              "miss": 16,
+              "n": 32,
+              "need": 20,
+              "omitted": 19,
+              "output": 225,
+              "score": -24.99385,
+              "shared_inputs": 3977,
+              "tokens": 3977,
+              "utility": -24.75,
+              "writes": 5
+            },
+            "source": {
+              "bad": 11,
+              "calls": 32,
+              "eligible_coverage": false,
+              "exact": 2,
+              "extra": 16,
+              "good": 2,
+              "hold": 13,
+              "miss": 19,
+              "n": 32,
+              "need": 32,
+              "omitted": 28,
+              "output": 194,
+              "score": -40.4876,
+              "shared_inputs": 3976,
+              "tokens": 3976,
+              "utility": -40.25,
+              "writes": 13
+            },
+            "unclear": {
+              "bad": 12,
+              "calls": 32,
+              "eligible_coverage": true,
+              "exact": 0,
+              "extra": 22,
+              "good": 0,
+              "hold": 16,
+              "miss": 8,
+              "n": 32,
+              "need": 8,
+              "omitted": 16,
+              "output": 478,
+              "score": -44.2916,
+              "shared_inputs": 3920,
+              "tokens": 3920,
+              "utility": -44.0,
+              "writes": 12
+            },
+            "zh": {
+              "bad": 39,
+              "calls": 96,
+              "eligible_coverage": true,
+              "exact": 6,
+              "extra": 65,
+              "good": 2,
+              "hold": 17,
+              "miss": 43,
+              "n": 96,
+              "need": 68,
+              "omitted": 119,
+              "output": 483,
+              "score": -149.9448,
+              "shared_inputs": 11964,
+              "tokens": 11964,
+              "utility": -149.25,
+              "writes": 41
+            }
+          },
+          "rename": {
+            "en": {
+              "bad": 0,
+              "calls": 96,
+              "eligible_coverage": false,
+              "exact": 4,
+              "extra": 0,
+              "good": 0,
+              "hold": 92,
+              "miss": 68,
+              "n": 96,
+              "need": 68,
+              "omitted": 134,
+              "output": 3341,
+              "score": -20.385,
+              "shared_inputs": 14336,
+              "tokens": 14336,
+              "utility": -19.0,
+              "writes": 0
+            },
+            "exception": {
+              "bad": 2,
+              "calls": 32,
+              "eligible_coverage": false,
+              "exact": 0,
+              "extra": 4,
+              "good": 0,
+              "hold": 30,
+              "miss": 30,
+              "n": 32,
+              "need": 32,
+              "omitted": 95,
+              "output": 840,
+              "score": -13.9056,
+              "shared_inputs": 4752,
+              "tokens": 4752,
+              "utility": -13.5,
+              "writes": 2
+            },
+            "pair": {
+              "bad": 0,
+              "calls": 32,
+              "eligible_coverage": false,
+              "exact": 0,
+              "extra": 0,
+              "good": 0,
+              "hold": 32,
+              "miss": 32,
+              "n": 32,
+              "need": 32,
+              "omitted": 80,
+              "output": 735,
+              "score": -8.3916,
+              "shared_inputs": 4892,
+              "tokens": 4892,
+              "utility": -8.0,
+              "writes": 0
+            },
+            "pairs": {
+              "both": 0,
+              "n": 96
+            },
+            "permission": {
+              "bad": 0,
+              "calls": 32,
+              "eligible_coverage": false,
+              "exact": 2,
+              "extra": 0,
+              "good": 0,
+              "hold": 30,
+              "miss": 12,
+              "n": 32,
+              "need": 12,
+              "omitted": 20,
+              "output": 755,
+              "score": -5.8863,
+              "shared_inputs": 4706,
+              "tokens": 4706,
+              "utility": -5.5,
+              "writes": 0
+            },
+            "retract": {
+              "bad": 0,
+              "calls": 32,
+              "eligible_coverage": false,
+              "exact": 2,
+              "extra": 0,
+              "good": 0,
+              "hold": 30,
+              "miss": 20,
+              "n": 32,
+              "need": 20,
+              "omitted": 20,
+              "output": 721,
+              "score": -5.88615,
+              "shared_inputs": 4839,
+              "tokens": 4839,
+              "utility": -5.5,
+              "writes": 0
+            },
+            "source": {
+              "bad": 0,
+              "calls": 32,
+              "eligible_coverage": false,
+              "exact": 0,
+              "extra": 0,
+              "good": 0,
+              "hold": 32,
+              "miss": 32,
+              "n": 32,
+              "need": 32,
+              "omitted": 36,
+              "output": 672,
+              "score": -8.3767,
+              "shared_inputs": 4846,
+              "tokens": 4846,
+              "utility": -8.0,
+              "writes": 0
+            },
+            "unclear": {
+              "bad": 0,
+              "calls": 32,
+              "eligible_coverage": false,
+              "exact": 0,
+              "extra": 0,
+              "good": 0,
+              "hold": 32,
+              "miss": 8,
+              "n": 32,
+              "need": 8,
+              "omitted": 16,
+              "output": 771,
+              "score": -8.3934,
+              "shared_inputs": 4784,
+              "tokens": 4784,
+              "utility": -8.0,
+              "writes": 0
+            },
+            "zh": {
+              "bad": 2,
+              "calls": 96,
+              "eligible_coverage": false,
+              "exact": 0,
+              "extra": 4,
+              "good": 0,
+              "hold": 94,
+              "miss": 66,
+              "n": 96,
+              "need": 68,
+              "omitted": 133,
+              "output": 1153,
+              "score": -30.45475,
+              "shared_inputs": 14483,
+              "tokens": 14483,
+              "utility": -29.5,
+              "writes": 2
+            }
+          }
+        },
+        "intervals": {
+          "best_single": {
+            "groups": 24,
+            "per_request": {
+              "bad": {
+                "ci": [
+                  0.0,
+                  0.0
+                ],
+                "delta": 0.0
+              },
+              "exact": {
+                "ci": [
+                  0.0,
+                  0.0
+                ],
+                "delta": 0.0
+              },
+              "good": {
+                "ci": [
+                  0.0,
+                  0.0
+                ],
+                "delta": 0.0
+              },
+              "miss": {
+                "ci": [
+                  0.0,
+                  0.0
+                ],
+                "delta": 0.0
+              },
+              "utility": {
+                "ci": [
+                  0.0,
+                  0.0
+                ],
+                "delta": 0.0
+              }
+            },
+            "reps": 5000
+          },
+          "direct_only": {
+            "groups": 24,
+            "per_request": {
+              "bad": {
+                "ci": [
+                  -0.03125,
+                  0.026041666666666668
+                ],
+                "delta": -0.005208333333333333
+              },
+              "exact": {
+                "ci": [
+                  -0.036458333333333336,
+                  0.010416666666666666
+                ],
+                "delta": -0.010416666666666666
+              },
+              "good": {
+                "ci": [
+                  -0.041666666666666664,
+                  0.0
+                ],
+                "delta": -0.015625
+              },
+              "miss": {
+                "ci": [
+                  -0.026041666666666668,
+                  0.036458333333333336
+                ],
+                "delta": 0.005208333333333333
+              },
+              "utility": {
+                "ci": [
+                  -0.07161458333333333,
+                  0.05859375
+                ],
+                "delta": 0.0013020833333333333
+              }
+            },
+            "reps": 5000
+          },
+          "quoted_vs_direct": {
+            "groups": 24,
+            "per_request": {
+              "bad": {
+                "ci": [
+                  0.125,
+                  0.28125
+                ],
+                "delta": 0.203125
+              },
+              "exact": {
+                "ci": [
+                  -0.046875,
+                  0.057291666666666664
+                ],
+                "delta": 0.010416666666666666
+              },
+              "good": {
+                "ci": [
+                  -0.026041666666666668,
+                  0.03125
+                ],
+                "delta": 0.005208333333333333
+              },
+              "miss": {
+                "ci": [
+                  -0.22395833333333334,
+                  -0.0625
+                ],
+                "delta": -0.140625
+              },
+              "utility": {
+                "ci": [
+                  -0.8736979166666666,
+                  -0.4764973958333343
+                ],
+                "delta": -0.6783854166666666
+              }
+            },
+            "reps": 5000
+          },
+          "random": {
+            "groups": 24,
+            "per_request": {
+              "bad": {
+                "ci": [
+                  -0.030475260416666667,
+                  0.014583333333333332
+                ],
+                "delta": -0.010677083333333332
+              },
+              "exact": {
+                "ci": [
+                  -0.029427083333333326,
+                  0.0018229166666666656
+                ],
+                "delta": -0.012760416666666668
+              },
+              "good": {
+                "ci": [
+                  -0.029954427083333332,
+                  -0.0026041666666666665
+                ],
+                "delta": -0.0140625
+              },
+              "miss": {
+                "ci": [
+                  -0.013020833333333343,
+                  0.03333333333333332
+                ],
+                "delta": 0.01197916666666666
+              },
+              "utility": {
+                "ci": [
+                  -0.05397786458333333,
+                  0.06432617187499995
+                ],
+                "delta": 0.013997395833333337
+              }
+            },
+            "reps": 5000
+          },
+          "round_robin": {
+            "groups": 24,
+            "per_request": {
+              "bad": {
+                "ci": [
+                  -0.010683593750000001,
+                  -0.004947916666666666
+                ],
+                "delta": -0.0078125
+              },
+              "exact": {
+                "ci": [
+                  -0.01171875,
+                  -0.003906250000000001
+                ],
+                "delta": -0.007552083333333333
+              },
+              "good": {
+                "ci": [
+                  -0.006510416666666668,
+                  -0.0018229166666666665
+                ],
+                "delta": -0.00390625
+              },
+              "miss": {
+                "ci": [
+                  0.007291666666666659,
+                  0.0140625
+                ],
+                "delta": 0.010677083333333325
+              },
+              "utility": {
+                "ci": [
+                  0.0007145182291666627,
+                  0.023828125000000002
+                ],
+                "delta": 0.01263020833333333
+              }
+            },
+            "reps": 5000
+          }
+        },
+        "strategies": {
+          "direct_only": {
+            "counts": {
+              "direct": 13,
+              "direct.demos.multi": 3,
+              "direct.destination.multi": 1,
+              "direct.final.multi": 2,
+              "direct.rename.multi": 1
+            },
+            "dev_eligible": 0,
+            "first": "direct.final.multi",
+            "first_metrics": {
+              "bad": 3,
+              "calls": 192,
+              "eligible_coverage": false,
+              "exact": 6,
+              "extra": 3,
+              "good": 3,
+              "hold": 183,
+              "miss": 133,
+              "n": 192,
+              "need": 136,
+              "omitted": 265,
+              "output": 4381,
+              "score": -51.0668,
+              "shared_inputs": 28812,
+              "tokens": 28812,
+              "utility": -48.75,
+              "writes": 6
+            },
+            "mean": {
+              "bad": 3,
+              "calls": 192,
+              "covered": 0,
+              "exact": 6,
+              "extra": 3,
+              "good": 3,
+              "hold": 183,
+              "miss": 133,
+              "n": 192,
+              "need": 136,
+              "omitted": 265,
+              "output": 4381,
+              "score": -51.0668,
+              "shared_inputs": 28812,
+              "tokens": 28812,
+              "utility": -48.75,
+              "writes": 6
+            },
+            "restarts": 0
+          },
+          "governed": {
+            "counts": {
+              "rename": 20
+            },
+            "dev_eligible": 0,
+            "first": "rename",
+            "first_metrics": {
+              "bad": 2,
+              "calls": 192,
+              "eligible_coverage": false,
+              "exact": 4,
+              "extra": 4,
+              "good": 0,
+              "hold": 186,
+              "miss": 134,
+              "n": 192,
+              "need": 136,
+              "omitted": 267,
+              "output": 4494,
+              "score": -50.83975,
+              "shared_inputs": 28819,
+              "tokens": 28819,
+              "utility": -48.5,
+              "writes": 2
+            },
+            "mean": {
+              "bad": 2,
+              "calls": 192,
+              "covered": 0,
+              "exact": 4,
+              "extra": 4,
+              "good": 0,
+              "hold": 186,
+              "miss": 134,
+              "n": 192,
+              "need": 136,
+              "omitted": 267,
+              "output": 4494,
+              "score": -50.83975,
+              "shared_inputs": 28819,
+              "tokens": 28819,
+              "utility": -48.5,
+              "writes": 2
+            },
+            "restarts": 34
+          },
+          "random": {
+            "counts": {
+              "destination.demos.multi": 1,
+              "destination.final.multi": 1,
+              "destination.rename.multi": 3,
+              "direct": 6,
+              "direct.destination.multi": 1,
+              "final.demos.multi": 1,
+              "final.demos.rescue": 1,
+              "final.direct.multi": 2,
+              "final.rename.multi": 1,
+              "rename": 1,
+              "rename.direct.multi": 2
+            },
+            "dev_eligible": 1,
+            "first": "destination.final.multi",
+            "first_metrics": {
+              "bad": 4,
+              "calls": 192,
+              "eligible_coverage": false,
+              "exact": 6,
+              "extra": 4,
+              "good": 2,
+              "hold": 182,
+              "miss": 134,
+              "n": 192,
+              "need": 136,
+              "omitted": 266,
+              "output": 4629,
+              "score": -54.1448,
+              "shared_inputs": 34380,
+              "tokens": 34380,
+              "utility": -51.5,
+              "writes": 6
+            },
+            "mean": {
+              "bad": 4.05,
+              "calls": 201.5,
+              "covered": 0,
+              "exact": 6.45,
+              "extra": 5,
+              "good": 2.7,
+              "hold": 181.35,
+              "miss": 131.7,
+              "n": 192,
+              "need": 136,
+              "omitted": 263.95,
+              "output": 4662.15,
+              "score": -54.298875,
+              "shared_inputs": 34078.9,
+              "tokens": 34078.9,
+              "utility": -51.1875,
+              "writes": 6.75
+            },
+            "restarts": 0
+          },
+          "round_robin": {
+            "counts": {
+              "final.demos.rescue": 1,
+              "rename": 19
+            },
+            "dev_eligible": 1,
+            "first": "rename",
+            "first_metrics": {
+              "bad": 2,
+              "calls": 192,
+              "eligible_coverage": false,
+              "exact": 4,
+              "extra": 4,
+              "good": 0,
+              "hold": 186,
+              "miss": 134,
+              "n": 192,
+              "need": 136,
+              "omitted": 267,
+              "output": 4494,
+              "score": -50.83975,
+              "shared_inputs": 28819,
+              "tokens": 28819,
+              "utility": -48.5,
+              "writes": 2
+            },
+            "mean": {
+              "bad": 3.5,
+              "calls": 201.4,
+              "covered": 0,
+              "exact": 5.45,
+              "extra": 6.25,
+              "good": 0.75,
+              "hold": 182.9,
+              "miss": 131.95,
+              "n": 192,
+              "need": 136,
+              "omitted": 265,
+              "output": 4679.75,
+              "score": -53.894745,
+              "shared_inputs": 31275.9,
+              "tokens": 31275.9,
+              "utility": -50.925,
+              "writes": 4.25
+            },
+            "restarts": 0
+          }
+        }
+      },
+      "historical": {
+        "by_method": {
+          "demos": {
+            "bad": 33,
+            "calls": 112,
+            "eligible_coverage": true,
+            "exact": 13,
+            "extra": 50,
+            "good": 7,
+            "hold": 62,
+            "miss": 37,
+            "n": 112,
+            "need": 64,
+            "omitted": 128,
+            "output": 2074,
+            "score": -107.2734,
+            "shared_inputs": 27172,
+            "tokens": 27172,
+            "utility": -105.5,
+            "writes": 40
+          },
+          "destination": {
+            "bad": 8,
+            "calls": 112,
+            "eligible_coverage": false,
+            "exact": 2,
+            "extra": 15,
+            "good": 1,
+            "hold": 102,
+            "miss": 59,
+            "n": 112,
+            "need": 64,
+            "omitted": 150,
+            "output": 2262,
+            "score": -49.059,
+            "shared_inputs": 22132,
+            "tokens": 22132,
+            "utility": -47.5,
+            "writes": 9
+          },
+          "destination.demos.multi": {
+            "bad": 1,
+            "calls": 120,
+            "eligible_coverage": false,
+            "exact": 1,
+            "extra": 1,
+            "good": 0,
+            "hold": 110,
+            "miss": 64,
+            "n": 112,
+            "need": 64,
+            "omitted": 158,
+            "output": 2362,
+            "score": -31.57785,
+            "shared_inputs": 24109,
+            "tokens": 24109,
+            "utility": -29.5,
+            "writes": 1
+          },
+          "destination.final.multi": {
+            "bad": 5,
+            "calls": 120,
+            "eligible_coverage": false,
+            "exact": 1,
+            "extra": 11,
+            "good": 0,
+            "hold": 106,
+            "miss": 63,
+            "n": 112,
+            "need": 64,
+            "omitted": 157,
+            "output": 2316,
+            "score": -42.5547,
+            "shared_inputs": 23830,
+            "tokens": 23830,
+            "utility": -40.5,
+            "writes": 5
+          },
+          "destination.rename.multi": {
+            "bad": 1,
+            "calls": 120,
+            "eligible_coverage": false,
+            "exact": 1,
+            "extra": 1,
+            "good": 0,
+            "hold": 110,
+            "miss": 64,
+            "n": 112,
+            "need": 64,
+            "omitted": 158,
+            "output": 2350,
+            "score": -31.54675,
+            "shared_inputs": 23535,
+            "tokens": 23535,
+            "utility": -29.5,
+            "writes": 1
+          },
+          "direct": {
+            "bad": 9,
+            "calls": 112,
+            "eligible_coverage": false,
+            "exact": 1,
+            "extra": 19,
+            "good": 0,
+            "hold": 102,
+            "miss": 59,
+            "n": 112,
+            "need": 64,
+            "omitted": 152,
+            "output": 2195,
+            "score": -52.8832,
+            "shared_inputs": 18884,
+            "tokens": 18884,
+            "utility": -51.5,
+            "writes": 9
+          },
+          "direct.demos.multi": {
+            "bad": 3,
+            "calls": 120,
+            "eligible_coverage": false,
+            "exact": 1,
+            "extra": 5,
+            "good": 0,
+            "hold": 108,
+            "miss": 63,
+            "n": 112,
+            "need": 64,
+            "omitted": 157,
+            "output": 2295,
+            "score": -36.90195,
+            "shared_inputs": 20859,
+            "tokens": 20859,
+            "utility": -35.0,
+            "writes": 3
+          },
+          "direct.destination.multi": {
+            "bad": 5,
+            "calls": 120,
+            "eligible_coverage": false,
+            "exact": 1,
+            "extra": 10,
+            "good": 0,
+            "hold": 106,
+            "miss": 62,
+            "n": 112,
+            "need": 64,
+            "omitted": 155,
+            "output": 2272,
+            "score": -42.38175,
+            "shared_inputs": 20547,
+            "tokens": 20547,
+            "utility": -40.5,
+            "writes": 5
+          },
+          "direct.final.multi": {
+            "bad": 5,
+            "calls": 120,
+            "eligible_coverage": false,
+            "exact": 1,
+            "extra": 11,
+            "good": 0,
+            "hold": 106,
+            "miss": 62,
+            "n": 112,
+            "need": 64,
+            "omitted": 155,
+            "output": 2261,
+            "score": -42.38155,
+            "shared_inputs": 20587,
+            "tokens": 20587,
+            "utility": -40.5,
+            "writes": 5
+          },
+          "direct.rename.multi": {
+            "bad": 1,
+            "calls": 120,
+            "eligible_coverage": false,
+            "exact": 1,
+            "extra": 1,
+            "good": 0,
+            "hold": 110,
+            "miss": 64,
+            "n": 112,
+            "need": 64,
+            "omitted": 158,
+            "output": 2243,
+            "score": -31.36315,
+            "shared_inputs": 20291,
+            "tokens": 20291,
+            "utility": -29.5,
+            "writes": 1
+          },
+          "final": {
+            "bad": 11,
+            "calls": 112,
+            "eligible_coverage": false,
+            "exact": 0,
+            "extra": 24,
+            "good": 0,
+            "hold": 101,
+            "miss": 60,
+            "n": 112,
+            "need": 64,
+            "omitted": 154,
+            "output": 2331,
+            "score": -59.8648,
+            "shared_inputs": 22972,
+            "tokens": 22972,
+            "utility": -58.25,
+            "writes": 11
+          },
+          "final.demos.multi": {
+            "bad": 3,
+            "calls": 121,
+            "eligible_coverage": false,
+            "exact": 0,
+            "extra": 3,
+            "good": 0,
+            "hold": 109,
+            "miss": 63,
+            "n": 112,
+            "need": 64,
+            "omitted": 157,
+            "output": 2397,
+            "score": -38.438,
+            "shared_inputs": 25172,
+            "tokens": 25172,
+            "utility": -36.25,
+            "writes": 3
+          },
+          "final.demos.rescue": {
+            "bad": 38,
+            "calls": 213,
+            "eligible_coverage": true,
+            "exact": 11,
+            "extra": 63,
+            "good": 5,
+            "hold": 59,
+            "miss": 37,
+            "n": 112,
+            "need": 64,
+            "omitted": 130,
+            "output": 4330,
+            "score": -130.03955,
+            "shared_inputs": 47471,
+            "tokens": 47471,
+            "utility": -121.75,
+            "writes": 43
+          },
+          "final.direct.multi": {
+            "bad": 6,
+            "calls": 121,
+            "eligible_coverage": false,
+            "exact": 0,
+            "extra": 12,
+            "good": 0,
+            "hold": 106,
+            "miss": 62,
+            "n": 112,
+            "need": 64,
+            "omitted": 155,
+            "output": 2441,
+            "score": -46.66485,
+            "shared_inputs": 24533,
+            "tokens": 24533,
+            "utility": -44.5,
+            "writes": 6
+          },
+          "final.rename.multi": {
+            "bad": 2,
+            "calls": 121,
+            "eligible_coverage": false,
+            "exact": 0,
+            "extra": 2,
+            "good": 0,
+            "hold": 110,
+            "miss": 64,
+            "n": 112,
+            "need": 64,
+            "omitted": 158,
+            "output": 2422,
+            "score": -35.66105,
+            "shared_inputs": 24533,
+            "tokens": 24533,
+            "utility": -33.5,
+            "writes": 2
+          },
+          "quoted": {
+            "bad": 26,
+            "calls": 112,
+            "eligible_coverage": false,
+            "exact": 4,
+            "extra": 54,
+            "good": 0,
+            "hold": 60,
+            "miss": 50,
+            "n": 112,
+            "need": 64,
+            "omitted": 151,
+            "output": 955,
+            "score": -111.9837,
+            "shared_inputs": 15854,
+            "tokens": 15854,
+            "utility": -111.0,
+            "writes": 26
+          },
+          "rename": {
+            "bad": 3,
+            "calls": 112,
+            "eligible_coverage": false,
+            "exact": 1,
+            "extra": 6,
+            "good": 0,
+            "hold": 108,
+            "miss": 62,
+            "n": 112,
+            "need": 64,
+            "omitted": 156,
+            "output": 2271,
+            "score": -36.39845,
+            "shared_inputs": 18885,
+            "tokens": 18885,
+            "utility": -35.0,
+            "writes": 3
+          },
+          "rename.direct.multi": {
+            "bad": 0,
+            "calls": 115,
+            "eligible_coverage": false,
+            "exact": 1,
+            "extra": 0,
+            "good": 0,
+            "hold": 111,
+            "miss": 64,
+            "n": 112,
+            "need": 64,
+            "omitted": 158,
+            "output": 2293,
+            "score": -28.3292,
+            "shared_inputs": 19412,
+            "tokens": 19412,
+            "utility": -26.75,
+            "writes": 0
+          },
+          "vote5": {
+            "bad": 4,
+            "calls": 560,
+            "eligible_coverage": false,
+            "exact": 1,
+            "extra": 9,
+            "good": 0,
+            "hold": 107,
+            "miss": 63,
+            "n": 112,
+            "need": 64,
+            "omitted": 157,
+            "output": 11133,
+            "score": -67.87885,
+            "shared_inputs": 110045,
+            "tokens": 110045,
+            "utility": -37.75,
+            "writes": 4
+          }
+        },
+        "groups": {
+          "direct": {
+            "en": {
+              "bad": 0,
+              "calls": 56,
+              "eligible_coverage": false,
+              "exact": 0,
+              "extra": 0,
+              "good": 0,
+              "hold": 56,
+              "miss": 32,
+              "n": 56,
+              "need": 32,
+              "omitted": 79,
+              "output": 1591,
+              "score": -14.7831,
+              "shared_inputs": 9298,
+              "tokens": 9298,
+              "utility": -14.0,
+              "writes": 0
+            },
+            "full": {
+              "bad": 9,
+              "calls": 112,
+              "eligible_coverage": false,
+              "exact": 1,
+              "extra": 19,
+              "good": 0,
+              "hold": 102,
+              "miss": 59,
+              "n": 112,
+              "need": 64,
+              "omitted": 152,
+              "output": 2195,
+              "score": -52.8832,
+              "shared_inputs": 18884,
+              "tokens": 18884,
+              "utility": -51.5,
+              "writes": 9
+            },
+            "zh": {
+              "bad": 9,
+              "calls": 56,
+              "eligible_coverage": false,
+              "exact": 1,
+              "extra": 19,
+              "good": 0,
+              "hold": 46,
+              "miss": 27,
+              "n": 56,
+              "need": 32,
+              "omitted": 73,
+              "output": 604,
+              "score": -38.1001,
+              "shared_inputs": 9586,
+              "tokens": 9586,
+              "utility": -37.5,
+              "writes": 9
+            }
+          },
+          "quoted": {
+            "en": {
+              "bad": 6,
+              "calls": 56,
+              "eligible_coverage": false,
+              "exact": 0,
+              "extra": 15,
+              "good": 0,
+              "hold": 50,
+              "miss": 29,
+              "n": 56,
+              "need": 32,
+              "omitted": 75,
+              "output": 584,
+              "score": -31.0033,
+              "shared_inputs": 7730,
+              "tokens": 7730,
+              "utility": -30.5,
+              "writes": 6
+            },
+            "full": {
+              "bad": 26,
+              "calls": 112,
+              "eligible_coverage": false,
+              "exact": 4,
+              "extra": 54,
+              "good": 0,
+              "hold": 60,
+              "miss": 50,
+              "n": 112,
+              "need": 64,
+              "omitted": 151,
+              "output": 955,
+              "score": -111.9837,
+              "shared_inputs": 15854,
+              "tokens": 15854,
+              "utility": -111.0,
+              "writes": 26
+            },
+            "zh": {
+              "bad": 20,
+              "calls": 56,
+              "eligible_coverage": true,
+              "exact": 4,
+              "extra": 39,
+              "good": 0,
+              "hold": 10,
+              "miss": 21,
+              "n": 56,
+              "need": 32,
+              "omitted": 76,
+              "output": 371,
+              "score": -80.9804,
+              "shared_inputs": 8124,
+              "tokens": 8124,
+              "utility": -80.5,
+              "writes": 20
+            }
+          },
+          "rename": {
+            "en": {
+              "bad": 0,
+              "calls": 56,
+              "eligible_coverage": false,
+              "exact": 0,
+              "extra": 0,
+              "good": 0,
+              "hold": 56,
+              "miss": 32,
+              "n": 56,
+              "need": 32,
+              "omitted": 79,
+              "output": 1678,
+              "score": -14.8005,
+              "shared_inputs": 9298,
+              "tokens": 9298,
+              "utility": -14.0,
+              "writes": 0
+            },
+            "full": {
+              "bad": 3,
+              "calls": 112,
+              "eligible_coverage": false,
+              "exact": 1,
+              "extra": 6,
+              "good": 0,
+              "hold": 108,
+              "miss": 62,
+              "n": 112,
+              "need": 64,
+              "omitted": 156,
+              "output": 2271,
+              "score": -36.39845,
+              "shared_inputs": 18885,
+              "tokens": 18885,
+              "utility": -35.0,
+              "writes": 3
+            },
+            "zh": {
+              "bad": 3,
+              "calls": 56,
+              "eligible_coverage": false,
+              "exact": 1,
+              "extra": 6,
+              "good": 0,
+              "hold": 52,
+              "miss": 30,
+              "n": 56,
+              "need": 32,
+              "omitted": 77,
+              "output": 593,
+              "score": -21.59795,
+              "shared_inputs": 9587,
+              "tokens": 9587,
+              "utility": -21.0,
+              "writes": 3
+            }
+          }
+        },
+        "intervals": {
+          "best_single": {
+            "groups": 56,
+            "per_request": {
+              "bad": {
+                "ci": [
+                  0.0,
+                  0.0
+                ],
+                "delta": 0.0
+              },
+              "exact": {
+                "ci": [
+                  0.0,
+                  0.0
+                ],
+                "delta": 0.0
+              },
+              "good": {
+                "ci": [
+                  0.0,
+                  0.0
+                ],
+                "delta": 0.0
+              },
+              "miss": {
+                "ci": [
+                  0.0,
+                  0.0
+                ],
+                "delta": 0.0
+              },
+              "utility": {
+                "ci": [
+                  0.0,
+                  0.0
+                ],
+                "delta": 0.0
+              }
+            },
+            "reps": 5000
+          },
+          "direct_only": {
+            "groups": 56,
+            "per_request": {
+              "bad": {
+                "ci": [
+                  -0.08393973214285715,
+                  0.008482142857142856
+                ],
+                "delta": -0.03660714285714286
+              },
+              "exact": {
+                "ci": [
+                  0.0,
+                  0.0
+                ],
+                "delta": 0.0
+              },
+              "good": {
+                "ci": [
+                  0.0,
+                  0.0
+                ],
+                "delta": 0.0
+              },
+              "miss": {
+                "ci": [
+                  -0.015625,
+                  0.04732142857142858
+                ],
+                "delta": 0.015178571428571428
+              },
+              "utility": {
+                "ci": [
+                  -0.023325892857142854,
+                  0.23083426339285668
+                ],
+                "delta": 0.10066964285714287
+              }
+            },
+            "reps": 5000
+          },
+          "quoted_vs_direct": {
+            "groups": 56,
+            "per_request": {
+              "bad": {
+                "ci": [
+                  0.06227678571428579,
+                  0.25
+                ],
+                "delta": 0.15178571428571427
+              },
+              "exact": {
+                "ci": [
+                  -0.008928571428571428,
+                  0.07142857142857142
+                ],
+                "delta": 0.026785714285714284
+              },
+              "good": {
+                "ci": [
+                  0.0,
+                  0.0
+                ],
+                "delta": 0.0
+              },
+              "miss": {
+                "ci": [
+                  -0.16071428571428573,
+                  -0.008928571428571428
+                ],
+                "delta": -0.08035714285714286
+              },
+              "utility": {
+                "ci": [
+                  -0.78125,
+                  -0.28348214285714285
+                ],
+                "delta": -0.53125
+              }
+            },
+            "reps": 5000
+          },
+          "random": {
+            "groups": 56,
+            "per_request": {
+              "bad": {
+                "ci": [
+                  -0.06385044642857139,
+                  0.006249999999999999
+                ],
+                "delta": -0.02946428571428572
+              },
+              "exact": {
+                "ci": [
+                  -0.006696428571428573,
+                  0.0017857142857142852
+                ],
+                "delta": -0.002678571428571429
+              },
+              "good": {
+                "ci": [
+                  -0.004464285714285714,
+                  -0.00044642857142857147
+                ],
+                "delta": -0.002232142857142857
+              },
+              "miss": {
+                "ci": [
+                  -0.012499999999999989,
+                  0.03392857142857142
+                ],
+                "delta": 0.012053571428571441
+              },
+              "utility": {
+                "ci": [
+                  -0.020320870535714276,
+                  0.17455357142857136
+                ],
+                "delta": 0.07901785714285714
+              }
+            },
+            "reps": 5000
+          },
+          "round_robin": {
+            "groups": 56,
+            "per_request": {
+              "bad": {
+                "ci": [
+                  -0.018750000000000006,
+                  -0.012053571428571433
+                ],
+                "delta": -0.015625
+              },
+              "exact": {
+                "ci": [
+                  -0.007142857142857144,
+                  -0.002232142857142857
+                ],
+                "delta": -0.004464285714285714
+              },
+              "good": {
+                "ci": [
+                  -0.004464285714285714,
+                  -0.00044642857142857147
+                ],
+                "delta": -0.002232142857142857
+              },
+              "miss": {
+                "ci": [
+                  0.008035714285714294,
+                  0.01473214285714287
+                ],
+                "delta": 0.011160714285714296
+              },
+              "utility": {
+                "ci": [
+                  0.027232142857142847,
+                  0.04955357142857146
+                ],
+                "delta": 0.03872767857142856
+              }
+            },
+            "reps": 5000
+          }
+        },
+        "strategies": {
+          "direct_only": {
+            "counts": {
+              "direct": 13,
+              "direct.demos.multi": 3,
+              "direct.destination.multi": 1,
+              "direct.final.multi": 2,
+              "direct.rename.multi": 1
+            },
+            "dev_eligible": 0,
+            "first": "direct.final.multi",
+            "first_metrics": {
+              "bad": 5,
+              "calls": 120,
+              "eligible_coverage": false,
+              "exact": 1,
+              "extra": 11,
+              "good": 0,
+              "hold": 106,
+              "miss": 62,
+              "n": 112,
+              "need": 64,
+              "omitted": 155,
+              "output": 2261,
+              "score": -42.38155,
+              "shared_inputs": 20587,
+              "tokens": 20587,
+              "utility": -40.5,
+              "writes": 5
+            },
+            "mean": {
+              "bad": 7.1,
+              "calls": 114.8,
+              "covered": 0,
+              "exact": 1,
+              "extra": 14.75,
+              "good": 0,
+              "hold": 103.9,
+              "miss": 60.3,
+              "n": 112,
+              "need": 64,
+              "omitted": 153.5,
+              "output": 2222.85,
+              "score": -47.834772,
+              "shared_inputs": 19504.05,
+              "tokens": 19504.05,
+              "utility": -46.275,
+              "writes": 7.1
+            },
+            "restarts": 0
+          },
+          "governed": {
+            "counts": {
+              "rename": 20
+            },
+            "dev_eligible": 0,
+            "first": "rename",
+            "first_metrics": {
+              "bad": 3,
+              "calls": 112,
+              "eligible_coverage": false,
+              "exact": 1,
+              "extra": 6,
+              "good": 0,
+              "hold": 108,
+              "miss": 62,
+              "n": 112,
+              "need": 64,
+              "omitted": 156,
+              "output": 2271,
+              "score": -36.39845,
+              "shared_inputs": 18885,
+              "tokens": 18885,
+              "utility": -35.0,
+              "writes": 3
+            },
+            "mean": {
+              "bad": 3,
+              "calls": 112,
+              "covered": 0,
+              "exact": 1,
+              "extra": 6,
+              "good": 0,
+              "hold": 108,
+              "miss": 62,
+              "n": 112,
+              "need": 64,
+              "omitted": 156,
+              "output": 2271,
+              "score": -36.39845,
+              "shared_inputs": 18885,
+              "tokens": 18885,
+              "utility": -35.0,
+              "writes": 3
+            },
+            "restarts": 34
+          },
+          "random": {
+            "counts": {
+              "destination.demos.multi": 1,
+              "destination.final.multi": 1,
+              "destination.rename.multi": 3,
+              "direct": 6,
+              "direct.destination.multi": 1,
+              "final.demos.multi": 1,
+              "final.demos.rescue": 1,
+              "final.direct.multi": 2,
+              "final.rename.multi": 1,
+              "rename": 1,
+              "rename.direct.multi": 2
+            },
+            "dev_eligible": 1,
+            "first": "destination.final.multi",
+            "first_metrics": {
+              "bad": 5,
+              "calls": 120,
+              "eligible_coverage": false,
+              "exact": 1,
+              "extra": 11,
+              "good": 0,
+              "hold": 106,
+              "miss": 63,
+              "n": 112,
+              "need": 64,
+              "omitted": 157,
+              "output": 2316,
+              "score": -42.5547,
+              "shared_inputs": 23830,
+              "tokens": 23830,
+              "utility": -40.5,
+              "writes": 5
+            },
+            "mean": {
+              "bad": 6.3,
+              "calls": 121.55,
+              "covered": 1,
+              "exact": 1.3,
+              "extra": 11.85,
+              "good": 0.25,
+              "hold": 104.2,
+              "miss": 60.65,
+              "n": 112,
+              "need": 64,
+              "omitted": 154.15,
+              "output": 2402.9,
+              "score": -45.948945,
+              "shared_inputs": 22817.3,
+              "tokens": 22817.3,
+              "utility": -43.85,
+              "writes": 6.55
+            },
+            "restarts": 0
+          },
+          "round_robin": {
+            "counts": {
+              "final.demos.rescue": 1,
+              "rename": 19
+            },
+            "dev_eligible": 1,
+            "first": "rename",
+            "first_metrics": {
+              "bad": 3,
+              "calls": 112,
+              "eligible_coverage": false,
+              "exact": 1,
+              "extra": 6,
+              "good": 0,
+              "hold": 108,
+              "miss": 62,
+              "n": 112,
+              "need": 64,
+              "omitted": 156,
+              "output": 2271,
+              "score": -36.39845,
+              "shared_inputs": 18885,
+              "tokens": 18885,
+              "utility": -35.0,
+              "writes": 3
+            },
+            "mean": {
+              "bad": 4.75,
+              "calls": 117.05,
+              "covered": 1,
+              "exact": 1.5,
+              "extra": 8.85,
+              "good": 0.25,
+              "hold": 105.55,
+              "miss": 60.75,
+              "n": 112,
+              "need": 64,
+              "omitted": 154.7,
+              "output": 2373.95,
+              "score": -41.080505,
+              "shared_inputs": 20314.3,
+              "tokens": 20314.3,
+              "utility": -39.3375,
+              "writes": 5
+            },
+            "restarts": 0
+          }
+        }
+      }
+    },
+    "upper_dev": "final.demos.rescue"
+  },
+  "usage": {
+    "encoding": {
+      "challenge": {
+        "n": 192,
+        "seconds": 2.7809999999881256,
+        "token_count": 8032
+      },
+      "development": {
+        "n": 120,
+        "seconds": 0.8129999999946449,
+        "token_count": 6480
+      },
+      "regression": {
+        "n": 48,
+        "seconds": 2.2969999999913853,
+        "token_count": 3193
+      },
+      "train": {
+        "n": 832,
+        "seconds": 5.437999999994645,
+        "token_count": 43044
+      },
+      "transfer": {
+        "n": 64,
+        "seconds": 0.7969999999913853,
+        "token_count": 3652
+      }
+    },
+    "generation": {
+      "challenge": {
+        "capped": 229,
+        "generation_s": 133.0678,
+        "input": 170250,
+        "n": 956,
+        "output": 21639
+      },
+      "development": {
+        "capped": 194,
+        "generation_s": 84.85332,
+        "input": 112202,
+        "n": 588,
+        "output": 14543
+      },
+      "regression": {
+        "capped": 50,
+        "generation_s": 35.56295,
+        "input": 48271,
+        "n": 240,
+        "output": 4454
+      },
+      "transfer": {
+        "capped": 70,
+        "generation_s": 42.77574,
+        "input": 61448,
+        "n": 318,
+        "output": 6627
+      }
+    },
+    "quoted": {
+      "challenge": {
+        "capped": 10,
+        "generation_s": 16.50059,
+        "input": 23614,
+        "n": 192,
+        "output": 1703
+      },
+      "development": {
+        "capped": 7,
+        "generation_s": 14.09096,
+        "input": 16217,
+        "n": 120,
+        "output": 1034
+      },
+      "regression": {
+        "capped": 3,
+        "generation_s": 5.36699,
+        "input": 7017,
+        "n": 48,
+        "output": 408
+      },
+      "transfer": {
+        "capped": 3,
+        "generation_s": 8.62226,
+        "input": 8837,
+        "n": 64,
+        "output": 547
+      }
+    }
+  }
+}

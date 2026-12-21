@@ -1,0 +1,26 @@
+{
+  "seeds": [
+    31001,
+    31128
+  ],
+  "steps": 24,
+  "checkpoints": [
+    0,
+    6,
+    12,
+    24
+  ],
+  "arms": [
+    "static",
+    "fixedProposal",
+    "adaptiveProposal"
+  ],
+  "mechanism": "Candidate numeric rules update neural weights, eligibility gain, mismatch sensitivity or decay. The adaptive proposal distribution itself changes using past trials. Exactly one candidate tested at a time. No code generation, no voting. Acceptance tests unchanged, read-only. Parent and candidate see the same 24 fresh development episodes per step. Retain candidate only if mean pre-update Brier decreases by >0.002 and no development regime worsens by >0.015. Equal proposal and sample budgets for both searches.",
+  "scoring": "After all proposals, separate holdout seeds, 48 new episodes per regime, no release of scores to optimizer. Each 16 samples; stable one-channel, mid-episode reversal, 1/8 noise and novel XOR-2. First three regimes used for proposal acceptance; last unseen regime for harm. Gate: adaptive beats static by >.01 and fixedProposal by >.005 with >64 paired wins, no regime loss vs static >.01, late gain over 6 proposals >.002. This is a bounded recursive search experiment, not open-ended self-improvement.",
+  "pins": {
+    "recursive_test.cjs": "6c194eeafa6bfb5a87fe9a261a1a3daf806c2a05215a7f142d2695d24276d4c8",
+    "recursive.js": "66c89d41847a78bb407c5b56854e9f25fbbdb3ae78ac590f4c7a5b0553bffe3a",
+    "../neuro/circuit.js": "efe10f442771173594a117e6ec53ce84328a48a84e0f528c65d87bf38c76c79d",
+    "archive.cjs": "c0fb6a5fffe4f1e8e43044e7cc69bb5ee6f2b464ee7179cf97a4d650aac35c39"
+  }
+}

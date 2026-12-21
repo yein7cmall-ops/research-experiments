@@ -1,0 +1,48 @@
+{
+ "mode": "sim",
+ "seeds": [
+  811001,
+  821001
+ ],
+ "seconds": {
+  "snapshot_and_stimuli": 0.156,
+  "iverilog": 33.422
+ },
+ "ok": true,
+ "passed": [],
+ "restored": false,
+ "rtl": {
+  "build.tcl": "ab530ef993fc1cd4cff2faa349ce792c5741b87aef19c8967dfd98df2cf92810",
+  "twin_b.v": "dadf5cfd290a3c28f305ecf78baf15bc2931e288677b331ab524825b29bb3d1f",
+  "learn.v": "f3cf157bcee258d8ad1cec2280bdab77b28c420122ef8bf1a14056e7430e074e",
+  "prob.v": "7645bc8b83b543dbb03ad5334ecf26cd91fbcd221d130789f23fefb96c958405",
+  "hh_latency.v": "fba1ce9efd817648c2ed4f87c57e7a6310e280445adf571445873d0d47610a87",
+  "twin_b.fdc": "c25f897d3f8d2b1a2037bd82586935c20f321eb695d9c3d26a7c74b94cfc3418"
+ },
+ "stimuli": {
+  "811001": "46cef492530d605060bb7959c4125a87b4fec27186383aa9d01ee79a0c75659e",
+  "821001": "3835ef109113d16667b4ff4bb3eeb79050bf16e729178aee28cc1402085ae436"
+ },
+ "baselineChecked": true,
+ "wallSeconds": 33.578,
+ "files": {
+  "811001.in": "46cef492530d605060bb7959c4125a87b4fec27186383aa9d01ee79a0c75659e",
+  "811001.rtl": "b7493a37e1d8284c9e93b57c14ffebecee88c7f8360bbf65e96f47a77eb31486",
+  "821001.in": "3835ef109113d16667b4ff4bb3eeb79050bf16e729178aee28cc1402085ae436",
+  "821001.rtl": "00d83253da1ec0cf6718c98d9168fe27474aa86dca2d78cd41e8bd1ded6aaa7f",
+  "build.py": "13fa41afc7db6759c6984fdb63b1eff90a4486a637de4b066f5f1920ab712af9",
+  "build.tcl": "ab530ef993fc1cd4cff2faa349ce792c5741b87aef19c8967dfd98df2cf92810",
+  "hh_latency.v": "fba1ce9efd817648c2ed4f87c57e7a6310e280445adf571445873d0d47610a87",
+  "learn.v": "f3cf157bcee258d8ad1cec2280bdab77b28c420122ef8bf1a14056e7430e074e",
+  "prob.v": "7645bc8b83b543dbb03ad5334ecf26cd91fbcd221d130789f23fefb96c958405",
+  "quick.py": "bf99b0d5edb6a2c7f5892110c2789a47c09266a64b3a03e15a33363ea7de9f25",
+  "quick.sh": "a85876dc69cb3ed2f4fcc9fe5c4652b0699e99c9fcf1dce7a13ea214c76e5ab8",
+  "quick_tb.sv": "ef9adfd13a9f7ca4317299f511290a0aa92d4b040198bb42ef980c7dc150928b",
+  "sim.log": "2a8fe33082e63e7240d16084bb99743d1ad7417a3c0e3235425d279287645392",
+  "trajectory.hex": "751e2be06a9dd20b58dacc4a50e195e2d6b7894646e4ebbffd0d09f65be2c80f",
+  "twin_b.fdc": "c25f897d3f8d2b1a2037bd82586935c20f321eb695d9c3d26a7c74b94cfc3418",
+  "twin_b.v": "dadf5cfd290a3c28f305ecf78baf15bc2931e288677b331ab524825b29bb3d1f",
+  "uart_tb.sv": "1c1d078fcfa0706d775bcb4e54b616fca981f2cf681c6e23f48cd36eec9b1a37",
+  "vectors.in": "de4dfca53c6bb9f28673446f991ccce6a8c8707ce234e29a8d1a99b813a8ba08"
+ }
+}

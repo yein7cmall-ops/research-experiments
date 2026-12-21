@@ -1,0 +1,41 @@
+{
+  "title": "Bounded online pair tracking for GDN-340M recurrent-state retraction",
+  "stage": "frozen protocol before the first test-set execution",
+  "checkpoint": "m-a-p/340M-20B-GatedDeltaNet-pure-baseline",
+  "model_revision": "14661a98768e1f5d5493ff7b18f2d6809717a4c8",
+  "model_sha256": "57845cdeb5f344785e170dc0aa41ce81f4e956113bb1ec048eac7c1f65e41551",
+  "unwrite_revision": "7690c408844eb132aae460dfd0c65280f2156b21",
+  "development": "Development scenes and values do not appear in the test split. Early smoke studies and debugging are not reported as held-out evidence.",
+  "test_design": {
+    "episodes": 18,
+    "factor_grid": "3 held-out templates x 3 entity/record overlap strata x 2 suffix lengths",
+    "requests_per_episode": 4,
+    "records_per_episode": 8,
+    "deletion_request_sizes": [3, 5],
+    "requests_per_size_per_episode": 2,
+    "independent_episodes_for_inference": 18,
+    "split_seed": 848091
+  },
+  "budget": {
+    "additional_pair_branches": 4,
+    "recruitment_positions_zero_indexed": [2, 4, 6, 7],
+    "pair_selectors": ["preregistered_seeded_random", "nearest_preceding_record", "lexical_jaccard", "sampled_recent_local_interaction"],
+    "pair_selection_timing": "At arrival, no access to which entries will later be omitted.",
+    "checkpoint": "One prefix checkpoint per record and raw token IDs. Compare optimized single-forward suffix replay with segmented exact reference."
+  },
+  "primary": {
+    "metric": "Per-episode mean of request-wise normalized L2 recurrent-state residuals, averaged across episodes",
+    "comparison": "local_interaction minus recency; paired cluster bootstrap over episodes, 10000 replicates seed 74119",
+    "screen_in_if": "At least 5% lower mean relative to recency, the full 95% paired interval for local minus recency is below zero, and no loss in retained forced-choice accuracy versus recency on the same probes."
+  },
+  "secondary": [
+    "state error versus random, lexical, and independent tracking",
+    "effect of all pair corrections as a dense offline diagnostic, not an upper bound",
+    "KL from exact replay at a retained and a withdrawn probe for every request",
+    "retained forced-choice accuracy and withdrawn answer log probability",
+    "online write token-rows and persistent cache bytes",
+    "warm GPU write and edit latency against the faster checkpoint reference",
+    "no-storage-of-token-history versus exact checkpoint memory/replay trade-off; no claim of regulatory deletion"
+  ],
+  "scope_limit": "One frozen checkpoint and controlled synthetic text, simultaneous omissions without new writes between them. No claim about real user recall, TOFU scores, fitted predictors, or broad superiority."
+}

@@ -1,0 +1,28 @@
+{
+  "count": 470,
+  "inputs": "109e3f64e6eb6b5976b4f1ef29c8a2d1ace6468e3859213a53d6596bed5a8123",
+  "intent": null,
+  "model": {
+    "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+    "flavour": "MiniCPM5-1B",
+    "hashes": {
+      "chat_template.jinja": "7451a05cf1e28a79d97d7c0bc951028c0b1915119bf9046acd06a0e3d931f47c",
+      "config.json": "6a6509b646cb3169616c5ffc3196e7ccaf9d4d6bc17b266581d241a31c217714",
+      "generation_config.json": "92afd6424501426eddcf7e1542f013d19e5987544977b4ee7bd26359bd5fd2ab",
+      "model-00000-of-00001.safetensors": "7ab8fd86563125929be78aeec8cb3969c7ed2ead3be1ab9d3ec0a9fa69c8660d",
+      "model.safetensors.index.json": "162add042e75abc3d571c4a8679523fa4f1ffc55d1fea25fc6658a19d6e957ee",
+      "special_tokens_map.json": "82d96d7a9e6ced037f12394b7ea6a5b02e6ca87e0d11edaa8d60d9be857ce7db",
+      "tokenizer.json": "3e065a558a034185fe299917b398685c1facd0169a9eea1e629eb30c171fed81",
+      "tokenizer_config.json": "094efb3cf1ff412284cc5945fc99dff58673a912760d04483a04aa1c716f66fd"
+    },
+    "precision": "BF16",
+    "revision": "ac83f813ba7da263c51a9f3ec37c2072597e54af",
+    "source": "openbmb/MiniCPM5-1B",
+    "thinking": false,
+    "torch": "2.12.0.dev20260408+cu128",
+    "transformers": "5.6.2"
+  },
+  "seconds": 2.1560000000172295,
+  "sha": "44b4aa24103d7231f7b0666207aa8c1a6dbde5ec35d339c74333505ba520a00e",
+  "tokens": 22517
+}

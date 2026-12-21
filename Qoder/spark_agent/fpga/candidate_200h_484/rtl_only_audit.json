@@ -1,0 +1,217 @@
+{
+  "scope": "仅核对离线记录一致性，来源未验证；仿真不是板上实测，通过审计不证明上板。",
+  "frames": 1008,
+  "prefix_equal_steps": 72,
+  "observations_only": {
+    "modified_site_zero_based": 2,
+    "weight_sum_differs": true,
+    "matched_same_input_site_and_feedback": 180,
+    "matched_prediction_changes": 92,
+    "post_intervention_action_changes": 131,
+    "natural_action_changes_after_reunion": 141,
+    "terminal_write_visible": false
+  },
+  "exact_replay_steps": 312,
+  "unaffected_A_steps": 312,
+  "B_feedback_flip_step": 73,
+  "B_followup_vs_natural": {
+    "action": {
+      "count": 131,
+      "first_step": 76
+    },
+    "sense": {
+      "count": 110,
+      "first_step": 77
+    },
+    "feedback": {
+      "count": 64,
+      "first_step": 76
+    },
+    "prediction": {
+      "count": 210,
+      "first_step": 76
+    },
+    "budget": {
+      "count": 109,
+      "first_step": 77
+    },
+    "motor": {
+      "count": 230,
+      "first_step": 75
+    },
+    "dark": {
+      "count": 225,
+      "first_step": 76
+    },
+    "light": {
+      "count": 219,
+      "first_step": 76
+    },
+    "weight_sum": {
+      "count": 311,
+      "first_step": 74
+    }
+  },
+  "natural_divergence": {
+    "action": {
+      "count": 230,
+      "first_step": 76
+    },
+    "sense": {
+      "count": 202,
+      "first_step": 77
+    },
+    "feedback": {
+      "count": 124,
+      "first_step": 74
+    },
+    "prediction": {
+      "count": 277,
+      "first_step": 76
+    },
+    "budget": {
+      "count": 300,
+      "first_step": 77
+    },
+    "motor": {
+      "count": 308,
+      "first_step": 75
+    },
+    "dark": {
+      "count": 289,
+      "first_step": 76
+    },
+    "light": {
+      "count": 283,
+      "first_step": 76
+    },
+    "weight_sum": {
+      "count": 310,
+      "first_step": 75
+    }
+  },
+  "history_steps_73_192": {
+    "action": {
+      "count": 89,
+      "first_step": 76
+    },
+    "sense": {
+      "count": 79,
+      "first_step": 77
+    },
+    "feedback": {
+      "count": 53,
+      "first_step": 74
+    },
+    "prediction": {
+      "count": 103,
+      "first_step": 76
+    },
+    "budget": {
+      "count": 112,
+      "first_step": 77
+    },
+    "motor": {
+      "count": 117,
+      "first_step": 75
+    },
+    "dark": {
+      "count": 110,
+      "first_step": 76
+    },
+    "light": {
+      "count": 108,
+      "first_step": 76
+    },
+    "weight_sum": {
+      "count": 118,
+      "first_step": 75
+    }
+  },
+  "reunion": {
+    "steps": [
+      193,
+      384
+    ],
+    "candidate_ticks": 192,
+    "same_action_sense_feedback": {
+      "n": 51,
+      "A": {
+        "mae": 0.3574009996155325,
+        "brier": 0.28888376265538895
+      },
+      "B": {
+        "mae": 0.37993079584775086,
+        "brier": 0.2841088269217722
+      },
+      "different_predictions": 41
+    },
+    "by_action": {
+      "0": {
+        "n": 9,
+        "A": {
+          "mae": 0.1625272331154684,
+          "brier": 0.09537357426630783
+        },
+        "B": {
+          "mae": 0.27145969498910677,
+          "brier": 0.11285744799008929
+        },
+        "different_predictions": 9
+      },
+      "1": {
+        "n": 15,
+        "A": {
+          "mae": 0.02718954248366013,
+          "brier": 0.0009534794309880815
+        },
+        "B": {
+          "mae": 0.03973856209150327,
+          "brier": 0.003512495194156094
+        },
+        "different_predictions": 7
+      },
+      "2": {
+        "n": 27,
+        "A": {
+          "mae": 0.6058097312999273,
+          "brier": 0.5133484272430832
+        },
+        "B": {
+          "mae": 0.6050835148874365,
+          "brier": 0.4970794708587865
+        },
+        "different_predictions": 25
+      }
+    },
+    "action0_steps_193_288": {
+      "n": 9,
+      "A": {
+        "mae": 0.1625272331154684,
+        "brier": 0.09537357426630783
+      },
+      "B": {
+        "mae": 0.27145969498910677,
+        "brier": 0.11285744799008929
+      },
+      "different_predictions": 9
+    },
+    "action0_steps_289_384": {
+      "n": 0,
+      "A": {
+        "mae": null,
+        "brier": null
+      },
+      "B": {
+        "mae": null,
+        "brier": null
+      },
+      "different_predictions": 0
+    },
+    "correction_hint": {
+      "A": null,
+      "B": null
+    },
+    "interpretation": "取步前预测/255 对反馈的绝对误差均值及平方误差均值。仅以变规则台 action=0 后半段 Brier 下降作为修正迹象；null 表示缺少样本。访问与输入分布可变，不证明学习或因果。"
+  }
+}

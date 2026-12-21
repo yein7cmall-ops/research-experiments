@@ -1,0 +1,380 @@
+[
+ {
+  "seed": 811001,
+  "mode": "new",
+  "params": {
+   "gain": 1,
+   "confidence": 2,
+   "attempts": 3,
+   "cooldown": 3
+  },
+  "revision": 1,
+  "life": 21,
+  "start": 0,
+  "end": 512,
+  "unchangedOnWrite": true,
+  "referenceMatch": "main",
+  "steps": 512,
+  "controlled": 287,
+  "controlledGoals": 4,
+  "controlledFirstHits": 3,
+  "retriesAllPorts": 12
+ },
+ {
+  "seed": 811001,
+  "mode": "new",
+  "params": {
+   "gain": 0,
+   "confidence": 2,
+   "attempts": 3,
+   "cooldown": 3
+  },
+  "revision": 2,
+  "life": 22,
+  "start": 0,
+  "end": 512,
+  "unchangedOnWrite": true,
+  "referenceMatch": "flat",
+  "steps": 512,
+  "controlled": 168,
+  "controlledGoals": 5,
+  "controlledFirstHits": 4,
+  "retriesAllPorts": 10
+ },
+ {
+  "seed": 811001,
+  "mode": "new",
+  "params": {
+   "gain": 1,
+   "confidence": 2,
+   "attempts": 1,
+   "cooldown": 3
+  },
+  "revision": 3,
+  "life": 23,
+  "start": 0,
+  "end": 128,
+  "unchangedOnWrite": true,
+  "referenceMatch": null,
+  "steps": 128,
+  "controlled": 61,
+  "controlledGoals": 5,
+  "controlledFirstHits": 4,
+  "retriesAllPorts": 0
+ },
+ {
+  "seed": 811001,
+  "mode": "new",
+  "params": {
+   "gain": 1,
+   "confidence": 8,
+   "attempts": 3,
+   "cooldown": 3
+  },
+  "revision": 4,
+  "life": 24,
+  "start": 0,
+  "end": 128,
+  "unchangedOnWrite": true,
+  "referenceMatch": null,
+  "steps": 128,
+  "controlled": 58,
+  "controlledGoals": 0,
+  "controlledFirstHits": 0,
+  "retriesAllPorts": 0
+ },
+ {
+  "seed": 811001,
+  "mode": "new",
+  "params": {
+   "gain": 1,
+   "confidence": 2,
+   "attempts": 3,
+   "cooldown": 0
+  },
+  "revision": 5,
+  "life": 25,
+  "start": 0,
+  "end": 128,
+  "unchangedOnWrite": true,
+  "referenceMatch": null,
+  "steps": 128,
+  "controlled": 55,
+  "controlledGoals": 6,
+  "controlledFirstHits": 5,
+  "retriesAllPorts": 14
+ },
+ {
+  "seed": 811001,
+  "mode": "new",
+  "params": {
+   "gain": 1,
+   "confidence": 2,
+   "attempts": 3,
+   "cooldown": 3
+  },
+  "revision": 6,
+  "life": 26,
+  "start": 0,
+  "end": 512,
+  "unchangedOnWrite": true,
+  "referenceMatch": "main",
+  "steps": 512,
+  "controlled": 287,
+  "controlledGoals": 4,
+  "controlledFirstHits": 3,
+  "retriesAllPorts": 12
+ },
+ {
+  "seed": 811001,
+  "mode": "more",
+  "params": {
+   "gain": 0,
+   "confidence": 2,
+   "attempts": 3,
+   "cooldown": 3
+  },
+  "revision": 7,
+  "life": 26,
+  "start": 512,
+  "end": 1024,
+  "unchangedOnWrite": true,
+  "referenceMatch": null,
+  "steps": 512,
+  "controlled": 179,
+  "controlledGoals": 0,
+  "controlledFirstHits": 0,
+  "retriesAllPorts": 0
+ },
+ {
+  "seed": 811001,
+  "mode": "more",
+  "params": {
+   "gain": 1,
+   "confidence": 2,
+   "attempts": 3,
+   "cooldown": 3
+  },
+  "revision": 8,
+  "life": 26,
+  "start": 1024,
+  "end": 1536,
+  "unchangedOnWrite": true,
+  "referenceMatch": null,
+  "steps": 512,
+  "controlled": 233,
+  "controlledGoals": 0,
+  "controlledFirstHits": 0,
+  "retriesAllPorts": 0
+ },
+ {
+  "seed": 811001,
+  "mode": "new",
+  "params": {
+   "gain": 1,
+   "confidence": 2,
+   "attempts": 3,
+   "cooldown": 3
+  },
+  "revision": 9,
+  "life": 27,
+  "start": 0,
+  "end": 512,
+  "unchangedOnWrite": true,
+  "referenceMatch": "main",
+  "steps": 512,
+  "controlled": 287,
+  "controlledGoals": 4,
+  "controlledFirstHits": 3,
+  "retriesAllPorts": 12
+ },
+ {
+  "seed": 821001,
+  "mode": "new",
+  "params": {
+   "gain": 1,
+   "confidence": 2,
+   "attempts": 3,
+   "cooldown": 3
+  },
+  "revision": 10,
+  "life": 28,
+  "start": 0,
+  "end": 512,
+  "unchangedOnWrite": true,
+  "referenceMatch": "main",
+  "steps": 512,
+  "controlled": 290,
+  "controlledGoals": 4,
+  "controlledFirstHits": 3,
+  "retriesAllPorts": 9
+ },
+ {
+  "seed": 821001,
+  "mode": "new",
+  "params": {
+   "gain": 0,
+   "confidence": 2,
+   "attempts": 3,
+   "cooldown": 3
+  },
+  "revision": 11,
+  "life": 29,
+  "start": 0,
+  "end": 512,
+  "unchangedOnWrite": true,
+  "referenceMatch": "flat",
+  "steps": 512,
+  "controlled": 168,
+  "controlledGoals": 5,
+  "controlledFirstHits": 3,
+  "retriesAllPorts": 11
+ },
+ {
+  "seed": 821001,
+  "mode": "new",
+  "params": {
+   "gain": 1,
+   "confidence": 2,
+   "attempts": 1,
+   "cooldown": 3
+  },
+  "revision": 12,
+  "life": 30,
+  "start": 0,
+  "end": 128,
+  "unchangedOnWrite": true,
+  "referenceMatch": null,
+  "steps": 128,
+  "controlled": 64,
+  "controlledGoals": 4,
+  "controlledFirstHits": 3,
+  "retriesAllPorts": 0
+ },
+ {
+  "seed": 821001,
+  "mode": "new",
+  "params": {
+   "gain": 1,
+   "confidence": 8,
+   "attempts": 3,
+   "cooldown": 3
+  },
+  "revision": 13,
+  "life": 31,
+  "start": 0,
+  "end": 128,
+  "unchangedOnWrite": true,
+  "referenceMatch": null,
+  "steps": 128,
+  "controlled": 66,
+  "controlledGoals": 0,
+  "controlledFirstHits": 0,
+  "retriesAllPorts": 0
+ },
+ {
+  "seed": 821001,
+  "mode": "new",
+  "params": {
+   "gain": 1,
+   "confidence": 2,
+   "attempts": 3,
+   "cooldown": 0
+  },
+  "revision": 14,
+  "life": 32,
+  "start": 0,
+  "end": 128,
+  "unchangedOnWrite": true,
+  "referenceMatch": null,
+  "steps": 128,
+  "controlled": 58,
+  "controlledGoals": 6,
+  "controlledFirstHits": 5,
+  "retriesAllPorts": 15
+ },
+ {
+  "seed": 821001,
+  "mode": "new",
+  "params": {
+   "gain": 1,
+   "confidence": 2,
+   "attempts": 3,
+   "cooldown": 3
+  },
+  "revision": 15,
+  "life": 33,
+  "start": 0,
+  "end": 512,
+  "unchangedOnWrite": true,
+  "referenceMatch": "main",
+  "steps": 512,
+  "controlled": 290,
+  "controlledGoals": 4,
+  "controlledFirstHits": 3,
+  "retriesAllPorts": 9
+ },
+ {
+  "seed": 821001,
+  "mode": "more",
+  "params": {
+   "gain": 0,
+   "confidence": 2,
+   "attempts": 3,
+   "cooldown": 3
+  },
+  "revision": 16,
+  "life": 33,
+  "start": 512,
+  "end": 1024,
+  "unchangedOnWrite": true,
+  "referenceMatch": null,
+  "steps": 512,
+  "controlled": 155,
+  "controlledGoals": 0,
+  "controlledFirstHits": 0,
+  "retriesAllPorts": 0
+ },
+ {
+  "seed": 821001,
+  "mode": "more",
+  "params": {
+   "gain": 1,
+   "confidence": 2,
+   "attempts": 3,
+   "cooldown": 3
+  },
+  "revision": 17,
+  "life": 33,
+  "start": 1024,
+  "end": 1536,
+  "unchangedOnWrite": true,
+  "referenceMatch": null,
+  "steps": 512,
+  "controlled": 299,
+  "controlledGoals": 0,
+  "controlledFirstHits": 0,
+  "retriesAllPorts": 0
+ },
+ {
+  "seed": 821001,
+  "mode": "new",
+  "params": {
+   "gain": 1,
+   "confidence": 2,
+   "attempts": 3,
+   "cooldown": 3
+  },
+  "revision": 18,
+  "life": 34,
+  "start": 0,
+  "end": 512,
+  "unchangedOnWrite": true,
+  "referenceMatch": "main",
+  "steps": 512,
+  "controlled": 290,
+  "controlledGoals": 4,
+  "controlledFirstHits": 3,
+  "retriesAllPorts": 9
+ }
+]

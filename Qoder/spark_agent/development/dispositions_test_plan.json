@@ -1,0 +1,19 @@
+{
+  "seeds": [
+    33001,
+    33128
+  ],
+  "prelude": 48,
+  "experience": 96,
+  "pause": 384,
+  "test": 512,
+  "design": "Three otherwise identical motor cells. A seed chooses the physical locations of two potential activities in the experiment, not in the brain. Common initial choices. During experience one activity more often returns a resource and the other more often costs one; histories swapped in the twin. Third activity remains balanced. Only the consequence of chosen activity is experienced, after 3 ticks. Flush pending, then spend 384 choices in another context. Test in familiar context with all feedback omitted, ordinary zero feedback (explicit extinction), randomized relocation, unseen context, or reversed contingencies. 512 choices, final share over last 256. No clock knowledge by the circuit.",
+  "controls": "After pause reset ALL fast variables including pointer to the same values before testing the effect of copying only long-term weights. Independently disconnect and freeze; unmanipulated comparison keeps all variables. Relocation swaps positions of the previously rewarded stimuli so physical habits are separated from following the stimulus. Novel uses the never-trained feature 3 on all sites. Neural activity-specific connections do not share weights across locations.",
+  "gate": "Familiar-context bias requires paired target share gain >.05 and >64 wins for both unmodified and slow-only tests with zero sham and disconnected differences. Cross-setting preference separately requires relocated gain >.05 and majority wins. Extinction and reversal reveal changeability. No human-personality interpretation.",
+  "pins": {
+    "dispositions_test.cjs": "6e991e81ad9cfc3cd84ab46ec3bcda9749e1779ed2bf6840d573309c88f716f5",
+    "dispositions.js": "5db4792186e677c10048bcc3be49fba647aca8902ca18a9a96c774700b0bfbd2",
+    "../neuro/circuit.js": "efe10f442771173594a117e6ec53ce84328a48a84e0f528c65d87bf38c76c79d",
+    "archive.cjs": "c0fb6a5fffe4f1e8e43044e7cc69bb5ee6f2b464ee7179cf97a4d650aac35c39"
+  }
+}

@@ -1,0 +1,1410 @@
+{
+  "regression/changes/00": {
+    "candidate": {
+      "blocked": 251,
+      "calls": 403,
+      "hits": 846,
+      "input": 71294,
+      "output": 2641,
+      "stale": 0,
+      "weighted": 81858,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 251,
+      "calls": 403,
+      "hits": 846,
+      "input": 71294,
+      "output": 2641,
+      "stale": 0,
+      "weighted": 81858,
+      "wrong": 0
+    }
+  },
+  "regression/changes/01": {
+    "candidate": {
+      "blocked": 227,
+      "calls": 406,
+      "hits": 867,
+      "input": 71281,
+      "output": 2471,
+      "stale": 0,
+      "weighted": 81165,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 227,
+      "calls": 406,
+      "hits": 867,
+      "input": 71281,
+      "output": 2471,
+      "stale": 0,
+      "weighted": 81165,
+      "wrong": 0
+    }
+  },
+  "regression/changes/02": {
+    "candidate": {
+      "blocked": 229,
+      "calls": 403,
+      "hits": 868,
+      "input": 71246,
+      "output": 2755,
+      "stale": 0,
+      "weighted": 82266,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 229,
+      "calls": 403,
+      "hits": 868,
+      "input": 71246,
+      "output": 2755,
+      "stale": 0,
+      "weighted": 82266,
+      "wrong": 0
+    }
+  },
+  "regression/changes/03": {
+    "candidate": {
+      "blocked": 201,
+      "calls": 418,
+      "hits": 881,
+      "input": 74414,
+      "output": 2647,
+      "stale": 0,
+      "weighted": 85002,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 201,
+      "calls": 419,
+      "hits": 880,
+      "input": 74594,
+      "output": 2654,
+      "stale": 0,
+      "weighted": 85210,
+      "wrong": 0
+    }
+  },
+  "regression/changes/04": {
+    "candidate": {
+      "blocked": 214,
+      "calls": 385,
+      "hits": 901,
+      "input": 67552,
+      "output": 2474,
+      "stale": 0,
+      "weighted": 77448,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 214,
+      "calls": 385,
+      "hits": 901,
+      "input": 67552,
+      "output": 2474,
+      "stale": 0,
+      "weighted": 77448,
+      "wrong": 0
+    }
+  },
+  "regression/changes/05": {
+    "candidate": {
+      "blocked": 222,
+      "calls": 422,
+      "hits": 856,
+      "input": 74307,
+      "output": 2980,
+      "stale": 0,
+      "weighted": 86227,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 222,
+      "calls": 422,
+      "hits": 856,
+      "input": 74307,
+      "output": 2980,
+      "stale": 0,
+      "weighted": 86227,
+      "wrong": 0
+    }
+  },
+  "regression/changes/06": {
+    "candidate": {
+      "blocked": 234,
+      "calls": 407,
+      "hits": 859,
+      "input": 71545,
+      "output": 2700,
+      "stale": 0,
+      "weighted": 82345,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 234,
+      "calls": 406,
+      "hits": 860,
+      "input": 71378,
+      "output": 2698,
+      "stale": 0,
+      "weighted": 82170,
+      "wrong": 0
+    }
+  },
+  "regression/changes/07": {
+    "candidate": {
+      "blocked": 252,
+      "calls": 384,
+      "hits": 864,
+      "input": 67626,
+      "output": 2456,
+      "stale": 0,
+      "weighted": 77450,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 252,
+      "calls": 384,
+      "hits": 864,
+      "input": 67626,
+      "output": 2456,
+      "stale": 0,
+      "weighted": 77450,
+      "wrong": 0
+    }
+  },
+  "regression/flat/00": {
+    "candidate": {
+      "blocked": 235,
+      "calls": 751,
+      "hits": 514,
+      "input": 131394,
+      "output": 4919,
+      "stale": 0,
+      "weighted": 151070,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 235,
+      "calls": 751,
+      "hits": 514,
+      "input": 131394,
+      "output": 4919,
+      "stale": 0,
+      "weighted": 151070,
+      "wrong": 0
+    }
+  },
+  "regression/flat/01": {
+    "candidate": {
+      "blocked": 131,
+      "calls": 872,
+      "hits": 497,
+      "input": 154976,
+      "output": 5492,
+      "stale": 0,
+      "weighted": 176944,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 131,
+      "calls": 870,
+      "hits": 499,
+      "input": 154592,
+      "output": 5484,
+      "stale": 0,
+      "weighted": 176528,
+      "wrong": 0
+    }
+  },
+  "regression/flat/02": {
+    "candidate": {
+      "blocked": 159,
+      "calls": 869,
+      "hits": 472,
+      "input": 151797,
+      "output": 5414,
+      "stale": 0,
+      "weighted": 173453,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 159,
+      "calls": 871,
+      "hits": 470,
+      "input": 152146,
+      "output": 5424,
+      "stale": 0,
+      "weighted": 173842,
+      "wrong": 0
+    }
+  },
+  "regression/flat/03": {
+    "candidate": {
+      "blocked": 107,
+      "calls": 901,
+      "hits": 492,
+      "input": 158799,
+      "output": 5649,
+      "stale": 0,
+      "weighted": 181395,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 107,
+      "calls": 900,
+      "hits": 493,
+      "input": 158622,
+      "output": 5643,
+      "stale": 0,
+      "weighted": 181194,
+      "wrong": 0
+    }
+  },
+  "regression/flat/04": {
+    "candidate": {
+      "blocked": 239,
+      "calls": 778,
+      "hits": 483,
+      "input": 136356,
+      "output": 4573,
+      "stale": 0,
+      "weighted": 154648,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 239,
+      "calls": 776,
+      "hits": 485,
+      "input": 136006,
+      "output": 4553,
+      "stale": 0,
+      "weighted": 154218,
+      "wrong": 0
+    }
+  },
+  "regression/flat/05": {
+    "candidate": {
+      "blocked": 164,
+      "calls": 859,
+      "hits": 477,
+      "input": 150898,
+      "output": 5721,
+      "stale": 0,
+      "weighted": 173782,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 164,
+      "calls": 857,
+      "hits": 479,
+      "input": 150542,
+      "output": 5691,
+      "stale": 0,
+      "weighted": 173306,
+      "wrong": 0
+    }
+  },
+  "regression/flat/06": {
+    "candidate": {
+      "blocked": 192,
+      "calls": 802,
+      "hits": 506,
+      "input": 141450,
+      "output": 5203,
+      "stale": 0,
+      "weighted": 162262,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 192,
+      "calls": 800,
+      "hits": 508,
+      "input": 141105,
+      "output": 5191,
+      "stale": 0,
+      "weighted": 161869,
+      "wrong": 0
+    }
+  },
+  "regression/flat/07": {
+    "candidate": {
+      "blocked": 47,
+      "calls": 980,
+      "hits": 473,
+      "input": 172002,
+      "output": 6385,
+      "stale": 0,
+      "weighted": 197542,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 47,
+      "calls": 980,
+      "hits": 473,
+      "input": 172002,
+      "output": 6385,
+      "stale": 0,
+      "weighted": 197542,
+      "wrong": 0
+    }
+  },
+  "regression/stable/00": {
+    "candidate": {
+      "blocked": 256,
+      "calls": 169,
+      "hits": 1075,
+      "input": 29590,
+      "output": 1312,
+      "stale": 0,
+      "weighted": 34838,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 256,
+      "calls": 169,
+      "hits": 1075,
+      "input": 29590,
+      "output": 1312,
+      "stale": 0,
+      "weighted": 34838,
+      "wrong": 0
+    }
+  },
+  "regression/stable/01": {
+    "candidate": {
+      "blocked": 46,
+      "calls": 155,
+      "hits": 1299,
+      "input": 27037,
+      "output": 997,
+      "stale": 0,
+      "weighted": 31025,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 46,
+      "calls": 153,
+      "hits": 1301,
+      "input": 26694,
+      "output": 989,
+      "stale": 0,
+      "weighted": 30650,
+      "wrong": 0
+    }
+  },
+  "regression/stable/02": {
+    "candidate": {
+      "blocked": 229,
+      "calls": 187,
+      "hits": 1084,
+      "input": 33251,
+      "output": 1235,
+      "stale": 0,
+      "weighted": 38191,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 229,
+      "calls": 186,
+      "hits": 1085,
+      "input": 33085,
+      "output": 1229,
+      "stale": 0,
+      "weighted": 38001,
+      "wrong": 0
+    }
+  },
+  "regression/stable/03": {
+    "candidate": {
+      "blocked": 270,
+      "calls": 124,
+      "hits": 1106,
+      "input": 21771,
+      "output": 789,
+      "stale": 0,
+      "weighted": 24927,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 270,
+      "calls": 124,
+      "hits": 1106,
+      "input": 21771,
+      "output": 789,
+      "stale": 0,
+      "weighted": 24927,
+      "wrong": 0
+    }
+  },
+  "regression/stable/04": {
+    "candidate": {
+      "blocked": 130,
+      "calls": 147,
+      "hits": 1223,
+      "input": 25961,
+      "output": 1023,
+      "stale": 0,
+      "weighted": 30053,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 130,
+      "calls": 146,
+      "hits": 1224,
+      "input": 25765,
+      "output": 1020,
+      "stale": 0,
+      "weighted": 29845,
+      "wrong": 0
+    }
+  },
+  "regression/stable/05": {
+    "candidate": {
+      "blocked": 105,
+      "calls": 155,
+      "hits": 1240,
+      "input": 26900,
+      "output": 1016,
+      "stale": 0,
+      "weighted": 30964,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 105,
+      "calls": 153,
+      "hits": 1242,
+      "input": 26573,
+      "output": 1002,
+      "stale": 0,
+      "weighted": 30581,
+      "wrong": 0
+    }
+  },
+  "regression/stable/06": {
+    "candidate": {
+      "blocked": 34,
+      "calls": 163,
+      "hits": 1303,
+      "input": 28427,
+      "output": 1093,
+      "stale": 0,
+      "weighted": 32799,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 34,
+      "calls": 160,
+      "hits": 1306,
+      "input": 27933,
+      "output": 1093,
+      "stale": 0,
+      "weighted": 32305,
+      "wrong": 0
+    }
+  },
+  "regression/stable/07": {
+    "candidate": {
+      "blocked": 162,
+      "calls": 147,
+      "hits": 1191,
+      "input": 26109,
+      "output": 941,
+      "stale": 0,
+      "weighted": 29873,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 162,
+      "calls": 145,
+      "hits": 1193,
+      "input": 25774,
+      "output": 927,
+      "stale": 0,
+      "weighted": 29482,
+      "wrong": 0
+    }
+  },
+  "regression/switch/00": {
+    "candidate": {
+      "blocked": 201,
+      "calls": 205,
+      "hits": 1094,
+      "input": 36275,
+      "output": 1329,
+      "stale": 0,
+      "weighted": 41591,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 201,
+      "calls": 203,
+      "hits": 1096,
+      "input": 35883,
+      "output": 1323,
+      "stale": 0,
+      "weighted": 41175,
+      "wrong": 0
+    }
+  },
+  "regression/switch/01": {
+    "candidate": {
+      "blocked": 230,
+      "calls": 190,
+      "hits": 1080,
+      "input": 33444,
+      "output": 1137,
+      "stale": 0,
+      "weighted": 37992,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 230,
+      "calls": 196,
+      "hits": 1074,
+      "input": 34542,
+      "output": 1163,
+      "stale": 0,
+      "weighted": 39194,
+      "wrong": 0
+    }
+  },
+  "regression/switch/02": {
+    "candidate": {
+      "blocked": 266,
+      "calls": 193,
+      "hits": 1041,
+      "input": 33834,
+      "output": 1155,
+      "stale": 0,
+      "weighted": 38454,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 266,
+      "calls": 191,
+      "hits": 1043,
+      "input": 33495,
+      "output": 1142,
+      "stale": 0,
+      "weighted": 38063,
+      "wrong": 0
+    }
+  },
+  "regression/switch/03": {
+    "candidate": {
+      "blocked": 382,
+      "calls": 172,
+      "hits": 946,
+      "input": 30450,
+      "output": 1077,
+      "stale": 0,
+      "weighted": 34758,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 382,
+      "calls": 173,
+      "hits": 945,
+      "input": 30619,
+      "output": 1083,
+      "stale": 0,
+      "weighted": 34951,
+      "wrong": 0
+    }
+  },
+  "regression/switch/04": {
+    "candidate": {
+      "blocked": 276,
+      "calls": 211,
+      "hits": 1013,
+      "input": 37343,
+      "output": 1388,
+      "stale": 0,
+      "weighted": 42895,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 276,
+      "calls": 210,
+      "hits": 1014,
+      "input": 37166,
+      "output": 1382,
+      "stale": 0,
+      "weighted": 42694,
+      "wrong": 0
+    }
+  },
+  "regression/switch/05": {
+    "candidate": {
+      "blocked": 82,
+      "calls": 197,
+      "hits": 1221,
+      "input": 34686,
+      "output": 1222,
+      "stale": 0,
+      "weighted": 39574,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 82,
+      "calls": 197,
+      "hits": 1221,
+      "input": 34685,
+      "output": 1222,
+      "stale": 0,
+      "weighted": 39573,
+      "wrong": 0
+    }
+  },
+  "regression/switch/06": {
+    "candidate": {
+      "blocked": 104,
+      "calls": 216,
+      "hits": 1180,
+      "input": 38009,
+      "output": 1287,
+      "stale": 0,
+      "weighted": 43157,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 104,
+      "calls": 217,
+      "hits": 1179,
+      "input": 38167,
+      "output": 1287,
+      "stale": 0,
+      "weighted": 43315,
+      "wrong": 0
+    }
+  },
+  "regression/switch/07": {
+    "candidate": {
+      "blocked": 280,
+      "calls": 191,
+      "hits": 1029,
+      "input": 33336,
+      "output": 1315,
+      "stale": 0,
+      "weighted": 38596,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 280,
+      "calls": 191,
+      "hits": 1029,
+      "input": 33333,
+      "output": 1325,
+      "stale": 0,
+      "weighted": 38633,
+      "wrong": 0
+    }
+  },
+  "transfer/changes/00": {
+    "candidate": {
+      "blocked": 255,
+      "calls": 416,
+      "hits": 829,
+      "input": 69647,
+      "output": 2039,
+      "stale": 0,
+      "weighted": 77803,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 255,
+      "calls": 416,
+      "hits": 829,
+      "input": 69647,
+      "output": 2039,
+      "stale": 0,
+      "weighted": 77803,
+      "wrong": 0
+    }
+  },
+  "transfer/changes/01": {
+    "candidate": {
+      "blocked": 205,
+      "calls": 415,
+      "hits": 880,
+      "input": 69786,
+      "output": 2125,
+      "stale": 0,
+      "weighted": 78286,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 205,
+      "calls": 414,
+      "hits": 881,
+      "input": 69623,
+      "output": 2119,
+      "stale": 0,
+      "weighted": 78099,
+      "wrong": 0
+    }
+  },
+  "transfer/changes/02": {
+    "candidate": {
+      "blocked": 245,
+      "calls": 406,
+      "hits": 849,
+      "input": 67891,
+      "output": 2289,
+      "stale": 0,
+      "weighted": 77047,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 245,
+      "calls": 406,
+      "hits": 849,
+      "input": 67891,
+      "output": 2289,
+      "stale": 0,
+      "weighted": 77047,
+      "wrong": 0
+    }
+  },
+  "transfer/changes/03": {
+    "candidate": {
+      "blocked": 227,
+      "calls": 438,
+      "hits": 835,
+      "input": 72957,
+      "output": 2332,
+      "stale": 0,
+      "weighted": 82285,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 227,
+      "calls": 438,
+      "hits": 835,
+      "input": 72957,
+      "output": 2332,
+      "stale": 0,
+      "weighted": 82285,
+      "wrong": 0
+    }
+  },
+  "transfer/changes/04": {
+    "candidate": {
+      "blocked": 211,
+      "calls": 421,
+      "hits": 868,
+      "input": 70755,
+      "output": 2231,
+      "stale": 0,
+      "weighted": 79679,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 211,
+      "calls": 421,
+      "hits": 868,
+      "input": 70755,
+      "output": 2231,
+      "stale": 0,
+      "weighted": 79679,
+      "wrong": 0
+    }
+  },
+  "transfer/changes/05": {
+    "candidate": {
+      "blocked": 196,
+      "calls": 422,
+      "hits": 882,
+      "input": 71093,
+      "output": 2467,
+      "stale": 0,
+      "weighted": 80961,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 196,
+      "calls": 422,
+      "hits": 882,
+      "input": 71093,
+      "output": 2467,
+      "stale": 0,
+      "weighted": 80961,
+      "wrong": 0
+    }
+  },
+  "transfer/changes/06": {
+    "candidate": {
+      "blocked": 242,
+      "calls": 390,
+      "hits": 868,
+      "input": 65046,
+      "output": 2242,
+      "stale": 0,
+      "weighted": 74014,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 242,
+      "calls": 390,
+      "hits": 868,
+      "input": 65046,
+      "output": 2242,
+      "stale": 0,
+      "weighted": 74014,
+      "wrong": 0
+    }
+  },
+  "transfer/changes/07": {
+    "candidate": {
+      "blocked": 241,
+      "calls": 413,
+      "hits": 846,
+      "input": 68604,
+      "output": 2322,
+      "stale": 0,
+      "weighted": 77892,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 241,
+      "calls": 413,
+      "hits": 846,
+      "input": 68604,
+      "output": 2322,
+      "stale": 0,
+      "weighted": 77892,
+      "wrong": 0
+    }
+  },
+  "transfer/flat/00": {
+    "candidate": {
+      "blocked": 138,
+      "calls": 1015,
+      "hits": 347,
+      "input": 167984,
+      "output": 5686,
+      "stale": 0,
+      "weighted": 190728,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 138,
+      "calls": 1015,
+      "hits": 347,
+      "input": 167984,
+      "output": 5686,
+      "stale": 0,
+      "weighted": 190728,
+      "wrong": 0
+    }
+  },
+  "transfer/flat/01": {
+    "candidate": {
+      "blocked": 109,
+      "calls": 1031,
+      "hits": 360,
+      "input": 173666,
+      "output": 5282,
+      "stale": 0,
+      "weighted": 194794,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 109,
+      "calls": 1031,
+      "hits": 360,
+      "input": 173666,
+      "output": 5282,
+      "stale": 0,
+      "weighted": 194794,
+      "wrong": 0
+    }
+  },
+  "transfer/flat/02": {
+    "candidate": {
+      "blocked": 132,
+      "calls": 1018,
+      "hits": 350,
+      "input": 172014,
+      "output": 5076,
+      "stale": 0,
+      "weighted": 192318,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 132,
+      "calls": 1018,
+      "hits": 350,
+      "input": 172014,
+      "output": 5076,
+      "stale": 0,
+      "weighted": 192318,
+      "wrong": 0
+    }
+  },
+  "transfer/flat/03": {
+    "candidate": {
+      "blocked": 138,
+      "calls": 1026,
+      "hits": 336,
+      "input": 172517,
+      "output": 5548,
+      "stale": 0,
+      "weighted": 194709,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 138,
+      "calls": 1026,
+      "hits": 336,
+      "input": 172517,
+      "output": 5548,
+      "stale": 0,
+      "weighted": 194709,
+      "wrong": 0
+    }
+  },
+  "transfer/flat/04": {
+    "candidate": {
+      "blocked": 85,
+      "calls": 1021,
+      "hits": 394,
+      "input": 169282,
+      "output": 5409,
+      "stale": 0,
+      "weighted": 190918,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 85,
+      "calls": 1021,
+      "hits": 394,
+      "input": 169282,
+      "output": 5409,
+      "stale": 0,
+      "weighted": 190918,
+      "wrong": 0
+    }
+  },
+  "transfer/flat/05": {
+    "candidate": {
+      "blocked": 249,
+      "calls": 888,
+      "hits": 363,
+      "input": 147226,
+      "output": 4444,
+      "stale": 0,
+      "weighted": 165002,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 249,
+      "calls": 888,
+      "hits": 363,
+      "input": 147227,
+      "output": 4444,
+      "stale": 0,
+      "weighted": 165003,
+      "wrong": 0
+    }
+  },
+  "transfer/flat/06": {
+    "candidate": {
+      "blocked": 172,
+      "calls": 983,
+      "hits": 345,
+      "input": 167246,
+      "output": 5031,
+      "stale": 0,
+      "weighted": 187370,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 172,
+      "calls": 983,
+      "hits": 345,
+      "input": 167246,
+      "output": 5031,
+      "stale": 0,
+      "weighted": 187370,
+      "wrong": 0
+    }
+  },
+  "transfer/flat/07": {
+    "candidate": {
+      "blocked": 111,
+      "calls": 1016,
+      "hits": 373,
+      "input": 169013,
+      "output": 5350,
+      "stale": 0,
+      "weighted": 190413,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 111,
+      "calls": 1016,
+      "hits": 373,
+      "input": 169013,
+      "output": 5350,
+      "stale": 0,
+      "weighted": 190413,
+      "wrong": 0
+    }
+  },
+  "transfer/stable/00": {
+    "candidate": {
+      "blocked": 154,
+      "calls": 163,
+      "hits": 1183,
+      "input": 27134,
+      "output": 778,
+      "stale": 0,
+      "weighted": 30246,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 154,
+      "calls": 162,
+      "hits": 1184,
+      "input": 26981,
+      "output": 775,
+      "stale": 0,
+      "weighted": 30081,
+      "wrong": 0
+    }
+  },
+  "transfer/stable/01": {
+    "candidate": {
+      "blocked": 314,
+      "calls": 149,
+      "hits": 1037,
+      "input": 24972,
+      "output": 804,
+      "stale": 0,
+      "weighted": 28188,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 314,
+      "calls": 147,
+      "hits": 1039,
+      "input": 24640,
+      "output": 798,
+      "stale": 0,
+      "weighted": 27832,
+      "wrong": 0
+    }
+  },
+  "transfer/stable/02": {
+    "candidate": {
+      "blocked": 155,
+      "calls": 147,
+      "hits": 1198,
+      "input": 24388,
+      "output": 768,
+      "stale": 0,
+      "weighted": 27460,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 155,
+      "calls": 147,
+      "hits": 1198,
+      "input": 24388,
+      "output": 768,
+      "stale": 0,
+      "weighted": 27460,
+      "wrong": 0
+    }
+  },
+  "transfer/stable/03": {
+    "candidate": {
+      "blocked": 305,
+      "calls": 159,
+      "hits": 1036,
+      "input": 26616,
+      "output": 864,
+      "stale": 0,
+      "weighted": 30072,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 305,
+      "calls": 159,
+      "hits": 1036,
+      "input": 26616,
+      "output": 864,
+      "stale": 0,
+      "weighted": 30072,
+      "wrong": 0
+    }
+  },
+  "transfer/stable/04": {
+    "candidate": {
+      "blocked": 198,
+      "calls": 170,
+      "hits": 1132,
+      "input": 28266,
+      "output": 851,
+      "stale": 0,
+      "weighted": 31670,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 198,
+      "calls": 169,
+      "hits": 1133,
+      "input": 28107,
+      "output": 845,
+      "stale": 0,
+      "weighted": 31487,
+      "wrong": 0
+    }
+  },
+  "transfer/stable/05": {
+    "candidate": {
+      "blocked": 98,
+      "calls": 175,
+      "hits": 1227,
+      "input": 30036,
+      "output": 984,
+      "stale": 0,
+      "weighted": 33972,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 98,
+      "calls": 174,
+      "hits": 1228,
+      "input": 29863,
+      "output": 981,
+      "stale": 0,
+      "weighted": 33787,
+      "wrong": 0
+    }
+  },
+  "transfer/stable/06": {
+    "candidate": {
+      "blocked": 202,
+      "calls": 189,
+      "hits": 1109,
+      "input": 31274,
+      "output": 1019,
+      "stale": 0,
+      "weighted": 35350,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 202,
+      "calls": 189,
+      "hits": 1109,
+      "input": 31277,
+      "output": 1015,
+      "stale": 0,
+      "weighted": 35337,
+      "wrong": 0
+    }
+  },
+  "transfer/stable/07": {
+    "candidate": {
+      "blocked": 299,
+      "calls": 175,
+      "hits": 1026,
+      "input": 28908,
+      "output": 957,
+      "stale": 0,
+      "weighted": 32736,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 299,
+      "calls": 175,
+      "hits": 1026,
+      "input": 28908,
+      "output": 957,
+      "stale": 0,
+      "weighted": 32736,
+      "wrong": 0
+    }
+  },
+  "transfer/switch/00": {
+    "candidate": {
+      "blocked": 158,
+      "calls": 229,
+      "hits": 1113,
+      "input": 38353,
+      "output": 1239,
+      "stale": 0,
+      "weighted": 43309,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 158,
+      "calls": 230,
+      "hits": 1112,
+      "input": 38543,
+      "output": 1241,
+      "stale": 0,
+      "weighted": 43507,
+      "wrong": 0
+    }
+  },
+  "transfer/switch/01": {
+    "candidate": {
+      "blocked": 133,
+      "calls": 216,
+      "hits": 1151,
+      "input": 36414,
+      "output": 1049,
+      "stale": 0,
+      "weighted": 40610,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 133,
+      "calls": 216,
+      "hits": 1151,
+      "input": 36418,
+      "output": 1048,
+      "stale": 0,
+      "weighted": 40610,
+      "wrong": 0
+    }
+  },
+  "transfer/switch/02": {
+    "candidate": {
+      "blocked": 250,
+      "calls": 191,
+      "hits": 1059,
+      "input": 31768,
+      "output": 1055,
+      "stale": 0,
+      "weighted": 35988,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 250,
+      "calls": 193,
+      "hits": 1057,
+      "input": 32119,
+      "output": 1078,
+      "stale": 0,
+      "weighted": 36431,
+      "wrong": 0
+    }
+  },
+  "transfer/switch/03": {
+    "candidate": {
+      "blocked": 203,
+      "calls": 242,
+      "hits": 1055,
+      "input": 40418,
+      "output": 1222,
+      "stale": 0,
+      "weighted": 45306,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 203,
+      "calls": 243,
+      "hits": 1054,
+      "input": 40562,
+      "output": 1230,
+      "stale": 0,
+      "weighted": 45482,
+      "wrong": 0
+    }
+  },
+  "transfer/switch/04": {
+    "candidate": {
+      "blocked": 198,
+      "calls": 204,
+      "hits": 1098,
+      "input": 33986,
+      "output": 1229,
+      "stale": 0,
+      "weighted": 38902,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 198,
+      "calls": 207,
+      "hits": 1095,
+      "input": 34455,
+      "output": 1250,
+      "stale": 0,
+      "weighted": 39455,
+      "wrong": 0
+    }
+  },
+  "transfer/switch/05": {
+    "candidate": {
+      "blocked": 172,
+      "calls": 208,
+      "hits": 1120,
+      "input": 35047,
+      "output": 1209,
+      "stale": 0,
+      "weighted": 39883,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 172,
+      "calls": 208,
+      "hits": 1120,
+      "input": 35047,
+      "output": 1209,
+      "stale": 0,
+      "weighted": 39883,
+      "wrong": 0
+    }
+  },
+  "transfer/switch/06": {
+    "candidate": {
+      "blocked": 326,
+      "calls": 198,
+      "hits": 976,
+      "input": 32598,
+      "output": 1165,
+      "stale": 0,
+      "weighted": 37258,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 326,
+      "calls": 198,
+      "hits": 976,
+      "input": 32598,
+      "output": 1165,
+      "stale": 0,
+      "weighted": 37258,
+      "wrong": 0
+    }
+  },
+  "transfer/switch/07": {
+    "candidate": {
+      "blocked": 177,
+      "calls": 227,
+      "hits": 1096,
+      "input": 37767,
+      "output": 1263,
+      "stale": 0,
+      "weighted": 42819,
+      "wrong": 0
+    },
+    "prior": {
+      "blocked": 177,
+      "calls": 227,
+      "hits": 1096,
+      "input": 37762,
+      "output": 1278,
+      "stale": 0,
+      "weighted": 42874,
+      "wrong": 0
+    }
+  }
+}

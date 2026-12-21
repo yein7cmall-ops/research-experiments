@@ -1,0 +1,32 @@
+{
+  "best": false,
+  "cfg": {
+    "c": 1.0,
+    "floor": 0.2,
+    "method": "relative",
+    "model": "linear",
+    "pool": "mix",
+    "word": false
+  },
+  "key": "49197eccefd0b296",
+  "metrics": {
+    "exact": 12,
+    "extra_cells": 0,
+    "good_write": 4,
+    "min_coverage": 0,
+    "missed": 12,
+    "n": 24,
+    "need": 16,
+    "omitted_cells": 36,
+    "unexpected": 0,
+    "unresolved": 9,
+    "utility": 6.75,
+    "write": 4,
+    "wrong_scope": 0,
+    "wrong_write": 0
+  },
+  "number": 11,
+  "predictions": "8e1070da951ebb1d5eb3defa1b42de27711270225e8d12e06f4c1bf5e839393f",
+  "reason": "调整联合分类器正则强度",
+  "seconds": 0.281
+}

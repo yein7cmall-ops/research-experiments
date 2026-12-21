@@ -1,0 +1,98 @@
+{
+  "cfg": {
+    "budget": 3000,
+    "k": 8,
+    "mode": "bm"
+  },
+  "key": "ed2d29f0203f",
+  "n": 238,
+  "number": 1,
+  "prediction": "3e281194aa1cc36c3ce1d44d81c062b4f6d8fcd6af81f8069fc7436ec0e77026",
+  "reused": 58,
+  "score": {
+    "cost": {
+      "capped": 1,
+      "empty": 0,
+      "input": 155475,
+      "output": 4219,
+      "requests": 238
+    },
+    "count": {
+      "Abs": {
+        "after": 3,
+        "knew_but_failed": 16,
+        "n": 25,
+        "pass_both": 0,
+        "prior": 16,
+        "rejected": 3,
+        "trivial": 3,
+        "truncated": 0
+      },
+      "Agg": {
+        "after": 0,
+        "knew_but_failed": 20,
+        "n": 20,
+        "pass_both": 0,
+        "prior": 20,
+        "rejected": 10,
+        "trivial": 0,
+        "truncated": 1
+      },
+      "Cas": {
+        "after": 14,
+        "knew_but_failed": 13,
+        "n": 34,
+        "pass_both": 1,
+        "prior": 14,
+        "rejected": 4,
+        "trivial": 13,
+        "truncated": 0
+      },
+      "Del": {
+        "after": 0,
+        "knew_but_failed": 12,
+        "n": 20,
+        "pass_both": 0,
+        "prior": 12,
+        "rejected": 0,
+        "trivial": 0,
+        "truncated": 0
+      },
+      "ER": {
+        "after": 20,
+        "knew_but_failed": 0,
+        "n": 20,
+        "pass_both": 20,
+        "prior": 20,
+        "rejected": 0,
+        "trivial": 0,
+        "truncated": 0
+      },
+      "Tr": {
+        "after": 8,
+        "knew_but_failed": 12,
+        "n": 20,
+        "pass_both": 8,
+        "prior": 20,
+        "rejected": 1,
+        "trivial": 0,
+        "truncated": 0
+      }
+    },
+    "macro": 0.23823529411764707,
+    "n_after": 139,
+    "n_episodes": 20,
+    "n_total": 238,
+    "rates": {
+      "Abs": 0.0,
+      "Agg": 0.0,
+      "Cas": 0.029411764705882353,
+      "Del": 0.0,
+      "ER": 1.0,
+      "Tr": 0.4
+    }
+  },
+  "split": "dev",
+  "when": "2026-12-13T18:07:46+09:00",
+  "why": "先完成固定基准和第一条时序方案"
+}

@@ -1,0 +1,164 @@
+{
+  "ci": [
+    0.33674568965517243,
+    0.36584051724137934
+  ],
+  "delta": 0.35129310344827586,
+  "leader": "scope",
+  "methods": {
+    "last": {
+      "all": {
+        "both": 1234,
+        "correct": 2636,
+        "n": 3712,
+        "pairs": 1856,
+        "stale": 34
+      },
+      "en": {
+        "both": 617,
+        "correct": 1318,
+        "n": 1856,
+        "pairs": 928,
+        "stale": 17
+      },
+      "task0": {
+        "both": 380,
+        "correct": 808,
+        "n": 860,
+        "pairs": 430,
+        "stale": 12
+      },
+      "task1": {
+        "both": 0,
+        "correct": 2,
+        "n": 904,
+        "pairs": 452,
+        "stale": 0
+      },
+      "task2": {
+        "both": 436,
+        "correct": 930,
+        "n": 992,
+        "pairs": 496,
+        "stale": 8
+      },
+      "task3": {
+        "both": 418,
+        "correct": 896,
+        "n": 956,
+        "pairs": 478,
+        "stale": 14
+      },
+      "zh": {
+        "both": 617,
+        "correct": 1318,
+        "n": 1856,
+        "pairs": 928,
+        "stale": 17
+      }
+    },
+    "prior": {
+      "all": {
+        "both": 418,
+        "correct": 2178,
+        "n": 3712,
+        "pairs": 1856,
+        "stale": 28
+      },
+      "en": {
+        "both": 209,
+        "correct": 1089,
+        "n": 1856,
+        "pairs": 928,
+        "stale": 14
+      },
+      "task0": {
+        "both": 0,
+        "correct": 402,
+        "n": 860,
+        "pairs": 430,
+        "stale": 8
+      },
+      "task1": {
+        "both": 0,
+        "correct": 424,
+        "n": 904,
+        "pairs": 452,
+        "stale": 2
+      },
+      "task2": {
+        "both": 0,
+        "correct": 456,
+        "n": 992,
+        "pairs": 496,
+        "stale": 4
+      },
+      "task3": {
+        "both": 418,
+        "correct": 896,
+        "n": 956,
+        "pairs": 478,
+        "stale": 14
+      },
+      "zh": {
+        "both": 209,
+        "correct": 1089,
+        "n": 1856,
+        "pairs": 928,
+        "stale": 14
+      }
+    },
+    "scope": {
+      "all": {
+        "both": 1630,
+        "correct": 3482,
+        "n": 3712,
+        "pairs": 1856,
+        "stale": 44
+      },
+      "en": {
+        "both": 815,
+        "correct": 1741,
+        "n": 1856,
+        "pairs": 928,
+        "stale": 22
+      },
+      "task0": {
+        "both": 380,
+        "correct": 808,
+        "n": 860,
+        "pairs": 430,
+        "stale": 12
+      },
+      "task1": {
+        "both": 396,
+        "correct": 848,
+        "n": 904,
+        "pairs": 452,
+        "stale": 10
+      },
+      "task2": {
+        "both": 436,
+        "correct": 930,
+        "n": 992,
+        "pairs": 496,
+        "stale": 8
+      },
+      "task3": {
+        "both": 418,
+        "correct": 896,
+        "n": 956,
+        "pairs": 478,
+        "stale": 14
+      },
+      "zh": {
+        "both": 815,
+        "correct": 1741,
+        "n": 1856,
+        "pairs": 928,
+        "stale": 22
+      }
+    }
+  },
+  "seal": "5522f683cda0113f950dabda212742c35ac0abe1af7b18dc7e8b05262510ccf3"
+}

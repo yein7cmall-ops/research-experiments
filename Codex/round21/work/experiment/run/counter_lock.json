@@ -1,0 +1,9 @@
+{
+  "before": "955297185d4f5f8a3932f348386fc80ff35adb0a38d964e10d4697aab7a45aa7",
+  "description": "Exploratory, after noticing an old assumption persisted. Same revise code, empty old guess or alternative speculative old guess, same subsequent turn. Also one common conversational system message in the original 2B. No edited answers or learning from model scores.",
+  "driver": "d433fab02b920ef8da3ddbe1d6c9898a72baa25674f5bd6e8ba430f4eb45e4f2",
+  "live": "1c1e17c5b9f3af4eb15035d23306bfe2c5c560c2cf0602ecc1a1d43f09aee579",
+  "m": "2c890213e851fac02423f850481afe1a7e64663f6167de88460903d1ff14bceb",
+  "more": "2b5d57fbd2aefd038bbc3cc618dcd859f4a19fd3e5b3296e0fb3ba6ef38a28cb",
+  "raw": "fadd291799974608d717b73eaace80607791782ddd7b3ae074fbd56fd69121d7"
+}

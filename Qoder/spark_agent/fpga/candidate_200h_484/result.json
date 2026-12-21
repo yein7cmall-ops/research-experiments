@@ -1,0 +1,49 @@
+{
+  "inputs": {
+    "spark_top.v": "93a1ac8ed3ea4bb237152224242310a51979346fdf96fe97871314d9bf9d7967",
+    "spark_top.fdc": "495533d496580df134b97b638239efad7e5b1956cf6c6904bba1f2557ef5b6d4",
+    "build.tcl": "4d4dd1196470a4fc3fefba70927311079fb50b159f4a3dfe50ddb0fa4f7b20f8"
+  },
+  "exit": 0,
+  "errors": [],
+  "completed": [
+    "Executing : add_design C:/temp/spark_200h_2319/flow_z0_5qa1l/spark_top.v successfully.",
+    "Executing : add_constraint C:/temp/spark_200h_2319/flow_z0_5qa1l/spark_top.fdc successfully.",
+    "Executing : set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB484 successfully.",
+    "Executing : .rtl_analyze -work work -include_path {C:/temp/spark_200h_2319/flow_z0_5qa1l} C:/temp/spark_200h_2319/flow_z0_5qa1l/spark_top.v successfully.",
+    "Executing : rtl-analyze successfully. Time elapsed: 1.268s wall, 0.000s user + 0.000s system = 0.000s CPU (n/a%)",
+    "Executing : rtl-elaborate successfully. Time elapsed: 0.029s wall, 0.016s user + 0.016s system = 0.031s CPU (109.0%)",
+    "Executing : rtl-prep successfully. Time elapsed: 0.049s wall, 0.047s user + 0.000s system = 0.047s CPU (95.7%)",
+    "Executing : DFF-inference successfully.",
+    "Executing : rtl-infer successfully. Time elapsed: 1.093s wall, 0.703s user + 0.297s system = 1.000s CPU (91.5%)",
+    "Executing : rtl-control-opt successfully. Time elapsed: 0.007s wall, 0.000s user + 0.000s system = 0.000s CPU (n/a%)",
+    "Executing : rtl-data-opt successfully. Time elapsed: 0.051s wall, 0.031s user + 0.000s system = 0.031s CPU (61.3%)",
+    "Executing : FSM inference successfully. Time elapsed: 0.006s wall, 0.016s user + 0.000s system = 0.016s CPU (267.4%)",
+    "Executing : sdm2adm successfully. Time elapsed: 0.107s wall, 0.094s user + 0.000s system = 0.094s CPU (87.6%)",
+    "Executing : compile -top_module spark_top successfully.",
+    "Executing : get_ports clk successfully.",
+    "Executing : create_clock -name sys_clk [get_ports clk] -period 20.000 -waveform {0.000 5.000} successfully.",
+    "Executing : pre-mapping successfully. Time elapsed: 0.528s wall, 0.578s user + 0.234s system = 0.812s CPU (153.8%)",
+    "Executing : mod-gen successfully. Time elapsed: 1.572s wall, 1.656s user + 0.297s system = 1.953s CPU (124.3%)",
+    "Executing : logic-optimization successfully. Time elapsed: 7.853s wall, 5.391s user + 1.734s system = 7.125s CPU (90.7%)",
+    "Executing : tech-mapping phase 1 successfully. Time elapsed: 0.423s wall, 0.391s user + 0.000s system = 0.391s CPU (92.4%)",
+    "Executing : tech-mapping phase 2 successfully. Time elapsed: 5.148s wall, 5.078s user + 0.344s system = 5.422s CPU (105.3%)",
+    "Executing : tech-optimization successfully. Time elapsed: 2.162s wall, 2.328s user + 0.234s system = 2.562s CPU (118.5%)",
+    "Executing : phys-optimization successfully. Time elapsed: 0.000s wall, 0.000s user + 0.000s system = 0.000s CPU (n/a%)",
+    "Executing : restore-hierarchy successfully. Time elapsed: 0.903s wall, 0.875s user + 0.000s system = 0.875s CPU (96.9%)",
+    "Executing : synthesize -ads -selected_syn_tool_opt 2 successfully.",
+    "Executing : dev_map successfully.",
+    "Executing : pnr successfully.",
+    "Executing : report_timing successfully.",
+    "Executing : gen_bit_stream successfully."
+  ],
+  "candidate": true,
+  "programmed": false,
+  "bitstreams": [
+    {
+      "name": "generate_bitstream\\spark_top.sbit",
+      "size": 9188552,
+      "sha256": "3be032b677ce9590108afb9f7c342727ace4edb60818b3d9ce2e9d6c62cb4e7b"
+    }
+  ]
+}

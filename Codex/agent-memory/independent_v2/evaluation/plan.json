@@ -1,0 +1,14 @@
+{
+  "protocol": "a830f12a9cfb6c406ef7ad57382739b98ccc50fa58ac13ce781af824f9571d4d",
+  "data": {
+    "dialogues": "e60d697ae799d9d4bd671156d2fc00f74128b3e2dc9b365f10ebebba3c94e40e",
+    "questions": "a7574822770f02f8a42975cac854f8f380801cfe9703df973c673493a0c07197",
+    "profiles": "ad50beba98836bcd3b020b7b89abd2dfa0756f73f7a6ad746431bea457f05cf9"
+  },
+  "source": "e8b7a3cb0b19f4c6354d86b98a23cde021696f02",
+  "prompts": 874,
+  "queries": 712,
+  "views": "bdf0573d701c4895e85009e2cc0f7848e656f1f9e0871b27650248b12b40fd9a",
+  "actions": "87f7f4d5c1ef2b8d95eb4783f30a3ecdc3256accf8305a87c0125b928c34752b",
+  "queue": "4c27c642ae451ffe0f4b85fe23df1fc116a9abfef1ac1b2e85b02b0965a5bc9f"
+}

@@ -1,0 +1,15 @@
+{
+  "cfg": {
+    "budget": 3000,
+    "k": 8,
+    "mode": "bm"
+  },
+  "key": "ed2d29f0203f",
+  "n": 930,
+  "number": 1,
+  "prediction": "8f61ed1efc25b566dabe39bce49d18842843c75fb2db7e19e3d9c7e8e7a231e9",
+  "reused": 216,
+  "split": "hold",
+  "when": "2026-12-13T18:53:31+09:00",
+  "why": "冻结的独立外测"
+}

@@ -1,0 +1,31 @@
+{
+  "best": null,
+  "checkpoints": [
+    {
+      "bytes": 1183390235,
+      "created_at": "2026-11-12T13:28:29.374382+00:00",
+      "elapsed_seconds": 600.5,
+      "filename": "step_000000263.pt",
+      "is_best": false,
+      "sha256": "64eb13d1c3dd68db251303a02bc6ef06745cbef9e581dd8d4d95a29ad5fbe80b",
+      "step": 263,
+      "target_tokens": 8613776
+    },
+    {
+      "bytes": 1183390299,
+      "created_at": "2026-11-12T13:30:06.730981+00:00",
+      "elapsed_seconds": 698.2340000001714,
+      "filename": "step_000000306.pt",
+      "is_best": false,
+      "sha256": "a9c5cdf8700e735ba7b600707aa75cd8ea994bf200adce30534b2ded74465903",
+      "step": 306,
+      "target_tokens": 10030300
+    }
+  ],
+  "last": "step_000000306.pt",
+  "prev": "step_000000263.pt",
+  "project": "rsi-baseline-0.1b",
+  "schema_version": 1,
+  "updated_at": "2026-11-12T13:30:06.730981+00:00",
+  "version": 1
+}

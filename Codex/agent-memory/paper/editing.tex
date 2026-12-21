@@ -1,0 +1,46 @@
+\subsection{Corrections and the cost of inference}
+To preserve the post-edit answer key, we construct a prior history and restore the released text. On 72 knowledge-update questions we first remove an annotated exchange from the later-position evidence session. On an overlapping subset of 68 we substitute an exchange from the earlier-position session before restoring the original. On 398 other questions we restore a randomly omitted exchange. Labels locate the targeted edits. The reader and ranker receive no labels. One of the 72 evidence pairs is reversed in timestamp order. Earlier and later refer to positions in the release.
+
+Direct tracking missed 10 dense and 18 hybrid input changes across the 538 edits. Unlike pure deletion, insertion can move the edited session up. Both incremental encoding policies agreed with full reconstruction on session membership, selected exchange and rendered input for every edit and both retrievers. Cached exchange scores differed from fresh cosines by up to about $1.2\times10^{-7}$, a potential problem near ties.
+
+\begin{table}[ht]
+\centering\small
+\caption{Measured post-edit BGE work over 538 probes. All arms reuse the query vector. Tokens exclude padding. Time includes tokenization, batching and vector transfer, with one local run per arm.}
+\label{tab:encode}
+\smallskip
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Repair scope & Exchanges & Forward batches & Input tokens & Seconds\\
+\midrule
+Whole collection & 133,472 & 1,074 & 31,088,269 & 198.615\\
+Edited session & 3,290 & 68 & 762,736 & 5.553\\
+Missing exchanges & 538 & 68 & 127,676 & 3.394\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+Exchange reuse reduced nonpadding inputs by 83.26\% relative to session reuse, and cumulative encoder time by 38.87\% (Table~\ref{tab:encode}). Both ran 68 batches. The initial encoding pass used 30,992,833 tokens and is excluded. Cache granularity explains these savings. We have no evidence of further encoder savings over an equally fine-grained cache.
+
+\paragraph{Does the reader's answer change?}
+For the 72 restorations, revalidating the hybrid view improved normalized short-answer exact match from 34 to 39, with five gains and no losses (two-sided exact McNemar $p=0.0625$). Both policies matched 37 of 68 references on the overlapping replacements. In a deliberately selected set of eight histories with indirect deletion effects, six of eight indirect prompt changes altered the Qwen response. Across three interventions per history, selective repair matched all 24 fresh outputs. It independently regenerated 16 changed prompts and reused the original answer on eight stable prompts. Selective repair and full-prompt caching each used 28,995 input plus output tokens against 43,689 without caching, excluding 14,694 tokens of initial generation. The selected cases cannot estimate the incidence of answer changes across all histories.
+
+\input{decoder.tex}
+
+\subsection{Selective forgetting with alternative support}
+\label{sec:forget}
+A source can support multiple facts. On Bemula \cite{xie2026bemula}, we reserve four synthetic dialogues for development and report 129 requests across the remaining 46. A fact is supported if a live utterance directly records it or its listed parent facts are all supported. Each derived fact here has at most one listed conjunction of parents. At the end of each dialogue we count distinct target facts, deduplicated within that dialogue. Of 250 targets, 249 have support in the control. We count collateral loss when a non-target fact loses all direct support.
+
+\begin{figure}[ht]
+\centering\includegraphics[width=\linewidth]{support.pdf}
+\caption{Loss of annotated support after requests. BM25 uses request text and removes up to three utterances. The other four approaches have privileged links. The star marks a post-hoc exploratory policy. The two scales have different denominators.}
+\label{fig:support}
+\end{figure}
+
+Direct links leave 11 supported targets. Removing all known ancestor sources eliminates all 249, at a cost of 32 unrelated facts (Figure~\ref{fig:support}). After observing these results we explored a smaller intervention. For each request, enumerate inclusion-minimal sets of observed utterances whose removal breaks every annotated path to every target. Among feasible choices, minimize in order the number of other recorded facts losing all support, utterances removed, then positions in dataset order. This per-request objective counts remaining derivations. The final collateral metric counts direct links only. The prefix decision uses no future requests. It matched an independent exhaustive check over 2,296 candidate subsets for all 135 requests including development. It removed 723 utterances versus 750 for ancestor deletion, losing 17 unrelated facts. Exhaustive search can be exponential. Annotations give this procedure information a deployed text-only assistant might lack.
+\paragraph{Finding sources from the request alone.}
+In an exploratory comparison, BM25, BGE and reciprocal rank fusion each removed 387 utterances with a cap of three per request. They respectively blocked 62, 44 and 56 of the 249 supported targets and lost direct support for 22, 52 and 32 unrelated facts. Increasing the fusion cap to 20 blocked 159 targets while losing 327 unrelated facts. Appendix~\ref{app:source} compares nine source selection policies and separates the effect of ranking from the removal budget. On reset prefixes, even a selector with all source annotations could block only 110 of 250 supported request--target pairs under a three-utterance cap.
+
+\input{forget_reader.tex}
+
+\paragraph{Multi-step updates on another corpus.}
+On 80 held-out MEME episodes \cite{meme}, a rule-based reader uses the released grammar and generic domain dependencies. We require correct answers before and after each cascade, invalidation or explicit removal. One-hop propagation scored 202/306 and dependency closure scored 271/306 (difference 22.55 percentage points, 95\% episode bootstrap interval 18.60--26.05). All 69 additional successes occurred on two-hop questions. The final state agreed with a fresh evaluation in all 80 episodes. With filler the paired scores were 270/306 at 32k and 66/75 on the smaller 128k subset, against 271/306 and 66/75 on the same unpadded questions. These overlapping variants test the symbolic reader under distraction. They are not independent replications or official judged scores.

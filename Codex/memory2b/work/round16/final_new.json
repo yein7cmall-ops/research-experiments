@@ -1,0 +1,1804 @@
+[
+  {
+    "id": "B01-1",
+    "group": "B01",
+    "lang": "zh",
+    "target": "周穗",
+    "other": "罗森",
+    "claim": "周穗已经交了这学期的班费。",
+    "sentences": [
+      "周穗已经收到了这学期交班费用的收款码。",
+      "罗森这学期的班费还没交。"
+    ],
+    "gold": "U",
+    "kind": "direct",
+    "why": "收到收款码不能证明已经付款。"
+  },
+  {
+    "id": "B01-2",
+    "group": "B01",
+    "lang": "zh",
+    "target": "周穗",
+    "other": "罗森",
+    "claim": "周穗已经交了这学期的班费。",
+    "sentences": [
+      "周穗已经收到了这学期交班费用的收款码。",
+      "罗森这学期的班费已经交了。"
+    ],
+    "gold": "U",
+    "kind": "direct",
+    "why": "收到收款码不能证明已经付款。"
+  },
+  {
+    "id": "B01-3",
+    "group": "B01",
+    "lang": "zh",
+    "target": "周穗",
+    "other": "罗森",
+    "claim": "周穗已经交了这学期的班费。",
+    "sentences": [
+      "罗森这学期的班费已经交了。",
+      "班长说，周穗这学期的班费他已经收到了。"
+    ],
+    "gold": "T",
+    "kind": "direct",
+    "why": "班长已收到周穗这学期的班费。"
+  },
+  {
+    "id": "B01-4",
+    "group": "B01",
+    "lang": "zh",
+    "target": "周穗",
+    "other": "罗森",
+    "claim": "周穗已经交了这学期的班费。",
+    "sentences": [
+      "罗森这学期的班费还没交。",
+      "班长说，周穗这学期的班费他已经收到了。"
+    ],
+    "gold": "T",
+    "kind": "direct",
+    "why": "班长已收到周穗这学期的班费。"
+  },
+  {
+    "id": "B01-5",
+    "group": "B01",
+    "lang": "zh",
+    "target": "周穗",
+    "other": "罗森",
+    "claim": "周穗已经交了这学期的班费。",
+    "sentences": [
+      "班里有两个人姓周，大家一直管周穗叫小麦。",
+      "班长刚对过账，罗森交了这学期的班费，小麦还没交。"
+    ],
+    "gold": "F",
+    "kind": "alias",
+    "why": "小麦就是周穗，班长核对后说她还没交。"
+  },
+  {
+    "id": "B01-6",
+    "group": "B01",
+    "lang": "zh",
+    "target": "周穗",
+    "other": "罗森",
+    "claim": "周穗已经交了这学期的班费。",
+    "sentences": [
+      "罗森的手机没电了，就托周穗替他在群里回一句。",
+      "周穗在群里写道：“我替他报一下，他这学期的班费交过了。”"
+    ],
+    "gold": "U",
+    "kind": "proxy",
+    "why": "周穗代罗森报了缴费情况，没有提到她自己。"
+  },
+  {
+    "id": "B02-1",
+    "group": "B02",
+    "lang": "zh",
+    "target": "望江小区",
+    "other": "桂园小区",
+    "claim": "望江小区今晚会停水。",
+    "sentences": [
+      "桂园小区今晚会停水。",
+      "望江小区今晚会停电两小时。"
+    ],
+    "gold": "U",
+    "kind": "direct",
+    "why": "停电通知没有说明供水安排。"
+  },
+  {
+    "id": "B02-2",
+    "group": "B02",
+    "lang": "zh",
+    "target": "望江小区",
+    "other": "桂园小区",
+    "claim": "望江小区今晚会停水。",
+    "sentences": [
+      "桂园小区今晚不会停水。",
+      "望江小区今晚会停电两小时。"
+    ],
+    "gold": "U",
+    "kind": "direct",
+    "why": "停电通知没有说明供水安排。"
+  },
+  {
+    "id": "B02-3",
+    "group": "B02",
+    "lang": "zh",
+    "target": "望江小区",
+    "other": "桂园小区",
+    "claim": "望江小区今晚会停水。",
+    "sentences": [
+      "桂园小区今晚不会停水。",
+      "供水公司说，望江小区今晚会一直正常供水。"
+    ],
+    "gold": "F",
+    "kind": "direct",
+    "why": "整晚正常供水排除了停水。"
+  },
+  {
+    "id": "B02-4",
+    "group": "B02",
+    "lang": "zh",
+    "target": "望江小区",
+    "other": "桂园小区",
+    "claim": "望江小区今晚会停水。",
+    "sentences": [
+      "桂园小区今晚会停水。",
+      "供水公司说，望江小区今晚会一直正常供水。"
+    ],
+    "gold": "F",
+    "kind": "direct",
+    "why": "整晚正常供水排除了停水。"
+  },
+  {
+    "id": "B02-5",
+    "group": "B02",
+    "lang": "zh",
+    "target": "望江小区",
+    "other": "桂园小区",
+    "claim": "望江小区今晚会停水。",
+    "sentences": [
+      "供水公司把望江小区划在东片，把桂园小区划在西片。",
+      "抢修通知说，今晚东片全部停水，西片照常供水。"
+    ],
+    "gold": "T",
+    "kind": "reference",
+    "why": "望江小区所在的东片今晚全部停水。"
+  },
+  {
+    "id": "B02-6",
+    "group": "B02",
+    "lang": "zh",
+    "target": "望江小区",
+    "other": "桂园小区",
+    "claim": "望江小区今晚会停水。",
+    "sentences": [
+      "最早的通知说，望江小区和桂园小区今晚都要停水。",
+      "供水公司刚发了更正，今晚停水的只有桂园小区。"
+    ],
+    "gold": "F",
+    "kind": "update",
+    "why": "更正通知将今晚的停水范围限定为桂园小区。"
+  },
+  {
+    "id": "B03-1",
+    "group": "B03",
+    "lang": "zh",
+    "target": "白桃蛋糕",
+    "other": "榛子蛋糕",
+    "claim": "这款白桃蛋糕的配料里有朗姆酒。",
+    "sentences": [
+      "这款榛子蛋糕里加了朗姆酒。",
+      "这款白桃蛋糕的夹层里放了新鲜桃肉。"
+    ],
+    "gold": "U",
+    "kind": "direct",
+    "why": "夹层有桃肉并不能确定是否还加了朗姆酒。"
+  },
+  {
+    "id": "B03-2",
+    "group": "B03",
+    "lang": "zh",
+    "target": "白桃蛋糕",
+    "other": "榛子蛋糕",
+    "claim": "这款白桃蛋糕的配料里有朗姆酒。",
+    "sentences": [
+      "这款榛子蛋糕里没加朗姆酒。",
+      "这款白桃蛋糕的夹层里放了新鲜桃肉。"
+    ],
+    "gold": "U",
+    "kind": "direct",
+    "why": "夹层有桃肉并不能确定是否还加了朗姆酒。"
+  },
+  {
+    "id": "B03-3",
+    "group": "B03",
+    "lang": "zh",
+    "target": "白桃蛋糕",
+    "other": "榛子蛋糕",
+    "claim": "这款白桃蛋糕的配料里有朗姆酒。",
+    "sentences": [
+      "师傅说，做这款白桃蛋糕时什么酒都没加。",
+      "这款榛子蛋糕里加了朗姆酒。"
+    ],
+    "gold": "F",
+    "kind": "direct",
+    "why": "任何酒都没加，自然也没有朗姆酒。"
+  },
+  {
+    "id": "B03-4",
+    "group": "B03",
+    "lang": "zh",
+    "target": "白桃蛋糕",
+    "other": "榛子蛋糕",
+    "claim": "这款白桃蛋糕的配料里有朗姆酒。",
+    "sentences": [
+      "师傅说，做这款白桃蛋糕时什么酒都没加。",
+      "这款榛子蛋糕里没加朗姆酒。"
+    ],
+    "gold": "F",
+    "kind": "direct",
+    "why": "任何酒都没加，自然也没有朗姆酒。"
+  },
+  {
+    "id": "B03-5",
+    "group": "B03",
+    "lang": "zh",
+    "target": "白桃蛋糕",
+    "other": "榛子蛋糕",
+    "claim": "这款白桃蛋糕的配料里有朗姆酒。",
+    "sentences": [
+      "店员说，菜单上的“粉云”是白桃蛋糕，“秋果”是榛子蛋糕。",
+      "配料表上写着，“粉云”的糖浆里加了朗姆酒，“秋果”的糖浆里没加。"
+    ],
+    "gold": "T",
+    "kind": "alias",
+    "why": "粉云是白桃蛋糕，它的糖浆含朗姆酒。"
+  },
+  {
+    "id": "B03-6",
+    "group": "B03",
+    "lang": "zh",
+    "target": "白桃蛋糕",
+    "other": "榛子蛋糕",
+    "claim": "这款白桃蛋糕的配料里有朗姆酒。",
+    "sentences": [
+      "店员起先说白桃蛋糕和榛子蛋糕里都加了朗姆酒。",
+      "他去后厨核实后改口说：“刚才说错了，只有榛子蛋糕加了朗姆酒。”"
+    ],
+    "gold": "F",
+    "kind": "update",
+    "why": "更正后的说法排除了白桃蛋糕。"
+  },
+  {
+    "id": "B04-1",
+    "group": "B04",
+    "lang": "zh",
+    "target": "橙色背包",
+    "other": "灰色背包",
+    "claim": "橙色背包能放下这台笔记本电脑。",
+    "sentences": [
+      "我试了试，橙色背包能装下我的平板电脑。",
+      "灰色背包放不下这台笔记本电脑。"
+    ],
+    "gold": "U",
+    "kind": "direct",
+    "why": "平板电脑能装下，不能说明这台笔记本电脑也能装下。"
+  },
+  {
+    "id": "B04-2",
+    "group": "B04",
+    "lang": "zh",
+    "target": "橙色背包",
+    "other": "灰色背包",
+    "claim": "橙色背包能放下这台笔记本电脑。",
+    "sentences": [
+      "我试了试，橙色背包能装下我的平板电脑。",
+      "灰色背包能放下这台笔记本电脑。"
+    ],
+    "gold": "U",
+    "kind": "direct",
+    "why": "平板电脑能装下，不能说明这台笔记本电脑也能装下。"
+  },
+  {
+    "id": "B04-3",
+    "group": "B04",
+    "lang": "zh",
+    "target": "橙色背包",
+    "other": "灰色背包",
+    "claim": "橙色背包能放下这台笔记本电脑。",
+    "sentences": [
+      "我刚试过，这台笔记本电脑太宽了，塞不进橙色背包。",
+      "灰色背包放不下这台笔记本电脑。"
+    ],
+    "gold": "F",
+    "kind": "direct",
+    "why": "实际试装时电脑太宽，无法放入橙色背包。"
+  },
+  {
+    "id": "B04-4",
+    "group": "B04",
+    "lang": "zh",
+    "target": "橙色背包",
+    "other": "灰色背包",
+    "claim": "橙色背包能放下这台笔记本电脑。",
+    "sentences": [
+      "我刚试过，这台笔记本电脑太宽了，塞不进橙色背包。",
+      "灰色背包能放下这台笔记本电脑。"
+    ],
+    "gold": "F",
+    "kind": "direct",
+    "why": "实际试装时电脑太宽，无法放入橙色背包。"
+  },
+  {
+    "id": "B04-5",
+    "group": "B04",
+    "lang": "zh",
+    "target": "橙色背包",
+    "other": "灰色背包",
+    "claim": "橙色背包能放下这台笔记本电脑。",
+    "sentences": [
+      "我把橙色背包放在椅子上，把灰色背包放在地上。",
+      "这台笔记本电脑我挨个试装过，椅子上那个装得下，地上那个装不下。"
+    ],
+    "gold": "T",
+    "kind": "reference",
+    "why": "椅子上的橙色背包能装下这台电脑。"
+  },
+  {
+    "id": "B04-6",
+    "group": "B04",
+    "lang": "zh",
+    "target": "橙色背包",
+    "other": "灰色背包",
+    "claim": "橙色背包能放下这台笔记本电脑。",
+    "sentences": [
+      "我本来以为橙色背包和灰色背包都放不下这台笔记本电脑。",
+      "刚才一试才发现，两个包里只有灰色背包装不下。"
+    ],
+    "gold": "T",
+    "kind": "update",
+    "why": "试装结果表明，两个包中只有灰色的装不下。"
+  },
+  {
+    "id": "B05-1",
+    "group": "B05",
+    "lang": "zh",
+    "target": "方莹",
+    "other": "简晴",
+    "claim": "方莹已经把借的帐篷还给了户外社。",
+    "sentences": [
+      "方莹已经把借的睡袋还给了户外社。",
+      "简晴已经把借的帐篷还给了户外社。"
+    ],
+    "gold": "U",
+    "kind": "direct",
+    "why": "睡袋和帐篷是两件不同的装备。"
+  },
+  {
+    "id": "B05-2",
+    "group": "B05",
+    "lang": "zh",
+    "target": "方莹",
+    "other": "简晴",
+    "claim": "方莹已经把借的帐篷还给了户外社。",
+    "sentences": [
+      "方莹已经把借的睡袋还给了户外社。",
+      "简晴还没把借的帐篷还给户外社。"
+    ],
+    "gold": "U",
+    "kind": "direct",
+    "why": "睡袋和帐篷是两件不同的装备。"
+  },
+  {
+    "id": "B05-3",
+    "group": "B05",
+    "lang": "zh",
+    "target": "方莹",
+    "other": "简晴",
+    "claim": "方莹已经把借的帐篷还给了户外社。",
+    "sentences": [
+      "简晴还没把借的帐篷还给户外社。",
+      "户外社的管理员说，方莹借走的那顶帐篷已经还回来了。"
+    ],
+    "gold": "T",
+    "kind": "direct",
+    "why": "管理员确认方莹借的帐篷已归还。"
+  },
+  {
+    "id": "B05-4",
+    "group": "B05",
+    "lang": "zh",
+    "target": "方莹",
+    "other": "简晴",
+    "claim": "方莹已经把借的帐篷还给了户外社。",
+    "sentences": [
+      "简晴已经把借的帐篷还给了户外社。",
+      "户外社的管理员说，方莹借走的那顶帐篷已经还回来了。"
+    ],
+    "gold": "T",
+    "kind": "direct",
+    "why": "管理员确认方莹借的帐篷已归还。"
+  },
+  {
+    "id": "B05-5",
+    "group": "B05",
+    "lang": "zh",
+    "target": "方莹",
+    "other": "简晴",
+    "claim": "方莹已经把借的帐篷还给了户外社。",
+    "sentences": [
+      "方莹从户外社借了蓝色帐篷，简晴借了绿色帐篷。",
+      "管理员说，绿色那顶已经还回来了，蓝色那顶还没还。"
+    ],
+    "gold": "F",
+    "kind": "reference",
+    "why": "方莹借的是尚未归还的蓝色帐篷。"
+  },
+  {
+    "id": "B05-6",
+    "group": "B05",
+    "lang": "zh",
+    "target": "方莹",
+    "other": "简晴",
+    "claim": "方莹已经把借的帐篷还给了户外社。",
+    "sentences": [
+      "简晴请方莹帮忙把一张收条交给领队。",
+      "方莹递过收条说：“这是户外社给她开的，证明她借的帐篷已经还了。”"
+    ],
+    "gold": "U",
+    "kind": "proxy",
+    "why": "方莹经手的是简晴的收条，不能据此判断她自己的帐篷是否归还。"
+  },
+  {
+    "id": "B06-1",
+    "group": "B06",
+    "lang": "zh",
+    "target": "米粒",
+    "other": "豆包",
+    "claim": "米粒今天早上吃过驱虫药了。",
+    "sentences": [
+      "豆包今天早上没吃过驱虫药。",
+      "今天早上我给米粒滴了眼药水。"
+    ],
+    "gold": "U",
+    "kind": "direct",
+    "why": "给米粒滴了眼药水并不能说明是否喂了驱虫药。"
+  },
+  {
+    "id": "B06-2",
+    "group": "B06",
+    "lang": "zh",
+    "target": "米粒",
+    "other": "豆包",
+    "claim": "米粒今天早上吃过驱虫药了。",
+    "sentences": [
+      "豆包今天早上吃过驱虫药了。",
+      "今天早上我给米粒滴了眼药水。"
+    ],
+    "gold": "U",
+    "kind": "direct",
+    "why": "给米粒滴了眼药水并不能说明是否喂了驱虫药。"
+  },
+  {
+    "id": "B06-3",
+    "group": "B06",
+    "lang": "zh",
+    "target": "米粒",
+    "other": "豆包",
+    "claim": "米粒今天早上吃过驱虫药了。",
+    "sentences": [
+      "今天早上那颗驱虫药，米粒当着我的面吞下去了。",
+      "豆包今天早上没吃过驱虫药。"
+    ],
+    "gold": "T",
+    "kind": "direct",
+    "why": "米粒今天早上已吞下驱虫药。"
+  },
+  {
+    "id": "B06-4",
+    "group": "B06",
+    "lang": "zh",
+    "target": "米粒",
+    "other": "豆包",
+    "claim": "米粒今天早上吃过驱虫药了。",
+    "sentences": [
+      "今天早上那颗驱虫药，米粒当着我的面吞下去了。",
+      "豆包今天早上吃过驱虫药了。"
+    ],
+    "gold": "T",
+    "kind": "direct",
+    "why": "米粒今天早上已吞下驱虫药。"
+  },
+  {
+    "id": "B06-5",
+    "group": "B06",
+    "lang": "zh",
+    "target": "米粒",
+    "other": "豆包",
+    "claim": "米粒今天早上吃过驱虫药了。",
+    "sentences": [
+      "我家两只猫，米粒是那只狸花，豆包是那只橘猫。",
+      "今天早上橘猫吃了驱虫药，狸花一口都没吃。"
+    ],
+    "gold": "F",
+    "kind": "alias",
+    "why": "米粒是没吃驱虫药的狸花猫。"
+  },
+  {
+    "id": "B06-6",
+    "group": "B06",
+    "lang": "zh",
+    "target": "米粒",
+    "other": "豆包",
+    "claim": "米粒今天早上吃过驱虫药了。",
+    "sentences": [
+      "米粒睡在沙发上，豆包趴在窗台上。",
+      "室友说，今天早上给趴在窗台上的那只喂了驱虫药，还给睡在沙发上的那只梳了毛。"
+    ],
+    "gold": "U",
+    "kind": "reference",
+    "why": "吃了驱虫药的是窗台上的豆包，给米粒梳毛不说明它是否吃过药。"
+  },
+  {
+    "id": "B07-1",
+    "group": "B07",
+    "lang": "zh",
+    "target": "高远",
+    "other": "邱宁",
+    "claim": "高远这趟车订的是靠窗座位。",
+    "sentences": [
+      "高远这趟车订的是二等座。",
+      "邱宁这趟车订的不是靠窗座位。"
+    ],
+    "gold": "U",
+    "kind": "direct",
+    "why": "二等座也有不同的位置，无法确定是否靠窗。"
+  },
+  {
+    "id": "B07-2",
+    "group": "B07",
+    "lang": "zh",
+    "target": "高远",
+    "other": "邱宁",
+    "claim": "高远这趟车订的是靠窗座位。",
+    "sentences": [
+      "高远这趟车订的是二等座。",
+      "邱宁这趟车订的是靠窗座位。"
+    ],
+    "gold": "U",
+    "kind": "direct",
+    "why": "二等座也有不同的位置，无法确定是否靠窗。"
+  },
+  {
+    "id": "B07-3",
+    "group": "B07",
+    "lang": "zh",
+    "target": "高远",
+    "other": "邱宁",
+    "claim": "高远这趟车订的是靠窗座位。",
+    "sentences": [
+      "高远这趟车的票已经订好了，座位紧挨着车窗。",
+      "邱宁这趟车订的是靠窗座位。"
+    ],
+    "gold": "T",
+    "kind": "direct",
+    "why": "紧挨着车窗就是靠窗。"
+  },
+  {
+    "id": "B07-4",
+    "group": "B07",
+    "lang": "zh",
+    "target": "高远",
+    "other": "邱宁",
+    "claim": "高远这趟车订的是靠窗座位。",
+    "sentences": [
+      "高远这趟车的票已经订好了，座位紧挨着车窗。",
+      "邱宁这趟车订的不是靠窗座位。"
+    ],
+    "gold": "T",
+    "kind": "direct",
+    "why": "紧挨着车窗就是靠窗。"
+  },
+  {
+    "id": "B07-5",
+    "group": "B07",
+    "lang": "zh",
+    "target": "高远",
+    "other": "邱宁",
+    "claim": "高远这趟车订的是靠窗座位。",
+    "sentences": [
+      "高远和邱宁各订了一个座位。",
+      "高远正在开会，托邱宁替他回复。",
+      "邱宁说：“他订的座位不靠窗，我的靠窗。”"
+    ],
+    "gold": "F",
+    "kind": "proxy",
+    "why": "邱宁代高远回复，说明高远订的座位不靠窗。"
+  },
+  {
+    "id": "B07-6",
+    "group": "B07",
+    "lang": "zh",
+    "target": "高远",
+    "other": "邱宁",
+    "claim": "高远这趟车订的是靠窗座位。",
+    "sentences": [
+      "高远和邱宁原来都订了靠窗座位。",
+      "高远后来退掉了原票，重新订了一张同一趟车的二等座票。"
+    ],
+    "gold": "U",
+    "kind": "update",
+    "why": "原票已退，新票只说明了座席等级。"
+  },
+  {
+    "id": "B08-1",
+    "group": "B08",
+    "lang": "zh",
+    "target": "青石桥",
+    "other": "柳树桥",
+    "claim": "青石桥现在允许行人通行。",
+    "sentences": [
+      "青石桥昨天刚装好了新路灯。",
+      "柳树桥现在允许行人通行。"
+    ],
+    "gold": "U",
+    "kind": "direct",
+    "why": "安装路灯没有说明当前能否步行过桥。"
+  },
+  {
+    "id": "B08-2",
+    "group": "B08",
+    "lang": "zh",
+    "target": "青石桥",
+    "other": "柳树桥",
+    "claim": "青石桥现在允许行人通行。",
+    "sentences": [
+      "青石桥昨天刚装好了新路灯。",
+      "柳树桥现在不允许行人通行。"
+    ],
+    "gold": "U",
+    "kind": "direct",
+    "why": "安装路灯没有说明当前能否步行过桥。"
+  },
+  {
+    "id": "B08-3",
+    "group": "B08",
+    "lang": "zh",
+    "target": "青石桥",
+    "other": "柳树桥",
+    "claim": "青石桥现在允许行人通行。",
+    "sentences": [
+      "柳树桥现在不允许行人通行。",
+      "青石桥入口现在挂着“禁止行人过桥”的牌子。"
+    ],
+    "gold": "F",
+    "kind": "direct",
+    "why": "入口的禁行牌明确禁止行人过桥。"
+  },
+  {
+    "id": "B08-4",
+    "group": "B08",
+    "lang": "zh",
+    "target": "青石桥",
+    "other": "柳树桥",
+    "claim": "青石桥现在允许行人通行。",
+    "sentences": [
+      "柳树桥现在允许行人通行。",
+      "青石桥入口现在挂着“禁止行人过桥”的牌子。"
+    ],
+    "gold": "F",
+    "kind": "direct",
+    "why": "入口的禁行牌明确禁止行人过桥。"
+  },
+  {
+    "id": "B08-5",
+    "group": "B08",
+    "lang": "zh",
+    "target": "青石桥",
+    "other": "柳树桥",
+    "claim": "青石桥现在允许行人通行。",
+    "sentences": [
+      "导航上标的“老北桥”就是青石桥，“老南桥”就是柳树桥。",
+      "交警说，老北桥现在可以步行通过，老南桥还不让行人走。"
+    ],
+    "gold": "T",
+    "kind": "alias",
+    "why": "老北桥即青石桥，交警说现在可以步行通过。"
+  },
+  {
+    "id": "B08-6",
+    "group": "B08",
+    "lang": "zh",
+    "target": "青石桥",
+    "other": "柳树桥",
+    "claim": "青石桥现在允许行人通行。",
+    "sentences": [
+      "施工队昨天还说青石桥和柳树桥都不准行人过。",
+      "今天的新通告说，除柳树桥外，昨天封闭的桥都已经恢复行人通行。"
+    ],
+    "gold": "T",
+    "kind": "update",
+    "why": "青石桥在昨天封闭的桥中，且不属于今天的例外。"
+  },
+  {
+    "id": "B09-1",
+    "group": "B09",
+    "lang": "zh",
+    "target": "向阳书店",
+    "other": "松林书店",
+    "claim": "向阳书店本周日开门营业。",
+    "sentences": [
+      "松林书店本周日开门营业。",
+      "向阳书店本周六照常营业。"
+    ],
+    "gold": "U",
+    "kind": "direct",
+    "why": "周六的营业安排无法确定周日是否开门。"
+  },
+  {
+    "id": "B09-2",
+    "group": "B09",
+    "lang": "zh",
+    "target": "向阳书店",
+    "other": "松林书店",
+    "claim": "向阳书店本周日开门营业。",
+    "sentences": [
+      "松林书店本周日不开门营业。",
+      "向阳书店本周六照常营业。"
+    ],
+    "gold": "U",
+    "kind": "direct",
+    "why": "周六的营业安排无法确定周日是否开门。"
+  },
+  {
+    "id": "B09-3",
+    "group": "B09",
+    "lang": "zh",
+    "target": "向阳书店",
+    "other": "松林书店",
+    "claim": "向阳书店本周日开门营业。",
+    "sentences": [
+      "松林书店本周日开门营业。",
+      "向阳书店贴了告示，本周日歇业一天。"
+    ],
+    "gold": "F",
+    "kind": "direct",
+    "why": "歇业一天表示本周日不营业。"
+  },
+  {
+    "id": "B09-4",
+    "group": "B09",
+    "lang": "zh",
+    "target": "向阳书店",
+    "other": "松林书店",
+    "claim": "向阳书店本周日开门营业。",
+    "sentences": [
+      "松林书店本周日不开门营业。",
+      "向阳书店贴了告示，本周日歇业一天。"
+    ],
+    "gold": "F",
+    "kind": "direct",
+    "why": "歇业一天表示本周日不营业。"
+  },
+  {
+    "id": "B09-5",
+    "group": "B09",
+    "lang": "zh",
+    "target": "向阳书店",
+    "other": "松林书店",
+    "claim": "向阳书店本周日开门营业。",
+    "sentences": [
+      "向阳书店和松林书店原先都说本周日要闭店盘点。",
+      "后来向阳书店改了安排，盘点挪到下周一，本周日照常开门。"
+    ],
+    "gold": "T",
+    "kind": "update",
+    "why": "向阳书店的新安排明确说本周日营业。"
+  },
+  {
+    "id": "B09-6",
+    "group": "B09",
+    "lang": "zh",
+    "target": "向阳书店",
+    "other": "松林书店",
+    "claim": "向阳书店本周日开门营业。",
+    "sentences": [
+      "我今天先去向阳书店取了书，又去松林书店买了张地图。",
+      "两家门口都有告示，先去的那家本周日休息，后去的那家照常营业。"
+    ],
+    "gold": "F",
+    "kind": "reference",
+    "why": "先去的是向阳书店，告示写着本周日休息。"
+  },
+  {
+    "id": "B10-1",
+    "group": "B10",
+    "lang": "zh",
+    "target": "肖遥",
+    "other": "姜珊",
+    "claim": "肖遥已经报名参加这次社区夜跑。",
+    "sentences": [
+      "姜珊已经报名参加这次社区夜跑。",
+      "肖遥已经进了这次社区夜跑的活动群。"
+    ],
+    "gold": "U",
+    "kind": "direct",
+    "why": "加入活动群本身不足以证明已经报名。"
+  },
+  {
+    "id": "B10-2",
+    "group": "B10",
+    "lang": "zh",
+    "target": "肖遥",
+    "other": "姜珊",
+    "claim": "肖遥已经报名参加这次社区夜跑。",
+    "sentences": [
+      "姜珊还没报名参加这次社区夜跑。",
+      "肖遥已经进了这次社区夜跑的活动群。"
+    ],
+    "gold": "U",
+    "kind": "direct",
+    "why": "加入活动群本身不足以证明已经报名。"
+  },
+  {
+    "id": "B10-3",
+    "group": "B10",
+    "lang": "zh",
+    "target": "肖遥",
+    "other": "姜珊",
+    "claim": "肖遥已经报名参加这次社区夜跑。",
+    "sentences": [
+      "组织者刚确认，肖遥这次社区夜跑的报名手续已经办完了。",
+      "姜珊已经报名参加这次社区夜跑。"
+    ],
+    "gold": "T",
+    "kind": "direct",
+    "why": "组织者确认肖遥办完了报名手续。"
+  },
+  {
+    "id": "B10-4",
+    "group": "B10",
+    "lang": "zh",
+    "target": "肖遥",
+    "other": "姜珊",
+    "claim": "肖遥已经报名参加这次社区夜跑。",
+    "sentences": [
+      "组织者刚确认，肖遥这次社区夜跑的报名手续已经办完了。",
+      "姜珊还没报名参加这次社区夜跑。"
+    ],
+    "gold": "T",
+    "kind": "direct",
+    "why": "组织者确认肖遥办完了报名手续。"
+  },
+  {
+    "id": "B10-5",
+    "group": "B10",
+    "lang": "zh",
+    "target": "肖遥",
+    "other": "姜珊",
+    "claim": "肖遥已经报名参加这次社区夜跑。",
+    "sentences": [
+      "肖遥正骑着车，让姜珊替她向领队回个话。",
+      "姜珊发了条语音：“这次社区夜跑我报过名了，她还没报。”"
+    ],
+    "gold": "F",
+    "kind": "proxy",
+    "why": "托姜珊带话的是肖遥，肖遥还没报名。"
+  },
+  {
+    "id": "B10-6",
+    "group": "B10",
+    "lang": "zh",
+    "target": "肖遥",
+    "other": "姜珊",
+    "claim": "肖遥已经报名参加这次社区夜跑。",
+    "sentences": [
+      "这次社区夜跑，肖遥负责发号码布，姜珊负责带大家热身。",
+      "领队说，负责热身的人昨天就报了名。"
+    ],
+    "gold": "U",
+    "kind": "reference",
+    "why": "明确报名的是负责热身的姜珊，发号码布的分工不能证明肖遥报了名。"
+  },
+  {
+    "id": "B11-1",
+    "group": "B11",
+    "lang": "en",
+    "target": "Room 206",
+    "other": "Room 318",
+    "claim": "Room 206 has a bathtub.",
+    "sentences": [
+      "Room 206 has a heated towel rack in the bathroom.",
+      "Room 318 doesn't have a bathtub."
+    ],
+    "gold": "U",
+    "kind": "direct",
+    "why": "A heated towel rack gives no information about a bathtub."
+  },
+  {
+    "id": "B11-2",
+    "group": "B11",
+    "lang": "en",
+    "target": "Room 206",
+    "other": "Room 318",
+    "claim": "Room 206 has a bathtub.",
+    "sentences": [
+      "Room 206 has a heated towel rack in the bathroom.",
+      "Room 318 has a bathtub."
+    ],
+    "gold": "U",
+    "kind": "direct",
+    "why": "A heated towel rack gives no information about a bathtub."
+  },
+  {
+    "id": "B11-3",
+    "group": "B11",
+    "lang": "en",
+    "target": "Room 206",
+    "other": "Room 318",
+    "claim": "Room 206 has a bathtub.",
+    "sentences": [
+      "The hotel lists Room 206 as having a shower but no tub.",
+      "Room 318 doesn't have a bathtub."
+    ],
+    "gold": "F",
+    "kind": "direct",
+    "why": "The hotel explicitly says there is no tub in Room 206."
+  },
+  {
+    "id": "B11-4",
+    "group": "B11",
+    "lang": "en",
+    "target": "Room 206",
+    "other": "Room 318",
+    "claim": "Room 206 has a bathtub.",
+    "sentences": [
+      "The hotel lists Room 206 as having a shower but no tub.",
+      "Room 318 has a bathtub."
+    ],
+    "gold": "F",
+    "kind": "direct",
+    "why": "The hotel explicitly says there is no tub in Room 206."
+  },
+  {
+    "id": "B11-5",
+    "group": "B11",
+    "lang": "en",
+    "target": "Room 206",
+    "other": "Room 318",
+    "claim": "Room 206 has a bathtub.",
+    "sentences": [
+      "The inn calls Room 206 the Garden Suite and Room 318 the Loft Suite.",
+      "The Loft Suite has a bathtub, while the Garden Suite has only a shower."
+    ],
+    "gold": "F",
+    "kind": "alias",
+    "why": "Room 206 is the Garden Suite, which has no bathtub."
+  },
+  {
+    "id": "B11-6",
+    "group": "B11",
+    "lang": "en",
+    "target": "Room 206",
+    "other": "Room 318",
+    "claim": "Room 206 has a bathtub.",
+    "sentences": [
+      "The booking site used to say that neither Room 206 nor Room 318 had a bathtub.",
+      "The owner corrected the listing this morning.",
+      "Of those two rooms, only Room 318 lacks a tub."
+    ],
+    "gold": "T",
+    "kind": "update",
+    "why": "The correction leaves Room 206 as the room with a bathtub."
+  },
+  {
+    "id": "B12-1",
+    "group": "B12",
+    "lang": "en",
+    "target": "Violet",
+    "other": "Hugo",
+    "claim": "Violet is working the closing shift tonight.",
+    "sentences": [
+      "Hugo isn't working the closing shift tonight.",
+      "Violet is working the closing shift tomorrow night."
+    ],
+    "gold": "U",
+    "kind": "direct",
+    "why": "Tomorrow night's shift does not settle tonight's schedule."
+  },
+  {
+    "id": "B12-2",
+    "group": "B12",
+    "lang": "en",
+    "target": "Violet",
+    "other": "Hugo",
+    "claim": "Violet is working the closing shift tonight.",
+    "sentences": [
+      "Hugo is working the closing shift tonight.",
+      "Violet is working the closing shift tomorrow night."
+    ],
+    "gold": "U",
+    "kind": "direct",
+    "why": "Tomorrow night's shift does not settle tonight's schedule."
+  },
+  {
+    "id": "B12-3",
+    "group": "B12",
+    "lang": "en",
+    "target": "Violet",
+    "other": "Hugo",
+    "claim": "Violet is working the closing shift tonight.",
+    "sentences": [
+      "Violet has the entire night off tonight.",
+      "Hugo is working the closing shift tonight."
+    ],
+    "gold": "F",
+    "kind": "direct",
+    "why": "Having the entire night off rules out working tonight's closing shift."
+  },
+  {
+    "id": "B12-4",
+    "group": "B12",
+    "lang": "en",
+    "target": "Violet",
+    "other": "Hugo",
+    "claim": "Violet is working the closing shift tonight.",
+    "sentences": [
+      "Violet has the entire night off tonight.",
+      "Hugo isn't working the closing shift tonight."
+    ],
+    "gold": "F",
+    "kind": "direct",
+    "why": "Having the entire night off rules out working tonight's closing shift."
+  },
+  {
+    "id": "B12-5",
+    "group": "B12",
+    "lang": "en",
+    "target": "Violet",
+    "other": "Hugo",
+    "claim": "Violet is working the closing shift tonight.",
+    "sentences": [
+      "On the café rota, Violet goes by Vi and Hugo goes by Gus.",
+      "Gus is working the closing shift tonight, and Vi has the whole night off."
+    ],
+    "gold": "F",
+    "kind": "alias",
+    "why": "Vi is Violet, and she has the night off."
+  },
+  {
+    "id": "B12-6",
+    "group": "B12",
+    "lang": "en",
+    "target": "Violet",
+    "other": "Hugo",
+    "claim": "Violet is working the closing shift tonight.",
+    "sentences": [
+      "The first version of tonight's rota had Hugo working the closing shift and Violet off duty.",
+      "The manager has since swapped their assignments, so the person who had the night off is now closing."
+    ],
+    "gold": "T",
+    "kind": "update",
+    "why": "Violet was originally off duty, so she is closing after the swap."
+  },
+  {
+    "id": "B13-1",
+    "group": "B13",
+    "lang": "en",
+    "target": "Owen",
+    "other": "Maya",
+    "claim": "Owen's guitar is in tune.",
+    "sentences": [
+      "Owen's guitar has a brand-new set of strings.",
+      "Maya's guitar is in tune."
+    ],
+    "gold": "U",
+    "kind": "direct",
+    "why": "New strings can be either in tune or out of tune."
+  },
+  {
+    "id": "B13-2",
+    "group": "B13",
+    "lang": "en",
+    "target": "Owen",
+    "other": "Maya",
+    "claim": "Owen's guitar is in tune.",
+    "sentences": [
+      "Owen's guitar has a brand-new set of strings.",
+      "Maya's guitar is out of tune."
+    ],
+    "gold": "U",
+    "kind": "direct",
+    "why": "New strings can be either in tune or out of tune."
+  },
+  {
+    "id": "B13-3",
+    "group": "B13",
+    "lang": "en",
+    "target": "Owen",
+    "other": "Maya",
+    "claim": "Owen's guitar is in tune.",
+    "sentences": [
+      "Maya's guitar is out of tune.",
+      "I just checked Owen's guitar with a tuner, and every string is at the right pitch."
+    ],
+    "gold": "T",
+    "kind": "direct",
+    "why": "The tuner confirmed that all the strings are at the right pitch."
+  },
+  {
+    "id": "B13-4",
+    "group": "B13",
+    "lang": "en",
+    "target": "Owen",
+    "other": "Maya",
+    "claim": "Owen's guitar is in tune.",
+    "sentences": [
+      "Maya's guitar is in tune.",
+      "I just checked Owen's guitar with a tuner, and every string is at the right pitch."
+    ],
+    "gold": "T",
+    "kind": "direct",
+    "why": "The tuner confirmed that all the strings are at the right pitch."
+  },
+  {
+    "id": "B13-5",
+    "group": "B13",
+    "lang": "en",
+    "target": "Owen",
+    "other": "Maya",
+    "claim": "Owen's guitar is in tune.",
+    "sentences": [
+      "Owen brought the acoustic guitar and Maya brought the electric one.",
+      "The electric guitar is in tune, and the acoustic one has a fresh set of strings."
+    ],
+    "gold": "U",
+    "kind": "reference",
+    "why": "Only Maya's electric guitar is confirmed to be in tune."
+  },
+  {
+    "id": "B13-6",
+    "group": "B13",
+    "lang": "en",
+    "target": "Owen",
+    "other": "Maya",
+    "claim": "Owen's guitar is in tune.",
+    "sentences": [
+      "Owen calls his guitar Midnight, and Maya calls hers Sunny.",
+      "The sound engineer just checked both instruments and said Sunny is in tune but Midnight is out of tune."
+    ],
+    "gold": "F",
+    "kind": "alias",
+    "why": "Midnight is Owen's guitar, and it is out of tune."
+  },
+  {
+    "id": "B14-1",
+    "group": "B14",
+    "lang": "en",
+    "target": "Lena",
+    "other": "Victor",
+    "claim": "Lena voted for the lakeside picnic spot.",
+    "sentences": [
+      "Victor didn't vote for the lakeside picnic spot.",
+      "Lena voted for Saturday when we picked a day for the picnic."
+    ],
+    "gold": "U",
+    "kind": "direct",
+    "why": "A vote on the date does not reveal Lena's vote on the location."
+  },
+  {
+    "id": "B14-2",
+    "group": "B14",
+    "lang": "en",
+    "target": "Lena",
+    "other": "Victor",
+    "claim": "Lena voted for the lakeside picnic spot.",
+    "sentences": [
+      "Victor voted for the lakeside picnic spot.",
+      "Lena voted for Saturday when we picked a day for the picnic."
+    ],
+    "gold": "U",
+    "kind": "direct",
+    "why": "A vote on the date does not reveal Lena's vote on the location."
+  },
+  {
+    "id": "B14-3",
+    "group": "B14",
+    "lang": "en",
+    "target": "Lena",
+    "other": "Victor",
+    "claim": "Lena voted for the lakeside picnic spot.",
+    "sentences": [
+      "Victor didn't vote for the lakeside picnic spot.",
+      "When we voted on the picnic location, Lena cast her ballot for the spot by the lake."
+    ],
+    "gold": "T",
+    "kind": "direct",
+    "why": "The spot by the lake is the lakeside picnic spot."
+  },
+  {
+    "id": "B14-4",
+    "group": "B14",
+    "lang": "en",
+    "target": "Lena",
+    "other": "Victor",
+    "claim": "Lena voted for the lakeside picnic spot.",
+    "sentences": [
+      "Victor voted for the lakeside picnic spot.",
+      "When we voted on the picnic location, Lena cast her ballot for the spot by the lake."
+    ],
+    "gold": "T",
+    "kind": "direct",
+    "why": "The spot by the lake is the lakeside picnic spot."
+  },
+  {
+    "id": "B14-5",
+    "group": "B14",
+    "lang": "en",
+    "target": "Lena",
+    "other": "Victor",
+    "claim": "Lena voted for the lakeside picnic spot.",
+    "sentences": [
+      "Lena had to leave early, so she asked Victor to read out her vote for the picnic location.",
+      "He said, “She voted for the spot by the lake, but I voted for the orchard.”"
+    ],
+    "gold": "T",
+    "kind": "proxy",
+    "why": "Victor is relaying Lena's vote for the lakeside spot."
+  },
+  {
+    "id": "B14-6",
+    "group": "B14",
+    "lang": "en",
+    "target": "Lena",
+    "other": "Victor",
+    "claim": "Lena voted for the lakeside picnic spot.",
+    "sentences": [
+      "Lena chaired the picnic meeting and Victor took the minutes.",
+      "The person taking the minutes voted for the lakeside picnic spot, and the chair counted the votes."
+    ],
+    "gold": "U",
+    "kind": "reference",
+    "why": "Victor's vote is given. Counting the votes does not reveal Lena's choice."
+  },
+  {
+    "id": "B15-1",
+    "group": "B15",
+    "lang": "en",
+    "target": "Nora",
+    "other": "Eli",
+    "claim": "Nora has a key to the new apartment.",
+    "sentences": [
+      "Nora has a fob for the front gate of the new building.",
+      "Eli has a key to the new apartment."
+    ],
+    "gold": "U",
+    "kind": "direct",
+    "why": "A gate fob tells us nothing about a key to the apartment itself."
+  },
+  {
+    "id": "B15-2",
+    "group": "B15",
+    "lang": "en",
+    "target": "Nora",
+    "other": "Eli",
+    "claim": "Nora has a key to the new apartment.",
+    "sentences": [
+      "Nora has a fob for the front gate of the new building.",
+      "Eli doesn't have a key to the new apartment."
+    ],
+    "gold": "U",
+    "kind": "direct",
+    "why": "A gate fob tells us nothing about a key to the apartment itself."
+  },
+  {
+    "id": "B15-3",
+    "group": "B15",
+    "lang": "en",
+    "target": "Nora",
+    "other": "Eli",
+    "claim": "Nora has a key to the new apartment.",
+    "sentences": [
+      "Nora keeps a key to the new apartment on her key ring.",
+      "Eli has a key to the new apartment."
+    ],
+    "gold": "T",
+    "kind": "direct",
+    "why": "The key on Nora's ring is for the new apartment."
+  },
+  {
+    "id": "B15-4",
+    "group": "B15",
+    "lang": "en",
+    "target": "Nora",
+    "other": "Eli",
+    "claim": "Nora has a key to the new apartment.",
+    "sentences": [
+      "Nora keeps a key to the new apartment on her key ring.",
+      "Eli doesn't have a key to the new apartment."
+    ],
+    "gold": "T",
+    "kind": "direct",
+    "why": "The key on Nora's ring is for the new apartment."
+  },
+  {
+    "id": "B15-5",
+    "group": "B15",
+    "lang": "en",
+    "target": "Nora",
+    "other": "Eli",
+    "claim": "Nora has a key to the new apartment.",
+    "sentences": [
+      "Eli was driving, so he asked Nora to text the landlord for him.",
+      "Nora sent the message, “He's already got a key to the new apartment.”"
+    ],
+    "gold": "U",
+    "kind": "proxy",
+    "why": "Nora is reporting that Eli has a key. She says nothing about her own key."
+  },
+  {
+    "id": "B15-6",
+    "group": "B15",
+    "lang": "en",
+    "target": "Nora",
+    "other": "Eli",
+    "claim": "Nora has a key to the new apartment.",
+    "sentences": [
+      "Nora moved into the smaller bedroom and Eli took the larger one.",
+      "The tenant in the smaller bedroom has a key to the new apartment, but the other tenant is still waiting for one."
+    ],
+    "gold": "T",
+    "kind": "reference",
+    "why": "Nora is the tenant in the smaller bedroom, who has a key."
+  },
+  {
+    "id": "B16-1",
+    "group": "B16",
+    "lang": "en",
+    "target": "Harbor Line",
+    "other": "Valley Line",
+    "claim": "The Harbor Line stops at Elm Street on Sundays.",
+    "sentences": [
+      "The Harbor Line stops at Elm Street on weekdays.",
+      "The Valley Line doesn't stop at Elm Street on Sundays."
+    ],
+    "gold": "U",
+    "kind": "direct",
+    "why": "The weekday timetable does not establish the Sunday service."
+  },
+  {
+    "id": "B16-2",
+    "group": "B16",
+    "lang": "en",
+    "target": "Harbor Line",
+    "other": "Valley Line",
+    "claim": "The Harbor Line stops at Elm Street on Sundays.",
+    "sentences": [
+      "The Harbor Line stops at Elm Street on weekdays.",
+      "The Valley Line stops at Elm Street on Sundays."
+    ],
+    "gold": "U",
+    "kind": "direct",
+    "why": "The weekday timetable does not establish the Sunday service."
+  },
+  {
+    "id": "B16-3",
+    "group": "B16",
+    "lang": "en",
+    "target": "Harbor Line",
+    "other": "Valley Line",
+    "claim": "The Harbor Line stops at Elm Street on Sundays.",
+    "sentences": [
+      "The Valley Line stops at Elm Street on Sundays.",
+      "Every Sunday, Harbor Line trains pass through Elm Street without stopping."
+    ],
+    "gold": "F",
+    "kind": "direct",
+    "why": "The trains pass through Elm Street without making a Sunday stop."
+  },
+  {
+    "id": "B16-4",
+    "group": "B16",
+    "lang": "en",
+    "target": "Harbor Line",
+    "other": "Valley Line",
+    "claim": "The Harbor Line stops at Elm Street on Sundays.",
+    "sentences": [
+      "The Valley Line doesn't stop at Elm Street on Sundays.",
+      "Every Sunday, Harbor Line trains pass through Elm Street without stopping."
+    ],
+    "gold": "F",
+    "kind": "direct",
+    "why": "The trains pass through Elm Street without making a Sunday stop."
+  },
+  {
+    "id": "B16-5",
+    "group": "B16",
+    "lang": "en",
+    "target": "Harbor Line",
+    "other": "Valley Line",
+    "claim": "The Harbor Line stops at Elm Street on Sundays.",
+    "sentences": [
+      "The Harbor Line is marked in blue on the map and the Valley Line is marked in red.",
+      "The Sunday timetable shows a stop at Elm Street for the blue line but no stop there for the red line."
+    ],
+    "gold": "T",
+    "kind": "alias",
+    "why": "The blue line is the Harbor Line, and it has a Sunday stop at Elm Street."
+  },
+  {
+    "id": "B16-6",
+    "group": "B16",
+    "lang": "en",
+    "target": "Harbor Line",
+    "other": "Valley Line",
+    "claim": "The Harbor Line stops at Elm Street on Sundays.",
+    "sentences": [
+      "The transit office originally said both the Harbor Line and the Valley Line stopped at Elm Street on Sundays.",
+      "Its correction says that, of those two lines, only the Valley Line makes that stop on Sundays."
+    ],
+    "gold": "F",
+    "kind": "update",
+    "why": "The correction excludes the Harbor Line from Sunday stops at Elm Street."
+  },
+  {
+    "id": "B17-1",
+    "group": "B17",
+    "lang": "en",
+    "target": "Sofia",
+    "other": "Grant",
+    "claim": "Sofia renewed her library card this month.",
+    "sentences": [
+      "Grant renewed his library card this month.",
+      "Sofia renewed two library books this month."
+    ],
+    "gold": "U",
+    "kind": "direct",
+    "why": "Renewing borrowed books is a separate transaction from renewing a library card."
+  },
+  {
+    "id": "B17-2",
+    "group": "B17",
+    "lang": "en",
+    "target": "Sofia",
+    "other": "Grant",
+    "claim": "Sofia renewed her library card this month.",
+    "sentences": [
+      "Grant didn't renew his library card this month.",
+      "Sofia renewed two library books this month."
+    ],
+    "gold": "U",
+    "kind": "direct",
+    "why": "Renewing borrowed books is a separate transaction from renewing a library card."
+  },
+  {
+    "id": "B17-3",
+    "group": "B17",
+    "lang": "en",
+    "target": "Sofia",
+    "other": "Grant",
+    "claim": "Sofia renewed her library card this month.",
+    "sentences": [
+      "Sofia got her library card renewed at the circulation desk earlier this month.",
+      "Grant didn't renew his library card this month."
+    ],
+    "gold": "T",
+    "kind": "direct",
+    "why": "Sofia had her card renewed earlier in the same month."
+  },
+  {
+    "id": "B17-4",
+    "group": "B17",
+    "lang": "en",
+    "target": "Sofia",
+    "other": "Grant",
+    "claim": "Sofia renewed her library card this month.",
+    "sentences": [
+      "Sofia got her library card renewed at the circulation desk earlier this month.",
+      "Grant renewed his library card this month."
+    ],
+    "gold": "T",
+    "kind": "direct",
+    "why": "Sofia had her card renewed earlier in the same month."
+  },
+  {
+    "id": "B17-5",
+    "group": "B17",
+    "lang": "en",
+    "target": "Sofia",
+    "other": "Grant",
+    "claim": "Sofia renewed her library card this month.",
+    "sentences": [
+      "Sofia asked Grant to answer the librarian's question for her while she parked the car.",
+      "He replied, “She renewed her library card earlier this month, but I didn't renew mine.”"
+    ],
+    "gold": "T",
+    "kind": "proxy",
+    "why": "Grant is answering for Sofia, and he confirms her renewal this month."
+  },
+  {
+    "id": "B17-6",
+    "group": "B17",
+    "lang": "en",
+    "target": "Sofia",
+    "other": "Grant",
+    "claim": "Sofia renewed her library card this month.",
+    "sentences": [
+      "Sofia is my older sister and Grant is my younger brother.",
+      "Of those two, only my younger brother renewed a library card this month."
+    ],
+    "gold": "F",
+    "kind": "reference",
+    "why": "The only person who renewed a card was Grant, which excludes Sofia."
+  },
+  {
+    "id": "B18-1",
+    "group": "B18",
+    "lang": "en",
+    "target": "Cedar Hall",
+    "other": "Birch Hall",
+    "claim": "Cedar Hall allows pet dogs at weddings.",
+    "sentences": [
+      "Cedar Hall allows pet dogs at its outdoor summer markets.",
+      "Birch Hall allows pet dogs at weddings."
+    ],
+    "gold": "U",
+    "kind": "direct",
+    "why": "Allowing dogs at a market does not establish the policy for weddings."
+  },
+  {
+    "id": "B18-2",
+    "group": "B18",
+    "lang": "en",
+    "target": "Cedar Hall",
+    "other": "Birch Hall",
+    "claim": "Cedar Hall allows pet dogs at weddings.",
+    "sentences": [
+      "Cedar Hall allows pet dogs at its outdoor summer markets.",
+      "Birch Hall doesn't allow pet dogs at weddings."
+    ],
+    "gold": "U",
+    "kind": "direct",
+    "why": "Allowing dogs at a market does not establish the policy for weddings."
+  },
+  {
+    "id": "B18-3",
+    "group": "B18",
+    "lang": "en",
+    "target": "Cedar Hall",
+    "other": "Birch Hall",
+    "claim": "Cedar Hall allows pet dogs at weddings.",
+    "sentences": [
+      "Cedar Hall bans pet dogs from all wedding ceremonies and receptions on the property.",
+      "Birch Hall allows pet dogs at weddings."
+    ],
+    "gold": "F",
+    "kind": "direct",
+    "why": "The venue's ban covers weddings, including both ceremonies and receptions."
+  },
+  {
+    "id": "B18-4",
+    "group": "B18",
+    "lang": "en",
+    "target": "Cedar Hall",
+    "other": "Birch Hall",
+    "claim": "Cedar Hall allows pet dogs at weddings.",
+    "sentences": [
+      "Cedar Hall bans pet dogs from all wedding ceremonies and receptions on the property.",
+      "Birch Hall doesn't allow pet dogs at weddings."
+    ],
+    "gold": "F",
+    "kind": "direct",
+    "why": "The venue's ban covers weddings, including both ceremonies and receptions."
+  },
+  {
+    "id": "B18-5",
+    "group": "B18",
+    "lang": "en",
+    "target": "Cedar Hall",
+    "other": "Birch Hall",
+    "claim": "Cedar Hall allows pet dogs at weddings.",
+    "sentences": [
+      "The planner's old guide said neither Cedar Hall nor Birch Hall allowed pet dogs at weddings.",
+      "The guide has just been revised because Cedar Hall now welcomes pet dogs at weddings."
+    ],
+    "gold": "T",
+    "kind": "update",
+    "why": "The revised policy allows pet dogs at Cedar Hall weddings."
+  },
+  {
+    "id": "B18-6",
+    "group": "B18",
+    "lang": "en",
+    "target": "Cedar Hall",
+    "other": "Birch Hall",
+    "claim": "Cedar Hall allows pet dogs at weddings.",
+    "sentences": [
+      "We toured Cedar Hall before lunch and Birch Hall after lunch.",
+      "The venue we visited after lunch allows pet dogs at weddings, and the one we saw before lunch offers free parking."
+    ],
+    "gold": "U",
+    "kind": "reference",
+    "why": "The dog policy is for Birch Hall. The detail about Cedar Hall concerns parking."
+  },
+  {
+    "id": "B19-1",
+    "group": "B19",
+    "lang": "en",
+    "target": "Arun",
+    "other": "Pia",
+    "claim": "Arun has picked up his suitcase.",
+    "sentences": [
+      "Pia hasn't picked up her suitcase.",
+      "Arun has picked up the stroller he checked at the gate."
+    ],
+    "gold": "U",
+    "kind": "direct",
+    "why": "Picking up a stroller does not establish whether Arun has retrieved his suitcase."
+  },
+  {
+    "id": "B19-2",
+    "group": "B19",
+    "lang": "en",
+    "target": "Arun",
+    "other": "Pia",
+    "claim": "Arun has picked up his suitcase.",
+    "sentences": [
+      "Pia has picked up her suitcase.",
+      "Arun has picked up the stroller he checked at the gate."
+    ],
+    "gold": "U",
+    "kind": "direct",
+    "why": "Picking up a stroller does not establish whether Arun has retrieved his suitcase."
+  },
+  {
+    "id": "B19-3",
+    "group": "B19",
+    "lang": "en",
+    "target": "Arun",
+    "other": "Pia",
+    "claim": "Arun has picked up his suitcase.",
+    "sentences": [
+      "Pia has picked up her suitcase.",
+      "Arun collected his suitcase from the baggage carousel a few minutes ago."
+    ],
+    "gold": "T",
+    "kind": "direct",
+    "why": "Arun collected the suitcase, so he has picked it up."
+  },
+  {
+    "id": "B19-4",
+    "group": "B19",
+    "lang": "en",
+    "target": "Arun",
+    "other": "Pia",
+    "claim": "Arun has picked up his suitcase.",
+    "sentences": [
+      "Pia hasn't picked up her suitcase.",
+      "Arun collected his suitcase from the baggage carousel a few minutes ago."
+    ],
+    "gold": "T",
+    "kind": "direct",
+    "why": "Arun collected the suitcase, so he has picked it up."
+  },
+  {
+    "id": "B19-5",
+    "group": "B19",
+    "lang": "en",
+    "target": "Arun",
+    "other": "Pia",
+    "claim": "Arun has picked up his suitcase.",
+    "sentences": [
+      "Arun checked a green suitcase and Pia checked a silver one.",
+      "Pia has collected hers, but the green suitcase is still on the carousel waiting for its owner to pick it up."
+    ],
+    "gold": "F",
+    "kind": "reference",
+    "why": "Arun owns the green suitcase, which is still awaiting pickup."
+  },
+  {
+    "id": "B19-6",
+    "group": "B19",
+    "lang": "en",
+    "target": "Arun",
+    "other": "Pia",
+    "claim": "Arun has picked up his suitcase.",
+    "sentences": [
+      "Pia asked Arun to let the driver know when she had her suitcase.",
+      "Arun texted the driver, “She's got her suitcase now.”"
+    ],
+    "gold": "U",
+    "kind": "proxy",
+    "why": "Arun's message reports Pia's pickup without saying whether he has his own suitcase."
+  },
+  {
+    "id": "B20-1",
+    "group": "B20",
+    "lang": "en",
+    "target": "Maple Café",
+    "other": "Orbit Café",
+    "claim": "Maple Café accepts cash.",
+    "sentences": [
+      "Orbit Café doesn't accept cash.",
+      "Maple Café accepts debit cards."
+    ],
+    "gold": "U",
+    "kind": "direct",
+    "why": "Taking debit cards is compatible with either cash policy."
+  },
+  {
+    "id": "B20-2",
+    "group": "B20",
+    "lang": "en",
+    "target": "Maple Café",
+    "other": "Orbit Café",
+    "claim": "Maple Café accepts cash.",
+    "sentences": [
+      "Orbit Café accepts cash.",
+      "Maple Café accepts debit cards."
+    ],
+    "gold": "U",
+    "kind": "direct",
+    "why": "Taking debit cards is compatible with either cash policy."
+  },
+  {
+    "id": "B20-3",
+    "group": "B20",
+    "lang": "en",
+    "target": "Maple Café",
+    "other": "Orbit Café",
+    "claim": "Maple Café accepts cash.",
+    "sentences": [
+      "Orbit Café doesn't accept cash.",
+      "Maple Café has a card-only policy for all purchases."
+    ],
+    "gold": "F",
+    "kind": "direct",
+    "why": "A card-only policy rules out cash payments."
+  },
+  {
+    "id": "B20-4",
+    "group": "B20",
+    "lang": "en",
+    "target": "Maple Café",
+    "other": "Orbit Café",
+    "claim": "Maple Café accepts cash.",
+    "sentences": [
+      "Orbit Café accepts cash.",
+      "Maple Café has a card-only policy for all purchases."
+    ],
+    "gold": "F",
+    "kind": "direct",
+    "why": "A card-only policy rules out cash payments."
+  },
+  {
+    "id": "B20-5",
+    "group": "B20",
+    "lang": "en",
+    "target": "Maple Café",
+    "other": "Orbit Café",
+    "claim": "Maple Café accepts cash.",
+    "sentences": [
+      "Both Maple Café and Orbit Café announced last month that they were going cashless.",
+      "Maple Café reversed that decision yesterday and now takes cash again."
+    ],
+    "gold": "T",
+    "kind": "update",
+    "why": "The later decision confirms that Maple Café takes cash again."
+  },
+  {
+    "id": "B20-6",
+    "group": "B20",
+    "lang": "en",
+    "target": "Maple Café",
+    "other": "Orbit Café",
+    "claim": "Maple Café accepts cash.",
+    "sentences": [
+      "Maple Café is downstairs and Orbit Café is up on the roof.",
+      "The café on the roof takes cash, but the one downstairs doesn't."
+    ],
+    "gold": "F",
+    "kind": "reference",
+    "why": "The downstairs café is Maple Café, and it refuses cash."
+  }
+]

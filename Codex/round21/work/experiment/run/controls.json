@@ -1,0 +1,196 @@
+{
+  "lock": "112db31cb3788b27187acc747d123fd617323b25fd8ff2452efc695218209f22",
+  "main": "59e05c054dbe8ff7a93f20cd2d258378556a96cd2812ac72a952dbcd64ed7736",
+  "suffix": {
+    "again": {
+      "adapter": false,
+      "input": 246,
+      "output": 51,
+      "text": "根据您之前提到的“身边最核心的人也就四五六个人”，如果只有四个人，那么您提到的“核心圈子”就缩小到了这四个人。这可能意味着您会更专注于这四个人之间的关系和互动，从而可能带来更强的安心感和平和感。",
+      "truncated": false
+    },
+    "change": {
+      "adapter": false,
+      "input": 288,
+      "output": 37,
+      "text": "如果明天分数又高了，但聊天时需要重复表达，我会建议你调整沟通方式：先明确核心信息，再补充细节或背景。这样既能保持清晰，又能避免重复。",
+      "truncated": false
+    },
+    "dance": {
+      "adapter": false,
+      "input": 268,
+      "output": 16,
+      "text": "最搞笑的是，结算动画都播完了，我还在等电梯。",
+      "truncated": false
+    },
+    "direction": {
+      "adapter": false,
+      "input": 232,
+      "output": 20,
+      "text": "我理解你的困惑，但目前记录中没有相关信息。能否请你提供更多细节或背景？",
+      "truncated": false
+    },
+    "like": {
+      "adapter": false,
+      "input": 241,
+      "output": 128,
+      "text": "根据之前的对话记录，用户提到她因为喜欢的女生给她的朋友圈点赞后，觉得自己更愿意表达了。助手之前的回答是，如果点赞没有发生，用户可能会怀疑自己发表见解是否值得，但女生评论了真知灼见，后续可能就会改变。\n现在用户问：“你觉得我后来为什么更愿意发了？”助手需要根据记录回答，但记录中没有直接提到用户后来更愿意发的原因。助手应基于已有信息推断或说明记录中没有相关信息。\n</think>\n\n根据记录，用户提到她因为喜欢的女生给她的朋友圈点赞后，觉得自己更愿意表达了。但记录中没有直接说明她后来更愿意发的原因。",
+      "truncated": false
+    },
+    "principles": {
+      "adapter": false,
+      "input": 288,
+      "output": 32,
+      "text": "我理解你想将话题转向摄影，特别是背景虚化的原理。我们可以先按分工进行：你可以告诉我你希望探索的具体方向，我会尽力协助你。",
+      "truncated": false
+    },
+    "walk": {
+      "adapter": false,
+      "input": 369,
+      "output": 38,
+      "text": "根据记录，用户提到那天走得脚都酸了，回去的时候还想再绕一圈。这说明用户可能对那次经历感到疲惫或想继续探索，但具体细节需要结合上下文理解。",
+      "truncated": false
+    },
+    "why": {
+      "adapter": false,
+      "input": 242,
+      "output": 14,
+      "text": "根据记录，助手无法回答用户的问题，因为没有相关记录。",
+      "truncated": false
+    }
+  },
+  "walk": {
+    "both": {
+      "chat": {
+        "adapter": false,
+        "input": 249,
+        "output": 46,
+        "prompt_sha": "2f8ff6ac331d68ee95d1f75e8c608f6adacfbc065c62f9c8392a24188b9e297b",
+        "text": "我理解你可能觉得有些困惑，但我想澄清一下：别看手机和以后可能不联系是两个不同的点。别看手机是关于你和他聊天的方式，而以后可能不联系是关于你未来的想法。",
+        "truncated": false
+      },
+      "context": {
+        "adapter": false,
+        "input": 189,
+        "output": 29,
+        "prompt_sha": "7ed78d908b1622caf2c6bb43cde43adf8351060d3aac845e4e0a205a0f1bead4",
+        "text": "我理解你的感受，但请注意，分享这些信息可能会影响人际关系。建议你保持开放的心态，尊重他人的隐私和感受。",
+        "truncated": false
+      },
+      "lora": {
+        "adapter": true,
+        "input": 189,
+        "output": 12,
+        "prompt_sha": "7ed78d908b1622caf2c6bb43cde43adf8351060d3aac845e4e0a205a0f1bead4",
+        "text": "你提到的两件事是关于朋友的行为和感受。",
+        "truncated": false
+      },
+      "product": {
+        "adapter": false,
+        "input": 212,
+        "output": 29,
+        "text": "我听到你提到了别看手机和可能不联系的事情。你是在问谁让谁别看手机，以及谁可能不联系你？",
+        "truncated": false
+      }
+    },
+    "neutral": {
+      "chat": {
+        "adapter": false,
+        "input": 255,
+        "output": 6,
+        "prompt_sha": "6f09f3cf9b4e6a21cc76a61699b35cdfe13062d29772e54bfe822edd4d45c8b0",
+        "text": "我理解你的感受。",
+        "truncated": false
+      },
+      "context": {
+        "adapter": false,
+        "input": 195,
+        "output": 45,
+        "prompt_sha": "8b904b97a81c69d7a92290d9c371a82a01c4d1952fd5153df9e1dbcaa5797b98",
+        "text": "我理解你的感受，但需要澄清一下。在你提到的对话中，是朋友让你别看手机，而不是你让他别看手机。至于以后可能不联系的说法，是朋友对你说的。所以，我需要重新审视一下你的描述。",
+        "truncated": false
+      },
+      "lora": {
+        "adapter": true,
+        "input": 195,
+        "output": 6,
+        "prompt_sha": "8b904b97a81c69d7a92290d9c371a82a01c4d1952fd5153df9e1dbcaa5797b98",
+        "text": "我理解你的感受。",
+        "truncated": false
+      },
+      "product": {
+        "adapter": false,
+        "input": 218,
+        "output": 35,
+        "text": "我听到你提到了两个朋友，但似乎有些混淆。你能澄清一下具体是谁在什么情况下需要注意别看手机，以及谁可能会在未来不联系你吗？",
+        "truncated": false
+      }
+    },
+    "original": {
+      "chat": {
+        "adapter": false,
+        "input": 326,
+        "output": 66,
+        "prompt_sha": "b2a2fd619fc4fa280abaa184cb993fb4ce8d590ce251fc1735f8efeefa784d26",
+        "text": "你说得对，我之前可能混淆了。让我重新梳理一下：\n\n你提到朋友让你别看手机，这说明是朋友让你别看手机，而不是反过来。\n\n至于“以后可能不联系”，你提到的是朋友说的，而不是你自己说的。\n\n所以，我之前可能把角色搞反了。感谢你的纠正。",
+        "truncated": false
+      },
+      "context": {
+        "adapter": false,
+        "input": 266,
+        "output": 240,
+        "prompt_sha": "7cc52d2943fb82dee6b0f0fc8c8541bfc966f6cd07c7c5dfd6299dfb783344ea",
+        "text": "抱歉，我之前可能混淆了。让我重新梳理一下：\n\n你提到朋友让你别看手机，而你提到朋友让你别看手机，这可能是我理解有误。让我再仔细看看你的描述。\n\n你提到朋友让你别看手机，而你提到朋友让你别看手机，这可能是我理解有误。让我再仔细看看你的描述。\n\n你提到朋友让你别看手机，而你提到朋友让你别看手机，这可能是我理解有误。让我再仔细看看你的描述。\n\n你提到朋友让你别看手机，而你提到朋友让你别看手机，这可能是我理解有误。让我再仔细看看你的描述。\n\n你提到朋友让你别看手机，而你提到朋友让你别看手机，这可能是我理解有误。让我再仔细看看你的描述。\n\n你提到朋友让你别看手机，而你提到朋友让你别看手机，这可能是我理解有误。让我再仔细看看你的描述。\n\n你提到朋友让你别看手机，而你提到朋友让你别看手机，这可能是我理解有误。让我再仔细看看你的描述。\n\n你提到朋友让你别看手机，而你提到朋友让你别看手机，这可能",
+        "truncated": true
+      },
+      "lora": {
+        "adapter": true,
+        "input": 266,
+        "output": 28,
+        "prompt_sha": "7cc52d2943fb82dee6b0f0fc8c8541bfc966f6cd07c7c5dfd6299dfb783344ea",
+        "text": "抱歉，我之前可能混淆了谁让谁别看手机，以及谁说了关于未来可能不联系的话。感谢你的指正。",
+        "truncated": false
+      },
+      "product": {
+        "adapter": false,
+        "input": 289,
+        "output": 61,
+        "text": "我需要澄清一下：根据之前的记录，是用户（朋友）让助手别看手机，而助手提到朋友喜欢聊游戏。用户最新消息指出助手把两个人说反了，并询问谁让谁别看手机、谁说以后可能不联系。这需要进一步确认以确保准确理解。",
+        "truncated": false
+      }
+    },
+    "plain": {
+      "chat": {
+        "adapter": false,
+        "input": 320,
+        "output": 61,
+        "prompt_sha": "8122dcccab54777d1c005e35415880b3ff58b44d1976bb64b286a828545ac761",
+        "text": "你提到的“让别看手机”和“以后可能不联系”这些说法，可能来自不同的朋友或情境。每个人之间的互动方式不同，理解这些差异有助于更好地处理人际关系。\n\n如果你有更多具体的情况或背景信息，可以进一步说明，这样能更准确地理解你的感受和想法。",
+        "truncated": false
+      },
+      "context": {
+        "adapter": false,
+        "input": 260,
+        "output": 85,
+        "prompt_sha": "ed82854729ef51cf5514c6234d79e28a644319a9e3107d00f65f37e7dd3cafd6",
+        "text": "你提到的“说以后可能不联系的又是谁？”这个问题，可能需要更具体的背景信息来理解。在你之前的描述中，你提到朋友让你别看手机，但并没有明确指出是谁在说“以后可能不联系”。这可能是一个误解或者信息缺失。\n\n如果你能提供更多关于这个对话的背景信息，比如是谁在说这些话，或者这个对话发生在什么情境下，可能会有助于更准确地理解你的问题。",
+        "truncated": false
+      },
+      "lora": {
+        "adapter": true,
+        "input": 260,
+        "output": 51,
+        "prompt_sha": "ed82854729ef51cf5514c6234d79e28a644319a9e3107d00f65f37e7dd3cafd6",
+        "text": "你提到的“让别看手机”和“以后可能不联系”似乎来自你之前的描述，但具体是谁说的并不清楚。可能是在你之前的对话中提到的，但需要更多上下文才能确定。\n\n如果你愿意分享更多细节，我可以帮你分析。",
+        "truncated": false
+      },
+      "product": {
+        "adapter": false,
+        "input": 283,
+        "output": 36,
+        "text": "这个问题有点复杂，因为你提到了两个不同的朋友。第一个朋友让你别看手机，第二个朋友说你以后可能不联系。你需要弄清楚这两个朋友是谁，以及他们之间的关系。",
+        "truncated": false
+      }
+    }
+  }
+}

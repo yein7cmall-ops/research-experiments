@@ -1,0 +1,31 @@
+{
+  "seeds": [
+    26001,
+    26256
+  ],
+  "kinds": [
+    "single",
+    "pair",
+    "triple",
+    "hidden",
+    "noise"
+  ],
+  "arms": [
+    "active",
+    "random",
+    "sequence",
+    "blind",
+    "locked",
+    "always"
+  ],
+  "rationale": "Follow-up to both unsuccessful inquiry tests. Retain a suspect belief while checking a second independent input. Opening D is restricted to pre-switch, no hidden reset in locked arm. The environment supplies four A=B samples; all later actions in the active condition come from the neural race. Never give it the seed, type or change time. 32 units including cost 3 for D. One reversal after 20 units. Post-switch 12 physical queries. No source voting.",
+  "goals": "Beat both random and sequential pre-switch hidden loss, beat blind, beat locked on all deterministic visible tasks, noise excess <.03. Separately require fewer than half the noise worlds charged for D to claim detection of useless sensors (not expected: before unlock both are observationally equivalent). Report early hidden loss at spend 12 with linear budget accounting, purchase at 10-11 still pending. Full 16 inputs including counterfactual D for scoring only.",
+  "pins": {
+    "retest.cjs": "044958b685a2e27e1d0d3b0b727f9c013295eb94514797c3823ae878326fd741",
+    "check_inquiry.js": "132239300e95c2918820751f8ebefe3ad2a720dbf0947b4dc1b17077188a13ca",
+    "inquiry_world.js": "a0c4fd253923ef78890313662da7b29f7c415d47dd6f223a2200fa356258f667",
+    "scientist.js": "3030aeb49f1a5ed244a2ee7f972afccf610785161083024f6f683fb7f76ad828",
+    "../neuro/circuit.js": "efe10f442771173594a117e6ec53ce84328a48a84e0f528c65d87bf38c76c79d",
+    "archive.cjs": "c0fb6a5fffe4f1e8e43044e7cc69bb5ee6f2b464ee7179cf97a4d650aac35c39"
+  }
+}

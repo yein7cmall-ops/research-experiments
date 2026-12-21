@@ -1,0 +1,24 @@
+叶然|许凝|买到了音乐节通票|没能买到音乐节通票|看了通票的价格
+柳航|江凯|送达了邀请函|没有送达邀请函|把邀请函装入信封
+章依|苏佳|参加了戏剧社面试|没有参加戏剧社面试|看了戏剧社的招募介绍
+马辰|冯明|结清了水费|还没结清水费|查看了水费余额
+方然|关科|搬进了新公寓|没有搬进新公寓|去看了新公寓
+钟遥|吴倩|订好了婚宴蛋糕|没有订婚宴蛋糕|索取了婚宴蛋糕的报价
+常乐|周扬|领了运动会奖牌|还没领运动会奖牌|确认了奖牌领取地址
+梁允|苗意|取回了旧相册|尚未取回旧相册|找人打听旧相册放在哪
+文雯|季兰|拿到了潜水证|没有拿到潜水证|开始上潜水课
+秦越|邢文|退订了健身课程|没有退订健身课程|查了退课规定
+李卓|高乐|办完了入住手续|尚未办理入住手续|询问了入住时间
+孟舟|汪泉|交稿了|还没有交稿|向编辑问了截稿日期
+Joseph|Dennis|has picked up the concert passes|has not picked up the concert passes|checked the price of concert passes
+Marta|Rose|has attended the choir audition|did not attend the choir audition|read the choir audition notice
+John|Phil|has paid the electricity bill|has not paid the electricity bill|checked the balance on the power account
+Sage|Harper|has moved into the apartment|has not moved into the apartment|visited the new apartment
+Victor|Leon|has ordered the birthday cake|did not order the birthday cake|asked for a cake quote
+Priya|Megan|has collected the race medal|has not collected the race medal|looked up the medal collection point
+Beau|Miles|has completed the tax return|has not completed the tax return|downloaded a tax return form
+Molly|Vivian|has obtained a driving license|has not obtained a driving license|started taking driving lessons
+Arun|Wade|has cancelled the dance lessons|has not cancelled the dance lessons|read about the cancellation policy
+Maeve|Tess|has checked in at the hotel|has not checked in at the hotel|checked the arrival time
+Rita|June|has submitted the project outline|has not submitted the project outline|asked the teacher for the deadline
+Dylan|Grant|has sent the parcel|did not send the parcel|wrote the address label

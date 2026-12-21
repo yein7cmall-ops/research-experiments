@@ -1,0 +1,21 @@
+{
+  "adapter": "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514",
+  "arms": [
+    "product",
+    "context",
+    "lora",
+    "chat"
+  ],
+  "design": "Same prior product reply, two simulated turns. Second continuation includes the current arm’s own first continuation. Product uses the existing single-question interface with role-labeled transcript and same two memory records. Others use native turns. Greedy decoding. No updates.",
+  "files": {
+    "counter.py": "d433fab02b920ef8da3ddbe1d6c9898a72baa25674f5bd6e8ba430f4eb45e4f2",
+    "further.py": "2b5d57fbd2aefd038bbc3cc618dcd859f4a19fd3e5b3296e0fb3ba6ef38a28cb",
+    "live.py": "1c1e17c5b9f3af4eb15035d23306bfe2c5c560c2cf0602ecc1a1d43f09aee579",
+    "live_lock.json": "e08e1d3574b002f64e866975891ff6665d5a1fd2ee0463eef3faec3f0f7147d8",
+    "live_out.json": "f4e6c9c9603c57e0da86c3ba963a45afd96882e21065d7c28f53edc4ba9c9d16",
+    "moments.json": "2c890213e851fac02423f850481afe1a7e64663f6167de88460903d1ff14bceb",
+    "test21.py": "44aca45f294a45917a4f4c769a0e5a0416cc2291626974f7b3a6a4af94f5e897",
+    "turns.json": "b6c2e911a9be3041240a3c408b251aa12efffcf8fe910954c823549e30031c64"
+  },
+  "model": "14fb8e7f0a18d53d1f239773758bf581cee7e456a4523a54622c3a245b64402c"
+}

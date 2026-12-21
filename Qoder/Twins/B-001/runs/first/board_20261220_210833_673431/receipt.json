@@ -1,0 +1,46 @@
+{
+ "ok": true,
+ "restored": true,
+ "pages": 62,
+ "seconds": {
+  "guardSimulation": 5.953,
+  "originalScan": 12.078,
+  "loadB001": 81.422,
+  "experimentIncludingPause": 3.14,
+  "reloadOriginal": 81.422,
+  "restoreAndReadBack": 24.313
+ },
+ "pause": {
+  "initial": 1.0469999999913853,
+  "heldout": 1.062000000005355
+ },
+ "build": "b4d74c5fb95e265030bea9af289648f624da1c1f0b725b1003cb75926ca57ddc",
+ "runner": "22d2ca15ac7e16548acfa85e0305ea3ddb69c44ded77a1e4ce2994c7625219b6",
+ "source": "B-001 single temporary CRAM; COM13 1000000 8N1",
+ "beforeSweeps": 563,
+ "originalChecks": 2151,
+ "id": [
+  "0x603899",
+  "0x603899",
+  "0x603899"
+ ],
+ "status": "0x81ffca0",
+ "backup": "107fe27e436814b94934a95e6a05c256ec7cb2138a01bfbfa6ca499eb1aea22e",
+ "afterSweeps": 568,
+ "verified": 2151,
+ "files": {
+  "before.json": "bd24ec617247331e700ab02430d76f50a6c9595ee819291fedb2dd8842c5cd74",
+  "board.bin": "fba2b5c72d6af34fdd60d221495247cf2f9caede7a18b9cd22c4d1cd931d6eda",
+  "load.json": "3ff576bceba835a568081ba2e4c08d2fa4ff35aaf20fca63e5ff8aa68966fe47",
+  "recovered.json": "c8138a4a349c272527c8cf6057b2c05b8b3cf04462baad8a33ac1eee1a7ff86a",
+  "summary.json": "ef905f08299d04de6c96ef12783e34971f3fc75f9fc5d7ee6c3bcbe9f5d95c90",
+  "wire.bin": "635bafe7bc8af7cb435ef28fdb1ed53db3486f0ad18658e28695ab000e286fb3",
+  "heldout/mid.bin": "bf37f5153fc455c86e9dafcc90c558eb139db5eb8259ef448641785913a018d8",
+  "heldout/state.bin": "60e2630d706f4330a115737e94aa7011c659dc1dc87006198012e21a9b7cdc4a",
+  "heldout/trace.csv": "d56ca8a71ec6d68d59bca2925d5c895bdfb17a04399c7315668d5c47d0113927",
+  "initial/mid.bin": "a3439ae6b9a4e247a0feac1b3d796bd328f270b5df194fc1a30da50af2781610",
+  "initial/state.bin": "b8c9d95d131c05b1c04f8430182652d1ac2ada5e9b74d1a5cec6b413290a66a2",
+  "initial/trace.csv": "ddabc96d4c83fe2fe4869506b6c2e88cd462bee56babdd367f4dcaad5282cda9"
+ },
+ "wall": 208.391
+}

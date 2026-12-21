@@ -1,0 +1,50 @@
+{
+  "archive": "实验与复核包.zip",
+  "arithmetic_trace": 10,
+  "bytes": 35623272,
+  "checked_in_fresh_directory": true,
+  "file_count": 907,
+  "offline_verifier": "Python -I -B verify.py",
+  "semantic_preview": {
+    "action": [
+      "WRITE",
+      [
+        "K.Z"
+      ]
+    ],
+    "assessment": {
+      "allowed": true,
+      "gap": 0.34745015815446134,
+      "method": "paired_1214",
+      "relation": "YES",
+      "scores": [
+        1.9258396625518799,
+        -3.1280059814453125,
+        1.1973525285720825
+      ],
+      "tokens": 46
+    },
+    "condition": "最终采用了室内合影",
+    "evidence": "天晴了也没再换地方，大家最后是在大厅里合的影",
+    "external_writes": 0,
+    "preview_only": true,
+    "reason": null,
+    "source_index": {
+      "evidence": 5,
+      "permission": null,
+      "rule": [
+        1,
+        4
+      ],
+      "target": 0
+    },
+    "status": "READ",
+    "usage": {
+      "input": 46,
+      "reads": 1
+    }
+  },
+  "sha256": "3aa7fd18940b30568783d22f3ebce91f446237d69dd282570e9f52d392c53ad9",
+  "status": "PASS",
+  "time_jst": "2026-12-14T23:32:57+09:00"
+}

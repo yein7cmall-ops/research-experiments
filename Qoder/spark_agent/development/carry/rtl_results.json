@@ -1,0 +1,28 @@
+{
+  "source": "Icarus RTL simulation only; no board I/O. CPU supplies prior pulse, noise, features and world responses.",
+  "seed": [
+    781001,
+    781016
+  ],
+  "cases": [
+    "real",
+    "shuffled",
+    "blocked",
+    "sham",
+    "yoked",
+    "exact",
+    "noShelf",
+    "noTools",
+    "blockTools"
+  ],
+  "pass": "PASS RTL 576 sessions 124992 decisions",
+  "vectors": "3f57279864bd832358fa36500b9dbeb47a62fc6ff017640eb9f2f407f9580c9a",
+  "pins": {
+    "carry/rtl.cjs": "b9251eb99fb8266761dd0e4a28ea97af76575b9b35ddd4746016a70bac1d5ebe",
+    "carry/carry.v": "6d878c0bae25b4438960710132ccbb181bb27c328d3ac6fd874a8e4b5463e9b1",
+    "carry/tb.sv": "26faecc3be0e62266c12975ed514dd53734d525af5ad5d7f5f27d9579d7136de",
+    "carry/sim.sh": "d8c8ac17afa3b3e7764b53db48e7b33ad38f57cbd686d8e3f5487727cc60c99e",
+    "carry/confirm_plan.json": "2777710b6c9be4c24bd50826fd86181c18a50f5b32624a7b075ffd82b9607713",
+    "../../Twins/B-Growth/rev2/hh_latency.v": "fba1ce9efd817648c2ed4f87c57e7a6310e280445adf571445873d0d47610a87"
+  }
+}

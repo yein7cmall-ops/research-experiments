@@ -1,0 +1,9 @@
+OK 199 file digests
+OK generation, all draft and review costs, first-correct to final-error transitions
+OK instruction position, two different regression sets
+OK 96 paired examples with a changed arbitrary format sample
+OK new facts, rule reversal, every label rotation and two-option diagnostics
+OK both event sets, confidence rule, named responses and all rotations
+OK cached evidence under opposite rules
+OK paired 32-case matched generation ceiling
+PASS FINAL. Numeric replay only. No model, network or GPU used.

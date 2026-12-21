@@ -1,0 +1,256 @@
+{
+  "episodes": 4,
+  "confirmatory": false,
+  "after_gap": {
+    "1": {
+      "rank32_every64": {
+        "signed_residual_pct": 0.9773471225673563,
+        "signed_residual_ci95": [
+          0.5839072252994599,
+          1.373146093844364
+        ],
+        "difference_vs_baseline_pp": 0.0,
+        "paired_difference_ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "absolute_target_error_pct": 0.9773471225673563,
+        "retained_answer_nll": 1.2770290449261665,
+        "retained_answer_nll_diff": 0.0,
+        "retained_answer_nll_diff_ci95": [
+          0.0,
+          0.0
+        ],
+        "other_four_retained_nll_diff": 0.0,
+        "other_four_retained_nll_diff_ci95": [
+          0.0,
+          0.0
+        ],
+        "retained_answer_absolute_nll_gap_to_replay": 0.006536811590194702
+      },
+      "coomission": {
+        "signed_residual_pct": 3.5231859663768326,
+        "signed_residual_ci95": [
+          1.5054968316978754,
+          5.993104602794182
+        ],
+        "difference_vs_baseline_pp": 2.5458388438094763,
+        "paired_difference_ci95_pp": [
+          0.851479907983185,
+          4.709393976806717
+        ],
+        "absolute_target_error_pct": 3.5231859663768326,
+        "retained_answer_nll": 1.2756291069090366,
+        "retained_answer_nll_diff": -0.001399938017129898,
+        "retained_answer_nll_diff_ci95": [
+          -0.005833398550748825,
+          0.005428500473499298
+        ],
+        "other_four_retained_nll_diff": 0.003159111365675926,
+        "other_four_retained_nll_diff_ci95": [
+          -0.00026339292526245117,
+          0.006535977125167847
+        ],
+        "retained_answer_absolute_nll_gap_to_replay": 0.010072249919176102
+      }
+    },
+    "2": {
+      "rank32_every64": {
+        "signed_residual_pct": 1.2851402954027338,
+        "signed_residual_ci95": [
+          1.0383813775628947,
+          1.6030206075618398
+        ],
+        "difference_vs_baseline_pp": 0.0,
+        "paired_difference_ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "absolute_target_error_pct": 1.5197095543696055,
+        "retained_answer_nll": 1.3105733841657639,
+        "retained_answer_nll_diff": 0.0,
+        "retained_answer_nll_diff_ci95": [
+          0.0,
+          0.0
+        ],
+        "other_four_retained_nll_diff": 0.0,
+        "other_four_retained_nll_diff_ci95": [
+          0.0,
+          0.0
+        ],
+        "retained_answer_absolute_nll_gap_to_replay": 0.014902926981449127
+      },
+      "coomission": {
+        "signed_residual_pct": 4.393837723947539,
+        "signed_residual_ci95": [
+          3.514224539215114,
+          5.526974942208047
+        ],
+        "difference_vs_baseline_pp": 3.1086974285448052,
+        "paired_difference_ci95_pp": [
+          2.389921537595778,
+          3.923954334646207
+        ],
+        "absolute_target_error_pct": 4.621529711970235,
+        "retained_answer_nll": 1.3120050057768822,
+        "retained_answer_nll_diff": 0.0014316216111183167,
+        "retained_answer_nll_diff_ci95": [
+          -0.0013242512941360474,
+          0.005752891302108765
+        ],
+        "other_four_retained_nll_diff": 0.00379248708486557,
+        "other_four_retained_nll_diff_ci95": [
+          0.00039868801832199097,
+          0.007874824106693268
+        ],
+        "retained_answer_absolute_nll_gap_to_replay": 0.016327843070030212
+      }
+    },
+    "3": {
+      "rank32_every64": {
+        "signed_residual_pct": 2.248451103791926,
+        "signed_residual_ci95": [
+          1.419414587313176,
+          3.020196835374304
+        ],
+        "difference_vs_baseline_pp": 0.0,
+        "paired_difference_ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "absolute_target_error_pct": 2.3861166626964385,
+        "retained_answer_nll": 1.3811415061354637,
+        "retained_answer_nll_diff": 0.0,
+        "retained_answer_nll_diff_ci95": [
+          0.0,
+          0.0
+        ],
+        "other_four_retained_nll_diff": 0.0,
+        "other_four_retained_nll_diff_ci95": [
+          0.0,
+          0.0
+        ],
+        "retained_answer_absolute_nll_gap_to_replay": 0.021302424371242523
+      },
+      "coomission": {
+        "signed_residual_pct": 5.320401574488963,
+        "signed_residual_ci95": [
+          4.613149184834265,
+          6.142836709476849
+        ],
+        "difference_vs_baseline_pp": 3.0719504706970366,
+        "paired_difference_ci95_pp": [
+          2.174447198467596,
+          4.372687746230011
+        ],
+        "absolute_target_error_pct": 5.378525922867354,
+        "retained_answer_nll": 1.3795846663415432,
+        "retained_answer_nll_diff": -0.001556839793920517,
+        "retained_answer_nll_diff_ci95": [
+          -0.009867150336503983,
+          0.004833221435546875
+        ],
+        "other_four_retained_nll_diff": 0.0037731826305389404,
+        "other_four_retained_nll_diff_ci95": [
+          -7.424131035804749e-05,
+          0.008652720600366592
+        ],
+        "retained_answer_absolute_nll_gap_to_replay": 0.019745584577322006
+      }
+    },
+    "4": {
+      "rank32_every64": {
+        "signed_residual_pct": 3.632294781729093,
+        "signed_residual_ci95": [
+          2.179903834054857,
+          5.162141881141523
+        ],
+        "difference_vs_baseline_pp": 0.0,
+        "paired_difference_ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "absolute_target_error_pct": 3.870183465027216,
+        "retained_answer_nll": 1.4434465989470482,
+        "retained_answer_nll_diff": 0.0,
+        "retained_answer_nll_diff_ci95": [
+          0.0,
+          0.0
+        ],
+        "other_four_retained_nll_diff": 0.0,
+        "other_four_retained_nll_diff_ci95": [
+          0.0,
+          0.0
+        ],
+        "retained_answer_absolute_nll_gap_to_replay": 0.02401874214410782
+      },
+      "coomission": {
+        "signed_residual_pct": 8.55459320519837,
+        "signed_residual_ci95": [
+          6.602071608261494,
+          10.814715868598999
+        ],
+        "difference_vs_baseline_pp": 4.922298423469278,
+        "paired_difference_ci95_pp": [
+          4.1559174632697555,
+          6.542924553346811
+        ],
+        "absolute_target_error_pct": 8.704054087318486,
+        "retained_answer_nll": 1.4405838698148727,
+        "retained_answer_nll_diff": -0.0028627291321754456,
+        "retained_answer_nll_diff_ci95": [
+          -0.015736334025859833,
+          0.005740761756896973
+        ],
+        "other_four_retained_nll_diff": 0.0034395139664411545,
+        "other_four_retained_nll_diff_ci95": [
+          -0.002104882150888443,
+          0.010077403858304024
+        ],
+        "retained_answer_absolute_nll_gap_to_replay": 0.02137799561023712
+      }
+    }
+  },
+  "tracking_and_latency": {
+    "rank32_every64": {
+      "matched_rank_and_interval": [
+        32,
+        64
+      ],
+      "identical_token_rows_to_baseline": true,
+      "no_more_token_rows_than_baseline": true,
+      "identical_dense_cache_bytes_to_baseline": true,
+      "peak_dense_cache_bytes": 131727360,
+      "median_token_rows": 9870.0,
+      "median_write_ms": 14911.847800001851,
+      "median_delete_ms": 194.88219999766443
+    },
+    "coomission": {
+      "matched_rank_and_interval": [
+        32,
+        64
+      ],
+      "identical_token_rows_to_baseline": false,
+      "no_more_token_rows_than_baseline": true,
+      "identical_dense_cache_bytes_to_baseline": true,
+      "peak_dense_cache_bytes": 131727360,
+      "median_token_rows": 9672.5,
+      "median_write_ms": 12378.25425000483,
+      "median_delete_ms": 195.92779999948107
+    }
+  },
+  "gate": {
+    "coomission": {
+      "rules": {
+        "local_baseline_within_0_3_points_of_public": false,
+        "point_between_zero_and_published_threshold": false,
+        "paired_residual_improves": false,
+        "no_increase_in_uncancelled_absolute_target_error": false,
+        "official_kept_probe_noninferior": false,
+        "extra_kept_probes_noninferior": false,
+        "matched_tracking_budget": true
+      },
+      "passed": false
+    }
+  }
+}

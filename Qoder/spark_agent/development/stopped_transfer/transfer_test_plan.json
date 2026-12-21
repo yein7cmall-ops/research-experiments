@@ -1,0 +1,29 @@
+{
+  "seeds": [
+    28001,
+    28256
+  ],
+  "regimes": [
+    "same",
+    "shift",
+    "mixed",
+    "sameNoisy",
+    "novelPair"
+  ],
+  "arms": [
+    "fixed",
+    "direct",
+    "cautious",
+    "oneLayer",
+    "sham"
+  ],
+  "test": "Follow-up after the universal rollback safeguard failed on distribution shift. No post hoc edits to earlier tests. Require three compatible observations to enable gain transfer, withdraw at first conflict. Replay only paid examples, count internal operations. 32 training episodes of 16, 12 holdout episodes of 8 for each regime, disjoint input combinations. SameNoisy: 1/8 label noise. novelPair: product of unrelated inputs. Sham rotates learned gains, no outcome feedback during evaluation to gains.",
+  "gates": "Specific: cautious beats fixed and rotated sham Brier by >.01 in same regime and majority of seeds. Transfer: harm versus fixed <=.01 separately in shift, mixed, noisy and novelPair. Nested: additional benefit over oneLayer >.01. No claims of general RSI.",
+  "pins": {
+    "transfer_test.cjs": "5c4c9b98f0e418b27d13bbe0fc189a3ff1fd31b97005be688c0a5d077af91b17",
+    "transfer.js": "ba9363f14a54305cec42ae36e18894667c5c2a5fd56842f85b0bdf19b9f6cfb7",
+    "plastic.js": "510694495cf2d2a177e812cc454f4df41063ec7a0fee7f36bf96eab2e52ec476",
+    "../neuro/circuit.js": "efe10f442771173594a117e6ec53ce84328a48a84e0f528c65d87bf38c76c79d",
+    "archive.cjs": "c0fb6a5fffe4f1e8e43044e7cc69bb5ee6f2b464ee7179cf97a4d650aac35c39"
+  }
+}

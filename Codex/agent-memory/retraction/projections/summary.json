@@ -1,0 +1,44 @@
+{
+  "withdraw": {
+    "edits": 22419,
+    "bm25": {
+      "read": 2350,
+      "changed": 3245,
+      "missed": 895,
+      "unnecessary": 0
+    },
+    "bge": {
+      "read": 2350,
+      "changed": 2350,
+      "missed": 0,
+      "unnecessary": 0
+    },
+    "fusion": {
+      "read": 2350,
+      "changed": 2724,
+      "missed": 374,
+      "unnecessary": 0
+    }
+  },
+  "redact_last_exchange": {
+    "edits": 20976,
+    "bm25": {
+      "read": 2301,
+      "changed": 1364,
+      "missed": 263,
+      "unnecessary": 1200
+    },
+    "bge": {
+      "read": 2313,
+      "changed": 1025,
+      "missed": 0,
+      "unnecessary": 1288
+    },
+    "fusion": {
+      "read": 2317,
+      "changed": 1109,
+      "missed": 98,
+      "unnecessary": 1306
+    }
+  }
+}

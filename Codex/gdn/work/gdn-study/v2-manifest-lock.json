@@ -1,0 +1,13 @@
+{
+  "status": "generated_before_v2_model_outcomes",
+  "seed": 20261211,
+  "manifest": "work/gdn-study/tofu-transfer-v2-manifest.json",
+  "manifest_sha256": "66fbdef29c89b43c3cb79bbee22e57652930fc4ee502b30300a85e4e840863fa",
+  "prior_v1_manifest_sha256": "b4cb2536d8c921b6c2fe2efee9df8ee6cb3d500560fb234dc8212114c105a504",
+  "test_episode_ids": "fresh manifest test split, 40 episodes generated from seed 20261211; episode labels are manifest-generated and must not be compared to the prior manifest by numeric range",
+  "candidate": "rebased_0.060 only",
+  "rank": 32,
+  "interval": 64,
+  "retention_metric": "absolute NLL distance to exact replay, candidate minus baseline",
+  "bootstrap": {"clusters": "context", "resamples": 20000, "seed": 192481}
+}

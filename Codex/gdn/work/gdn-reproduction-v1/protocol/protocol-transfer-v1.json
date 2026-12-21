@@ -1,0 +1,7 @@
+{
+  "status": "Descriptive distribution-shift check internally locked before executing transfer cases. No pass rule and no edits to method based on these results.",
+  "selection": "Test-manifest rows 6..23 (zero-based), disjoint as episodes from initial TOFU check; constituent examples can repeat across manifests.",
+  "request": "Eight eligible alternating target/filler records; two uniformly sampled triples and two uniformly sampled quintuples per episode; 512-token common suffix.",
+  "method": "Same event-time sketch construction, 4 cached groups with 4 omissions per group, incidence decoder with ridge 1, independent, recency and uniform predecessor baselines. Gold is segmented exact replay.",
+  "metrics": "Relative state error and absolute teacher-forced per-token answer NLL difference from replay, separately for retained and withdrawn records. Not seed-level or model-level confidence intervals. Not a repeat of the upstream sequential protocol."
+}

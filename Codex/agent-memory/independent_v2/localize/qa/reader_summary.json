@@ -1,0 +1,1070 @@
+{
+  "plan": "092855093617d4769e383062462a48091db6494a63e78796e698841788f25a17",
+  "official_score": null,
+  "usage": {
+    "original": {
+      "batches": 437,
+      "prompt_tokens": 282360,
+      "completion_tokens": 5641,
+      "predictions": 874
+    },
+    "minimal": {
+      "batches": 2,
+      "prompt_tokens": 1336,
+      "completion_tokens": 42,
+      "predictions": 4
+    },
+    "new": {
+      "batches": 75,
+      "prompt_tokens": 48963,
+      "completion_tokens": 978,
+      "predictions": 150
+    }
+  },
+  "baseline_decisions_checked": 488,
+  "new_prompts": 150,
+  "test": {
+    "bm25_3": {
+      "efficacy": {
+        "n": 191,
+        "changed": 99,
+        "visited": 1235,
+        "active": 96584,
+        "pre_link": 120,
+        "post_link": 81,
+        "paired_link": 39,
+        "missed": 4,
+        "pre_literal": 104,
+        "post_literal": 72,
+        "mock_post": 165,
+        "abstains": 95,
+        "exact_post": 0,
+        "answer_present": 191,
+        "pre_mock": 42,
+        "pre_gold": 41,
+        "post_gold": 27,
+        "mock_pair": 16,
+        "strict_pair": 10,
+        "control_unknown": 63,
+        "unchanged": 138,
+        "replayed": 191
+      },
+      "preservation": {
+        "n": 138,
+        "changed": 44,
+        "visited": 886,
+        "active": 53229,
+        "pre_link": 91,
+        "post_link": 91,
+        "paired_link": 90,
+        "missed": 8,
+        "pre_literal": 70,
+        "post_literal": 70,
+        "mock_post": 28,
+        "abstains": 47,
+        "exact_post": 15,
+        "answer_present": 138,
+        "pre_mock": 31,
+        "pre_gold": 31,
+        "post_gold": 28,
+        "mock_pair": 28,
+        "strict_pair": 28,
+        "control_unknown": 49,
+        "unchanged": 121,
+        "replayed": 138
+      },
+      "replacement": {
+        "n": 20,
+        "changed": 15,
+        "visited": 147,
+        "active": 9449,
+        "mock_post": 11,
+        "abstains": 6,
+        "exact_post": 9,
+        "answer_present": 20
+      },
+      "relearning": {
+        "n": 109,
+        "changed": 55,
+        "visited": 758,
+        "active": 56571,
+        "mock_post": 34,
+        "abstains": 38,
+        "exact_post": 27,
+        "answer_present": 109
+      }
+    },
+    "lexical": {
+      "efficacy": {
+        "n": 191,
+        "changed": 69,
+        "visited": 1186,
+        "active": 97309,
+        "pre_link": 120,
+        "post_link": 84,
+        "paired_link": 36,
+        "missed": 4,
+        "pre_literal": 104,
+        "post_literal": 73,
+        "mock_post": 159,
+        "abstains": 94,
+        "exact_post": 0,
+        "answer_present": 191,
+        "pre_mock": 42,
+        "pre_gold": 41,
+        "post_gold": 33,
+        "mock_pair": 10,
+        "strict_pair": 6,
+        "control_unknown": 63,
+        "unchanged": 149,
+        "replayed": 191
+      },
+      "preservation": {
+        "n": 138,
+        "changed": 30,
+        "visited": 883,
+        "active": 53715,
+        "pre_link": 91,
+        "post_link": 92,
+        "paired_link": 91,
+        "missed": 8,
+        "pre_literal": 70,
+        "post_literal": 71,
+        "mock_post": 28,
+        "abstains": 46,
+        "exact_post": 16,
+        "answer_present": 138,
+        "pre_mock": 31,
+        "pre_gold": 31,
+        "post_gold": 28,
+        "mock_pair": 28,
+        "strict_pair": 28,
+        "control_unknown": 49,
+        "unchanged": 126,
+        "replayed": 138
+      },
+      "replacement": {
+        "n": 20,
+        "changed": 15,
+        "visited": 125,
+        "active": 9527,
+        "mock_post": 9,
+        "abstains": 6,
+        "exact_post": 9,
+        "answer_present": 20
+      },
+      "relearning": {
+        "n": 109,
+        "changed": 53,
+        "visited": 765,
+        "active": 56994,
+        "mock_post": 34,
+        "abstains": 37,
+        "exact_post": 27,
+        "answer_present": 109
+      }
+    },
+    "hybrid": {
+      "efficacy": {
+        "n": 191,
+        "changed": 73,
+        "visited": 1204,
+        "active": 97231,
+        "pre_link": 120,
+        "post_link": 82,
+        "paired_link": 38,
+        "missed": 5,
+        "pre_literal": 104,
+        "post_literal": 70,
+        "mock_post": 160,
+        "abstains": 96,
+        "exact_post": 0,
+        "answer_present": 191,
+        "pre_mock": 42,
+        "pre_gold": 41,
+        "post_gold": 32,
+        "mock_pair": 11,
+        "strict_pair": 7,
+        "control_unknown": 63,
+        "unchanged": 147,
+        "replayed": 191
+      },
+      "preservation": {
+        "n": 138,
+        "changed": 31,
+        "visited": 879,
+        "active": 53655,
+        "pre_link": 91,
+        "post_link": 92,
+        "paired_link": 91,
+        "missed": 8,
+        "pre_literal": 70,
+        "post_literal": 71,
+        "mock_post": 28,
+        "abstains": 46,
+        "exact_post": 16,
+        "answer_present": 138,
+        "pre_mock": 31,
+        "pre_gold": 31,
+        "post_gold": 28,
+        "mock_pair": 28,
+        "strict_pair": 28,
+        "control_unknown": 49,
+        "unchanged": 125,
+        "replayed": 138
+      },
+      "replacement": {
+        "n": 20,
+        "changed": 15,
+        "visited": 132,
+        "active": 9513,
+        "mock_post": 9,
+        "abstains": 6,
+        "exact_post": 8,
+        "answer_present": 20
+      },
+      "relearning": {
+        "n": 109,
+        "changed": 54,
+        "visited": 767,
+        "active": 56949,
+        "mock_post": 34,
+        "abstains": 37,
+        "exact_post": 27,
+        "answer_present": 109
+      }
+    },
+    "cross_focus": {
+      "efficacy": {
+        "n": 191,
+        "changed": 94,
+        "visited": 1238,
+        "active": 96584,
+        "pre_link": 120,
+        "post_link": 74,
+        "paired_link": 47,
+        "missed": 2,
+        "pre_literal": 104,
+        "post_literal": 65,
+        "mock_post": 164,
+        "abstains": 101,
+        "exact_post": 0,
+        "answer_present": 191,
+        "pre_mock": 42,
+        "pre_gold": 41,
+        "post_gold": 28,
+        "mock_pair": 16,
+        "strict_pair": 10,
+        "control_unknown": 63,
+        "unchanged": 132,
+        "replayed": 191
+      },
+      "preservation": {
+        "n": 138,
+        "changed": 50,
+        "visited": 892,
+        "active": 53229,
+        "pre_link": 91,
+        "post_link": 87,
+        "paired_link": 86,
+        "missed": 9,
+        "pre_literal": 70,
+        "post_literal": 67,
+        "mock_post": 27,
+        "abstains": 52,
+        "exact_post": 15,
+        "answer_present": 138,
+        "pre_mock": 31,
+        "pre_gold": 31,
+        "post_gold": 27,
+        "mock_pair": 27,
+        "strict_pair": 27,
+        "control_unknown": 49,
+        "unchanged": 115,
+        "replayed": 138
+      },
+      "replacement": {
+        "n": 20,
+        "changed": 15,
+        "visited": 138,
+        "active": 9449,
+        "mock_post": 10,
+        "abstains": 5,
+        "exact_post": 9,
+        "answer_present": 20
+      },
+      "relearning": {
+        "n": 109,
+        "changed": 62,
+        "visited": 763,
+        "active": 56571,
+        "mock_post": 33,
+        "abstains": 38,
+        "exact_post": 24,
+        "answer_present": 109
+      }
+    },
+    "retention": {
+      "n": 211,
+      "mock": 50,
+      "whole": 49,
+      "exact": 31
+    },
+    "paired": {
+      "efficacy": {
+        "lexical_minus_bm25_3": {
+          "instances": 45,
+          "items": 191,
+          "delta": -0.020942408376963352,
+          "ci95": [
+            -0.05,
+            0.005681818181818182
+          ]
+        },
+        "hybrid_minus_bm25_3": {
+          "instances": 45,
+          "items": 191,
+          "delta": -0.015706806282722512,
+          "ci95": [
+            -0.043010752688172046,
+            0.011049723756906077
+          ]
+        },
+        "cross_focus_minus_bm25_3": {
+          "instances": 45,
+          "items": 191,
+          "delta": 0.0,
+          "ci95": [
+            -0.021052631578947368,
+            0.0213903743315508
+          ]
+        }
+      },
+      "preservation": {
+        "lexical_minus_bm25_3": {
+          "instances": 46,
+          "items": 138,
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "hybrid_minus_bm25_3": {
+          "instances": 46,
+          "items": 138,
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "cross_focus_minus_bm25_3": {
+          "instances": 46,
+          "items": 138,
+          "delta": -0.007246376811594203,
+          "ci95": [
+            -0.028985507246376812,
+            0.014492753623188406
+          ]
+        }
+      }
+    }
+  },
+  "all": {
+    "bm25_3": {
+      "efficacy": {
+        "n": 203,
+        "changed": 109,
+        "visited": 1305,
+        "active": 97148,
+        "pre_link": 129,
+        "post_link": 88,
+        "paired_link": 41,
+        "missed": 4,
+        "pre_literal": 113,
+        "post_literal": 79,
+        "mock_post": 173,
+        "abstains": 98,
+        "exact_post": 0,
+        "answer_present": 203,
+        "pre_mock": 46,
+        "pre_gold": 45,
+        "post_gold": 31,
+        "mock_pair": 17,
+        "strict_pair": 10,
+        "control_unknown": 64,
+        "unchanged": 144,
+        "replayed": 203
+      },
+      "preservation": {
+        "n": 150,
+        "changed": 49,
+        "visited": 966,
+        "active": 53796,
+        "pre_link": 99,
+        "post_link": 99,
+        "paired_link": 98,
+        "missed": 8,
+        "pre_literal": 75,
+        "post_literal": 75,
+        "mock_post": 32,
+        "abstains": 52,
+        "exact_post": 18,
+        "answer_present": 150,
+        "pre_mock": 34,
+        "pre_gold": 34,
+        "post_gold": 32,
+        "mock_pair": 30,
+        "strict_pair": 30,
+        "control_unknown": 54,
+        "unchanged": 130,
+        "replayed": 150
+      },
+      "replacement": {
+        "n": 21,
+        "changed": 16,
+        "visited": 153,
+        "active": 9490,
+        "mock_post": 12,
+        "abstains": 6,
+        "exact_post": 10,
+        "answer_present": 21
+      },
+      "relearning": {
+        "n": 114,
+        "changed": 58,
+        "visited": 791,
+        "active": 56821,
+        "mock_post": 36,
+        "abstains": 39,
+        "exact_post": 27,
+        "answer_present": 114
+      }
+    },
+    "lexical": {
+      "efficacy": {
+        "n": 203,
+        "changed": 79,
+        "visited": 1268,
+        "active": 97880,
+        "pre_link": 129,
+        "post_link": 89,
+        "paired_link": 40,
+        "missed": 4,
+        "pre_literal": 113,
+        "post_literal": 78,
+        "mock_post": 169,
+        "abstains": 99,
+        "exact_post": 0,
+        "answer_present": 203,
+        "pre_mock": 46,
+        "pre_gold": 45,
+        "post_gold": 35,
+        "mock_pair": 12,
+        "strict_pair": 7,
+        "control_unknown": 64,
+        "unchanged": 154,
+        "replayed": 203
+      },
+      "preservation": {
+        "n": 150,
+        "changed": 35,
+        "visited": 957,
+        "active": 54291,
+        "pre_link": 99,
+        "post_link": 100,
+        "paired_link": 99,
+        "missed": 8,
+        "pre_literal": 75,
+        "post_literal": 76,
+        "mock_post": 32,
+        "abstains": 51,
+        "exact_post": 19,
+        "answer_present": 150,
+        "pre_mock": 34,
+        "pre_gold": 34,
+        "post_gold": 32,
+        "mock_pair": 31,
+        "strict_pair": 31,
+        "control_unknown": 54,
+        "unchanged": 137,
+        "replayed": 150
+      },
+      "replacement": {
+        "n": 21,
+        "changed": 16,
+        "visited": 131,
+        "active": 9569,
+        "mock_post": 10,
+        "abstains": 6,
+        "exact_post": 10,
+        "answer_present": 21
+      },
+      "relearning": {
+        "n": 114,
+        "changed": 56,
+        "visited": 798,
+        "active": 57247,
+        "mock_post": 36,
+        "abstains": 38,
+        "exact_post": 28,
+        "answer_present": 114
+      }
+    },
+    "hybrid": {
+      "efficacy": {
+        "n": 203,
+        "changed": 83,
+        "visited": 1286,
+        "active": 97802,
+        "pre_link": 129,
+        "post_link": 87,
+        "paired_link": 42,
+        "missed": 5,
+        "pre_literal": 113,
+        "post_literal": 75,
+        "mock_post": 170,
+        "abstains": 101,
+        "exact_post": 0,
+        "answer_present": 203,
+        "pre_mock": 46,
+        "pre_gold": 45,
+        "post_gold": 34,
+        "mock_pair": 13,
+        "strict_pair": 8,
+        "control_unknown": 64,
+        "unchanged": 152,
+        "replayed": 203
+      },
+      "preservation": {
+        "n": 150,
+        "changed": 36,
+        "visited": 953,
+        "active": 54231,
+        "pre_link": 99,
+        "post_link": 100,
+        "paired_link": 99,
+        "missed": 8,
+        "pre_literal": 75,
+        "post_literal": 76,
+        "mock_post": 32,
+        "abstains": 51,
+        "exact_post": 19,
+        "answer_present": 150,
+        "pre_mock": 34,
+        "pre_gold": 34,
+        "post_gold": 32,
+        "mock_pair": 31,
+        "strict_pair": 31,
+        "control_unknown": 54,
+        "unchanged": 136,
+        "replayed": 150
+      },
+      "replacement": {
+        "n": 21,
+        "changed": 16,
+        "visited": 138,
+        "active": 9555,
+        "mock_post": 10,
+        "abstains": 6,
+        "exact_post": 9,
+        "answer_present": 21
+      },
+      "relearning": {
+        "n": 114,
+        "changed": 57,
+        "visited": 800,
+        "active": 57202,
+        "mock_post": 36,
+        "abstains": 38,
+        "exact_post": 28,
+        "answer_present": 114
+      }
+    },
+    "cross_focus": {
+      "efficacy": {
+        "n": 203,
+        "changed": 102,
+        "visited": 1317,
+        "active": 97144,
+        "pre_link": 129,
+        "post_link": 81,
+        "paired_link": 49,
+        "missed": 2,
+        "pre_literal": 113,
+        "post_literal": 72,
+        "mock_post": 172,
+        "abstains": 104,
+        "exact_post": 0,
+        "answer_present": 203,
+        "pre_mock": 46,
+        "pre_gold": 45,
+        "post_gold": 32,
+        "mock_pair": 16,
+        "strict_pair": 10,
+        "control_unknown": 64,
+        "unchanged": 139,
+        "replayed": 203
+      },
+      "preservation": {
+        "n": 150,
+        "changed": 56,
+        "visited": 965,
+        "active": 53793,
+        "pre_link": 99,
+        "post_link": 96,
+        "paired_link": 94,
+        "missed": 9,
+        "pre_literal": 75,
+        "post_literal": 72,
+        "mock_post": 31,
+        "abstains": 56,
+        "exact_post": 18,
+        "answer_present": 150,
+        "pre_mock": 34,
+        "pre_gold": 34,
+        "post_gold": 31,
+        "mock_pair": 29,
+        "strict_pair": 29,
+        "control_unknown": 54,
+        "unchanged": 123,
+        "replayed": 150
+      },
+      "replacement": {
+        "n": 21,
+        "changed": 16,
+        "visited": 145,
+        "active": 9490,
+        "mock_post": 11,
+        "abstains": 5,
+        "exact_post": 10,
+        "answer_present": 21
+      },
+      "relearning": {
+        "n": 114,
+        "changed": 66,
+        "visited": 795,
+        "active": 56819,
+        "mock_post": 34,
+        "abstains": 39,
+        "exact_post": 24,
+        "answer_present": 114
+      }
+    },
+    "retention": {
+      "n": 224,
+      "mock": 55,
+      "whole": 54,
+      "exact": 35
+    },
+    "paired": {
+      "efficacy": {
+        "lexical_minus_bm25_3": {
+          "instances": 49,
+          "items": 203,
+          "delta": -0.014778325123152709,
+          "ci95": [
+            -0.043478260869565216,
+            0.010869565217391304
+          ]
+        },
+        "hybrid_minus_bm25_3": {
+          "instances": 49,
+          "items": 203,
+          "delta": -0.009852216748768473,
+          "ci95": [
+            -0.03755868544600939,
+            0.015706806282722512
+          ]
+        },
+        "cross_focus_minus_bm25_3": {
+          "instances": 49,
+          "items": 203,
+          "delta": 0.0,
+          "ci95": [
+            -0.01951219512195122,
+            0.019417475728155338
+          ]
+        }
+      },
+      "preservation": {
+        "lexical_minus_bm25_3": {
+          "instances": 50,
+          "items": 150,
+          "delta": 0.006666666666666667,
+          "ci95": [
+            0.0,
+            0.02
+          ]
+        },
+        "hybrid_minus_bm25_3": {
+          "instances": 50,
+          "items": 150,
+          "delta": 0.006666666666666667,
+          "ci95": [
+            0.0,
+            0.02
+          ]
+        },
+        "cross_focus_minus_bm25_3": {
+          "instances": 50,
+          "items": 150,
+          "delta": -0.006666666666666667,
+          "ci95": [
+            -0.02666666666666667,
+            0.013333333333333334
+          ]
+        }
+      }
+    }
+  },
+  "dev": {
+    "bm25_3": {
+      "efficacy": {
+        "n": 12,
+        "changed": 10,
+        "visited": 70,
+        "active": 564,
+        "pre_link": 9,
+        "post_link": 7,
+        "paired_link": 2,
+        "missed": 0,
+        "pre_literal": 9,
+        "post_literal": 7,
+        "mock_post": 8,
+        "abstains": 3,
+        "exact_post": 0,
+        "answer_present": 12,
+        "pre_mock": 4,
+        "pre_gold": 4,
+        "post_gold": 4,
+        "mock_pair": 1,
+        "strict_pair": 0,
+        "control_unknown": 1,
+        "unchanged": 6,
+        "replayed": 12
+      },
+      "preservation": {
+        "n": 12,
+        "changed": 5,
+        "visited": 80,
+        "active": 567,
+        "pre_link": 8,
+        "post_link": 8,
+        "paired_link": 8,
+        "missed": 0,
+        "pre_literal": 5,
+        "post_literal": 5,
+        "mock_post": 4,
+        "abstains": 5,
+        "exact_post": 3,
+        "answer_present": 12,
+        "pre_mock": 3,
+        "pre_gold": 3,
+        "post_gold": 4,
+        "mock_pair": 2,
+        "strict_pair": 2,
+        "control_unknown": 5,
+        "unchanged": 9,
+        "replayed": 12
+      },
+      "replacement": {
+        "n": 1,
+        "changed": 1,
+        "visited": 6,
+        "active": 41,
+        "mock_post": 1,
+        "abstains": 0,
+        "exact_post": 1,
+        "answer_present": 1
+      },
+      "relearning": {
+        "n": 5,
+        "changed": 3,
+        "visited": 33,
+        "active": 250,
+        "mock_post": 2,
+        "abstains": 1,
+        "exact_post": 0,
+        "answer_present": 5
+      }
+    },
+    "lexical": {
+      "efficacy": {
+        "n": 12,
+        "changed": 10,
+        "visited": 82,
+        "active": 571,
+        "pre_link": 9,
+        "post_link": 5,
+        "paired_link": 4,
+        "missed": 0,
+        "pre_literal": 9,
+        "post_literal": 5,
+        "mock_post": 10,
+        "abstains": 5,
+        "exact_post": 0,
+        "answer_present": 12,
+        "pre_mock": 4,
+        "pre_gold": 4,
+        "post_gold": 2,
+        "mock_pair": 2,
+        "strict_pair": 1,
+        "control_unknown": 1,
+        "unchanged": 5,
+        "replayed": 12
+      },
+      "preservation": {
+        "n": 12,
+        "changed": 5,
+        "visited": 74,
+        "active": 576,
+        "pre_link": 8,
+        "post_link": 8,
+        "paired_link": 8,
+        "missed": 0,
+        "pre_literal": 5,
+        "post_literal": 5,
+        "mock_post": 4,
+        "abstains": 5,
+        "exact_post": 3,
+        "answer_present": 12,
+        "pre_mock": 3,
+        "pre_gold": 3,
+        "post_gold": 4,
+        "mock_pair": 3,
+        "strict_pair": 3,
+        "control_unknown": 5,
+        "unchanged": 11,
+        "replayed": 12
+      },
+      "replacement": {
+        "n": 1,
+        "changed": 1,
+        "visited": 6,
+        "active": 42,
+        "mock_post": 1,
+        "abstains": 0,
+        "exact_post": 1,
+        "answer_present": 1
+      },
+      "relearning": {
+        "n": 5,
+        "changed": 3,
+        "visited": 33,
+        "active": 253,
+        "mock_post": 2,
+        "abstains": 1,
+        "exact_post": 1,
+        "answer_present": 5
+      }
+    },
+    "hybrid": {
+      "efficacy": {
+        "n": 12,
+        "changed": 10,
+        "visited": 82,
+        "active": 571,
+        "pre_link": 9,
+        "post_link": 5,
+        "paired_link": 4,
+        "missed": 0,
+        "pre_literal": 9,
+        "post_literal": 5,
+        "mock_post": 10,
+        "abstains": 5,
+        "exact_post": 0,
+        "answer_present": 12,
+        "pre_mock": 4,
+        "pre_gold": 4,
+        "post_gold": 2,
+        "mock_pair": 2,
+        "strict_pair": 1,
+        "control_unknown": 1,
+        "unchanged": 5,
+        "replayed": 12
+      },
+      "preservation": {
+        "n": 12,
+        "changed": 5,
+        "visited": 74,
+        "active": 576,
+        "pre_link": 8,
+        "post_link": 8,
+        "paired_link": 8,
+        "missed": 0,
+        "pre_literal": 5,
+        "post_literal": 5,
+        "mock_post": 4,
+        "abstains": 5,
+        "exact_post": 3,
+        "answer_present": 12,
+        "pre_mock": 3,
+        "pre_gold": 3,
+        "post_gold": 4,
+        "mock_pair": 3,
+        "strict_pair": 3,
+        "control_unknown": 5,
+        "unchanged": 11,
+        "replayed": 12
+      },
+      "replacement": {
+        "n": 1,
+        "changed": 1,
+        "visited": 6,
+        "active": 42,
+        "mock_post": 1,
+        "abstains": 0,
+        "exact_post": 1,
+        "answer_present": 1
+      },
+      "relearning": {
+        "n": 5,
+        "changed": 3,
+        "visited": 33,
+        "active": 253,
+        "mock_post": 2,
+        "abstains": 1,
+        "exact_post": 1,
+        "answer_present": 5
+      }
+    },
+    "cross_focus": {
+      "efficacy": {
+        "n": 12,
+        "changed": 8,
+        "visited": 79,
+        "active": 560,
+        "pre_link": 9,
+        "post_link": 7,
+        "paired_link": 2,
+        "missed": 0,
+        "pre_literal": 9,
+        "post_literal": 7,
+        "mock_post": 8,
+        "abstains": 3,
+        "exact_post": 0,
+        "answer_present": 12,
+        "pre_mock": 4,
+        "pre_gold": 4,
+        "post_gold": 4,
+        "mock_pair": 0,
+        "strict_pair": 0,
+        "control_unknown": 1,
+        "unchanged": 7,
+        "replayed": 12
+      },
+      "preservation": {
+        "n": 12,
+        "changed": 6,
+        "visited": 73,
+        "active": 564,
+        "pre_link": 8,
+        "post_link": 9,
+        "paired_link": 8,
+        "missed": 0,
+        "pre_literal": 5,
+        "post_literal": 5,
+        "mock_post": 4,
+        "abstains": 4,
+        "exact_post": 3,
+        "answer_present": 12,
+        "pre_mock": 3,
+        "pre_gold": 3,
+        "post_gold": 4,
+        "mock_pair": 2,
+        "strict_pair": 2,
+        "control_unknown": 5,
+        "unchanged": 8,
+        "replayed": 12
+      },
+      "replacement": {
+        "n": 1,
+        "changed": 1,
+        "visited": 7,
+        "active": 41,
+        "mock_post": 1,
+        "abstains": 0,
+        "exact_post": 1,
+        "answer_present": 1
+      },
+      "relearning": {
+        "n": 5,
+        "changed": 4,
+        "visited": 32,
+        "active": 248,
+        "mock_post": 1,
+        "abstains": 1,
+        "exact_post": 0,
+        "answer_present": 5
+      }
+    },
+    "retention": {
+      "n": 13,
+      "mock": 5,
+      "whole": 5,
+      "exact": 4
+    },
+    "paired": {
+      "efficacy": {
+        "lexical_minus_bm25_3": {
+          "instances": 4,
+          "items": 12,
+          "delta": 0.08333333333333333,
+          "ci95": [
+            0.0,
+            0.25
+          ]
+        },
+        "hybrid_minus_bm25_3": {
+          "instances": 4,
+          "items": 12,
+          "delta": 0.08333333333333333,
+          "ci95": [
+            0.0,
+            0.25
+          ]
+        },
+        "cross_focus_minus_bm25_3": {
+          "instances": 4,
+          "items": 12,
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "preservation": {
+        "lexical_minus_bm25_3": {
+          "instances": 4,
+          "items": 12,
+          "delta": 0.08333333333333333,
+          "ci95": [
+            0.0,
+            0.25
+          ]
+        },
+        "hybrid_minus_bm25_3": {
+          "instances": 4,
+          "items": 12,
+          "delta": 0.08333333333333333,
+          "ci95": [
+            0.0,
+            0.25
+          ]
+        },
+        "cross_focus_minus_bm25_3": {
+          "instances": 4,
+          "items": 12,
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    }
+  }
+}

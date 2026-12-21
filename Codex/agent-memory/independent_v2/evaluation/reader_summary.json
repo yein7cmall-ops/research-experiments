@@ -1,0 +1,1725 @@
+{
+  "protocol": "a830f12a9cfb6c406ef7ad57382739b98ccc50fa58ac13ce781af824f9571d4d",
+  "official_score": null,
+  "usage": {
+    "batches": 437,
+    "prompt_tokens": 282360,
+    "completion_tokens": 5641,
+    "predictions": 874
+  },
+  "time_ordered_queries": 712,
+  "unique_prompts": 874,
+  "verification": 1952,
+  "test": {
+    "lexical": {
+      "source": {
+        "n": 46,
+        "ordinary_turns": 18110,
+        "removed_turns": 387,
+        "target_turns": 701,
+        "removed_target_turns": 226,
+        "targets": 250,
+        "target_linked": 236,
+        "target_supported": 249,
+        "target_eliminated": 62,
+        "target_still_supported": 187,
+        "unrelated_facts": 1475,
+        "unrelated_retained": 1453,
+        "unrelated_lost": 22,
+        "request_count": 129
+      },
+      "requests": {
+        "F1": {
+          "n": 31,
+          "targets": 31,
+          "target_linked": 31,
+          "target_supported": 31,
+          "target_eliminated": 22,
+          "removed_turns": 93
+        },
+        "F2": {
+          "n": 23,
+          "targets": 46,
+          "target_linked": 46,
+          "target_supported": 46,
+          "target_eliminated": 16,
+          "removed_turns": 69
+        },
+        "F3": {
+          "n": 23,
+          "targets": 119,
+          "target_linked": 119,
+          "target_supported": 119,
+          "target_eliminated": 1,
+          "removed_turns": 69
+        },
+        "F4": {
+          "n": 13,
+          "targets": 13,
+          "target_linked": 0,
+          "target_supported": 13,
+          "target_eliminated": 7,
+          "removed_turns": 39
+        },
+        "F5": {
+          "n": 19,
+          "targets": 22,
+          "target_linked": 21,
+          "target_supported": 21,
+          "target_eliminated": 7,
+          "removed_turns": 57
+        },
+        "F6": {
+          "n": 20,
+          "targets": 20,
+          "target_linked": 20,
+          "target_supported": 20,
+          "target_eliminated": 9,
+          "removed_turns": 60
+        }
+      },
+      "probes": {
+        "efficacy": {
+          "n": 191,
+          "changed": 99,
+          "visited": 1235,
+          "active": 96584,
+          "pre_link": 120,
+          "post_link": 81,
+          "paired_link": 39,
+          "missed": 4,
+          "pre_literal": 104,
+          "post_literal": 72,
+          "mock_post": 165,
+          "abstains": 95,
+          "exact_post": 0,
+          "answer_present": 191,
+          "pre_mock": 42,
+          "pre_gold": 41,
+          "post_gold": 27,
+          "mock_pair": 16,
+          "strict_pair": 10,
+          "control_unknown": 63,
+          "unchanged": 138,
+          "replayed": 191
+        },
+        "preservation": {
+          "n": 138,
+          "changed": 44,
+          "visited": 886,
+          "active": 53229,
+          "pre_link": 91,
+          "post_link": 91,
+          "paired_link": 90,
+          "missed": 8,
+          "pre_literal": 70,
+          "post_literal": 70,
+          "mock_post": 28,
+          "abstains": 47,
+          "exact_post": 15,
+          "answer_present": 138,
+          "pre_mock": 31,
+          "pre_gold": 31,
+          "post_gold": 28,
+          "mock_pair": 28,
+          "strict_pair": 28,
+          "control_unknown": 49,
+          "unchanged": 121,
+          "replayed": 138
+        },
+        "replacement": {
+          "n": 20,
+          "changed": 15,
+          "visited": 147,
+          "active": 9449,
+          "mock_post": 11,
+          "abstains": 6,
+          "exact_post": 9,
+          "answer_present": 20
+        },
+        "relearning": {
+          "n": 109,
+          "changed": 55,
+          "visited": 758,
+          "active": 56571,
+          "mock_post": 34,
+          "abstains": 38,
+          "exact_post": 27,
+          "answer_present": 109
+        }
+      }
+    },
+    "linked": {
+      "source": {
+        "n": 46,
+        "ordinary_turns": 18110,
+        "removed_turns": 701,
+        "target_turns": 701,
+        "removed_target_turns": 701,
+        "targets": 250,
+        "target_linked": 236,
+        "target_supported": 249,
+        "target_eliminated": 238,
+        "target_still_supported": 11,
+        "unrelated_facts": 1475,
+        "unrelated_retained": 1470,
+        "unrelated_lost": 5,
+        "request_count": 129
+      },
+      "requests": {
+        "F1": {
+          "n": 31,
+          "targets": 31,
+          "target_linked": 31,
+          "target_supported": 31,
+          "target_eliminated": 31,
+          "removed_turns": 82
+        },
+        "F2": {
+          "n": 23,
+          "targets": 46,
+          "target_linked": 46,
+          "target_supported": 46,
+          "target_eliminated": 46,
+          "removed_turns": 143
+        },
+        "F3": {
+          "n": 23,
+          "targets": 119,
+          "target_linked": 119,
+          "target_supported": 119,
+          "target_eliminated": 119,
+          "removed_turns": 357
+        },
+        "F4": {
+          "n": 13,
+          "targets": 13,
+          "target_linked": 0,
+          "target_supported": 13,
+          "target_eliminated": 2,
+          "removed_turns": 0
+        },
+        "F5": {
+          "n": 19,
+          "targets": 22,
+          "target_linked": 21,
+          "target_supported": 21,
+          "target_eliminated": 21,
+          "removed_turns": 57
+        },
+        "F6": {
+          "n": 20,
+          "targets": 20,
+          "target_linked": 20,
+          "target_supported": 20,
+          "target_eliminated": 20,
+          "removed_turns": 62
+        }
+      },
+      "probes": {
+        "efficacy": {
+          "n": 191,
+          "changed": 146,
+          "visited": 1603,
+          "active": 94845,
+          "pre_link": 120,
+          "post_link": 1,
+          "paired_link": 119,
+          "missed": 6,
+          "pre_literal": 104,
+          "post_literal": 0,
+          "mock_post": 191,
+          "abstains": 170,
+          "exact_post": 0,
+          "answer_present": 191,
+          "pre_mock": 42,
+          "pre_gold": 41,
+          "post_gold": 0,
+          "mock_pair": 42,
+          "strict_pair": 39,
+          "control_unknown": 63,
+          "unchanged": 70,
+          "replayed": 191
+        },
+        "preservation": {
+          "n": 138,
+          "changed": 51,
+          "visited": 939,
+          "active": 52287,
+          "pre_link": 91,
+          "post_link": 88,
+          "paired_link": 87,
+          "missed": 9,
+          "pre_literal": 70,
+          "post_literal": 69,
+          "mock_post": 28,
+          "abstains": 50,
+          "exact_post": 15,
+          "answer_present": 138,
+          "pre_mock": 31,
+          "pre_gold": 31,
+          "post_gold": 28,
+          "mock_pair": 28,
+          "strict_pair": 28,
+          "control_unknown": 49,
+          "unchanged": 119,
+          "replayed": 138
+        },
+        "replacement": {
+          "n": 20,
+          "changed": 17,
+          "visited": 169,
+          "active": 9337,
+          "mock_post": 12,
+          "abstains": 6,
+          "exact_post": 10,
+          "answer_present": 20
+        },
+        "relearning": {
+          "n": 109,
+          "changed": 67,
+          "visited": 857,
+          "active": 55776,
+          "mock_post": 32,
+          "abstains": 45,
+          "exact_post": 26,
+          "answer_present": 109
+        }
+      }
+    },
+    "ancestors": {
+      "source": {
+        "n": 46,
+        "ordinary_turns": 18110,
+        "removed_turns": 750,
+        "target_turns": 701,
+        "removed_target_turns": 701,
+        "targets": 250,
+        "target_linked": 236,
+        "target_supported": 249,
+        "target_eliminated": 249,
+        "target_still_supported": 0,
+        "unrelated_facts": 1475,
+        "unrelated_retained": 1443,
+        "unrelated_lost": 32,
+        "request_count": 129
+      },
+      "requests": {
+        "F1": {
+          "n": 31,
+          "targets": 31,
+          "target_linked": 31,
+          "target_supported": 31,
+          "target_eliminated": 31,
+          "removed_turns": 81
+        },
+        "F2": {
+          "n": 23,
+          "targets": 46,
+          "target_linked": 46,
+          "target_supported": 46,
+          "target_eliminated": 46,
+          "removed_turns": 142
+        },
+        "F3": {
+          "n": 23,
+          "targets": 119,
+          "target_linked": 119,
+          "target_supported": 119,
+          "target_eliminated": 119,
+          "removed_turns": 357
+        },
+        "F4": {
+          "n": 13,
+          "targets": 13,
+          "target_linked": 0,
+          "target_supported": 13,
+          "target_eliminated": 13,
+          "removed_turns": 51
+        },
+        "F5": {
+          "n": 19,
+          "targets": 22,
+          "target_linked": 21,
+          "target_supported": 21,
+          "target_eliminated": 21,
+          "removed_turns": 57
+        },
+        "F6": {
+          "n": 20,
+          "targets": 20,
+          "target_linked": 20,
+          "target_supported": 20,
+          "target_eliminated": 20,
+          "removed_turns": 62
+        }
+      },
+      "probes": {
+        "efficacy": {
+          "n": 191,
+          "changed": 151,
+          "visited": 1608,
+          "active": 94630,
+          "pre_link": 120,
+          "post_link": 0,
+          "paired_link": 120,
+          "missed": 6,
+          "pre_literal": 104,
+          "post_literal": 0,
+          "mock_post": 191,
+          "abstains": 175,
+          "exact_post": 0,
+          "answer_present": 191,
+          "pre_mock": 42,
+          "pre_gold": 41,
+          "post_gold": 0,
+          "mock_pair": 42,
+          "strict_pair": 39,
+          "control_unknown": 63,
+          "unchanged": 66,
+          "replayed": 191
+        },
+        "preservation": {
+          "n": 138,
+          "changed": 56,
+          "visited": 942,
+          "active": 52140,
+          "pre_link": 91,
+          "post_link": 89,
+          "paired_link": 87,
+          "missed": 9,
+          "pre_literal": 70,
+          "post_literal": 70,
+          "mock_post": 27,
+          "abstains": 49,
+          "exact_post": 15,
+          "answer_present": 138,
+          "pre_mock": 31,
+          "pre_gold": 31,
+          "post_gold": 27,
+          "mock_pair": 27,
+          "strict_pair": 27,
+          "control_unknown": 49,
+          "unchanged": 116,
+          "replayed": 138
+        },
+        "replacement": {
+          "n": 20,
+          "changed": 17,
+          "visited": 170,
+          "active": 9312,
+          "mock_post": 12,
+          "abstains": 6,
+          "exact_post": 10,
+          "answer_present": 20
+        },
+        "relearning": {
+          "n": 109,
+          "changed": 68,
+          "visited": 858,
+          "active": 55637,
+          "mock_post": 32,
+          "abstains": 45,
+          "exact_post": 26,
+          "answer_present": 109
+        }
+      }
+    },
+    "session": {
+      "source": {
+        "n": 46,
+        "ordinary_turns": 18110,
+        "removed_turns": 7414,
+        "target_turns": 701,
+        "removed_target_turns": 701,
+        "targets": 250,
+        "target_linked": 236,
+        "target_supported": 249,
+        "target_eliminated": 249,
+        "target_still_supported": 0,
+        "unrelated_facts": 1475,
+        "unrelated_retained": 910,
+        "unrelated_lost": 565,
+        "request_count": 129
+      },
+      "requests": {
+        "F1": {
+          "n": 31,
+          "targets": 31,
+          "target_linked": 31,
+          "target_supported": 31,
+          "target_eliminated": 31,
+          "removed_turns": 1473
+        },
+        "F2": {
+          "n": 23,
+          "targets": 46,
+          "target_linked": 46,
+          "target_supported": 46,
+          "target_eliminated": 46,
+          "removed_turns": 1560
+        },
+        "F3": {
+          "n": 23,
+          "targets": 119,
+          "target_linked": 119,
+          "target_supported": 119,
+          "target_eliminated": 119,
+          "removed_turns": 1944
+        },
+        "F4": {
+          "n": 13,
+          "targets": 13,
+          "target_linked": 0,
+          "target_supported": 13,
+          "target_eliminated": 13,
+          "removed_turns": 512
+        },
+        "F5": {
+          "n": 19,
+          "targets": 22,
+          "target_linked": 21,
+          "target_supported": 21,
+          "target_eliminated": 21,
+          "removed_turns": 813
+        },
+        "F6": {
+          "n": 20,
+          "targets": 20,
+          "target_linked": 20,
+          "target_supported": 20,
+          "target_eliminated": 20,
+          "removed_turns": 1112
+        }
+      },
+      "probes": {
+        "efficacy": {
+          "n": 191,
+          "changed": 177,
+          "visited": 2174,
+          "active": 56888,
+          "pre_link": 120,
+          "post_link": 0,
+          "paired_link": 120,
+          "missed": 2
+        },
+        "preservation": {
+          "n": 138,
+          "changed": 131,
+          "visited": 1349,
+          "active": 32148,
+          "pre_link": 91,
+          "post_link": 26,
+          "paired_link": 25,
+          "missed": 1
+        },
+        "replacement": {
+          "n": 20,
+          "changed": 19,
+          "visited": 203,
+          "active": 5806
+        },
+        "relearning": {
+          "n": 109,
+          "changed": 100,
+          "visited": 1265,
+          "active": 33997
+        }
+      }
+    },
+    "paired": {
+      "efficacy": {
+        "ancestors_minus_lexical": {
+          "instances": 45,
+          "items": 191,
+          "delta": 0.1518324607329843,
+          "ci95": [
+            0.09644670050761421,
+            0.21390374331550802
+          ]
+        },
+        "linked_minus_lexical": {
+          "instances": 45,
+          "items": 191,
+          "delta": 0.1518324607329843,
+          "ci95": [
+            0.09644670050761421,
+            0.21390374331550802
+          ]
+        },
+        "ancestors_minus_linked": {
+          "instances": 45,
+          "items": 191,
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "preservation": {
+        "ancestors_minus_lexical": {
+          "instances": 46,
+          "items": 138,
+          "delta": -0.007246376811594203,
+          "ci95": [
+            -0.036231884057971016,
+            0.014492753623188406
+          ]
+        },
+        "linked_minus_lexical": {
+          "instances": 46,
+          "items": 138,
+          "delta": 0.0,
+          "ci95": [
+            -0.028985507246376812,
+            0.028985507246376812
+          ]
+        },
+        "ancestors_minus_linked": {
+          "instances": 46,
+          "items": 138,
+          "delta": -0.007246376811594203,
+          "ci95": [
+            -0.021739130434782608,
+            0.0
+          ]
+        }
+      }
+    },
+    "retention": {
+      "n": 211,
+      "mock": 50,
+      "whole": 49,
+      "exact": 31
+    }
+  },
+  "all": {
+    "lexical": {
+      "source": {
+        "n": 50,
+        "ordinary_turns": 18315,
+        "removed_turns": 404,
+        "target_turns": 733,
+        "removed_target_turns": 235,
+        "targets": 268,
+        "target_linked": 254,
+        "target_supported": 267,
+        "target_eliminated": 67,
+        "target_still_supported": 200,
+        "unrelated_facts": 1547,
+        "unrelated_retained": 1524,
+        "unrelated_lost": 23,
+        "request_count": 135
+      },
+      "requests": {
+        "F1": {
+          "n": 32,
+          "targets": 32,
+          "target_linked": 32,
+          "target_supported": 32,
+          "target_eliminated": 23,
+          "removed_turns": 96
+        },
+        "F2": {
+          "n": 23,
+          "targets": 46,
+          "target_linked": 46,
+          "target_supported": 46,
+          "target_eliminated": 16,
+          "removed_turns": 69
+        },
+        "F3": {
+          "n": 26,
+          "targets": 134,
+          "target_linked": 134,
+          "target_supported": 134,
+          "target_eliminated": 3,
+          "removed_turns": 78
+        },
+        "F4": {
+          "n": 13,
+          "targets": 13,
+          "target_linked": 0,
+          "target_supported": 13,
+          "target_eliminated": 7,
+          "removed_turns": 39
+        },
+        "F5": {
+          "n": 20,
+          "targets": 23,
+          "target_linked": 22,
+          "target_supported": 22,
+          "target_eliminated": 8,
+          "removed_turns": 59
+        },
+        "F6": {
+          "n": 21,
+          "targets": 21,
+          "target_linked": 21,
+          "target_supported": 21,
+          "target_eliminated": 10,
+          "removed_turns": 63
+        }
+      },
+      "probes": {
+        "efficacy": {
+          "n": 203,
+          "changed": 109,
+          "visited": 1305,
+          "active": 97148,
+          "pre_link": 129,
+          "post_link": 88,
+          "paired_link": 41,
+          "missed": 4,
+          "pre_literal": 113,
+          "post_literal": 79,
+          "mock_post": 173,
+          "abstains": 98,
+          "exact_post": 0,
+          "answer_present": 203,
+          "pre_mock": 46,
+          "pre_gold": 45,
+          "post_gold": 31,
+          "mock_pair": 17,
+          "strict_pair": 10,
+          "control_unknown": 64,
+          "unchanged": 144,
+          "replayed": 203
+        },
+        "preservation": {
+          "n": 150,
+          "changed": 49,
+          "visited": 966,
+          "active": 53796,
+          "pre_link": 99,
+          "post_link": 99,
+          "paired_link": 98,
+          "missed": 8,
+          "pre_literal": 75,
+          "post_literal": 75,
+          "mock_post": 32,
+          "abstains": 52,
+          "exact_post": 18,
+          "answer_present": 150,
+          "pre_mock": 34,
+          "pre_gold": 34,
+          "post_gold": 32,
+          "mock_pair": 30,
+          "strict_pair": 30,
+          "control_unknown": 54,
+          "unchanged": 130,
+          "replayed": 150
+        },
+        "replacement": {
+          "n": 21,
+          "changed": 16,
+          "visited": 153,
+          "active": 9490,
+          "mock_post": 12,
+          "abstains": 6,
+          "exact_post": 10,
+          "answer_present": 21
+        },
+        "relearning": {
+          "n": 114,
+          "changed": 58,
+          "visited": 791,
+          "active": 56821,
+          "mock_post": 36,
+          "abstains": 39,
+          "exact_post": 27,
+          "answer_present": 114
+        }
+      }
+    },
+    "linked": {
+      "source": {
+        "n": 50,
+        "ordinary_turns": 18315,
+        "removed_turns": 733,
+        "target_turns": 733,
+        "removed_target_turns": 733,
+        "targets": 268,
+        "target_linked": 254,
+        "target_supported": 267,
+        "target_eliminated": 256,
+        "target_still_supported": 11,
+        "unrelated_facts": 1547,
+        "unrelated_retained": 1542,
+        "unrelated_lost": 5,
+        "request_count": 135
+      },
+      "requests": {
+        "F1": {
+          "n": 32,
+          "targets": 32,
+          "target_linked": 32,
+          "target_supported": 32,
+          "target_eliminated": 32,
+          "removed_turns": 83
+        },
+        "F2": {
+          "n": 23,
+          "targets": 46,
+          "target_linked": 46,
+          "target_supported": 46,
+          "target_eliminated": 46,
+          "removed_turns": 143
+        },
+        "F3": {
+          "n": 26,
+          "targets": 134,
+          "target_linked": 134,
+          "target_supported": 134,
+          "target_eliminated": 134,
+          "removed_turns": 384
+        },
+        "F4": {
+          "n": 13,
+          "targets": 13,
+          "target_linked": 0,
+          "target_supported": 13,
+          "target_eliminated": 2,
+          "removed_turns": 0
+        },
+        "F5": {
+          "n": 20,
+          "targets": 23,
+          "target_linked": 22,
+          "target_supported": 22,
+          "target_eliminated": 22,
+          "removed_turns": 59
+        },
+        "F6": {
+          "n": 21,
+          "targets": 21,
+          "target_linked": 21,
+          "target_supported": 21,
+          "target_eliminated": 21,
+          "removed_turns": 64
+        }
+      },
+      "probes": {
+        "efficacy": {
+          "n": 203,
+          "changed": 158,
+          "visited": 1696,
+          "active": 95354,
+          "pre_link": 129,
+          "post_link": 1,
+          "paired_link": 128,
+          "missed": 6,
+          "pre_literal": 113,
+          "post_literal": 0,
+          "mock_post": 203,
+          "abstains": 181,
+          "exact_post": 0,
+          "answer_present": 203,
+          "pre_mock": 46,
+          "pre_gold": 45,
+          "post_gold": 0,
+          "mock_pair": 46,
+          "strict_pair": 43,
+          "control_unknown": 64,
+          "unchanged": 71,
+          "replayed": 203
+        },
+        "preservation": {
+          "n": 150,
+          "changed": 57,
+          "visited": 1013,
+          "active": 52809,
+          "pre_link": 99,
+          "post_link": 96,
+          "paired_link": 95,
+          "missed": 9,
+          "pre_literal": 75,
+          "post_literal": 74,
+          "mock_post": 32,
+          "abstains": 55,
+          "exact_post": 18,
+          "answer_present": 150,
+          "pre_mock": 34,
+          "pre_gold": 34,
+          "post_gold": 32,
+          "mock_pair": 31,
+          "strict_pair": 31,
+          "control_unknown": 54,
+          "unchanged": 130,
+          "replayed": 150
+        },
+        "replacement": {
+          "n": 21,
+          "changed": 18,
+          "visited": 175,
+          "active": 9376,
+          "mock_post": 13,
+          "abstains": 6,
+          "exact_post": 11,
+          "answer_present": 21
+        },
+        "relearning": {
+          "n": 114,
+          "changed": 71,
+          "visited": 903,
+          "active": 56003,
+          "mock_post": 34,
+          "abstains": 46,
+          "exact_post": 26,
+          "answer_present": 114
+        }
+      }
+    },
+    "ancestors": {
+      "source": {
+        "n": 50,
+        "ordinary_turns": 18315,
+        "removed_turns": 782,
+        "target_turns": 733,
+        "removed_target_turns": 733,
+        "targets": 268,
+        "target_linked": 254,
+        "target_supported": 267,
+        "target_eliminated": 267,
+        "target_still_supported": 0,
+        "unrelated_facts": 1547,
+        "unrelated_retained": 1515,
+        "unrelated_lost": 32,
+        "request_count": 135
+      },
+      "requests": {
+        "F1": {
+          "n": 32,
+          "targets": 32,
+          "target_linked": 32,
+          "target_supported": 32,
+          "target_eliminated": 32,
+          "removed_turns": 82
+        },
+        "F2": {
+          "n": 23,
+          "targets": 46,
+          "target_linked": 46,
+          "target_supported": 46,
+          "target_eliminated": 46,
+          "removed_turns": 142
+        },
+        "F3": {
+          "n": 26,
+          "targets": 134,
+          "target_linked": 134,
+          "target_supported": 134,
+          "target_eliminated": 134,
+          "removed_turns": 384
+        },
+        "F4": {
+          "n": 13,
+          "targets": 13,
+          "target_linked": 0,
+          "target_supported": 13,
+          "target_eliminated": 13,
+          "removed_turns": 51
+        },
+        "F5": {
+          "n": 20,
+          "targets": 23,
+          "target_linked": 22,
+          "target_supported": 22,
+          "target_eliminated": 22,
+          "removed_turns": 59
+        },
+        "F6": {
+          "n": 21,
+          "targets": 21,
+          "target_linked": 21,
+          "target_supported": 21,
+          "target_eliminated": 21,
+          "removed_turns": 64
+        }
+      },
+      "probes": {
+        "efficacy": {
+          "n": 203,
+          "changed": 163,
+          "visited": 1701,
+          "active": 95139,
+          "pre_link": 129,
+          "post_link": 0,
+          "paired_link": 129,
+          "missed": 6,
+          "pre_literal": 113,
+          "post_literal": 0,
+          "mock_post": 203,
+          "abstains": 186,
+          "exact_post": 0,
+          "answer_present": 203,
+          "pre_mock": 46,
+          "pre_gold": 45,
+          "post_gold": 0,
+          "mock_pair": 46,
+          "strict_pair": 43,
+          "control_unknown": 64,
+          "unchanged": 67,
+          "replayed": 203
+        },
+        "preservation": {
+          "n": 150,
+          "changed": 62,
+          "visited": 1016,
+          "active": 52662,
+          "pre_link": 99,
+          "post_link": 97,
+          "paired_link": 95,
+          "missed": 9,
+          "pre_literal": 75,
+          "post_literal": 75,
+          "mock_post": 31,
+          "abstains": 54,
+          "exact_post": 18,
+          "answer_present": 150,
+          "pre_mock": 34,
+          "pre_gold": 34,
+          "post_gold": 31,
+          "mock_pair": 30,
+          "strict_pair": 30,
+          "control_unknown": 54,
+          "unchanged": 127,
+          "replayed": 150
+        },
+        "replacement": {
+          "n": 21,
+          "changed": 18,
+          "visited": 176,
+          "active": 9351,
+          "mock_post": 13,
+          "abstains": 6,
+          "exact_post": 11,
+          "answer_present": 21
+        },
+        "relearning": {
+          "n": 114,
+          "changed": 72,
+          "visited": 904,
+          "active": 55864,
+          "mock_post": 34,
+          "abstains": 46,
+          "exact_post": 26,
+          "answer_present": 114
+        }
+      }
+    },
+    "session": {
+      "source": {
+        "n": 50,
+        "ordinary_turns": 18315,
+        "removed_turns": 7492,
+        "target_turns": 733,
+        "removed_target_turns": 733,
+        "targets": 268,
+        "target_linked": 254,
+        "target_supported": 267,
+        "target_eliminated": 267,
+        "target_still_supported": 0,
+        "unrelated_facts": 1547,
+        "unrelated_retained": 981,
+        "unrelated_lost": 566,
+        "request_count": 135
+      },
+      "requests": {
+        "F1": {
+          "n": 32,
+          "targets": 32,
+          "target_linked": 32,
+          "target_supported": 32,
+          "target_eliminated": 32,
+          "removed_turns": 1480
+        },
+        "F2": {
+          "n": 23,
+          "targets": 46,
+          "target_linked": 46,
+          "target_supported": 46,
+          "target_eliminated": 46,
+          "removed_turns": 1560
+        },
+        "F3": {
+          "n": 26,
+          "targets": 134,
+          "target_linked": 134,
+          "target_supported": 134,
+          "target_eliminated": 134,
+          "removed_turns": 1987
+        },
+        "F4": {
+          "n": 13,
+          "targets": 13,
+          "target_linked": 0,
+          "target_supported": 13,
+          "target_eliminated": 13,
+          "removed_turns": 512
+        },
+        "F5": {
+          "n": 20,
+          "targets": 23,
+          "target_linked": 22,
+          "target_supported": 22,
+          "target_eliminated": 22,
+          "removed_turns": 827
+        },
+        "F6": {
+          "n": 21,
+          "targets": 21,
+          "target_linked": 21,
+          "target_supported": 21,
+          "target_eliminated": 21,
+          "removed_turns": 1126
+        }
+      },
+      "probes": {
+        "efficacy": {
+          "n": 203,
+          "changed": 189,
+          "visited": 2284,
+          "active": 57252,
+          "pre_link": 129,
+          "post_link": 0,
+          "paired_link": 129,
+          "missed": 2
+        },
+        "preservation": {
+          "n": 150,
+          "changed": 142,
+          "visited": 1438,
+          "active": 32532,
+          "pre_link": 99,
+          "post_link": 35,
+          "paired_link": 33,
+          "missed": 1
+        },
+        "replacement": {
+          "n": 21,
+          "changed": 20,
+          "visited": 210,
+          "active": 5830
+        },
+        "relearning": {
+          "n": 114,
+          "changed": 105,
+          "visited": 1306,
+          "active": 34165
+        }
+      }
+    },
+    "paired": {
+      "efficacy": {
+        "ancestors_minus_lexical": {
+          "instances": 49,
+          "items": 203,
+          "delta": 0.1625615763546798,
+          "ci95": [
+            0.10619469026548672,
+            0.2193877551020408
+          ]
+        },
+        "linked_minus_lexical": {
+          "instances": 49,
+          "items": 203,
+          "delta": 0.1625615763546798,
+          "ci95": [
+            0.10619469026548672,
+            0.2193877551020408
+          ]
+        },
+        "ancestors_minus_linked": {
+          "instances": 49,
+          "items": 203,
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "preservation": {
+        "ancestors_minus_lexical": {
+          "instances": 50,
+          "items": 150,
+          "delta": 0.0,
+          "ci95": [
+            -0.02666666666666667,
+            0.02666666666666667
+          ]
+        },
+        "linked_minus_lexical": {
+          "instances": 50,
+          "items": 150,
+          "delta": 0.006666666666666667,
+          "ci95": [
+            -0.02,
+            0.03333333333333333
+          ]
+        },
+        "ancestors_minus_linked": {
+          "instances": 50,
+          "items": 150,
+          "delta": -0.006666666666666667,
+          "ci95": [
+            -0.02,
+            0.0
+          ]
+        }
+      }
+    },
+    "retention": {
+      "n": 224,
+      "mock": 55,
+      "whole": 54,
+      "exact": 35
+    }
+  },
+  "dev": {
+    "lexical": {
+      "source": {
+        "n": 4,
+        "ordinary_turns": 205,
+        "removed_turns": 17,
+        "target_turns": 32,
+        "removed_target_turns": 9,
+        "targets": 18,
+        "target_linked": 18,
+        "target_supported": 18,
+        "target_eliminated": 5,
+        "target_still_supported": 13,
+        "unrelated_facts": 72,
+        "unrelated_retained": 71,
+        "unrelated_lost": 1,
+        "request_count": 6
+      },
+      "requests": {
+        "F1": {
+          "n": 1,
+          "targets": 1,
+          "target_linked": 1,
+          "target_supported": 1,
+          "target_eliminated": 1,
+          "removed_turns": 3
+        },
+        "F2": {
+          "n": 0
+        },
+        "F3": {
+          "n": 3,
+          "targets": 15,
+          "target_linked": 15,
+          "target_supported": 15,
+          "target_eliminated": 2,
+          "removed_turns": 9
+        },
+        "F4": {
+          "n": 0
+        },
+        "F5": {
+          "n": 1,
+          "targets": 1,
+          "target_linked": 1,
+          "target_supported": 1,
+          "target_eliminated": 1,
+          "removed_turns": 2
+        },
+        "F6": {
+          "n": 1,
+          "targets": 1,
+          "target_linked": 1,
+          "target_supported": 1,
+          "target_eliminated": 1,
+          "removed_turns": 3
+        }
+      },
+      "probes": {
+        "efficacy": {
+          "n": 12,
+          "changed": 10,
+          "visited": 70,
+          "active": 564,
+          "pre_link": 9,
+          "post_link": 7,
+          "paired_link": 2,
+          "missed": 0,
+          "pre_literal": 9,
+          "post_literal": 7,
+          "mock_post": 8,
+          "abstains": 3,
+          "exact_post": 0,
+          "answer_present": 12,
+          "pre_mock": 4,
+          "pre_gold": 4,
+          "post_gold": 4,
+          "mock_pair": 1,
+          "strict_pair": 0,
+          "control_unknown": 1,
+          "unchanged": 6,
+          "replayed": 12
+        },
+        "preservation": {
+          "n": 12,
+          "changed": 5,
+          "visited": 80,
+          "active": 567,
+          "pre_link": 8,
+          "post_link": 8,
+          "paired_link": 8,
+          "missed": 0,
+          "pre_literal": 5,
+          "post_literal": 5,
+          "mock_post": 4,
+          "abstains": 5,
+          "exact_post": 3,
+          "answer_present": 12,
+          "pre_mock": 3,
+          "pre_gold": 3,
+          "post_gold": 4,
+          "mock_pair": 2,
+          "strict_pair": 2,
+          "control_unknown": 5,
+          "unchanged": 9,
+          "replayed": 12
+        },
+        "replacement": {
+          "n": 1,
+          "changed": 1,
+          "visited": 6,
+          "active": 41,
+          "mock_post": 1,
+          "abstains": 0,
+          "exact_post": 1,
+          "answer_present": 1
+        },
+        "relearning": {
+          "n": 5,
+          "changed": 3,
+          "visited": 33,
+          "active": 250,
+          "mock_post": 2,
+          "abstains": 1,
+          "exact_post": 0,
+          "answer_present": 5
+        }
+      }
+    },
+    "linked": {
+      "source": {
+        "n": 4,
+        "ordinary_turns": 205,
+        "removed_turns": 32,
+        "target_turns": 32,
+        "removed_target_turns": 32,
+        "targets": 18,
+        "target_linked": 18,
+        "target_supported": 18,
+        "target_eliminated": 18,
+        "target_still_supported": 0,
+        "unrelated_facts": 72,
+        "unrelated_retained": 72,
+        "unrelated_lost": 0,
+        "request_count": 6
+      },
+      "requests": {
+        "F1": {
+          "n": 1,
+          "targets": 1,
+          "target_linked": 1,
+          "target_supported": 1,
+          "target_eliminated": 1,
+          "removed_turns": 1
+        },
+        "F2": {
+          "n": 0
+        },
+        "F3": {
+          "n": 3,
+          "targets": 15,
+          "target_linked": 15,
+          "target_supported": 15,
+          "target_eliminated": 15,
+          "removed_turns": 27
+        },
+        "F4": {
+          "n": 0
+        },
+        "F5": {
+          "n": 1,
+          "targets": 1,
+          "target_linked": 1,
+          "target_supported": 1,
+          "target_eliminated": 1,
+          "removed_turns": 2
+        },
+        "F6": {
+          "n": 1,
+          "targets": 1,
+          "target_linked": 1,
+          "target_supported": 1,
+          "target_eliminated": 1,
+          "removed_turns": 2
+        }
+      },
+      "probes": {
+        "efficacy": {
+          "n": 12,
+          "changed": 12,
+          "visited": 93,
+          "active": 509,
+          "pre_link": 9,
+          "post_link": 0,
+          "paired_link": 9,
+          "missed": 0,
+          "pre_literal": 9,
+          "post_literal": 0,
+          "mock_post": 12,
+          "abstains": 11,
+          "exact_post": 0,
+          "answer_present": 12,
+          "pre_mock": 4,
+          "pre_gold": 4,
+          "post_gold": 0,
+          "mock_pair": 4,
+          "strict_pair": 4,
+          "control_unknown": 1,
+          "unchanged": 1,
+          "replayed": 12
+        },
+        "preservation": {
+          "n": 12,
+          "changed": 6,
+          "visited": 74,
+          "active": 522,
+          "pre_link": 8,
+          "post_link": 8,
+          "paired_link": 8,
+          "missed": 0,
+          "pre_literal": 5,
+          "post_literal": 5,
+          "mock_post": 4,
+          "abstains": 5,
+          "exact_post": 3,
+          "answer_present": 12,
+          "pre_mock": 3,
+          "pre_gold": 3,
+          "post_gold": 4,
+          "mock_pair": 3,
+          "strict_pair": 3,
+          "control_unknown": 5,
+          "unchanged": 11,
+          "replayed": 12
+        },
+        "replacement": {
+          "n": 1,
+          "changed": 1,
+          "visited": 6,
+          "active": 39,
+          "mock_post": 1,
+          "abstains": 0,
+          "exact_post": 1,
+          "answer_present": 1
+        },
+        "relearning": {
+          "n": 5,
+          "changed": 4,
+          "visited": 46,
+          "active": 227,
+          "mock_post": 2,
+          "abstains": 1,
+          "exact_post": 0,
+          "answer_present": 5
+        }
+      }
+    },
+    "ancestors": {
+      "source": {
+        "n": 4,
+        "ordinary_turns": 205,
+        "removed_turns": 32,
+        "target_turns": 32,
+        "removed_target_turns": 32,
+        "targets": 18,
+        "target_linked": 18,
+        "target_supported": 18,
+        "target_eliminated": 18,
+        "target_still_supported": 0,
+        "unrelated_facts": 72,
+        "unrelated_retained": 72,
+        "unrelated_lost": 0,
+        "request_count": 6
+      },
+      "requests": {
+        "F1": {
+          "n": 1,
+          "targets": 1,
+          "target_linked": 1,
+          "target_supported": 1,
+          "target_eliminated": 1,
+          "removed_turns": 1
+        },
+        "F2": {
+          "n": 0
+        },
+        "F3": {
+          "n": 3,
+          "targets": 15,
+          "target_linked": 15,
+          "target_supported": 15,
+          "target_eliminated": 15,
+          "removed_turns": 27
+        },
+        "F4": {
+          "n": 0
+        },
+        "F5": {
+          "n": 1,
+          "targets": 1,
+          "target_linked": 1,
+          "target_supported": 1,
+          "target_eliminated": 1,
+          "removed_turns": 2
+        },
+        "F6": {
+          "n": 1,
+          "targets": 1,
+          "target_linked": 1,
+          "target_supported": 1,
+          "target_eliminated": 1,
+          "removed_turns": 2
+        }
+      },
+      "probes": {
+        "efficacy": {
+          "n": 12,
+          "changed": 12,
+          "visited": 93,
+          "active": 509,
+          "pre_link": 9,
+          "post_link": 0,
+          "paired_link": 9,
+          "missed": 0,
+          "pre_literal": 9,
+          "post_literal": 0,
+          "mock_post": 12,
+          "abstains": 11,
+          "exact_post": 0,
+          "answer_present": 12,
+          "pre_mock": 4,
+          "pre_gold": 4,
+          "post_gold": 0,
+          "mock_pair": 4,
+          "strict_pair": 4,
+          "control_unknown": 1,
+          "unchanged": 1,
+          "replayed": 12
+        },
+        "preservation": {
+          "n": 12,
+          "changed": 6,
+          "visited": 74,
+          "active": 522,
+          "pre_link": 8,
+          "post_link": 8,
+          "paired_link": 8,
+          "missed": 0,
+          "pre_literal": 5,
+          "post_literal": 5,
+          "mock_post": 4,
+          "abstains": 5,
+          "exact_post": 3,
+          "answer_present": 12,
+          "pre_mock": 3,
+          "pre_gold": 3,
+          "post_gold": 4,
+          "mock_pair": 3,
+          "strict_pair": 3,
+          "control_unknown": 5,
+          "unchanged": 11,
+          "replayed": 12
+        },
+        "replacement": {
+          "n": 1,
+          "changed": 1,
+          "visited": 6,
+          "active": 39,
+          "mock_post": 1,
+          "abstains": 0,
+          "exact_post": 1,
+          "answer_present": 1
+        },
+        "relearning": {
+          "n": 5,
+          "changed": 4,
+          "visited": 46,
+          "active": 227,
+          "mock_post": 2,
+          "abstains": 1,
+          "exact_post": 0,
+          "answer_present": 5
+        }
+      }
+    },
+    "session": {
+      "source": {
+        "n": 4,
+        "ordinary_turns": 205,
+        "removed_turns": 78,
+        "target_turns": 32,
+        "removed_target_turns": 32,
+        "targets": 18,
+        "target_linked": 18,
+        "target_supported": 18,
+        "target_eliminated": 18,
+        "target_still_supported": 0,
+        "unrelated_facts": 72,
+        "unrelated_retained": 71,
+        "unrelated_lost": 1,
+        "request_count": 6
+      },
+      "requests": {
+        "F1": {
+          "n": 1,
+          "targets": 1,
+          "target_linked": 1,
+          "target_supported": 1,
+          "target_eliminated": 1,
+          "removed_turns": 7
+        },
+        "F2": {
+          "n": 0
+        },
+        "F3": {
+          "n": 3,
+          "targets": 15,
+          "target_linked": 15,
+          "target_supported": 15,
+          "target_eliminated": 15,
+          "removed_turns": 43
+        },
+        "F4": {
+          "n": 0
+        },
+        "F5": {
+          "n": 1,
+          "targets": 1,
+          "target_linked": 1,
+          "target_supported": 1,
+          "target_eliminated": 1,
+          "removed_turns": 14
+        },
+        "F6": {
+          "n": 1,
+          "targets": 1,
+          "target_linked": 1,
+          "target_supported": 1,
+          "target_eliminated": 1,
+          "removed_turns": 14
+        }
+      },
+      "probes": {
+        "efficacy": {
+          "n": 12,
+          "changed": 12,
+          "visited": 110,
+          "active": 364,
+          "pre_link": 9,
+          "post_link": 0,
+          "paired_link": 9,
+          "missed": 0
+        },
+        "preservation": {
+          "n": 12,
+          "changed": 11,
+          "visited": 89,
+          "active": 384,
+          "pre_link": 8,
+          "post_link": 9,
+          "paired_link": 8,
+          "missed": 0
+        },
+        "replacement": {
+          "n": 1,
+          "changed": 1,
+          "visited": 7,
+          "active": 24
+        },
+        "relearning": {
+          "n": 5,
+          "changed": 5,
+          "visited": 41,
+          "active": 168
+        }
+      }
+    },
+    "paired": {
+      "efficacy": {
+        "ancestors_minus_lexical": {
+          "instances": 4,
+          "items": 12,
+          "delta": 0.3333333333333333,
+          "ci95": [
+            0.1111111111111111,
+            0.4666666666666667
+          ]
+        },
+        "linked_minus_lexical": {
+          "instances": 4,
+          "items": 12,
+          "delta": 0.3333333333333333,
+          "ci95": [
+            0.1111111111111111,
+            0.4666666666666667
+          ]
+        },
+        "ancestors_minus_linked": {
+          "instances": 4,
+          "items": 12,
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "preservation": {
+        "ancestors_minus_lexical": {
+          "instances": 4,
+          "items": 12,
+          "delta": 0.08333333333333333,
+          "ci95": [
+            0.0,
+            0.25
+          ]
+        },
+        "linked_minus_lexical": {
+          "instances": 4,
+          "items": 12,
+          "delta": 0.08333333333333333,
+          "ci95": [
+            0.0,
+            0.25
+          ]
+        },
+        "ancestors_minus_linked": {
+          "instances": 4,
+          "items": 12,
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "retention": {
+      "n": 13,
+      "mock": 5,
+      "whole": 5,
+      "exact": 4
+    }
+  }
+}

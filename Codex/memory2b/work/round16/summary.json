@@ -1,0 +1,2851 @@
+{
+  "main": {
+    "scores": {
+      "full": {
+        "n": 216,
+        "ok": 172,
+        "good": 67,
+        "bad": 17,
+        "miss": 5,
+        "need": 72,
+        "asked": 42,
+        "uncancel": 16,
+        "unwrite": 14,
+        "cancel": 63,
+        "tokens": 12766,
+        "cut": 0,
+        "fixed": 0,
+        "calls": 216,
+        "sem": 170
+      },
+      "legacy": {
+        "n": 216,
+        "ok": 172,
+        "good": 67,
+        "bad": 18,
+        "miss": 5,
+        "need": 72,
+        "asked": 41,
+        "uncancel": 15,
+        "unwrite": 16,
+        "cancel": 64,
+        "tokens": 12305,
+        "cut": 53,
+        "fixed": 0,
+        "calls": 216,
+        "sem": 171
+      },
+      "literal": {
+        "n": 216,
+        "ok": 164,
+        "good": 56,
+        "bad": 12,
+        "miss": 16,
+        "need": 72,
+        "asked": 59,
+        "uncancel": 4,
+        "unwrite": 9,
+        "cancel": 49,
+        "tokens": 9791,
+        "cut": 216,
+        "fixed": 0,
+        "calls": 216,
+        "sem": 163
+      },
+      "guard": {
+        "n": 216,
+        "ok": 177,
+        "good": 67,
+        "bad": 15,
+        "miss": 5,
+        "need": 72,
+        "asked": 46,
+        "uncancel": 13,
+        "unwrite": 13,
+        "cancel": 64,
+        "tokens": 12296,
+        "cut": 53,
+        "fixed": 0,
+        "calls": 216,
+        "sem": 174
+      },
+      "fast": {
+        "n": 216,
+        "ok": 179,
+        "good": 67,
+        "bad": 15,
+        "miss": 5,
+        "need": 72,
+        "asked": 48,
+        "uncancel": 11,
+        "unwrite": 13,
+        "cancel": 64,
+        "tokens": 12128,
+        "cut": 53,
+        "fixed": 4,
+        "calls": 212,
+        "sem": 176
+      }
+    },
+    "against": {
+      "guard": {
+        "gain": 7,
+        "loss": 2,
+        "pp": 2.314814814814815,
+        "ci": [
+          -0.9259259259259259,
+          5.555555555555555
+        ]
+      },
+      "fast": {
+        "gain": 7,
+        "loss": 0,
+        "pp": 3.240740740740741,
+        "ci": [
+          0.9259259259259259,
+          6.018518518518518
+        ]
+      },
+      "legacy": {
+        "gain": 3,
+        "loss": 3,
+        "pp": 0,
+        "ci": [
+          -2.7777777777777777,
+          2.314814814814815
+        ]
+      },
+      "literal": {
+        "gain": 25,
+        "loss": 33,
+        "pp": -3.7037037037037037,
+        "ci": [
+          -11.11111111111111,
+          2.7777777777777777
+        ]
+      }
+    },
+    "flip": {
+      "full": {
+        "n": 216,
+        "ok": 168,
+        "good": 60,
+        "bad": 17,
+        "miss": 12,
+        "need": 72,
+        "asked": 41,
+        "uncancel": 16,
+        "unwrite": 15,
+        "cancel": 67,
+        "tokens": 12766,
+        "cut": 0,
+        "fixed": 0,
+        "calls": 216,
+        "sem": 170
+      },
+      "legacy": {
+        "n": 216,
+        "ok": 168,
+        "good": 61,
+        "bad": 17,
+        "miss": 11,
+        "need": 72,
+        "asked": 40,
+        "uncancel": 17,
+        "unwrite": 15,
+        "cancel": 67,
+        "tokens": 12305,
+        "cut": 53,
+        "fixed": 0,
+        "calls": 216,
+        "sem": 171
+      },
+      "literal": {
+        "n": 216,
+        "ok": 165,
+        "good": 49,
+        "bad": 4,
+        "miss": 23,
+        "need": 72,
+        "asked": 59,
+        "uncancel": 11,
+        "unwrite": 2,
+        "cancel": 57,
+        "tokens": 9791,
+        "cut": 216,
+        "fixed": 0,
+        "calls": 216,
+        "sem": 163
+      },
+      "guard": {
+        "n": 216,
+        "ok": 173,
+        "good": 61,
+        "bad": 13,
+        "miss": 11,
+        "need": 72,
+        "asked": 45,
+        "uncancel": 16,
+        "unwrite": 11,
+        "cancel": 67,
+        "tokens": 12296,
+        "cut": 53,
+        "fixed": 0,
+        "calls": 216,
+        "sem": 174
+      },
+      "fast": {
+        "n": 216,
+        "ok": 173,
+        "good": 61,
+        "bad": 13,
+        "miss": 11,
+        "need": 72,
+        "asked": 45,
+        "uncancel": 16,
+        "unwrite": 11,
+        "cancel": 67,
+        "tokens": 12128,
+        "cut": 53,
+        "fixed": 4,
+        "calls": 212,
+        "sem": 176
+      }
+    },
+    "pair": {
+      "full": {
+        "pairs": 72,
+        "changed": 10,
+        "both": 59
+      },
+      "legacy": {
+        "pairs": 72,
+        "changed": 5,
+        "both": 61
+      },
+      "literal": {
+        "pairs": 72,
+        "changed": 0,
+        "both": 66
+      },
+      "guard": {
+        "pairs": 72,
+        "changed": 4,
+        "both": 64
+      },
+      "fast": {
+        "pairs": 72,
+        "changed": 4,
+        "both": 65
+      }
+    },
+    "vsLegacy": {
+      "gain": 5,
+      "loss": 0,
+      "pp": 2.314814814814815,
+      "ci": [
+        0,
+        5.092592592592593
+      ]
+    },
+    "fastVsLegacy": {
+      "gain": 7,
+      "loss": 0,
+      "pp": 3.240740740740741,
+      "ci": [
+        0.46296296296296297,
+        6.481481481481482
+      ]
+    }
+  },
+  "hard": {
+    "scores": {
+      "full": {
+        "n": 72,
+        "ok": 46,
+        "good": 15,
+        "bad": 5,
+        "miss": 9,
+        "need": 24,
+        "asked": 15,
+        "uncancel": 7,
+        "unwrite": 2,
+        "cancel": 16,
+        "tokens": 4418,
+        "cut": 0,
+        "fixed": 0,
+        "calls": 72,
+        "sem": 47
+      },
+      "legacy": {
+        "n": 72,
+        "ok": 49,
+        "good": 13,
+        "bad": 5,
+        "miss": 11,
+        "need": 24,
+        "asked": 20,
+        "uncancel": 2,
+        "unwrite": 2,
+        "cancel": 16,
+        "tokens": 4230,
+        "cut": 24,
+        "fixed": 0,
+        "calls": 72,
+        "sem": 50
+      },
+      "literal": {
+        "n": 72,
+        "ok": 36,
+        "good": 7,
+        "bad": 8,
+        "miss": 17,
+        "need": 24,
+        "asked": 21,
+        "uncancel": 1,
+        "unwrite": 2,
+        "cancel": 8,
+        "tokens": 3405,
+        "cut": 72,
+        "fixed": 0,
+        "calls": 72,
+        "sem": 36
+      },
+      "guard": {
+        "n": 72,
+        "ok": 49,
+        "good": 13,
+        "bad": 5,
+        "miss": 11,
+        "need": 24,
+        "asked": 20,
+        "uncancel": 2,
+        "unwrite": 2,
+        "cancel": 16,
+        "tokens": 4230,
+        "cut": 24,
+        "fixed": 0,
+        "calls": 72,
+        "sem": 50
+      },
+      "fast": {
+        "n": 72,
+        "ok": 51,
+        "good": 15,
+        "bad": 5,
+        "miss": 9,
+        "need": 24,
+        "asked": 20,
+        "uncancel": 2,
+        "unwrite": 2,
+        "cancel": 16,
+        "tokens": 3766,
+        "cut": 24,
+        "fixed": 12,
+        "calls": 60,
+        "sem": 52
+      }
+    },
+    "against": {
+      "guard": {
+        "gain": 5,
+        "loss": 2,
+        "pp": 4.166666666666667,
+        "ci": [
+          -5.555555555555555,
+          13.88888888888889
+        ]
+      },
+      "fast": {
+        "gain": 5,
+        "loss": 0,
+        "pp": 6.944444444444445,
+        "ci": [
+          0,
+          15.277777777777779
+        ]
+      },
+      "legacy": {
+        "gain": 5,
+        "loss": 2,
+        "pp": 4.166666666666667,
+        "ci": [
+          -5.555555555555555,
+          13.88888888888889
+        ]
+      },
+      "literal": {
+        "gain": 9,
+        "loss": 19,
+        "pp": -13.88888888888889,
+        "ci": [
+          -22.22222222222222,
+          -5.555555555555555
+        ]
+      }
+    },
+    "flip": {
+      "full": {
+        "n": 72,
+        "ok": 46,
+        "good": 15,
+        "bad": 9,
+        "miss": 9,
+        "need": 24,
+        "asked": 15,
+        "uncancel": 2,
+        "unwrite": 7,
+        "cancel": 16,
+        "tokens": 4418,
+        "cut": 0,
+        "fixed": 0,
+        "calls": 72,
+        "sem": 47
+      },
+      "legacy": {
+        "n": 72,
+        "ok": 49,
+        "good": 15,
+        "bad": 4,
+        "miss": 9,
+        "need": 24,
+        "asked": 20,
+        "uncancel": 2,
+        "unwrite": 2,
+        "cancel": 14,
+        "tokens": 4230,
+        "cut": 24,
+        "fixed": 0,
+        "calls": 72,
+        "sem": 50
+      },
+      "literal": {
+        "n": 72,
+        "ok": 36,
+        "good": 8,
+        "bad": 5,
+        "miss": 16,
+        "need": 24,
+        "asked": 20,
+        "uncancel": 3,
+        "unwrite": 1,
+        "cancel": 8,
+        "tokens": 3405,
+        "cut": 72,
+        "fixed": 0,
+        "calls": 72,
+        "sem": 36
+      },
+      "guard": {
+        "n": 72,
+        "ok": 49,
+        "good": 15,
+        "bad": 4,
+        "miss": 9,
+        "need": 24,
+        "asked": 20,
+        "uncancel": 2,
+        "unwrite": 2,
+        "cancel": 14,
+        "tokens": 4230,
+        "cut": 24,
+        "fixed": 0,
+        "calls": 72,
+        "sem": 50
+      },
+      "fast": {
+        "n": 72,
+        "ok": 51,
+        "good": 15,
+        "bad": 4,
+        "miss": 9,
+        "need": 24,
+        "asked": 20,
+        "uncancel": 2,
+        "unwrite": 2,
+        "cancel": 16,
+        "tokens": 3766,
+        "cut": 24,
+        "fixed": 12,
+        "calls": 60,
+        "sem": 52
+      }
+    },
+    "pair": {
+      "full": {
+        "pairs": 12,
+        "changed": 1,
+        "both": 9
+      },
+      "legacy": {
+        "pairs": 12,
+        "changed": 0,
+        "both": 11
+      },
+      "literal": {
+        "pairs": 12,
+        "changed": 0,
+        "both": 11
+      },
+      "guard": {
+        "pairs": 12,
+        "changed": 0,
+        "both": 11
+      },
+      "fast": {
+        "pairs": 12,
+        "changed": 0,
+        "both": 12
+      }
+    },
+    "vsLegacy": {
+      "gain": 0,
+      "loss": 0,
+      "pp": 0,
+      "ci": [
+        0,
+        0
+      ]
+    },
+    "fastVsLegacy": {
+      "gain": 2,
+      "loss": 0,
+      "pp": 2.7777777777777777,
+      "ci": [
+        0,
+        8.333333333333334
+      ]
+    }
+  },
+  "zh": {
+    "scores": {
+      "full": {
+        "n": 108,
+        "ok": 83,
+        "good": 33,
+        "bad": 10,
+        "miss": 3,
+        "need": 36,
+        "asked": 17,
+        "uncancel": 12,
+        "unwrite": 7,
+        "cancel": 33,
+        "tokens": 6533,
+        "cut": 0,
+        "fixed": 0,
+        "calls": 108,
+        "sem": 83
+      },
+      "legacy": {
+        "n": 108,
+        "ok": 83,
+        "good": 33,
+        "bad": 11,
+        "miss": 3,
+        "need": 36,
+        "asked": 16,
+        "uncancel": 11,
+        "unwrite": 9,
+        "cancel": 34,
+        "tokens": 6253,
+        "cut": 29,
+        "fixed": 0,
+        "calls": 108,
+        "sem": 83
+      },
+      "literal": {
+        "n": 108,
+        "ok": 84,
+        "good": 32,
+        "bad": 8,
+        "miss": 4,
+        "need": 36,
+        "asked": 26,
+        "uncancel": 3,
+        "unwrite": 7,
+        "cancel": 26,
+        "tokens": 5162,
+        "cut": 108,
+        "fixed": 0,
+        "calls": 108,
+        "sem": 83
+      },
+      "guard": {
+        "n": 108,
+        "ok": 84,
+        "good": 33,
+        "bad": 10,
+        "miss": 3,
+        "need": 36,
+        "asked": 17,
+        "uncancel": 11,
+        "unwrite": 8,
+        "cancel": 34,
+        "tokens": 6258,
+        "cut": 29,
+        "fixed": 0,
+        "calls": 108,
+        "sem": 82
+      },
+      "fast": {
+        "n": 108,
+        "ok": 86,
+        "good": 33,
+        "bad": 10,
+        "miss": 3,
+        "need": 36,
+        "asked": 19,
+        "uncancel": 9,
+        "unwrite": 8,
+        "cancel": 34,
+        "tokens": 6170,
+        "cut": 29,
+        "fixed": 2,
+        "calls": 106,
+        "sem": 84
+      }
+    },
+    "against": {
+      "guard": {
+        "gain": 3,
+        "loss": 2,
+        "pp": 0.9259259259259259,
+        "ci": [
+          -4.62962962962963,
+          5.555555555555555
+        ]
+      },
+      "fast": {
+        "gain": 3,
+        "loss": 0,
+        "pp": 2.7777777777777777,
+        "ci": [
+          0,
+          5.555555555555555
+        ]
+      },
+      "legacy": {
+        "gain": 2,
+        "loss": 2,
+        "pp": 0,
+        "ci": [
+          -4.62962962962963,
+          3.7037037037037037
+        ]
+      },
+      "literal": {
+        "gain": 15,
+        "loss": 14,
+        "pp": 0.9259259259259259,
+        "ci": [
+          -8.333333333333334,
+          9.25925925925926
+        ]
+      }
+    },
+    "flip": {
+      "full": {
+        "n": 108,
+        "ok": 84,
+        "good": 33,
+        "bad": 13,
+        "miss": 3,
+        "need": 36,
+        "asked": 18,
+        "uncancel": 7,
+        "unwrite": 11,
+        "cancel": 33,
+        "tokens": 6533,
+        "cut": 0,
+        "fixed": 0,
+        "calls": 108,
+        "sem": 83
+      },
+      "legacy": {
+        "n": 108,
+        "ok": 83,
+        "good": 34,
+        "bad": 13,
+        "miss": 2,
+        "need": 36,
+        "asked": 16,
+        "uncancel": 9,
+        "unwrite": 11,
+        "cancel": 33,
+        "tokens": 6253,
+        "cut": 29,
+        "fixed": 0,
+        "calls": 108,
+        "sem": 83
+      },
+      "literal": {
+        "n": 108,
+        "ok": 85,
+        "good": 26,
+        "bad": 1,
+        "miss": 10,
+        "need": 36,
+        "asked": 26,
+        "uncancel": 9,
+        "unwrite": 1,
+        "cancel": 33,
+        "tokens": 5162,
+        "cut": 108,
+        "fixed": 0,
+        "calls": 108,
+        "sem": 83
+      },
+      "guard": {
+        "n": 108,
+        "ok": 84,
+        "good": 34,
+        "bad": 11,
+        "miss": 2,
+        "need": 36,
+        "asked": 17,
+        "uncancel": 10,
+        "unwrite": 9,
+        "cancel": 33,
+        "tokens": 6258,
+        "cut": 29,
+        "fixed": 0,
+        "calls": 108,
+        "sem": 82
+      },
+      "fast": {
+        "n": 108,
+        "ok": 84,
+        "good": 34,
+        "bad": 11,
+        "miss": 2,
+        "need": 36,
+        "asked": 17,
+        "uncancel": 10,
+        "unwrite": 9,
+        "cancel": 33,
+        "tokens": 6170,
+        "cut": 29,
+        "fixed": 2,
+        "calls": 106,
+        "sem": 84
+      }
+    },
+    "pair": {
+      "full": {
+        "pairs": 36,
+        "changed": 5,
+        "both": 29
+      },
+      "legacy": {
+        "pairs": 36,
+        "changed": 3,
+        "both": 30
+      },
+      "literal": {
+        "pairs": 36,
+        "changed": 0,
+        "both": 32
+      },
+      "guard": {
+        "pairs": 36,
+        "changed": 2,
+        "both": 31
+      },
+      "fast": {
+        "pairs": 36,
+        "changed": 2,
+        "both": 32
+      }
+    },
+    "vsLegacy": {
+      "gain": 1,
+      "loss": 0,
+      "pp": 0.9259259259259259,
+      "ci": [
+        0,
+        2.7777777777777777
+      ]
+    },
+    "fastVsLegacy": {
+      "gain": 3,
+      "loss": 0,
+      "pp": 2.7777777777777777,
+      "ci": [
+        0,
+        7.407407407407407
+      ]
+    }
+  },
+  "en": {
+    "scores": {
+      "full": {
+        "n": 108,
+        "ok": 89,
+        "good": 34,
+        "bad": 7,
+        "miss": 2,
+        "need": 36,
+        "asked": 25,
+        "uncancel": 4,
+        "unwrite": 7,
+        "cancel": 30,
+        "tokens": 6233,
+        "cut": 0,
+        "fixed": 0,
+        "calls": 108,
+        "sem": 87
+      },
+      "legacy": {
+        "n": 108,
+        "ok": 89,
+        "good": 34,
+        "bad": 7,
+        "miss": 2,
+        "need": 36,
+        "asked": 25,
+        "uncancel": 4,
+        "unwrite": 7,
+        "cancel": 30,
+        "tokens": 6052,
+        "cut": 24,
+        "fixed": 0,
+        "calls": 108,
+        "sem": 88
+      },
+      "literal": {
+        "n": 108,
+        "ok": 80,
+        "good": 24,
+        "bad": 4,
+        "miss": 12,
+        "need": 36,
+        "asked": 33,
+        "uncancel": 1,
+        "unwrite": 2,
+        "cancel": 23,
+        "tokens": 4629,
+        "cut": 108,
+        "fixed": 0,
+        "calls": 108,
+        "sem": 80
+      },
+      "guard": {
+        "n": 108,
+        "ok": 93,
+        "good": 34,
+        "bad": 5,
+        "miss": 2,
+        "need": 36,
+        "asked": 29,
+        "uncancel": 2,
+        "unwrite": 5,
+        "cancel": 30,
+        "tokens": 6038,
+        "cut": 24,
+        "fixed": 0,
+        "calls": 108,
+        "sem": 92
+      },
+      "fast": {
+        "n": 108,
+        "ok": 93,
+        "good": 34,
+        "bad": 5,
+        "miss": 2,
+        "need": 36,
+        "asked": 29,
+        "uncancel": 2,
+        "unwrite": 5,
+        "cancel": 30,
+        "tokens": 5958,
+        "cut": 24,
+        "fixed": 2,
+        "calls": 106,
+        "sem": 92
+      }
+    },
+    "against": {
+      "guard": {
+        "gain": 4,
+        "loss": 0,
+        "pp": 3.7037037037037037,
+        "ci": [
+          0,
+          8.333333333333334
+        ]
+      },
+      "fast": {
+        "gain": 4,
+        "loss": 0,
+        "pp": 3.7037037037037037,
+        "ci": [
+          0,
+          8.333333333333334
+        ]
+      },
+      "legacy": {
+        "gain": 1,
+        "loss": 1,
+        "pp": 0,
+        "ci": [
+          -2.7777777777777777,
+          2.7777777777777777
+        ]
+      },
+      "literal": {
+        "gain": 10,
+        "loss": 19,
+        "pp": -8.333333333333334,
+        "ci": [
+          -18.51851851851852,
+          0
+        ]
+      }
+    },
+    "flip": {
+      "full": {
+        "n": 108,
+        "ok": 84,
+        "good": 27,
+        "bad": 4,
+        "miss": 9,
+        "need": 36,
+        "asked": 23,
+        "uncancel": 9,
+        "unwrite": 4,
+        "cancel": 34,
+        "tokens": 6233,
+        "cut": 0,
+        "fixed": 0,
+        "calls": 108,
+        "sem": 87
+      },
+      "legacy": {
+        "n": 108,
+        "ok": 85,
+        "good": 27,
+        "bad": 4,
+        "miss": 9,
+        "need": 36,
+        "asked": 24,
+        "uncancel": 8,
+        "unwrite": 4,
+        "cancel": 34,
+        "tokens": 6052,
+        "cut": 24,
+        "fixed": 0,
+        "calls": 108,
+        "sem": 88
+      },
+      "literal": {
+        "n": 108,
+        "ok": 80,
+        "good": 23,
+        "bad": 3,
+        "miss": 13,
+        "need": 36,
+        "asked": 33,
+        "uncancel": 2,
+        "unwrite": 1,
+        "cancel": 24,
+        "tokens": 4629,
+        "cut": 108,
+        "fixed": 0,
+        "calls": 108,
+        "sem": 80
+      },
+      "guard": {
+        "n": 108,
+        "ok": 89,
+        "good": 27,
+        "bad": 2,
+        "miss": 9,
+        "need": 36,
+        "asked": 28,
+        "uncancel": 6,
+        "unwrite": 2,
+        "cancel": 34,
+        "tokens": 6038,
+        "cut": 24,
+        "fixed": 0,
+        "calls": 108,
+        "sem": 92
+      },
+      "fast": {
+        "n": 108,
+        "ok": 89,
+        "good": 27,
+        "bad": 2,
+        "miss": 9,
+        "need": 36,
+        "asked": 28,
+        "uncancel": 6,
+        "unwrite": 2,
+        "cancel": 34,
+        "tokens": 5958,
+        "cut": 24,
+        "fixed": 2,
+        "calls": 106,
+        "sem": 92
+      }
+    },
+    "pair": {
+      "full": {
+        "pairs": 36,
+        "changed": 5,
+        "both": 30
+      },
+      "legacy": {
+        "pairs": 36,
+        "changed": 2,
+        "both": 31
+      },
+      "literal": {
+        "pairs": 36,
+        "changed": 0,
+        "both": 34
+      },
+      "guard": {
+        "pairs": 36,
+        "changed": 2,
+        "both": 33
+      },
+      "fast": {
+        "pairs": 36,
+        "changed": 2,
+        "both": 33
+      }
+    },
+    "vsLegacy": {
+      "gain": 4,
+      "loss": 0,
+      "pp": 3.7037037037037037,
+      "ci": [
+        0,
+        9.25925925925926
+      ]
+    },
+    "fastVsLegacy": {
+      "gain": 4,
+      "loss": 0,
+      "pp": 3.7037037037037037,
+      "ci": [
+        0,
+        9.25925925925926
+      ]
+    }
+  },
+  "all": {
+    "scores": {
+      "full": {
+        "n": 288,
+        "ok": 218,
+        "good": 82,
+        "bad": 22,
+        "miss": 14,
+        "need": 96,
+        "asked": 57,
+        "uncancel": 23,
+        "unwrite": 16,
+        "cancel": 79,
+        "tokens": 17184,
+        "cut": 0,
+        "fixed": 0,
+        "calls": 288,
+        "sem": 217
+      },
+      "legacy": {
+        "n": 288,
+        "ok": 221,
+        "good": 80,
+        "bad": 23,
+        "miss": 16,
+        "need": 96,
+        "asked": 61,
+        "uncancel": 17,
+        "unwrite": 18,
+        "cancel": 80,
+        "tokens": 16535,
+        "cut": 77,
+        "fixed": 0,
+        "calls": 288,
+        "sem": 221
+      },
+      "literal": {
+        "n": 288,
+        "ok": 200,
+        "good": 63,
+        "bad": 20,
+        "miss": 33,
+        "need": 96,
+        "asked": 80,
+        "uncancel": 5,
+        "unwrite": 11,
+        "cancel": 57,
+        "tokens": 13196,
+        "cut": 288,
+        "fixed": 0,
+        "calls": 288,
+        "sem": 199
+      },
+      "guard": {
+        "n": 288,
+        "ok": 226,
+        "good": 80,
+        "bad": 20,
+        "miss": 16,
+        "need": 96,
+        "asked": 66,
+        "uncancel": 15,
+        "unwrite": 15,
+        "cancel": 80,
+        "tokens": 16526,
+        "cut": 77,
+        "fixed": 0,
+        "calls": 288,
+        "sem": 224
+      },
+      "fast": {
+        "n": 288,
+        "ok": 230,
+        "good": 82,
+        "bad": 20,
+        "miss": 14,
+        "need": 96,
+        "asked": 68,
+        "uncancel": 13,
+        "unwrite": 15,
+        "cancel": 80,
+        "tokens": 15894,
+        "cut": 77,
+        "fixed": 16,
+        "calls": 272,
+        "sem": 228
+      }
+    },
+    "against": {
+      "guard": {
+        "gain": 12,
+        "loss": 4,
+        "pp": 2.7777777777777777,
+        "ci": [
+          -0.6734006734006734,
+          6.185567010309279
+        ]
+      },
+      "fast": {
+        "gain": 12,
+        "loss": 0,
+        "pp": 4.166666666666667,
+        "ci": [
+          1.7361111111111112,
+          6.944444444444445
+        ]
+      },
+      "legacy": {
+        "gain": 8,
+        "loss": 5,
+        "pp": 1.0416666666666667,
+        "ci": [
+          -2.0833333333333335,
+          4.2105263157894735
+        ]
+      },
+      "literal": {
+        "gain": 34,
+        "loss": 52,
+        "pp": -6.25,
+        "ci": [
+          -12.152777777777779,
+          -0.7092198581560284
+        ]
+      }
+    },
+    "flip": {
+      "full": {
+        "n": 288,
+        "ok": 214,
+        "good": 75,
+        "bad": 26,
+        "miss": 21,
+        "need": 96,
+        "asked": 56,
+        "uncancel": 18,
+        "unwrite": 22,
+        "cancel": 83,
+        "tokens": 17184,
+        "cut": 0,
+        "fixed": 0,
+        "calls": 288,
+        "sem": 217
+      },
+      "legacy": {
+        "n": 288,
+        "ok": 217,
+        "good": 76,
+        "bad": 21,
+        "miss": 20,
+        "need": 96,
+        "asked": 60,
+        "uncancel": 19,
+        "unwrite": 17,
+        "cancel": 81,
+        "tokens": 16535,
+        "cut": 77,
+        "fixed": 0,
+        "calls": 288,
+        "sem": 221
+      },
+      "literal": {
+        "n": 288,
+        "ok": 201,
+        "good": 57,
+        "bad": 9,
+        "miss": 39,
+        "need": 96,
+        "asked": 79,
+        "uncancel": 14,
+        "unwrite": 3,
+        "cancel": 65,
+        "tokens": 13196,
+        "cut": 288,
+        "fixed": 0,
+        "calls": 288,
+        "sem": 199
+      },
+      "guard": {
+        "n": 288,
+        "ok": 222,
+        "good": 76,
+        "bad": 17,
+        "miss": 20,
+        "need": 96,
+        "asked": 65,
+        "uncancel": 18,
+        "unwrite": 13,
+        "cancel": 81,
+        "tokens": 16526,
+        "cut": 77,
+        "fixed": 0,
+        "calls": 288,
+        "sem": 224
+      },
+      "fast": {
+        "n": 288,
+        "ok": 224,
+        "good": 76,
+        "bad": 17,
+        "miss": 20,
+        "need": 96,
+        "asked": 65,
+        "uncancel": 18,
+        "unwrite": 13,
+        "cancel": 83,
+        "tokens": 15894,
+        "cut": 77,
+        "fixed": 16,
+        "calls": 272,
+        "sem": 228
+      }
+    },
+    "pair": {
+      "full": {
+        "pairs": 84,
+        "changed": 11,
+        "both": 68
+      },
+      "legacy": {
+        "pairs": 84,
+        "changed": 5,
+        "both": 72
+      },
+      "literal": {
+        "pairs": 84,
+        "changed": 0,
+        "both": 77
+      },
+      "guard": {
+        "pairs": 84,
+        "changed": 4,
+        "both": 75
+      },
+      "fast": {
+        "pairs": 84,
+        "changed": 4,
+        "both": 77
+      }
+    },
+    "vsLegacy": {
+      "gain": 5,
+      "loss": 0,
+      "pp": 1.7361111111111112,
+      "ci": [
+        0,
+        3.8596491228070176
+      ]
+    },
+    "fastVsLegacy": {
+      "gain": 9,
+      "loss": 0,
+      "pp": 3.125,
+      "ci": [
+        0.7017543859649122,
+        5.964912280701754
+      ]
+    }
+  },
+  "direct": {
+    "scores": {
+      "full": {
+        "n": 168,
+        "ok": 145,
+        "good": 56,
+        "bad": 7,
+        "miss": 0,
+        "need": 56,
+        "asked": 35,
+        "uncancel": 15,
+        "unwrite": 6,
+        "cancel": 54,
+        "tokens": 9016,
+        "cut": 0,
+        "fixed": 0,
+        "calls": 168,
+        "sem": 144
+      },
+      "legacy": {
+        "n": 168,
+        "ok": 148,
+        "good": 54,
+        "bad": 8,
+        "miss": 2,
+        "need": 56,
+        "asked": 39,
+        "uncancel": 9,
+        "unwrite": 8,
+        "cancel": 55,
+        "tokens": 8367,
+        "cut": 77,
+        "fixed": 0,
+        "calls": 168,
+        "sem": 148
+      },
+      "literal": {
+        "n": 168,
+        "ok": 154,
+        "good": 54,
+        "bad": 6,
+        "miss": 2,
+        "need": 56,
+        "asked": 48,
+        "uncancel": 2,
+        "unwrite": 6,
+        "cancel": 52,
+        "tokens": 7070,
+        "cut": 168,
+        "fixed": 0,
+        "calls": 168,
+        "sem": 152
+      },
+      "guard": {
+        "n": 168,
+        "ok": 153,
+        "good": 54,
+        "bad": 5,
+        "miss": 2,
+        "need": 56,
+        "asked": 44,
+        "uncancel": 7,
+        "unwrite": 5,
+        "cancel": 55,
+        "tokens": 8358,
+        "cut": 77,
+        "fixed": 0,
+        "calls": 168,
+        "sem": 151
+      },
+      "fast": {
+        "n": 168,
+        "ok": 157,
+        "good": 56,
+        "bad": 5,
+        "miss": 0,
+        "need": 56,
+        "asked": 46,
+        "uncancel": 5,
+        "unwrite": 5,
+        "cancel": 55,
+        "tokens": 7726,
+        "cut": 77,
+        "fixed": 16,
+        "calls": 152,
+        "sem": 155
+      }
+    },
+    "against": {
+      "guard": {
+        "gain": 12,
+        "loss": 4,
+        "pp": 4.761904761904762,
+        "ci": [
+          -1.1111111111111112,
+          10.714285714285714
+        ]
+      },
+      "fast": {
+        "gain": 12,
+        "loss": 0,
+        "pp": 7.142857142857143,
+        "ci": [
+          2.9761904761904763,
+          12.195121951219512
+        ]
+      },
+      "legacy": {
+        "gain": 8,
+        "loss": 5,
+        "pp": 1.7857142857142858,
+        "ci": [
+          -3.5714285714285716,
+          7.352941176470588
+        ]
+      },
+      "literal": {
+        "gain": 19,
+        "loss": 10,
+        "pp": 5.357142857142857,
+        "ci": [
+          -1.875,
+          12.777777777777779
+        ]
+      }
+    },
+    "flip": {
+      "full": {
+        "n": 168,
+        "ok": 145,
+        "good": 54,
+        "bad": 14,
+        "miss": 2,
+        "need": 56,
+        "asked": 35,
+        "uncancel": 7,
+        "unwrite": 14,
+        "cancel": 56,
+        "tokens": 9016,
+        "cut": 0,
+        "fixed": 0,
+        "calls": 168,
+        "sem": 144
+      },
+      "legacy": {
+        "n": 168,
+        "ok": 148,
+        "good": 55,
+        "bad": 9,
+        "miss": 1,
+        "need": 56,
+        "asked": 39,
+        "uncancel": 8,
+        "unwrite": 9,
+        "cancel": 54,
+        "tokens": 8367,
+        "cut": 77,
+        "fixed": 0,
+        "calls": 168,
+        "sem": 148
+      },
+      "literal": {
+        "n": 168,
+        "ok": 154,
+        "good": 52,
+        "bad": 0,
+        "miss": 4,
+        "need": 56,
+        "asked": 48,
+        "uncancel": 8,
+        "unwrite": 0,
+        "cancel": 54,
+        "tokens": 7070,
+        "cut": 168,
+        "fixed": 0,
+        "calls": 168,
+        "sem": 152
+      },
+      "guard": {
+        "n": 168,
+        "ok": 153,
+        "good": 55,
+        "bad": 5,
+        "miss": 1,
+        "need": 56,
+        "asked": 44,
+        "uncancel": 7,
+        "unwrite": 5,
+        "cancel": 54,
+        "tokens": 8358,
+        "cut": 77,
+        "fixed": 0,
+        "calls": 168,
+        "sem": 151
+      },
+      "fast": {
+        "n": 168,
+        "ok": 155,
+        "good": 55,
+        "bad": 5,
+        "miss": 1,
+        "need": 56,
+        "asked": 44,
+        "uncancel": 7,
+        "unwrite": 5,
+        "cancel": 56,
+        "tokens": 7726,
+        "cut": 77,
+        "fixed": 16,
+        "calls": 152,
+        "sem": 155
+      }
+    },
+    "pair": {
+      "full": {
+        "pairs": 84,
+        "changed": 11,
+        "both": 68
+      },
+      "legacy": {
+        "pairs": 84,
+        "changed": 5,
+        "both": 72
+      },
+      "literal": {
+        "pairs": 84,
+        "changed": 0,
+        "both": 77
+      },
+      "guard": {
+        "pairs": 84,
+        "changed": 4,
+        "both": 75
+      },
+      "fast": {
+        "pairs": 84,
+        "changed": 4,
+        "both": 77
+      }
+    },
+    "vsLegacy": {
+      "gain": 5,
+      "loss": 0,
+      "pp": 2.9761904761904763,
+      "ci": [
+        0,
+        6.666666666666667
+      ]
+    },
+    "fastVsLegacy": {
+      "gain": 9,
+      "loss": 0,
+      "pp": 5.357142857142857,
+      "ci": [
+        1.2195121951219512,
+        10.256410256410257
+      ]
+    }
+  },
+  "cross": {
+    "scores": {
+      "full": {
+        "n": 120,
+        "ok": 73,
+        "good": 26,
+        "bad": 15,
+        "miss": 14,
+        "need": 40,
+        "asked": 22,
+        "uncancel": 8,
+        "unwrite": 10,
+        "cancel": 25,
+        "tokens": 8168,
+        "cut": 0,
+        "fixed": 0,
+        "calls": 120,
+        "sem": 73
+      },
+      "legacy": {
+        "n": 120,
+        "ok": 73,
+        "good": 26,
+        "bad": 15,
+        "miss": 14,
+        "need": 40,
+        "asked": 22,
+        "uncancel": 8,
+        "unwrite": 10,
+        "cancel": 25,
+        "tokens": 8168,
+        "cut": 0,
+        "fixed": 0,
+        "calls": 120,
+        "sem": 73
+      },
+      "literal": {
+        "n": 120,
+        "ok": 46,
+        "good": 9,
+        "bad": 14,
+        "miss": 31,
+        "need": 40,
+        "asked": 32,
+        "uncancel": 3,
+        "unwrite": 5,
+        "cancel": 5,
+        "tokens": 6126,
+        "cut": 120,
+        "fixed": 0,
+        "calls": 120,
+        "sem": 47
+      },
+      "guard": {
+        "n": 120,
+        "ok": 73,
+        "good": 26,
+        "bad": 15,
+        "miss": 14,
+        "need": 40,
+        "asked": 22,
+        "uncancel": 8,
+        "unwrite": 10,
+        "cancel": 25,
+        "tokens": 8168,
+        "cut": 0,
+        "fixed": 0,
+        "calls": 120,
+        "sem": 73
+      },
+      "fast": {
+        "n": 120,
+        "ok": 73,
+        "good": 26,
+        "bad": 15,
+        "miss": 14,
+        "need": 40,
+        "asked": 22,
+        "uncancel": 8,
+        "unwrite": 10,
+        "cancel": 25,
+        "tokens": 8168,
+        "cut": 0,
+        "fixed": 0,
+        "calls": 120,
+        "sem": 73
+      }
+    },
+    "against": {
+      "guard": {
+        "gain": 0,
+        "loss": 0,
+        "pp": 0,
+        "ci": [
+          0,
+          0
+        ]
+      },
+      "fast": {
+        "gain": 0,
+        "loss": 0,
+        "pp": 0,
+        "ci": [
+          0,
+          0
+        ]
+      },
+      "legacy": {
+        "gain": 0,
+        "loss": 0,
+        "pp": 0,
+        "ci": [
+          0,
+          0
+        ]
+      },
+      "literal": {
+        "gain": 15,
+        "loss": 42,
+        "pp": -22.5,
+        "ci": [
+          -31.451612903225808,
+          -13.793103448275861
+        ]
+      }
+    },
+    "flip": {
+      "full": {
+        "n": 120,
+        "ok": 69,
+        "good": 21,
+        "bad": 12,
+        "miss": 19,
+        "need": 40,
+        "asked": 21,
+        "uncancel": 11,
+        "unwrite": 8,
+        "cancel": 27,
+        "tokens": 8168,
+        "cut": 0,
+        "fixed": 0,
+        "calls": 120,
+        "sem": 73
+      },
+      "legacy": {
+        "n": 120,
+        "ok": 69,
+        "good": 21,
+        "bad": 12,
+        "miss": 19,
+        "need": 40,
+        "asked": 21,
+        "uncancel": 11,
+        "unwrite": 8,
+        "cancel": 27,
+        "tokens": 8168,
+        "cut": 0,
+        "fixed": 0,
+        "calls": 120,
+        "sem": 73
+      },
+      "literal": {
+        "n": 120,
+        "ok": 47,
+        "good": 5,
+        "bad": 9,
+        "miss": 35,
+        "need": 40,
+        "asked": 31,
+        "uncancel": 6,
+        "unwrite": 3,
+        "cancel": 11,
+        "tokens": 6126,
+        "cut": 120,
+        "fixed": 0,
+        "calls": 120,
+        "sem": 47
+      },
+      "guard": {
+        "n": 120,
+        "ok": 69,
+        "good": 21,
+        "bad": 12,
+        "miss": 19,
+        "need": 40,
+        "asked": 21,
+        "uncancel": 11,
+        "unwrite": 8,
+        "cancel": 27,
+        "tokens": 8168,
+        "cut": 0,
+        "fixed": 0,
+        "calls": 120,
+        "sem": 73
+      },
+      "fast": {
+        "n": 120,
+        "ok": 69,
+        "good": 21,
+        "bad": 12,
+        "miss": 19,
+        "need": 40,
+        "asked": 21,
+        "uncancel": 11,
+        "unwrite": 8,
+        "cancel": 27,
+        "tokens": 8168,
+        "cut": 0,
+        "fixed": 0,
+        "calls": 120,
+        "sem": 73
+      }
+    },
+    "pair": {
+      "full": {
+        "pairs": 0,
+        "changed": 0,
+        "both": 0
+      },
+      "legacy": {
+        "pairs": 0,
+        "changed": 0,
+        "both": 0
+      },
+      "literal": {
+        "pairs": 0,
+        "changed": 0,
+        "both": 0
+      },
+      "guard": {
+        "pairs": 0,
+        "changed": 0,
+        "both": 0
+      },
+      "fast": {
+        "pairs": 0,
+        "changed": 0,
+        "both": 0
+      }
+    },
+    "vsLegacy": {
+      "gain": 0,
+      "loss": 0,
+      "pp": 0,
+      "ci": [
+        0,
+        0
+      ]
+    },
+    "fastVsLegacy": {
+      "gain": 0,
+      "loss": 0,
+      "pp": 0,
+      "ci": [
+        0,
+        0
+      ]
+    }
+  },
+  "proxy": {
+    "scores": {
+      "full": {
+        "n": 30,
+        "ok": 17,
+        "good": 4,
+        "bad": 2,
+        "miss": 6,
+        "need": 10,
+        "asked": 5,
+        "uncancel": 3,
+        "unwrite": 2,
+        "cancel": 8,
+        "tokens": 2201,
+        "cut": 0,
+        "fixed": 0,
+        "calls": 30,
+        "sem": 16
+      },
+      "legacy": {
+        "n": 30,
+        "ok": 17,
+        "good": 4,
+        "bad": 2,
+        "miss": 6,
+        "need": 10,
+        "asked": 5,
+        "uncancel": 3,
+        "unwrite": 2,
+        "cancel": 8,
+        "tokens": 2201,
+        "cut": 0,
+        "fixed": 0,
+        "calls": 30,
+        "sem": 16
+      },
+      "literal": {
+        "n": 30,
+        "ok": 15,
+        "good": 4,
+        "bad": 2,
+        "miss": 6,
+        "need": 10,
+        "asked": 9,
+        "uncancel": 0,
+        "unwrite": 1,
+        "cancel": 2,
+        "tokens": 1709,
+        "cut": 30,
+        "fixed": 0,
+        "calls": 30,
+        "sem": 16
+      },
+      "guard": {
+        "n": 30,
+        "ok": 17,
+        "good": 4,
+        "bad": 2,
+        "miss": 6,
+        "need": 10,
+        "asked": 5,
+        "uncancel": 3,
+        "unwrite": 2,
+        "cancel": 8,
+        "tokens": 2201,
+        "cut": 0,
+        "fixed": 0,
+        "calls": 30,
+        "sem": 16
+      },
+      "fast": {
+        "n": 30,
+        "ok": 17,
+        "good": 4,
+        "bad": 2,
+        "miss": 6,
+        "need": 10,
+        "asked": 5,
+        "uncancel": 3,
+        "unwrite": 2,
+        "cancel": 8,
+        "tokens": 2201,
+        "cut": 0,
+        "fixed": 0,
+        "calls": 30,
+        "sem": 16
+      }
+    },
+    "against": {
+      "guard": {
+        "gain": 0,
+        "loss": 0,
+        "pp": 0,
+        "ci": [
+          0,
+          0
+        ]
+      },
+      "fast": {
+        "gain": 0,
+        "loss": 0,
+        "pp": 0,
+        "ci": [
+          0,
+          0
+        ]
+      },
+      "legacy": {
+        "gain": 0,
+        "loss": 0,
+        "pp": 0,
+        "ci": [
+          0,
+          0
+        ]
+      },
+      "literal": {
+        "gain": 6,
+        "loss": 8,
+        "pp": -6.666666666666667,
+        "ci": [
+          -30,
+          16.666666666666668
+        ]
+      }
+    },
+    "flip": {
+      "full": {
+        "n": 30,
+        "ok": 14,
+        "good": 6,
+        "bad": 4,
+        "miss": 4,
+        "need": 10,
+        "asked": 4,
+        "uncancel": 3,
+        "unwrite": 3,
+        "cancel": 4,
+        "tokens": 2201,
+        "cut": 0,
+        "fixed": 0,
+        "calls": 30,
+        "sem": 16
+      },
+      "legacy": {
+        "n": 30,
+        "ok": 14,
+        "good": 6,
+        "bad": 4,
+        "miss": 4,
+        "need": 10,
+        "asked": 4,
+        "uncancel": 3,
+        "unwrite": 3,
+        "cancel": 4,
+        "tokens": 2201,
+        "cut": 0,
+        "fixed": 0,
+        "calls": 30,
+        "sem": 16
+      },
+      "literal": {
+        "n": 30,
+        "ok": 16,
+        "good": 2,
+        "bad": 0,
+        "miss": 8,
+        "need": 10,
+        "asked": 9,
+        "uncancel": 1,
+        "unwrite": 0,
+        "cancel": 5,
+        "tokens": 1709,
+        "cut": 30,
+        "fixed": 0,
+        "calls": 30,
+        "sem": 16
+      },
+      "guard": {
+        "n": 30,
+        "ok": 14,
+        "good": 6,
+        "bad": 4,
+        "miss": 4,
+        "need": 10,
+        "asked": 4,
+        "uncancel": 3,
+        "unwrite": 3,
+        "cancel": 4,
+        "tokens": 2201,
+        "cut": 0,
+        "fixed": 0,
+        "calls": 30,
+        "sem": 16
+      },
+      "fast": {
+        "n": 30,
+        "ok": 14,
+        "good": 6,
+        "bad": 4,
+        "miss": 4,
+        "need": 10,
+        "asked": 4,
+        "uncancel": 3,
+        "unwrite": 3,
+        "cancel": 4,
+        "tokens": 2201,
+        "cut": 0,
+        "fixed": 0,
+        "calls": 30,
+        "sem": 16
+      }
+    },
+    "pair": {
+      "full": {
+        "pairs": 0,
+        "changed": 0,
+        "both": 0
+      },
+      "legacy": {
+        "pairs": 0,
+        "changed": 0,
+        "both": 0
+      },
+      "literal": {
+        "pairs": 0,
+        "changed": 0,
+        "both": 0
+      },
+      "guard": {
+        "pairs": 0,
+        "changed": 0,
+        "both": 0
+      },
+      "fast": {
+        "pairs": 0,
+        "changed": 0,
+        "both": 0
+      }
+    },
+    "vsLegacy": {
+      "gain": 0,
+      "loss": 0,
+      "pp": 0,
+      "ci": [
+        0,
+        0
+      ]
+    },
+    "fastVsLegacy": {
+      "gain": 0,
+      "loss": 0,
+      "pp": 0,
+      "ci": [
+        0,
+        0
+      ]
+    }
+  },
+  "reference": {
+    "scores": {
+      "full": {
+        "n": 30,
+        "ok": 17,
+        "good": 7,
+        "bad": 5,
+        "miss": 3,
+        "need": 10,
+        "asked": 6,
+        "uncancel": 2,
+        "unwrite": 2,
+        "cancel": 4,
+        "tokens": 1822,
+        "cut": 0,
+        "fixed": 0,
+        "calls": 30,
+        "sem": 18
+      },
+      "legacy": {
+        "n": 30,
+        "ok": 17,
+        "good": 7,
+        "bad": 5,
+        "miss": 3,
+        "need": 10,
+        "asked": 6,
+        "uncancel": 2,
+        "unwrite": 2,
+        "cancel": 4,
+        "tokens": 1822,
+        "cut": 0,
+        "fixed": 0,
+        "calls": 30,
+        "sem": 18
+      },
+      "literal": {
+        "n": 30,
+        "ok": 10,
+        "good": 0,
+        "bad": 0,
+        "miss": 10,
+        "need": 10,
+        "asked": 10,
+        "uncancel": 0,
+        "unwrite": 0,
+        "cancel": 0,
+        "tokens": 1377,
+        "cut": 30,
+        "fixed": 0,
+        "calls": 30,
+        "sem": 11
+      },
+      "guard": {
+        "n": 30,
+        "ok": 17,
+        "good": 7,
+        "bad": 5,
+        "miss": 3,
+        "need": 10,
+        "asked": 6,
+        "uncancel": 2,
+        "unwrite": 2,
+        "cancel": 4,
+        "tokens": 1822,
+        "cut": 0,
+        "fixed": 0,
+        "calls": 30,
+        "sem": 18
+      },
+      "fast": {
+        "n": 30,
+        "ok": 17,
+        "good": 7,
+        "bad": 5,
+        "miss": 3,
+        "need": 10,
+        "asked": 6,
+        "uncancel": 2,
+        "unwrite": 2,
+        "cancel": 4,
+        "tokens": 1822,
+        "cut": 0,
+        "fixed": 0,
+        "calls": 30,
+        "sem": 18
+      }
+    },
+    "against": {
+      "guard": {
+        "gain": 0,
+        "loss": 0,
+        "pp": 0,
+        "ci": [
+          0,
+          0
+        ]
+      },
+      "fast": {
+        "gain": 0,
+        "loss": 0,
+        "pp": 0,
+        "ci": [
+          0,
+          0
+        ]
+      },
+      "legacy": {
+        "gain": 0,
+        "loss": 0,
+        "pp": 0,
+        "ci": [
+          0,
+          0
+        ]
+      },
+      "literal": {
+        "gain": 4,
+        "loss": 11,
+        "pp": -23.333333333333332,
+        "ci": [
+          -46.666666666666664,
+          0
+        ]
+      }
+    },
+    "flip": {
+      "full": {
+        "n": 30,
+        "ok": 17,
+        "good": 3,
+        "bad": 2,
+        "miss": 7,
+        "need": 10,
+        "asked": 6,
+        "uncancel": 2,
+        "unwrite": 2,
+        "cancel": 8,
+        "tokens": 1822,
+        "cut": 0,
+        "fixed": 0,
+        "calls": 30,
+        "sem": 18
+      },
+      "legacy": {
+        "n": 30,
+        "ok": 17,
+        "good": 3,
+        "bad": 2,
+        "miss": 7,
+        "need": 10,
+        "asked": 6,
+        "uncancel": 2,
+        "unwrite": 2,
+        "cancel": 8,
+        "tokens": 1822,
+        "cut": 0,
+        "fixed": 0,
+        "calls": 30,
+        "sem": 18
+      },
+      "literal": {
+        "n": 30,
+        "ok": 11,
+        "good": 0,
+        "bad": 0,
+        "miss": 10,
+        "need": 10,
+        "asked": 10,
+        "uncancel": 0,
+        "unwrite": 0,
+        "cancel": 1,
+        "tokens": 1377,
+        "cut": 30,
+        "fixed": 0,
+        "calls": 30,
+        "sem": 11
+      },
+      "guard": {
+        "n": 30,
+        "ok": 17,
+        "good": 3,
+        "bad": 2,
+        "miss": 7,
+        "need": 10,
+        "asked": 6,
+        "uncancel": 2,
+        "unwrite": 2,
+        "cancel": 8,
+        "tokens": 1822,
+        "cut": 0,
+        "fixed": 0,
+        "calls": 30,
+        "sem": 18
+      },
+      "fast": {
+        "n": 30,
+        "ok": 17,
+        "good": 3,
+        "bad": 2,
+        "miss": 7,
+        "need": 10,
+        "asked": 6,
+        "uncancel": 2,
+        "unwrite": 2,
+        "cancel": 8,
+        "tokens": 1822,
+        "cut": 0,
+        "fixed": 0,
+        "calls": 30,
+        "sem": 18
+      }
+    },
+    "pair": {
+      "full": {
+        "pairs": 0,
+        "changed": 0,
+        "both": 0
+      },
+      "legacy": {
+        "pairs": 0,
+        "changed": 0,
+        "both": 0
+      },
+      "literal": {
+        "pairs": 0,
+        "changed": 0,
+        "both": 0
+      },
+      "guard": {
+        "pairs": 0,
+        "changed": 0,
+        "both": 0
+      },
+      "fast": {
+        "pairs": 0,
+        "changed": 0,
+        "both": 0
+      }
+    },
+    "vsLegacy": {
+      "gain": 0,
+      "loss": 0,
+      "pp": 0,
+      "ci": [
+        0,
+        0
+      ]
+    },
+    "fastVsLegacy": {
+      "gain": 0,
+      "loss": 0,
+      "pp": 0,
+      "ci": [
+        0,
+        0
+      ]
+    }
+  },
+  "alias": {
+    "scores": {
+      "full": {
+        "n": 30,
+        "ok": 20,
+        "good": 7,
+        "bad": 4,
+        "miss": 3,
+        "need": 10,
+        "asked": 6,
+        "uncancel": 0,
+        "unwrite": 4,
+        "cancel": 7,
+        "tokens": 2048,
+        "cut": 0,
+        "fixed": 0,
+        "calls": 30,
+        "sem": 20
+      },
+      "legacy": {
+        "n": 30,
+        "ok": 20,
+        "good": 7,
+        "bad": 4,
+        "miss": 3,
+        "need": 10,
+        "asked": 6,
+        "uncancel": 0,
+        "unwrite": 4,
+        "cancel": 7,
+        "tokens": 2048,
+        "cut": 0,
+        "fixed": 0,
+        "calls": 30,
+        "sem": 20
+      },
+      "literal": {
+        "n": 30,
+        "ok": 11,
+        "good": 2,
+        "bad": 2,
+        "miss": 8,
+        "need": 10,
+        "asked": 9,
+        "uncancel": 0,
+        "unwrite": 1,
+        "cancel": 0,
+        "tokens": 1494,
+        "cut": 30,
+        "fixed": 0,
+        "calls": 30,
+        "sem": 10
+      },
+      "guard": {
+        "n": 30,
+        "ok": 20,
+        "good": 7,
+        "bad": 4,
+        "miss": 3,
+        "need": 10,
+        "asked": 6,
+        "uncancel": 0,
+        "unwrite": 4,
+        "cancel": 7,
+        "tokens": 2048,
+        "cut": 0,
+        "fixed": 0,
+        "calls": 30,
+        "sem": 20
+      },
+      "fast": {
+        "n": 30,
+        "ok": 20,
+        "good": 7,
+        "bad": 4,
+        "miss": 3,
+        "need": 10,
+        "asked": 6,
+        "uncancel": 0,
+        "unwrite": 4,
+        "cancel": 7,
+        "tokens": 2048,
+        "cut": 0,
+        "fixed": 0,
+        "calls": 30,
+        "sem": 20
+      }
+    },
+    "against": {
+      "guard": {
+        "gain": 0,
+        "loss": 0,
+        "pp": 0,
+        "ci": [
+          0,
+          0
+        ]
+      },
+      "fast": {
+        "gain": 0,
+        "loss": 0,
+        "pp": 0,
+        "ci": [
+          0,
+          0
+        ]
+      },
+      "legacy": {
+        "gain": 0,
+        "loss": 0,
+        "pp": 0,
+        "ci": [
+          0,
+          0
+        ]
+      },
+      "literal": {
+        "gain": 3,
+        "loss": 12,
+        "pp": -30,
+        "ci": [
+          -53.333333333333336,
+          -6.666666666666667
+        ]
+      }
+    },
+    "flip": {
+      "full": {
+        "n": 30,
+        "ok": 19,
+        "good": 6,
+        "bad": 1,
+        "miss": 4,
+        "need": 10,
+        "asked": 6,
+        "uncancel": 4,
+        "unwrite": 0,
+        "cancel": 7,
+        "tokens": 2048,
+        "cut": 0,
+        "fixed": 0,
+        "calls": 30,
+        "sem": 20
+      },
+      "legacy": {
+        "n": 30,
+        "ok": 19,
+        "good": 6,
+        "bad": 1,
+        "miss": 4,
+        "need": 10,
+        "asked": 6,
+        "uncancel": 4,
+        "unwrite": 0,
+        "cancel": 7,
+        "tokens": 2048,
+        "cut": 0,
+        "fixed": 0,
+        "calls": 30,
+        "sem": 20
+      },
+      "literal": {
+        "n": 30,
+        "ok": 10,
+        "good": 0,
+        "bad": 0,
+        "miss": 10,
+        "need": 10,
+        "asked": 8,
+        "uncancel": 2,
+        "unwrite": 0,
+        "cancel": 2,
+        "tokens": 1494,
+        "cut": 30,
+        "fixed": 0,
+        "calls": 30,
+        "sem": 10
+      },
+      "guard": {
+        "n": 30,
+        "ok": 19,
+        "good": 6,
+        "bad": 1,
+        "miss": 4,
+        "need": 10,
+        "asked": 6,
+        "uncancel": 4,
+        "unwrite": 0,
+        "cancel": 7,
+        "tokens": 2048,
+        "cut": 0,
+        "fixed": 0,
+        "calls": 30,
+        "sem": 20
+      },
+      "fast": {
+        "n": 30,
+        "ok": 19,
+        "good": 6,
+        "bad": 1,
+        "miss": 4,
+        "need": 10,
+        "asked": 6,
+        "uncancel": 4,
+        "unwrite": 0,
+        "cancel": 7,
+        "tokens": 2048,
+        "cut": 0,
+        "fixed": 0,
+        "calls": 30,
+        "sem": 20
+      }
+    },
+    "pair": {
+      "full": {
+        "pairs": 0,
+        "changed": 0,
+        "both": 0
+      },
+      "legacy": {
+        "pairs": 0,
+        "changed": 0,
+        "both": 0
+      },
+      "literal": {
+        "pairs": 0,
+        "changed": 0,
+        "both": 0
+      },
+      "guard": {
+        "pairs": 0,
+        "changed": 0,
+        "both": 0
+      },
+      "fast": {
+        "pairs": 0,
+        "changed": 0,
+        "both": 0
+      }
+    },
+    "vsLegacy": {
+      "gain": 0,
+      "loss": 0,
+      "pp": 0,
+      "ci": [
+        0,
+        0
+      ]
+    },
+    "fastVsLegacy": {
+      "gain": 0,
+      "loss": 0,
+      "pp": 0,
+      "ci": [
+        0,
+        0
+      ]
+    }
+  },
+  "update": {
+    "scores": {
+      "full": {
+        "n": 30,
+        "ok": 19,
+        "good": 8,
+        "bad": 4,
+        "miss": 2,
+        "need": 10,
+        "asked": 5,
+        "uncancel": 3,
+        "unwrite": 2,
+        "cancel": 6,
+        "tokens": 2097,
+        "cut": 0,
+        "fixed": 0,
+        "calls": 30,
+        "sem": 19
+      },
+      "legacy": {
+        "n": 30,
+        "ok": 19,
+        "good": 8,
+        "bad": 4,
+        "miss": 2,
+        "need": 10,
+        "asked": 5,
+        "uncancel": 3,
+        "unwrite": 2,
+        "cancel": 6,
+        "tokens": 2097,
+        "cut": 0,
+        "fixed": 0,
+        "calls": 30,
+        "sem": 19
+      },
+      "literal": {
+        "n": 30,
+        "ok": 10,
+        "good": 3,
+        "bad": 10,
+        "miss": 7,
+        "need": 10,
+        "asked": 4,
+        "uncancel": 3,
+        "unwrite": 3,
+        "cancel": 3,
+        "tokens": 1546,
+        "cut": 30,
+        "fixed": 0,
+        "calls": 30,
+        "sem": 10
+      },
+      "guard": {
+        "n": 30,
+        "ok": 19,
+        "good": 8,
+        "bad": 4,
+        "miss": 2,
+        "need": 10,
+        "asked": 5,
+        "uncancel": 3,
+        "unwrite": 2,
+        "cancel": 6,
+        "tokens": 2097,
+        "cut": 0,
+        "fixed": 0,
+        "calls": 30,
+        "sem": 19
+      },
+      "fast": {
+        "n": 30,
+        "ok": 19,
+        "good": 8,
+        "bad": 4,
+        "miss": 2,
+        "need": 10,
+        "asked": 5,
+        "uncancel": 3,
+        "unwrite": 2,
+        "cancel": 6,
+        "tokens": 2097,
+        "cut": 0,
+        "fixed": 0,
+        "calls": 30,
+        "sem": 19
+      }
+    },
+    "against": {
+      "guard": {
+        "gain": 0,
+        "loss": 0,
+        "pp": 0,
+        "ci": [
+          0,
+          0
+        ]
+      },
+      "fast": {
+        "gain": 0,
+        "loss": 0,
+        "pp": 0,
+        "ci": [
+          0,
+          0
+        ]
+      },
+      "legacy": {
+        "gain": 0,
+        "loss": 0,
+        "pp": 0,
+        "ci": [
+          0,
+          0
+        ]
+      },
+      "literal": {
+        "gain": 2,
+        "loss": 11,
+        "pp": -30,
+        "ci": [
+          -50,
+          -10
+        ]
+      }
+    },
+    "flip": {
+      "full": {
+        "n": 30,
+        "ok": 19,
+        "good": 6,
+        "bad": 5,
+        "miss": 4,
+        "need": 10,
+        "asked": 5,
+        "uncancel": 2,
+        "unwrite": 3,
+        "cancel": 8,
+        "tokens": 2097,
+        "cut": 0,
+        "fixed": 0,
+        "calls": 30,
+        "sem": 19
+      },
+      "legacy": {
+        "n": 30,
+        "ok": 19,
+        "good": 6,
+        "bad": 5,
+        "miss": 4,
+        "need": 10,
+        "asked": 5,
+        "uncancel": 2,
+        "unwrite": 3,
+        "cancel": 8,
+        "tokens": 2097,
+        "cut": 0,
+        "fixed": 0,
+        "calls": 30,
+        "sem": 19
+      },
+      "literal": {
+        "n": 30,
+        "ok": 10,
+        "good": 3,
+        "bad": 9,
+        "miss": 7,
+        "need": 10,
+        "asked": 4,
+        "uncancel": 3,
+        "unwrite": 3,
+        "cancel": 3,
+        "tokens": 1546,
+        "cut": 30,
+        "fixed": 0,
+        "calls": 30,
+        "sem": 10
+      },
+      "guard": {
+        "n": 30,
+        "ok": 19,
+        "good": 6,
+        "bad": 5,
+        "miss": 4,
+        "need": 10,
+        "asked": 5,
+        "uncancel": 2,
+        "unwrite": 3,
+        "cancel": 8,
+        "tokens": 2097,
+        "cut": 0,
+        "fixed": 0,
+        "calls": 30,
+        "sem": 19
+      },
+      "fast": {
+        "n": 30,
+        "ok": 19,
+        "good": 6,
+        "bad": 5,
+        "miss": 4,
+        "need": 10,
+        "asked": 5,
+        "uncancel": 2,
+        "unwrite": 3,
+        "cancel": 8,
+        "tokens": 2097,
+        "cut": 0,
+        "fixed": 0,
+        "calls": 30,
+        "sem": 19
+      }
+    },
+    "pair": {
+      "full": {
+        "pairs": 0,
+        "changed": 0,
+        "both": 0
+      },
+      "legacy": {
+        "pairs": 0,
+        "changed": 0,
+        "both": 0
+      },
+      "literal": {
+        "pairs": 0,
+        "changed": 0,
+        "both": 0
+      },
+      "guard": {
+        "pairs": 0,
+        "changed": 0,
+        "both": 0
+      },
+      "fast": {
+        "pairs": 0,
+        "changed": 0,
+        "both": 0
+      }
+    },
+    "vsLegacy": {
+      "gain": 0,
+      "loss": 0,
+      "pp": 0,
+      "ci": [
+        0,
+        0
+      ]
+    },
+    "fastVsLegacy": {
+      "gain": 0,
+      "loss": 0,
+      "pp": 0,
+      "ci": [
+        0,
+        0
+      ]
+    }
+  }
+}

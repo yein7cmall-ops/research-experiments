@@ -1,0 +1,209 @@
+{
+  "scope": "有限的单属性模型，配对世界非独立个体，故意保留不可辨识反例。未接实板。",
+  "counter": {
+    "pairs": 24,
+    "trials": 48,
+    "consistent": 0,
+    "other_epoch_rejected": 48,
+    "conflicting_observation_rejected": 48,
+    "same_prefix_hidden_reversal_wrong": 0,
+    "majority_correct": 0
+  },
+  "cases": [
+    {
+      "case": "00/2",
+      "cross": [
+        1,
+        2,
+        1
+      ],
+      "unseen": [
+        2,
+        1,
+        2
+      ],
+      "incompatible_worlds": [
+        {
+          "status": "conflict",
+          "diagnosis": {
+            "possible": [
+              0
+            ],
+            "eliminated": [
+              {
+                "axis": 1,
+                "witness": [
+                  "3",
+                  "5"
+                ],
+                "cross_group": true
+              },
+              {
+                "axis": 2,
+                "witness": [
+                  "1",
+                  "3"
+                ],
+                "cross_group": true
+              }
+            ],
+            "only_within_report": [],
+            "incomplete": []
+          },
+          "gap": null,
+          "evidence": [],
+          "degree": null
+        },
+        {
+          "status": "conflict",
+          "diagnosis": {
+            "possible": [
+              1
+            ],
+            "eliminated": [
+              {
+                "axis": 0,
+                "witness": [
+                  "1",
+                  "5"
+                ],
+                "cross_group": true
+              },
+              {
+                "axis": 2,
+                "witness": [
+                  "1",
+                  "3"
+                ],
+                "cross_group": true
+              }
+            ],
+            "only_within_report": [],
+            "incomplete": []
+          },
+          "gap": null,
+          "evidence": [],
+          "degree": null
+        }
+      ]
+    },
+    {
+      "case": "00/3",
+      "cross": [
+        1,
+        2,
+        1
+      ],
+      "unseen": [
+        2,
+        1,
+        3
+      ],
+      "incompatible_worlds": [
+        {
+          "status": "conflict",
+          "diagnosis": {
+            "possible": [
+              0
+            ],
+            "eliminated": [
+              {
+                "axis": 1,
+                "witness": [
+                  "3",
+                  "5"
+                ],
+                "cross_group": true
+              },
+              {
+                "axis": 2,
+                "witness": [
+                  "1",
+                  "3"
+                ],
+                "cross_group": true
+              }
+            ],
+            "only_within_report": [],
+            "incomplete": []
+          },
+          "gap": null,
+          "evidence": [],
+          "degree": null
+        },
+        {
+          "status": "conflict",
+          "diagnosis": {
+            "possible": [
+              1
+            ],
+            "eliminated": [
+              {
+                "axis": 0,
+                "witness": [
+                  "1",
+                  "5"
+                ],
+                "cross_group": true
+              },
+              {
+                "axis": 2,
+                "witness": [
+                  "1",
+                  "3"
+                ],
+                "cross_group": true
+              }
+            ],
+            "only_within_report": [],
+            "incomplete": []
+          },
+          "gap": null,
+          "evidence": [],
+          "degree": null
+        }
+      ]
+    }
+  ],
+  "history": {
+    "past": {
+      "with_prior_batch": 8,
+      "issued": [],
+      "agree": 0,
+      "blocked_one_report": [
+        "P6",
+        "P7",
+        "P8",
+        "P9"
+      ]
+    },
+    "no_same_pattern": {
+      "with_prior_batch": 8,
+      "issued": [],
+      "agree": 0,
+      "blocked_one_report": [
+        "P6",
+        "P7",
+        "P8",
+        "P9"
+      ]
+    },
+    "no_same_system": {
+      "with_prior_batch": 8,
+      "issued": [],
+      "agree": 0,
+      "blocked_one_report": [
+        "P6",
+        "P7",
+        "P8",
+        "P9"
+      ]
+    }
+  },
+  "gates": {
+    "synthetic": false,
+    "historical_coverage": false,
+    "real_person_assessed": false
+  },
+  "sealed_before_score": "1d03f2b01c321f1aa3e52c88b24fbb6f14341c1c29480c55502503b7521a27e4"
+}

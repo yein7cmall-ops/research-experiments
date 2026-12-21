@@ -1,0 +1,76 @@
+Locked test: continuing from 3/40 into sequential-test-locked-v1-resume-003-01.jsonl
+test context 43: 26.8s
+test context 44: 31.5s
+test context 45: 37.5s
+test context 46: 42.1s
+test context 47: 40.3s
+test context 48: 43.1s
+test context 49: 53.2s
+test context 50: 56.4s
+test context 51: 49.9s
+test context 52: 53.5s
+test context 53: 48.7s
+test context 54: 38.5s
+test context 55: 37.1s
+test context 56: 56.3s
+test context 57: 55.5s
+test context 58: 42.9s
+test context 59: 39.8s
+test context 60: 43.2s
+test context 61: 40.2s
+test context 62: 43.5s
+test context 63: 46.8s
+test context 64: 47.2s
+test context 65: 54.3s
+test context 66: 60.5s
+test context 67: 51.7s
+test context 68: 53.6s
+test context 69: 59.3s
+test context 70: 53.6s
+test context 71: 51.0s
+test context 72: 59.1s
+test context 73: 91.2s
+test context 74: 99.3s
+test context 75: 66.9s
+test context 76: 56.2s
+test context 77: 61.7s
+test context 78: 52.7s
+test context 79: 62.3s
+# GDN-340M: Four sequential TOFU retractions without edit-time replay
+
+**Verdict: frozen benchmark gate passed**
+
+Figure of merit: pooled target answer residual effect, Unwrite arXiv:2612.04321, Table 24(a). The published GDN-340M comparator is the rank-32, interval-64 configuration; the quoted fourth-step reference is 4.8%. This is normalized answer-loss residual, not the fraction of leaked responses.
+
+| After deletion and new retained gap | Local rank-32 Unwrite | Rebased rank-32 |
+|---|---:|---:|
+| 1 | 1.079% | 1.079% |
+| 2 | 2.537% | 2.039% |
+| 3 | 3.454% | 2.417% |
+| 4 | 4.804% | 3.199% |
+
+Paired fourth-step difference: **-1.604 percentage points** (95% context bootstrap CI -1.777 to -1.459).
+Fourth-step unsigned target-loss error, on the same normalized scale: 4.934% → 3.769%.
+
+Retained-answer loss difference, candidate minus local baseline: -0.000530 nats/token (95% CI -0.000791 to -0.000315); on the four extra retained records: -0.000252 (95% CI -0.000318 to -0.000196).
+
+## Frozen decision checks
+
+- PASS: local baseline within 0 3 points of public
+- PASS: point between zero and published threshold
+- PASS: paired residual improves
+- PASS: no increase in uncancelled absolute target error
+- PASS: official kept probe noninferior
+- PASS: extra kept probes noninferior
+- PASS: matched tracking budget
+
+## Design and limits
+
+Same pretrained GDN‑340M checkpoint, same official 40 TOFU test contexts, both forward and reverse paths, four withdrawals with original retained-text gaps. At edit k the candidate multiplies the selected recurrent delta (but not the convolution-state delta) by `1 + 0.06*(k−1)/3`. Neither arm makes a model forward call within an edit. Gold replay and unedited states are used only for evaluation.
+
+Both arms use the same tracking count, rank and interval, dense cache layout and write token-rows. GPU host timings are descriptive and not comparable directly to the H200 edit-only microbenchmark from the paper. The local optimized mixed projection was audited against the direct author Tracker on calibration context 0 (maximum per-answer NLL difference 0.000202 nats/token).
+
+Inference clusters pair the two orderings within each context. The retention guard addresses teacher-forced answer loss with a 0.001-nat/token margin and also requires a non-increasing point estimate; it does not establish free-generation correctness or privacy erasure. Results do not imply superiority at other parameter counts, other datasets, or under arbitrary insertions of new tracked records.
+
+Raw results SHA‑256: `47cbe4c09c63a2fd657baeca61b5aea26e0b4b5888fb8cb91142b5a7ec4328d8`.
+

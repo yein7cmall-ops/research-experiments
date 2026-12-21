@@ -1,0 +1,27 @@
+{
+  "data": "ca2db540ba704161c8da3d61ed8de80a397a6094f8ba957af24d82c9fdcc2169",
+  "dense_manifest": {
+    "propose": "fd503a7e7d36afb801dfbf26ec19040ff2a7a554781aa2c1e3bb0c63ada48bbc",
+    "select": "bf564f0e80d5dd417e5f8f8b71ed2ac97ef943094da2378ad4448ee7dd732f4a",
+    "test": "a6277f271d1afb2e60ef5c96a71d9b546094ab0c2ea590a3b3a7c7f97dd7a3f1"
+  },
+  "feature_manifest": {
+    "propose": "a10f4ca24ade891dd1fbbb0e06033dd03aa5c2253b025fea0cfa9b4b2cd771f9",
+    "select": "ecd96f13d6972231b45e4be6819643f4069fcd1fa81d6147e55208ad1eea0356",
+    "test": "247ba9bad4719bed3b74d501f14bcacad34b051b8d47da2fd28333dd700a9c76"
+  },
+  "originals": {
+    "dense_fit.py": "733326ae144e53c99cf9fd2cd40de0ed03dceb8f5b7ef770d8caf32b0e368a61",
+    "dense_results.json": "8c0b1b244e11d420174c64ec4591588e95768df2d04865a45ff0473395d89bc1",
+    "extract.py": "5a2054d2732e95a37f5a91a6054e2aea4ebe260d9c289f73f7093e7edeb7b856",
+    "learn.py": "d3fdf8c94aa6b23080d244db5528c105b141dda2c24eb504f8d4068fdfd38747",
+    "overlap.json": "53953045270bee837fa8d351a2c78a046848d7d0837a145df797606a6e6910a7",
+    "reask_results.json": "13774850b65b80fdd2fe2a21ff442e87bcbd564e0f6e89af70b8cc3b52474eae",
+    "recall.py": "19e4bb99171053ed84cbf9457b293c5e285b85c289349dbf4a249870e94cf267",
+    "recall_results.json": "bbfb81ecad1fe183a09e327e5bf76e410b1c7bc48871ccb19c2436b6072310bc",
+    "report_recall.py": "b8bf2082e2edccf4b22fbe5ab7d6830035c1efca8d148db3ed13f8e12458dd85",
+    "v2_results.json": "5055dc4fc6f3fa36c1409e43b1e4563fbeb396fe5476258ee3d3189f04f169bf",
+    "write_results.json": "46b9bf1fe0aee82ed7a78c9c53bf182e7d183ad63e6fc68321a1992e19a31742"
+  },
+  "raw": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442"
+}

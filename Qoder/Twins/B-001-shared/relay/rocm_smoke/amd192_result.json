@@ -1,0 +1,18 @@
+{
+ "torch": "2.12.0+git6bbd260",
+ "hip": "7.2.53211",
+ "gpu": "",
+ "arch": "gfx942:sramecc+:xnack-",
+ "count": 1,
+ "device": "cuda:0",
+ "freeMiB": 195960,
+ "totalMiB": 196288,
+ "peakBytes": 1462272,
+ "reservedBytes": 2097152,
+ "seconds": 0.0067572479999853385,
+ "batch": 32,
+ "loops": 5,
+ "worldsPerSecond": 23678.278494491715,
+ "sha": "ee71db860677a4ddff747ccba4a4a599e6878b4a17f5b5dcda1a248ec1eab0f7",
+ "verified": true
+}

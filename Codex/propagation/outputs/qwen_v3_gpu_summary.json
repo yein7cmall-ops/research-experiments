@@ -1,0 +1,71 @@
+{
+  "manifest_sha256": "9dd1a27e42e2090ba64aa790a241362d0f47b2468d70bfde8cb9f407836abeb1",
+  "whole_cohort_verified": true,
+  "measured_records": 32,
+  "exact_suffix_evaluations": 64,
+  "dense_checkpoint_bytes": [
+    26738688
+  ],
+  "gpu_plan_bytes": [
+    384
+  ],
+  "packed_payload_bytes_range": [
+    20762628,
+    20782020
+  ],
+  "storage_reduction_pct": {
+    "min": 22.27733836454504,
+    "p50": 22.316771862553615,
+    "max": 22.349862491383277
+  },
+  "timing_statistics": {
+    "save": {
+      "dense_p50_ms": 0.703649999195477,
+      "packed_p50_ms": 0.6126500011305325,
+      "dense_p95_ms": 2.0902399981423514,
+      "packed_p95_ms": 0.9066650010936428,
+      "median_paired_improvement_ms": 0.06550000034621917,
+      "paired_improvement_ci95_ms": [
+        0.02680000034160912,
+        0.17280000247410499
+      ],
+      "records_faster": 23
+    },
+    "restore": {
+      "dense_p50_ms": 0.6093000010878313,
+      "packed_p50_ms": 0.31230000240611844,
+      "dense_p95_ms": 1.6616550004982855,
+      "packed_p95_ms": 0.4329550014517735,
+      "median_paired_improvement_ms": 0.25815000117290765,
+      "paired_improvement_ci95_ms": [
+        0.2261500048916787,
+        0.3839999990304932
+      ],
+      "records_faster": 32
+    },
+    "short": {
+      "dense_p50_ms": 241.76675000126124,
+      "packed_p50_ms": 252.32524999955785,
+      "dense_p95_ms": 6367.180234998887,
+      "packed_p95_ms": 950.5855749990587,
+      "median_paired_improvement_ms": 0.7761499982734676,
+      "paired_improvement_ci95_ms": [
+        -10.58990000092308,
+        10.118800000782358
+      ],
+      "records_faster": 16
+    },
+    "long": {
+      "dense_p50_ms": 321.56625000425265,
+      "packed_p50_ms": 351.9050500035519,
+      "dense_p95_ms": 7657.152754996423,
+      "packed_p95_ms": 4259.959870000233,
+      "median_paired_improvement_ms": -2.115900002536364,
+      "paired_improvement_ci95_ms": [
+        -21.083349998662015,
+        17.234899998584297
+      ],
+      "records_faster": 16
+    }
+  }
+}

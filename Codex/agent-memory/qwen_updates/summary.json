@@ -1,0 +1,11 @@
+{
+  "category": "knowledge-update",
+  "strategy": "fusion",
+  "n": 72,
+  "normalized_exact_match": 0.125,
+  "matches": 9,
+  "official_judge": null,
+  "model": "Qwen2.5-7B-Instruct",
+  "prompt_tokens": 82988,
+  "completion_tokens": 950
+}

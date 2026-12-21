@@ -1,0 +1,20 @@
+{
+  "config": {
+    "arms": "0c5406ff68a0b1aa90da1cf1f930f8075806001e407fa1b7ed8c1c411b59a86e",
+    "focus": "816fb2f6bee9f71cdd5cef5294826aba1c72eb60c82e5d2a3dda0a9ce5c14521",
+    "freeze": "84e74f8b1809a726a19555a0421a2b94b4b5e25a056e201bad868163757fa2cb",
+    "legacy": "6f4f8b26cd8acef1af23dbe3c667b57db0f91c330d38ad167ff72e6871fdc76c",
+    "prompts": "9b746d14424c018298580a626a2be5e41ebbbfe6628819f4f68314fcc0d834ab",
+    "requests": "85c75b18d4fc613345a82855dd69823fc6f5bdb765e8c4143461a8b24f6a664c",
+    "sources": {
+      "en": "7b207b0840995a3e545ee2b838bdbcb4f4f92ca56adee37cb06dba9717b1e94c",
+      "hard": "6f83b4a6d40c309d34dd3df5dca2153b3621f1bdf5cc326f693dc8bd3778df28",
+      "zh": "5276b497e8ca238b02a353523b9a490c00594fae013141fa503f66dcc9bdcf2d"
+    },
+    "weights": [
+      "14fb8e7f0a18d53d1f239773758bf581cee7e456a4523a54622c3a245b64402c",
+      "c23a6ff48dce089720ccb6a8aaed78c501117f8e725dc4a0ca9aef30c015a514"
+    ]
+  },
+  "when": "2026-12-15T15:59:41+09:00"
+}
